@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "Local cloud workspace, no paid API or external transaction; energy not metered",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 260,
+  "log_provenance": "Direct run clock, platform and runtime introspection from the experiment harness; synthetic operating environment.",
+  "memory": "10451402752 bytes visible to OS",
+  "model": "not applicable; no model inference in experiment",
+  "os": "Linux 6.18.64",
+  "runtime": "Python 3.12.16; v24.24.0"
+}

@@ -1,0 +1,46 @@
+{
+  "id": "EXP-031",
+  "revision": 1,
+  "title": "Model independent cross domain commitment and evidence",
+  "question": "Does binding a receipt to an authorized service commitment and checking declared independent evidence improve decision correctness compared with trusting the receipt flag alone?",
+  "hypothesis": "The bounded policy rejects invalid transactions and defers insufficient evidence while retaining legitimate approvals on the matched synthetic grid.",
+  "method": "Use synthetic service profiles for software build verification and equipment reservation. Produce test tagged authorization, commitment, receipt and observer records. Execute a receipt flag baseline and commitment bound verifier in Python; independently implement the candidate decision in JavaScript and compare outputs on identical packets. Timing and serialized bytes are recorded for context only.",
+  "related_work": "WebMCP and commerce protocols already provide discovery, checkout and delegated authorization mechanisms. Provenance and message signing are established ideas. This study uses a deliberately weak receipt only comparator rather than implementing existing standards, and does not establish a new protocol or a novel algorithm.",
+  "limitations": "The fixture labels and failure families are constructed, the keys are public test keys, the identities and clocks are supplied by the harness, and both implementations are authored by the same project. Declared source separation does not establish physical independence. No network, real transactions, independent third party reproduction or production load are tested.",
+  "next_hypothesis": "Evaluate delayed and duplicate transaction messages with actual state transitions and replay protection, then compare a standards compatible adapter and measure scaling using controlled concurrent service requests.",
+  "assumptions": "Synthetic actor roles, exact canonical values, trusted fixture clock and declared evidence origins. An absent or conflicting observation cannot justify approval; the test comparator intentionally ignores these controls. Public fixture message authentication does not authenticate real actors.",
+  "date": "2026-12-30",
+  "source_commit": "4be22d7a4bbbe785f7d6938a4024d53dc76daf21",
+  "design_commit": "4be22d7a4bbbe785f7d6938a4024d53dc76daf21",
+  "run_command": "python3 -B run_exp031.py --input fixtures.json --config config.json --output output",
+  "source_file": "run_exp031.py",
+  "input_file": "fixtures.json",
+  "source_license": "Project-generated research fixture and source; public disclosure authorized for this project, no separate open-source license assigned.",
+  "public_clearance": "sanitized-authorized",
+  "references": [
+    {
+      "title": "Chrome for Developers — WebMCP modern web guidance",
+      "url": "https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp"
+    },
+    {
+      "title": "Universal Commerce Protocol — specification overview",
+      "url": "https://ucp.dev/latest/specification/overview/"
+    },
+    {
+      "title": "Agent Payments Protocol — specification",
+      "url": "https://ap2-protocol.org/ap2/specification/"
+    },
+    {
+      "title": "RFC 9421 — HTTP Message Signatures",
+      "url": "https://www.rfc-editor.org/rfc/rfc9421.html"
+    },
+    {
+      "title": "W3C PROV Data Model",
+      "url": "https://www.w3.org/TR/prov-dm/"
+    },
+    {
+      "title": "in-toto specifications",
+      "url": "https://in-toto.io/docs/specs/"
+    }
+  ]
+}

@@ -1,0 +1,787 @@
+{
+  "agree": 78,
+  "boundary": "Two implementations authored by same project, not independent human replication.",
+  "comparisons": [
+    {
+      "agree": true,
+      "case_id": "clean",
+      "condition": "digital-build",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "clean",
+      "condition": "digital-build",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "clean",
+      "condition": "digital-build",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "decision": "approve",
+      "javascript_decision": "approve",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "met"
+    },
+    {
+      "agree": true,
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "unknown"
+    },
+    {
+      "agree": true,
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "decision": "reject",
+      "javascript_decision": "reject",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "not_met"
+    },
+    {
+      "agree": true,
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "decision": "defer",
+      "javascript_decision": "defer",
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "truth": "unknown"
+    }
+  ],
+  "total": 78
+}

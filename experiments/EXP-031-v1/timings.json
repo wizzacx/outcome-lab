@@ -1,0 +1,1253 @@
+{
+  "boundary": "In-process function latency only. No network or production workload. Exploratory timing, not a scalability claim.",
+  "measurements": [
+    {
+      "case_id": "clean",
+      "condition": "digital-build",
+      "elapsed_ns": 2834,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1567
+    },
+    {
+      "case_id": "clean",
+      "condition": "digital-build",
+      "elapsed_ns": 67722,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1567
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 1322,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1949
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 56646,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1949
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 711,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1355
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 841,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1355
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 631,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1615
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 23806,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1615
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "elapsed_ns": 1442,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1591
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "elapsed_ns": 26841,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1591
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "elapsed_ns": 891,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1594
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "elapsed_ns": 18137,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1594
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "elapsed_ns": 982,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1588
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "elapsed_ns": 330,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1588
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 1122,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1260
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 34672,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1260
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "elapsed_ns": 651,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1586
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "elapsed_ns": 60451,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1586
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 561,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1955
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 94603,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1955
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "elapsed_ns": 461,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1596
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "elapsed_ns": 54603,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1596
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "elapsed_ns": 450,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1603
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "elapsed_ns": 54041,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1603
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "elapsed_ns": 481,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1604
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "elapsed_ns": 56486,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1604
+    },
+    {
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 511,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1593
+    },
+    {
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 54723,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1593
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 681,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1980
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 51869,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1980
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 2714,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1381
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 1692,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1381
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 651,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1641
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 45008,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1641
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 1151,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1617
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 25238,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1617
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 611,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1620
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 382628,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1620
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 942,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1613
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 361,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1613
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 902,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1281
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 47171,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1281
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 480,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1612
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 57447,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1612
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 15624,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1986
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 94262,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1986
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 671,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1622
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 390651,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1622
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 891,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1621
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 55443,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1621
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 1832,
+      "policy": "receipt-only",
+      "repeat": 1,
+      "serialized_bytes": 1630
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 87942,
+      "policy": "bound-evidence",
+      "repeat": 1,
+      "serialized_bytes": 1630
+    },
+    {
+      "case_id": "clean",
+      "condition": "digital-build",
+      "elapsed_ns": 711,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1567
+    },
+    {
+      "case_id": "clean",
+      "condition": "digital-build",
+      "elapsed_ns": 59480,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1567
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 781,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1949
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 252021,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1949
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 931,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1355
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 1032,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1355
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 651,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1615
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 24326,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1615
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "elapsed_ns": 571,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1591
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "elapsed_ns": 19680,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1591
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "elapsed_ns": 400,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1594
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "elapsed_ns": 14862,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1594
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "elapsed_ns": 330,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1588
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "elapsed_ns": 290,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1588
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 541,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1260
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 29194,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1260
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "elapsed_ns": 11989,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1586
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "elapsed_ns": 142405,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1586
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 531,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1955
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 77157,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1955
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "elapsed_ns": 420,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1596
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "elapsed_ns": 42114,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1596
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "elapsed_ns": 401,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1603
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "elapsed_ns": 39359,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1603
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "elapsed_ns": 421,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1604
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "elapsed_ns": 55454,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1604
+    },
+    {
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 461,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1593
+    },
+    {
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 467988,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1593
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 1122,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1980
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 612977,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1980
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 962,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1381
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 831,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1381
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 581,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1641
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 36736,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1641
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 431,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1617
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 34301,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1617
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 400,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1620
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 27662,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1620
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 370,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1613
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 230,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1613
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 411,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1281
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 41122,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1281
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 401,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1612
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 43545,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1612
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 381,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1986
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 97658,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1986
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 501,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1622
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 42424,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1622
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 340,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1621
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 36455,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1621
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 321,
+      "policy": "receipt-only",
+      "repeat": 2,
+      "serialized_bytes": 1630
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 43096,
+      "policy": "bound-evidence",
+      "repeat": 2,
+      "serialized_bytes": 1630
+    },
+    {
+      "case_id": "clean",
+      "condition": "digital-build",
+      "elapsed_ns": 441,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1567
+    },
+    {
+      "case_id": "clean",
+      "condition": "digital-build",
+      "elapsed_ns": 65760,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1567
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 651,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1949
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 50366,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1949
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 431,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1355
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 570,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1355
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 371,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1615
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "digital-build",
+      "elapsed_ns": 22775,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1615
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "elapsed_ns": 290,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1591
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "digital-build",
+      "elapsed_ns": 32309,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1591
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "elapsed_ns": 1342,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1594
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "digital-build",
+      "elapsed_ns": 43465,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1594
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "elapsed_ns": 661,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1588
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "digital-build",
+      "elapsed_ns": 381,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1588
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 1362,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1260
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 35594,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1260
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "elapsed_ns": 531,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1586
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "digital-build",
+      "elapsed_ns": 45138,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1586
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 481,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1955
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "digital-build",
+      "elapsed_ns": 59690,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1955
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "elapsed_ns": 361,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1596
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "digital-build",
+      "elapsed_ns": 57908,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1596
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "elapsed_ns": 340,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1603
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "digital-build",
+      "elapsed_ns": 40511,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1603
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "elapsed_ns": 441,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1604
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "digital-build",
+      "elapsed_ns": 42284,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1604
+    },
+    {
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 461,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1593
+    },
+    {
+      "case_id": "clean",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 58659,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1593
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 531,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1980
+    },
+    {
+      "case_id": "duplicate-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 82175,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1980
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 421,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1381
+    },
+    {
+      "case_id": "no-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 771,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1381
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 331,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1641
+    },
+    {
+      "case_id": "expired-authorization",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 36716,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1641
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 300,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1617
+    },
+    {
+      "case_id": "changed-terms",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 18318,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1617
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 250,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1620
+    },
+    {
+      "case_id": "forged-receipt",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 15113,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1620
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 271,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1613
+    },
+    {
+      "case_id": "wrong-origin",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 250,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1613
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 361,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1281
+    },
+    {
+      "case_id": "missing-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 42334,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1281
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 300,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1612
+    },
+    {
+      "case_id": "shared-source",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 1875675,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1612
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 1162,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1986
+    },
+    {
+      "case_id": "conflicting-evidence",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 62905,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1986
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 511,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1622
+    },
+    {
+      "case_id": "verified-failure",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 45799,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1622
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 451,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1621
+    },
+    {
+      "case_id": "replay-other-transaction",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 52009,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1621
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 461,
+      "policy": "receipt-only",
+      "repeat": 3,
+      "serialized_bytes": 1630
+    },
+    {
+      "case_id": "partial-fulfilment",
+      "condition": "equipment-reservation",
+      "elapsed_ns": 57477,
+      "policy": "bound-evidence",
+      "repeat": 3,
+      "serialized_bytes": 1630
+    }
+  ]
+}
