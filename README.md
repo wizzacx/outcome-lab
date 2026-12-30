@@ -9,6 +9,15 @@
 
 ---
 
+
+### The end goal: a universal service entry point
+
+A business website could opt in by showing a recognizable **Connect an agent** button. Behind that button, a machine-readable service profile would let any authorized client discover the business's capabilities, agree to the exact terms, execute an authorized service transaction, and obtain traceable evidence linking the result to the accepted promise.
+
+The protocol must work with ordinary software **without an AI model**. AI assistants, including local Ollama, are optional clients and research collaborators. Scalability, merchant-local control, security, interoperability and explicit user consent are requirements, not afterthoughts.
+
+WebMCP, UCP, ACP and AP2 already cover substantial pieces of this vision. Our candidate research gap concerns verifiable fulfillment across independent services and domains; we will compare existing standards before proposing a new one. [Read the full protocol research agenda and scalability plan](PROTOCOL_RESEARCH.md).
+
 ## 1. The big idea, explained simply
 
 Imagine you ask a group of digital assistants to arrange a shipment of 100 kilograms of goods to Germany, deliver it within five days, and spend less than US$500.
