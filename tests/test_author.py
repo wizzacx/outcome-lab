@@ -1,0 +1,103 @@
+"""Synthetic validator regression fixtures only; never published as experiments."""
+import tempfile,unittest,json,hashlib,shutil,sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"tools"))
+import author as a
+
+class GateTests(unittest.TestCase):
+    def setUp(self):
+        self.temp=tempfile.TemporaryDirectory();self.addCleanup(self.temp.cleanup);self.root=Path(self.temp.name)
+        self.folder=self.root/"experiments"/"EXP-031-v1";self.folder.mkdir(parents=True)
+        self.r={"id":"EXP-031","revision":1,"title":"Synthetic test only","question":"Can a checker defer on missing evidence?","hypothesis":"The candidate defers rather than inventing facts.","method":"Compare observed decisions against frozen truth labels.","related_work":"The cited reference is contextual.","limitations":"These are deliberately small constructed cases.","next_hypothesis":"Compare different input families.","assumptions":"Ground truth is provided by the fixture.","date":"2026-12-30","source_commit":"a"*40,"design_commit":"b"*40,"run_command":"python run.py","source_file":"source.txt","input_file":"inputs.json","source_license":"test fixture only","public_clearance":"sanitized-authorized","references":[{"title":"W3C PROV","url":"https://www.w3.org/TR/prov-dm/"}]}
+        self.c={"baseline":"old","candidate":"new","conditions":["clean"],"deterministic":True,"repeats":2,"seeds":[1,1],"inputs":"Unit fixture","generator":"fixed rows","model_settings":"not applicable, deterministic rules","uncertainty_method":"Constructed finite grid; no population estimate.","gate":{"condition":"clean","policy":"new","min_correct":2,"max_false_approvals":0,"max_false_rejections":0,"max_deferrals":1}}
+        self.h={"os":"fixture OS","cpu":"fixture CPU","architecture":"fixture arch","memory":"fixture memory","runtime":"fixture runtime","model":"not applicable","compute_cost":"zero test cost","elapsed_ms":1,"log_provenance":"synthetic unit-test metadata, not a real experiment"}
+        self.rows=[]
+        for rep in (1,2):
+            for policy in ("old","new"):
+                for k,truth,old,new in [("yes","met","approve","approve"),("no","not_met","approve","reject"),("unknown","unknown","approve","defer")]:
+                    self.rows.append({"case_id":k,"condition":"clean","policy":policy,"repeat":rep,"truth":truth,"decision":old if policy=="old" else new})
+        self.save()
+    def wr(self,n,obj):(self.folder/n).write_text(a.jtext(obj))
+    def rehash(self):
+        self.wr("manifest.json",{p.name:a.sha(p) for p in self.folder.iterdir() if p.name!="manifest.json"})
+    def save(self):
+        self.wr("record.json",self.r);self.wr("config.json",self.c);self.wr("hardware.json",self.h)
+        (self.folder/"source.txt").write_text("test fixture source")
+        self.wr("inputs.json",{"fixture":"synthetic"})
+        raw="\n".join(json.dumps(r) for r in self.rows)+"\n";(self.folder/"results.jsonl").write_text(raw)
+        self.wr("metrics.json",a.calculate(self.c,raw));self.rehash()
+    def val(self):return a.validate(self.folder,self.root)
+    def test_valid_pass(self):
+        r,c,h,m,manifest,lock=self.val();self.assertEqual(m["status"],"passed-under-model")
+        self.assertEqual(len(m["groups"]),4);self.assertEqual(m["groups"][2]["correct"],3)
+        report=a.markdown(self.folder,(r,c,h,m,manifest,lock));self.assertIn("3–3 correct decisions",report);self.assertIn("No independent replication",report)
+    def test_negative_results_retained(self):
+        self.c["gate"]["max_deferrals"]=0;self.save()
+        self.assertEqual(self.val()[3]["status"],"review")
+    def test_metrics_mismatch_rehashed(self):
+        m=a.readj(self.folder/"metrics.json");m["groups"][0]["correct"]=999;self.wr("metrics.json",m);self.rehash()
+        with self.assertRaisesRegex(a.Invalid,"metrics disagree"):self.val()
+    def test_mutation_without_hash(self):
+        (self.folder/"source.txt").write_text("changed")
+        with self.assertRaisesRegex(a.Invalid,"hash mismatch"):self.val()
+    def test_missing_environment(self):
+        (self.folder/"hardware.json").unlink()
+        with self.assertRaisesRegex(a.Invalid,"manifest"):self.val()
+    def test_missing_reference(self):
+        self.r["references"]=[];self.save()
+        with self.assertRaisesRegex(a.Invalid,"references required"):self.val()
+    def test_numerical_narrative_rejected(self):
+        self.r["limitations"]="99% accuracy measured";self.save()
+        with self.assertRaisesRegex(a.Invalid,"numeric detail"):self.val()
+    def test_hype_rejected(self):
+        self.r["title"]="Revolutionary technology";self.save()
+        with self.assertRaisesRegex(a.Invalid,"promotional"):self.val()
+    def test_fake_status_field_rejected(self):
+        self.r["status"]="passed";self.save()
+        with self.assertRaisesRegex(a.Invalid,"exactly"):self.val()
+    def test_no_release_clearance(self):
+        self.r["public_clearance"]="private";self.save()
+        with self.assertRaisesRegex(a.Invalid,"clearance"):self.val()
+    def test_duplicate_observation(self):
+        raw=(self.folder/"results.jsonl").read_text()+json.dumps(self.rows[0])+"\n"
+        (self.folder/"results.jsonl").write_text(raw);self.rehash()
+        with self.assertRaisesRegex(a.Invalid,"duplicate case"):self.val()
+    def test_missing_baseline(self):
+        raw="\n".join(json.dumps(r) for r in self.rows if r["policy"]=="new")
+        (self.folder/"results.jsonl").write_text(raw);self.rehash()
+        with self.assertRaisesRegex(a.Invalid,"missing baseline"):self.val()
+    def test_changed_truth(self):
+        raw=[dict(x) for x in self.rows];raw[-1]["truth"]="met"
+        (self.folder/"results.jsonl").write_text("\n".join(map(json.dumps,raw)));self.rehash()
+        with self.assertRaisesRegex(a.Invalid,"truth mismatch"):self.val()
+    def test_disagreeing_deterministic_repeats(self):
+        raw=[dict(x) for x in self.rows];raw[-1]["decision"]="approve"
+        (self.folder/"results.jsonl").write_text("\n".join(map(json.dumps,raw)));self.rehash()
+        with self.assertRaisesRegex(a.Invalid,"repeated observations disagree"):self.val()
+    def test_private_path_rejected(self):
+        (self.folder/"source.txt").write_text("/Users/example/private/file")
+        self.rehash()
+        with self.assertRaisesRegex(a.Invalid,"possible secret"):self.val()
+    def test_release_immutable(self):
+        lock=self.root/"case-studies"/self.folder.name/"artifact-lock.json";lock.parent.mkdir(parents=True);lock.write_text('{"manifest_sha256":"different"}')
+        with self.assertRaisesRegex(a.Invalid,"published version changed"):self.val()
+    def test_manifest_unlisted_file(self):
+        (self.folder/"surprise.txt").write_text("not in manifest")
+        with self.assertRaisesRegex(a.Invalid,"manifest must list every file"):self.val()
+    def test_stochastic_distinct_seeds(self):
+        cfg=dict(self.c,deterministic=False,repeats=3,seeds=[1,1,2])
+        with self.assertRaisesRegex(a.Invalid,"distinct seeds"):a.calculate(cfg,"")
+    def test_legacy_freeze(self):
+        self.assertEqual(a.verify_legacy(a.ROOT),30)
+    def test_publication_in_disposable_fixture(self):
+        # Copy just the public assets and historic reports, not working private artifacts.
+        for name in ("index.html","catalog.json","README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","lab.js","demo-test.cjs"):
+            shutil.copy2(a.ROOT/name,self.root/name)
+        shutil.copytree(a.ROOT/"case-studies",self.root/"case-studies")
+        shutil.copy2(a.ROOT/"legacy-archive.json",self.root/"legacy-archive.json")
+        bundles=a.all_bundles(self.root);a.publish(self.root,bundles)
+        self.assertIn("EXP-031-v1", (self.root/"index.html").read_text())
+        self.assertTrue((self.root/"case-studies"/"EXP-031-v1"/"index.md").is_file())
+        before=a.sha(self.root/"research-archive.zip");a.publish(self.root,a.all_bundles(self.root));self.assertEqual(before,a.sha(self.root/"research-archive.zip"))
+        self.assertEqual(len(a.readj(self.root/"catalog.json")),31)
+if __name__=="__main__":unittest.main()

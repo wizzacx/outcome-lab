@@ -1,0 +1,66 @@
+name: Research author and publication
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: research-author-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Test the hard evidence gate
+        run: |
+          python3 -m unittest discover -s tests -v
+          node demo-test.cjs
+      - name: Validate historical and new research
+        run: python3 tools/author.py --check
+  build:
+    needs: validate
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - name: Generate only from validated artifacts
+        run: python3 tools/author.py --publish
+      - name: Commit versioned generated case studies
+        run: |
+          git add -- case-studies catalog.json index.html research-archive.zip RESEARCH_INDEX.md 'EXP-*.html'
+          if ! git diff --cached --quiet; then
+            git -c user.name='research-author[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'docs: generate evidence-validated case studies'
+            git push origin HEAD:main
+          fi
+      - name: Stage public website only
+        run: python3 tools/author.py --stage _site
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish validated research site
+        id: deployment
+        uses: actions/deploy-pages@v4

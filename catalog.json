@@ -1,302 +1,302 @@
 [
   {
     "id": "EXP-001",
-    "title": "Rule-based semantic compatibility",
-    "source_release": "early experiment",
-    "original_status": "exploratory / historical evidence",
-    "summary": "3/3 fixture classifications and 5/5 unit tests passed on the reference run.",
     "limitations": "Manually mapped vocabulary, three examples, no semantic generalization.",
     "next": "Test independently worded descriptions.",
-    "path": "case-studies/EXP-001/"
+    "original_status": "exploratory / historical evidence",
+    "path": "case-studies/EXP-001/",
+    "source_release": "early experiment",
+    "summary": "3/3 fixture classifications and 5/5 unit tests passed on the reference run.",
+    "title": "Rule-based semantic compatibility"
   },
   {
     "id": "EXP-002",
-    "title": "Local model semantic matching",
-    "source_release": "early experiment",
-    "original_status": "exploratory / historical evidence",
-    "summary": "2/2 expected labels matched, with explanations.",
     "limitations": "Two hand-written examples; local result reported, no repeat or model digest.",
     "next": "Expand the fixed evaluation.",
-    "path": "case-studies/EXP-002/"
+    "original_status": "exploratory / historical evidence",
+    "path": "case-studies/EXP-002/",
+    "source_release": "early experiment",
+    "summary": "2/2 expected labels matched, with explanations.",
+    "title": "Local model semantic matching"
   },
   {
     "id": "EXP-003",
-    "title": "Cross-industry meaning matching",
-    "source_release": "early experiment",
-    "original_status": "exploratory / historical evidence",
-    "summary": "12/12 labels matched: 6/6 similar and 6/6 different.",
     "limitations": "No held-out independent sample, uncertainty examples or repeated runs.",
     "next": "Separate language interpretation from requirements checking.",
-    "path": "case-studies/EXP-003/"
+    "original_status": "exploratory / historical evidence",
+    "path": "case-studies/EXP-003/",
+    "source_release": "early experiment",
+    "summary": "12/12 labels matched: 6/6 similar and 6/6 different.",
+    "title": "Cross-industry meaning matching"
   },
   {
     "id": "EXP-004",
-    "title": "Hybrid outcome compatibility",
-    "source_release": "early experiment",
-    "original_status": "exploratory / historical evidence",
-    "summary": "Offline Python: 40/40 and 15/15 unit tests. Project record: local Qwen 33/40 complete checks, 0/30 false approvals; seven labels matched through fallback.",
     "limitations": "Fixed shipping vocabulary, restricted extraction grammar, no independent validation; deterministic checks already solve the golden cases.",
     "next": "Evaluate extraction failure modes and require explicit terms.",
-    "path": "case-studies/EXP-004/"
+    "original_status": "exploratory / historical evidence",
+    "path": "case-studies/EXP-004/",
+    "source_release": "early experiment",
+    "summary": "Offline Python: 40/40 and 15/15 unit tests. Project record: local Qwen 33/40 complete checks, 0/30 false approvals; seven labels matched through fallback.",
+    "title": "Hybrid outcome compatibility"
   },
   {
     "id": "EXP-005",
-    "title": "Machine-readable commitments",
-    "source_release": "0.2.0",
-    "original_status": "passed",
-    "summary": "32 scenarios \u00d7 3 repeats; each repeat generated 8 commitments, 1 withdrawal, 23 without receipts. Archived audit replays 189 messages.",
     "limitations": "Trusted local actor names and clock; no authentication, real execution, settlement or restart persistence.",
     "next": "Verify an agreed outcome separately.",
-    "path": "case-studies/EXP-005/"
+    "original_status": "passed",
+    "path": "case-studies/EXP-005/",
+    "source_release": "0.2.0",
+    "summary": "32 scenarios × 3 repeats; each repeat generated 8 commitments, 1 withdrawal, 23 without receipts. Archived audit replays 189 messages.",
+    "title": "Machine-readable commitments"
   },
   {
     "id": "EXP-006",
-    "title": "Deadline verification",
-    "source_release": "0.3.0",
-    "original_status": "passed",
-    "summary": "32/32 safety targets each repeat; 0 false on-time verdicts in the 96 checks.",
     "limitations": "Simulated channels and time; only deadline, not actual delivery or other contract terms.",
     "next": "Add independent delivery evidence and false reports.",
-    "path": "case-studies/EXP-006/"
+    "original_status": "passed",
+    "path": "case-studies/EXP-006/",
+    "source_release": "0.3.0",
+    "summary": "32/32 safety targets each repeat; 0 false on-time verdicts in the 96 checks.",
+    "title": "Deadline verification"
   },
   {
     "id": "EXP-007",
-    "title": "Second witness",
-    "source_release": "0.4.0",
-    "original_status": "review",
-    "summary": "False on-time 13\u21923; correct definite 8\u21923; deferrals 8\u219225; false late 3\u21921.",
     "limitations": "Simulator assigns identities and dependence; 4 safety targets missed; no real risk rate.",
     "next": "Trace evidence provenance and independent pickup.",
-    "path": "case-studies/EXP-007/"
+    "original_status": "review",
+    "path": "case-studies/EXP-007/",
+    "source_release": "0.4.0",
+    "summary": "False on-time 13→3; correct definite 8→3; deferrals 8→25; false late 3→1.",
+    "title": "Second witness"
   },
   {
     "id": "EXP-008",
-    "title": "Evidence provenance",
-    "source_release": "0.5.0",
-    "original_status": "review",
-    "summary": "43/48 safety targets; 3 false on-time, 2 false late, 6 correct definite, 37 deferred.",
     "limitations": "Hand-authored cases; authority and archive simulated; identical visible records may conceal different truth.",
     "next": "Add independent arrival observation.",
-    "path": "case-studies/EXP-008/"
+    "original_status": "review",
+    "path": "case-studies/EXP-008/",
+    "source_release": "0.5.0",
+    "summary": "43/48 safety targets; 3 false on-time, 2 false late, 6 correct definite, 37 deferred.",
+    "title": "Evidence provenance"
   },
   {
     "id": "EXP-009",
-    "title": "Additional arrival sensor",
-    "source_release": "0.6.0",
-    "original_status": "review",
-    "summary": "84/92 safety targets; 5 false approvals per repeat. 8 misses in the saved run.",
     "limitations": "Sensor independence and accuracy assumptions remain unverified.",
     "next": "Model shared mistakes with exact probabilities.",
-    "path": "case-studies/EXP-009/"
+    "original_status": "review",
+    "path": "case-studies/EXP-009/",
+    "source_release": "0.6.0",
+    "summary": "84/92 safety targets; 5 false approvals per repeat. 8 misses in the saved run.",
+    "title": "Additional arrival sensor"
   },
   {
     "id": "EXP-010",
-    "title": "Shared witness mistakes",
-    "source_release": "0.7.0",
-    "original_status": "review",
-    "summary": "At 95% individual accuracy, simulated false approval rises from 0.008% to 3.2% from no shared reading to entirely shared; 20/36 settings meet both targets.",
     "limitations": "Parametric synthetic distribution, not measured real probability.",
     "next": "Test missing or unreliable dependency flags.",
-    "path": "case-studies/EXP-010/"
+    "original_status": "review",
+    "path": "case-studies/EXP-010/",
+    "source_release": "0.7.0",
+    "summary": "At 95% individual accuracy, simulated false approval rises from 0.008% to 3.2% from no shared reading to entirely shared; 20/36 settings meet both targets.",
+    "title": "Shared witness mistakes"
   },
   {
     "id": "EXP-011",
-    "title": "Dependency flag sensitivity",
-    "source_release": "0.8.0",
-    "original_status": "review",
-    "summary": "At S06, 0.50304% vs 1.27104% false approvals; both targets met in 12/36 default settings.",
     "limitations": "Simulator provides flags, not independently evaluated detection; exact probability assumptions.",
     "next": "Build graph-based dependency detector.",
-    "path": "case-studies/EXP-011/"
+    "original_status": "review",
+    "path": "case-studies/EXP-011/",
+    "source_release": "0.8.0",
+    "summary": "At S06, 0.50304% vs 1.27104% false approvals; both targets met in 12/36 default settings.",
+    "title": "Dependency flag sensitivity"
   },
   {
     "id": "EXP-012",
-    "title": "Lineage tracing",
-    "source_release": "0.9.0",
-    "original_status": "review",
-    "summary": "Correct relationship labels 36\u219240/64; false on-time 14\u21926/32; correct timing 21\u21929; deferrals 22\u219246.",
     "limitations": "Aliases and collisions erase information; fixed balanced fixture, no physical provenance.",
     "next": "Compare source receipts and false identity declarations.",
-    "path": "case-studies/EXP-012/"
+    "original_status": "review",
+    "path": "case-studies/EXP-012/",
+    "source_release": "0.9.0",
+    "summary": "Correct relationship labels 36→40/64; false on-time 14→6/32; correct timing 21→9; deferrals 22→46.",
+    "title": "Lineage tracing"
   },
   {
     "id": "EXP-013",
-    "title": "Source receipts",
-    "source_release": "0.10.0",
-    "original_status": "review",
-    "summary": "Clean registry 64/64 relationship labels vs 40; false on-time 7/32 vs 6. Wrong fresh IDs cause 16 false approvals.",
     "limitations": "Registry truth and unique IDs assumed; public test key is not real authentication.",
     "next": "Measure separate observations agreeing on incorrect time.",
-    "path": "case-studies/EXP-013/"
+    "original_status": "review",
+    "path": "case-studies/EXP-013/",
+    "source_release": "0.10.0",
+    "summary": "Clean registry 64/64 relationship labels vs 40; false on-time 7/32 vs 6. Wrong fresh IDs cause 16 false approvals.",
+    "title": "Source receipts"
   },
   {
     "id": "EXP-014",
-    "title": "Third witness veto or majority",
-    "source_release": "0.11.0",
-    "original_status": "review",
-    "summary": "Random veto: 7 right, 1 false on-time, 56 deferred; concentrated veto: 10 right, 4 false on-time, 46 deferred.",
     "limitations": "One fixed draw per pattern; neither policy met both targets.",
     "next": "Allocate limited observations more effectively.",
-    "path": "case-studies/EXP-014/"
+    "original_status": "review",
+    "path": "case-studies/EXP-014/",
+    "source_release": "0.11.0",
+    "summary": "Random veto: 7 right, 1 false on-time, 56 deferred; concentrated veto: 10 right, 4 false on-time, 46 deferred.",
+    "title": "Third witness veto or majority"
   },
   {
     "id": "EXP-015",
-    "title": "Review budget allocation",
-    "source_release": "0.12.0",
-    "original_status": "review",
-    "summary": "Random priority expectation 8.77 correct, 3.31 false approvals; fixed draw 10 right, 2 false approvals. Preservation target missed.",
     "limitations": "Request cost only; fixed error scenarios, not field costs.",
     "next": "Compare allocation to held disagreements.",
-    "path": "case-studies/EXP-015/"
+    "original_status": "review",
+    "path": "case-studies/EXP-015/",
+    "source_release": "0.12.0",
+    "summary": "Random priority expectation 8.77 correct, 3.31 false approvals; fixed draw 10 right, 2 false approvals. Preservation target missed.",
+    "title": "Review budget allocation"
   },
   {
     "id": "EXP-016",
-    "title": "Recovery allocation",
-    "source_release": "0.13.0",
-    "original_status": "review",
-    "summary": "Random 4+4 expectation 12.24 right, 6.30 false approvals; fixed draw 13 right, 5 false approvals; no allocation met all targets.",
     "limitations": "Synthetic replay, selection effects and concentrated errors.",
     "next": "Trace newly introduced false approvals.",
-    "path": "case-studies/EXP-016/"
+    "original_status": "review",
+    "path": "case-studies/EXP-016/",
+    "source_release": "0.13.0",
+    "summary": "Random 4+4 expectation 12.24 right, 6.30 false approvals; fixed draw 13 right, 5 false approvals; no allocation met all targets.",
+    "title": "Recovery allocation"
   },
   {
     "id": "EXP-017",
-    "title": "Approval guards",
-    "source_release": "0.14.0",
-    "original_status": "review",
-    "summary": "Both holds blocked three additional erroneous approvals but lost four correct ones; fixed draw 9 right, 2 inherited false approvals.",
     "limitations": "Subset guarantee by construction, not proof of original approvals.",
     "next": "Add stronger independent evidence to resolve holds.",
-    "path": "case-studies/EXP-017/"
+    "original_status": "review",
+    "path": "case-studies/EXP-017/",
+    "source_release": "0.14.0",
+    "summary": "Both holds blocked three additional erroneous approvals but lost four correct ones; fixed draw 9 right, 2 inherited false approvals.",
+    "title": "Approval guards"
   },
   {
     "id": "EXP-018",
-    "title": "Timestamp error bounds",
-    "source_release": "0.15.0",
-    "original_status": "review",
-    "summary": "Seven additional lookups restored one correct approval; two inherited false approvals remained; dishonest bound added three errors.",
     "limitations": "Clock accuracy and event binding assumed, public fixture keys.",
     "next": "Calibrate independently.",
-    "path": "case-studies/EXP-018/"
+    "original_status": "review",
+    "path": "case-studies/EXP-018/",
+    "source_release": "0.15.0",
+    "summary": "Seven additional lookups restored one correct approval; two inherited false approvals remained; dishonest bound added three errors.",
+    "title": "Timestamp error bounds"
   },
   {
     "id": "EXP-019",
-    "title": "Calibration around deadline",
-    "source_release": "0.16.0",
-    "original_status": "review",
-    "summary": "Steady offset recovered four held approvals; three additional false approvals under brief slowdown or shared bias.",
     "limitations": "Synchronized samples, exact reference, steady offset assumed; near-boundary cases.",
     "next": "Use independent elapsed timer.",
-    "path": "case-studies/EXP-019/"
+    "original_status": "review",
+    "path": "case-studies/EXP-019/",
+    "source_release": "0.16.0",
+    "summary": "Steady offset recovered four held approvals; three additional false approvals under brief slowdown or shared bias.",
+    "title": "Calibration around deadline"
   },
   {
     "id": "EXP-020",
-    "title": "Independent handoff timer",
-    "source_release": "0.17.0",
-    "original_status": "review",
-    "summary": "Ideal separate timer rejected three new false releases; undisclosed drift or early capture brought all three back.",
     "limitations": "Physical event binding and independence unproven; exact boundary inputs.",
     "next": "Test diverse deadline margins.",
-    "path": "case-studies/EXP-020/"
+    "original_status": "review",
+    "path": "case-studies/EXP-020/",
+    "source_release": "0.17.0",
+    "summary": "Ideal separate timer rejected three new false releases; undisclosed drift or early capture brought all three back.",
+    "title": "Independent handoff timer"
   },
   {
     "id": "EXP-021",
-    "title": "Deadline margins",
-    "source_release": "0.18.0",
-    "original_status": "review",
-    "summary": "Main condition approved 36/56 on time and 0/48 late; combined faults approved 4/48 late.",
     "limitations": "Only timing gate, no earlier errors; not comparable to EXP-020 score.",
     "next": "Use per-timer declared error ratings.",
-    "path": "case-studies/EXP-021/"
+    "original_status": "review",
+    "path": "case-studies/EXP-021/",
+    "source_release": "0.18.0",
+    "summary": "Main condition approved 36/56 on time and 0/48 late; combined faults approved 4/48 late.",
+    "title": "Deadline margins"
   },
   {
     "id": "EXP-022",
-    "title": "Adaptive timer margins",
-    "source_release": "0.19.0",
-    "original_status": "review",
-    "summary": "110/168 correct, 0/144 late in primary condition; 36 more correct than uniform rule. Joint fault allowed 10 late.",
     "limitations": "Declared maximum rates assumed; no actual device calibration.",
     "next": "Verify timer ratings independently.",
-    "path": "case-studies/EXP-022/"
+    "original_status": "review",
+    "path": "case-studies/EXP-022/",
+    "source_release": "0.19.0",
+    "summary": "110/168 correct, 0/144 late in primary condition; 36 more correct than uniform rule. Joint fault allowed 10 late.",
+    "title": "Adaptive timer margins"
   },
   {
     "id": "EXP-023",
-    "title": "Preflight rate checks",
-    "source_release": "0.20.0",
-    "original_status": "review",
-    "summary": "One hour caught 208 understated rates; 106/168 correct and 0/144 late. Changed rate causes six, shared reference bias ten false approvals.",
     "limitations": "Stable rates and independent reference assumed; simulated measurements.",
     "next": "Schedule in-trip checks.",
-    "path": "case-studies/EXP-023/"
+    "original_status": "review",
+    "path": "case-studies/EXP-023/",
+    "source_release": "0.20.0",
+    "summary": "One hour caught 208 understated rates; 106/168 correct and 0/144 late. Changed rate causes six, shared reference bias ten false approvals.",
+    "title": "Preflight rate checks"
   },
   {
     "id": "EXP-024",
-    "title": "Scheduled reference verification",
-    "source_release": "0.21.0",
-    "original_status": "review",
-    "summary": "Hourly blocked five intermittent errors missed by sparse schedules; all schedules missed ten under shared bias.",
     "limitations": "Paired, deliberately timed stress pattern; no real monitoring.",
     "next": "Compare two references and shared upstream failure.",
-    "path": "case-studies/EXP-024/"
+    "original_status": "review",
+    "path": "case-studies/EXP-024/",
+    "source_release": "0.21.0",
+    "summary": "Hourly blocked five intermittent errors missed by sparse schedules; all schedules missed ten under shared bias.",
+    "title": "Scheduled reference verification"
   },
   {
     "id": "EXP-025",
-    "title": "Two reference clocks",
-    "source_release": "0.22.0",
-    "original_status": "review",
-    "summary": "Alternating blocked errors with one correct reference; hidden common bias yielded 10/144 late approvals under all schedules.",
     "limitations": "Staggered comparison confounded by timing; distinct source names do not prove independence.",
     "next": "Test active dependency diagnostics.",
-    "path": "case-studies/EXP-025/"
+    "original_status": "review",
+    "path": "case-studies/EXP-025/",
+    "source_release": "0.22.0",
+    "summary": "Alternating blocked errors with one correct reference; hidden common bias yielded 10/144 late approvals under all schedules.",
+    "title": "Two reference clocks"
   },
   {
     "id": "EXP-026",
-    "title": "Hidden dependency diagnosis",
-    "source_release": "0.23.0",
-    "original_status": "review",
-    "summary": "312/312 controlled pairs separated under limited noise; filtering/common environmental bias still allows ten distinct late approvals.",
     "limitations": "Separation follows constructed assumptions; probe response indicates coupling, not physical independence.",
     "next": "Vary signal strength/noise.",
-    "path": "case-studies/EXP-026/"
+    "original_status": "review",
+    "path": "case-studies/EXP-026/",
+    "source_release": "0.23.0",
+    "summary": "312/312 controlled pairs separated under limited noise; filtering/common environmental bias still allows ten distinct late approvals.",
+    "title": "Hidden dependency diagnosis"
   },
   {
     "id": "EXP-027",
-    "title": "Weak response and noise",
-    "source_release": "0.24.0",
-    "original_status": "review",
-    "summary": "193/312 pairs correctly resolved at main setting; six distinct late shipments approved across grid.",
     "limitations": "2 ms response below 2.5 ms cutoff even without noise; no physical validation.",
     "next": "Require backup timing in addition to probe.",
-    "path": "case-studies/EXP-027/"
+    "original_status": "review",
+    "path": "case-studies/EXP-027/",
+    "source_release": "0.24.0",
+    "summary": "193/312 pairs correctly resolved at main setting; six distinct late shipments approved across grid.",
+    "title": "Weak response and noise"
   },
   {
     "id": "EXP-028",
-    "title": "Conservative backup timing gate",
-    "source_release": "0.25.0",
-    "original_status": "review",
-    "summary": "74/168 on-time approvals retained across 17 conditions, 0/144 late approved; optimistic substitute allowed ten late.",
     "limitations": "94 on-time deferrals; assumed 8 ppm bound and valid dock evidence.",
     "next": "Stress backup failure and voting.",
-    "path": "case-studies/EXP-028/"
+    "original_status": "review",
+    "path": "case-studies/EXP-028/",
+    "source_release": "0.25.0",
+    "summary": "74/168 on-time approvals retained across 17 conditions, 0/144 late approved; optimistic substitute allowed ten late.",
+    "title": "Conservative backup timing gate"
   },
   {
     "id": "EXP-029",
-    "title": "Faulty backup and witness quorum",
-    "source_release": "0.26.0",
-    "original_status": "review",
-    "summary": "Majority blocks late approvals with at most one faulty witness; two faulty witnesses allow ten. Clean backup approves 74/168.",
     "limitations": "Witness identities and fault bound assumed; no actual independent measurements.",
     "next": "Evaluate missing reports and availability.",
-    "path": "case-studies/EXP-029/"
+    "original_status": "review",
+    "path": "case-studies/EXP-029/",
+    "source_release": "0.26.0",
+    "summary": "Majority blocks late approvals with at most one faulty witness; two faulty witnesses allow ten. Clean backup approves 74/168.",
+    "title": "Faulty backup and witness quorum"
   },
   {
     "id": "EXP-030",
-    "title": "Missing witness reports",
-    "source_release": "0.27.0",
-    "original_status": "review",
-    "summary": "Fixed two retained 120/168 on-time when one report missing, backup slow and at most one witness faulty; 74/168 clean; 0/144 late up to one fault, ten under two.",
     "limitations": "Assumes distinct valid IDs and honest 250 ms bound; instantaneous snapshots do not model delivery order, duplicate/replay or late messages.",
     "next": "Test asynchronous delayed, duplicate and conflicting reports; then cross-domain outcome evidence.",
-    "path": "case-studies/EXP-030/"
+    "original_status": "review",
+    "path": "case-studies/EXP-030/",
+    "source_release": "0.27.0",
+    "summary": "Fixed two retained 120/168 on-time when one report missing, backup slow and at most one witness faulty; 74/168 clean; 0/144 late up to one fault, ten under two.",
+    "title": "Missing witness reports"
   }
 ]

@@ -1,0 +1,334 @@
+#!/usr/bin/env python3
+"""Deterministic technical publisher. Does not execute experiment artifacts."""
+from __future__ import annotations
+import argparse, collections, datetime, hashlib, html, json, re, shutil, statistics, sys, zipfile
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT=Path(__file__).resolve().parents[1]
+VERSION_RE=re.compile(r"EXP-(\d{3,})-v([1-9]\d*)$")
+SLUG=re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$")
+HASH=re.compile(r"[0-9a-f]{64}$")
+COMMIT=re.compile(r"(?:[0-9a-f]{40}|[0-9a-f]{64})$")
+SECRETS=re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-(?:proj-)?[A-Za-z0-9_-]{20,}|(?:/Users/|/home/)[\w.-]+/|\b[A-Za-z0-9._%+-]+@(?:gmail|outlook|hotmail|icloud|yahoo)\.com\b|(?:password|api[_-]?key|secret[_-]?key)\s*[:=]\s*[\"'][^\s\"']{8,}",re.I)
+HYPE=re.compile(r"\b(?:revolutionary|groundbreaking|unprecedented|world.first|guaranteed safe|proven safe|peer.reviewed|ACM.badge|production.ready|industry.first)\b",re.I)
+REQUIRED={"record.json","config.json","hardware.json","results.jsonl","metrics.json"}
+class Invalid(ValueError): pass
+def require(ok,msg):
+    if not ok: raise Invalid(msg)
+def no_dupes(pairs):
+    out={}
+    for k,v in pairs:
+        require(k not in out,"duplicate JSON object key");out[k]=v
+    return out
+def bad_constant(_): raise Invalid("NaN/infinity are not JSON evidence")
+def parse(s): return json.loads(s,object_pairs_hook=no_dupes,parse_constant=bad_constant)
+def readj(p): return parse(p.read_text(encoding="utf-8"))
+def jtext(obj): return json.dumps(obj,ensure_ascii=False,indent=2,sort_keys=True,allow_nan=False)+"\n"
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+def check_fields(x,fields,label):
+    require(type(x) is dict and set(x)==set(fields),f"{label}: must contain exactly {', '.join(fields)}")
+def text(v,label,*,narrative=False):
+    require(type(v) is str and 0<len(v.strip())<=4000 and "\x00" not in v,f"{label}: missing or invalid text")
+    if narrative:
+        require(not re.search(r"\d",v),f"{label}: put numeric detail in config or computed results, not narrative")
+        require(not HYPE.search(v),f"{label}: unsupported promotional claims")
+        require(not re.search(r"[<>\[\]{}|\x60\n]",v),f"{label}: plain narrative only")
+    return v.strip()
+def count(v,label):
+    require(type(v) is int and 0<=v<=10**9,f"{label}: nonnegative integer required");return v
+def slug(v,label):
+    require(type(v) is str and SLUG.fullmatch(v),f"{label}: invalid identifier");return v
+def check_public(p):
+    require(not p.is_symlink() and p.is_file() and p.stat().st_size<=15_000_000,"unsafe file or exceeds artifact size limit")
+    try: content=p.read_text(encoding="utf-8")
+    except UnicodeDecodeError: raise Invalid("only inspectable text artifacts are accepted")
+    require(not SECRETS.search(content),"possible secret or private path in artifact (value omitted)")
+def scan_bundle(folder):
+    require(folder.is_dir() and not folder.is_symlink(),"invalid experiment folder")
+    m=VERSION_RE.fullmatch(folder.name);require(m and int(m[1])>=31,"new experiment folder must be EXP-031-v1 or later")
+    manifest=readj(folder/"manifest.json")
+    require(type(manifest) is dict and manifest,"manifest must be a SHA-256 map")
+    names={p.name for p in folder.iterdir() if p.name!="manifest.json"}
+    require(set(manifest)==names and REQUIRED<=names,"manifest must list every file and all required artifacts")
+    require(len(names)<=30,"too many files; use a reviewed schema")
+    for name,digest in manifest.items():
+        slug(name,"artifact filename")
+        require(name.endswith((".json",".jsonl",".txt",".md",".py",".csv",".yaml",".yml",".js",".ts",".cjs",".log")), "artifact must be inspectable text")
+        p=folder/name;check_public(p)
+        require(type(digest) is str and HASH.fullmatch(digest) and sha(p)==digest,f"{name}: hash mismatch")
+    check_public(folder/"manifest.json")
+    return m,manifest
+def validate_config(cfg):
+    check_fields(cfg,["baseline","candidate","conditions","deterministic","repeats","seeds","inputs","generator","model_settings","uncertainty_method","gate"],"config")
+    b=slug(cfg["baseline"],"baseline");c=slug(cfg["candidate"],"candidate");require(b!=c,"baseline and candidate must differ")
+    cond=cfg["conditions"];require(type(cond) is list and 1<=len(cond)<=100,"conditions required")
+    for x in cond:slug(x,"condition")
+    require(len(set(cond))==len(cond),"duplicate condition")
+    require(type(cfg["deterministic"]) is bool,"deterministic must be boolean")
+    n=count(cfg["repeats"],"repeats");require(1<=n<=100,"repeats out of range")
+    if not cfg["deterministic"]:require(n>=3,"stochastic reports require at least three matched repeats")
+    seeds=cfg["seeds"];require(type(seeds) is list and len(seeds)==n and all(type(s) is int for s in seeds),"one actual integer seed per repeat required")
+    if not cfg["deterministic"]:require(len(set(seeds))==n,"stochastic runs require distinct seeds")
+    for f in ("inputs","generator","model_settings","uncertainty_method"):text(cfg[f],f)
+    g=cfg["gate"];check_fields(g,["condition","policy","min_correct","max_false_approvals","max_false_rejections","max_deferrals"],"gate")
+    require(g["condition"] in cond and g["policy"]==c,"gate must identify one candidate condition")
+    for f in ("min_correct","max_false_approvals","max_false_rejections","max_deferrals"):count(g[f],f)
+    return n,b,c,cond,g
+def calculate(cfg,raw):
+    n,b,c,cond,g=validate_config(cfg)
+    groups=collections.defaultdict(dict)
+    for i,line in enumerate(raw.splitlines(),1):
+        if not line.strip():continue
+        row=parse(line);check_fields(row,["case_id","condition","policy","repeat","truth","decision"],f"row {i}")
+        k=slug(row["case_id"],"case ID");require(row["condition"] in cond and row["policy"] in (b,c),"unexpected group")
+        require(type(row["repeat"]) is int and 1<=row["repeat"]<=n,"unexpected repeat")
+        require(row["truth"] in ("met","not_met","unknown") and row["decision"] in ("approve","reject","defer"),"unknown truth or decision")
+        group=(row["condition"],row["policy"],row["repeat"]);require(k not in groups[group],"duplicate case in group")
+        groups[group][k]=(row["truth"],row["decision"])
+    require(len(groups)==len(cond)*2*n,"missing baseline/candidate, condition or repeat")
+    out=[];expected={"met":"approve","not_met":"reject","unknown":"defer"}
+    for condition in cond:
+        original=groups[(condition,b,1)];truth={k:v[0] for k,v in original.items()};require(bool(truth),"empty group")
+        for policy in (b,c):
+            for rep in range(1,n+1):
+                r=groups[(condition,policy,rep)]
+                require({k:v[0] for k,v in r.items()}==truth,"case population or truth mismatch")
+                if cfg["deterministic"]:require(r==groups[(condition,policy,1)],"deterministic repeated observations disagree")
+                vs=list(r.values())
+                o={"condition":condition,"policy":policy,"repeat":rep,"cases":len(vs),
+                   "met":sum(t=="met" for t,d in vs),"not_met":sum(t=="not_met" for t,d in vs),"unknown":sum(t=="unknown" for t,d in vs),
+                   "correct":sum(expected[t]==d for t,d in vs),"false_approvals":sum(t!="met" and d=="approve" for t,d in vs),
+                   "false_rejections":sum(t!="not_met" and d=="reject" for t,d in vs),"deferrals":sum(d=="defer" for t,d in vs)}
+                out.append(o)
+    gate_rows=[r for r in out if r["condition"]==g["condition"] and r["policy"]==g["policy"]]
+    require(g["min_correct"]<=gate_rows[0]["cases"],"min_correct exceeds population")
+    passed=all(r["correct"]>=g["min_correct"] and r["false_approvals"]<=g["max_false_approvals"] and r["false_rejections"]<=g["max_false_rejections"] and r["deferrals"]<=g["max_deferrals"] for r in gate_rows)
+    return {"schema":"decision-cases-v1","groups":out,"status":"passed-under-model" if passed else "review"}
+def validate(folder,root=ROOT):
+    m,manifest=scan_bundle(folder)
+    record=readj(folder/"record.json");cfg=readj(folder/"config.json");hw=readj(folder/"hardware.json")
+    check_fields(record,["id","revision","title","question","hypothesis","method","related_work","limitations","next_hypothesis","assumptions","date","source_commit","design_commit","run_command","source_file","input_file","source_license","public_clearance","references"],"record")
+    require(record["id"]==f"EXP-{m[1]}" and type(record["revision"]) is int and record["revision"]==int(m[2]),"ID/revision mismatch")
+    for field in ("title","question","hypothesis","method","related_work","limitations","next_hypothesis","assumptions"):text(record[field],field,narrative=True)
+    try:require(datetime.date.fromisoformat(record["date"]).isoformat()==record["date"],"date must be ISO")
+    except (TypeError,ValueError):raise Invalid("invalid date")
+    for x in ("source_commit","design_commit"):require(type(record[x]) is str and COMMIT.fullmatch(record[x]),"source and frozen design commit are required")
+    for f in ("source_file","input_file"):
+        filename=slug(record[f],f);require(filename in manifest and filename not in REQUIRED and filename!="manifest.json",f"{f} must name an actual manifest file")
+    require(record["source_file"]!=record["input_file"],"source and input artifacts must be distinct")
+    text(record["run_command"],"run command");text(record["source_license"],"source license")
+    require(record["public_clearance"]=="sanitized-authorized","explicit public-clearance attestation required")
+    refs=record["references"];require(type(refs) is list and 1<=len(refs)<=20,"primary references required")
+    for r in refs:
+        check_fields(r,["title","url"],"reference");text(r["title"],"reference title")
+        u=urlparse(r["url"]);require(u.scheme=="https" and u.hostname and "." in u.hostname and not u.username and not u.password and not re.search(r"[\s<>]",r["url"]),"reference must be a public HTTPS URL")
+    check_fields(hw,["os","cpu","architecture","memory","runtime","model","compute_cost","elapsed_ms","log_provenance"],"hardware")
+    for f in ("os","cpu","architecture","memory","runtime","model","compute_cost","log_provenance"):
+        text(hw[f],f);require(hw[f].strip().lower() not in ("unknown","not recorded","missing"),f"{f}: unavailable hardware evidence")
+    count(hw["elapsed_ms"],"elapsed_ms")
+    metrics=calculate(cfg,(folder/"results.jsonl").read_text())
+    # compare types as well as values; Python bool is an int subclass.
+    require(jtext(metrics)==jtext(readj(folder/"metrics.json")),"metrics disagree with recomputed raw observations")
+    lock=sha(folder/"manifest.json")
+    prev=root/"case-studies"/folder.name/"artifact-lock.json"
+    if prev.exists():require(readj(prev)=={"manifest_sha256":lock},"published version changed; allocate a new revision")
+    return record,cfg,hw,metrics,manifest,lock
+def verify_legacy(root):
+    p=root/"legacy-archive.json";legacy=readj(p)
+    expected={f"case-studies/EXP-{i:03d}/{name}" for i in range(1,31) for name in ("index.md","metrics.json")}
+    require(set(legacy["files"])==expected and legacy["records"]==30,"historical coverage incomplete")
+    for f,digest in legacy["files"].items():
+        fp=root/f;require(fp.is_file() and not fp.is_symlink() and sha(fp)==digest,f"historical file changed: {f}")
+    return 30
+def all_bundles(root):
+    verify_legacy(root)
+    base=root/"experiments";out=[]
+    for folder in sorted(base.iterdir()):
+        if folder.name=="README.md":continue
+        out.append((folder,validate(folder,root)))
+    present={folder.name for folder,_ in out}
+    for report in (root/"case-studies").iterdir():
+        if VERSION_RE.fullmatch(report.name):
+            require(report.name in present and (report/"artifact-lock.json").is_file(),"published version missing its evidence bundle or lock")
+    return out
+def markdown(f,d):
+    r,c,h,m,manifest,lock=d;e=f.name
+    groups=m["groups"];gate=c["gate"]
+    primary=[g for g in groups if g["condition"]==gate["condition"] and g["policy"]==gate["policy"]]
+    def cell(v):return str(v).replace("|","\\|").replace("\n"," ")
+    table="| Condition | Policy | Repeat | Cases | Met | Not met | Unknown | Correct | False approvals¹ | False rejections² | Deferred |\n|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n"
+    table+="\n".join("| "+" | ".join(map(cell,[g[k] for k in ("condition","policy","repeat","cases","met","not_met","unknown","correct","false_approvals","false_rejections","deferrals")]))+" |" for g in groups)
+    stats=[]
+    for key in ("correct","false_approvals","false_rejections","deferrals"):
+        values=[g[key] for g in primary];sd=statistics.stdev(values) if len(values)>1 and not c["deterministic"] else None
+        stats.append(f"- Primary candidate {key.replace('_',' ')}: range {min(values)}–{max(values)} across {len(values)} repeats, arithmetic mean {statistics.mean(values):.3f}"+(f", sample SD {sd:.3f} (descriptive only)." if sd is not None else "; no independent-run uncertainty estimate."))
+    # Numeric claims are always constructed from validated rows and config.
+    methods=f"""## 3. Methodology
+{r['method']}
+
+**Assumptions:** {r['assumptions']}
+
+**Data:** {c['inputs']}
+
+**Fixture generation:** {c['generator']}
+
+**Baseline / candidate:** {c['baseline']} / {c['candidate']}. Conditions: {', '.join(c['conditions'])}. Repeats: {c['repeats']}. Seeds: {', '.join(map(str,c['seeds']))}. Deterministic: {c['deterministic']}. Model settings: {c['model_settings']}.
+
+**Frozen gate:** condition {gate['condition']}; policy {gate['policy']}; minimum correct {gate['min_correct']}, maximum false approvals {gate['max_false_approvals']}, maximum false rejections {gate['max_false_rejections']}, maximum deferrals {gate['max_deferrals']} per repeat.
+
+**Environment:** {h['os']}; CPU {h['cpu']}, {h['architecture']}, memory {h['memory']}, runtime {h['runtime']}, model {h['model']}, compute cost {h['compute_cost']}; elapsed {h['elapsed_ms']} ms. Log provenance: {h['log_provenance']}.
+
+Reproduction command: `{r['run_command'].replace(chr(96),' ')}`. Reported source commit `{r['source_commit']}`; reported frozen design commit `{r['design_commit']}`. The publisher verifies snapshot hashes and recomputes counts, not the original commit's authenticity or novelty.
+"""
+    results=f"""## 4. Results
+**Predefined candidate gate: {m['status']}.** Each row uses one matched condition/policy/repeat. Counts are not pooled as independent observations.
+
+{table}
+
+¹ Approving when truth is not met or unknown. ² Rejecting when truth is met or unknown. Deferrals include unknown and held known outcomes; only expected deferral (unknown truth) counts as a correct decision.
+
+### Primary candidate summary
+{chr(10).join(stats)}
+
+Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation across stochastic repeats does not imply population uncertainty or independent external validation.
+"""
+    refs="\n".join(f"{i}. {ref['title']} — {ref['url']}" for i,ref in enumerate(r["references"],1))
+    inventory="\n".join(f"- [{name}](../../experiments/{e}/{name}) · SHA-256 `{digest}`" for name,digest in sorted(manifest.items()))
+    # Introduction & abstract assembled last from the validated methods/results.
+    return f"""# {r['id']} rev {r['revision']} — {r['title']}
+
+**Date:** {r['date']} · **Status:** {m['status']} · **Evidence:** decision-cases-v1, source/manifest checked and counts recomputed. No independent replication claimed.
+
+## Abstract
+{r['question']} This experiment compares {c['baseline']} with {c['candidate']} under stated conditions. The predefined candidate gate was **{m['status']}**; its primary condition retained {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)} correct decisions per repeat out of {primary[0]['cases']} matched cases. {r['limitations']}
+
+## 1. Introduction
+{r['question']}
+
+Hypothesis: {r['hypothesis']}
+
+Checkable contributions: a frozen comparison of the submitted policies; a recomputed matched-case analysis including failures and deferrals; and release of inspectable versioned evidence.
+
+## 2. Background and related work
+{r['related_work']} The supplied primary references below provide context; the automated publisher does not independently establish scientific novelty or verify their contents.
+
+{methods}
+{results}
+## 5. Limitations and threats to validity
+{r['limitations']} Matching a submitted dataset and manifest does not prove physical truth, identity, security, population generalization, or correctness of the underlying study.
+
+## 6. Discussion
+The candidate gate evaluates only the registered conditions and metrics. A failed gate is preserved as a research finding, not a reason to suppress the study. Deferrals trade decision coverage for caution. Do not infer a protocol-wide assurance from this outcome.
+
+## 7. Conclusion and next experiment
+Decision: {m['status']}. {r['next_hypothesis']}
+
+## 8. Reproducibility and artifact inventory
+Original source license declaration: {r['source_license']}. [Computed metrics](metrics.json). [Input manifest](../../experiments/{e}/manifest.json); SHA-256 `{lock}`.
+
+{inventory}
+
+## 9. References
+{refs}
+
+## 10. Artifact checklist
+| Item | Status |
+|---|---|
+| Scoped question, baseline and preregistered gate | Present in submitted artifacts; original freeze timing not independently authenticated |
+| Actual case-level observations and exact numeric claims | Recomputed, matched original metrics, matched case populations |
+| Configuration, environment, source and input hashes | Manifest-checked |
+| Uncertainty and repetition | Explicit recorded method; descriptive statistics only |
+| Invalid data, deferrals and negative result | Retained; gate status computed |
+| Ethics/privacy/license | Sanitized-authorized attestation; pattern scan only; not a guarantee |
+| Independent reproduction / peer review | Not established |
+| Author assistance | Automated deterministic case-study generation; narrative metadata may be AI-assisted |
+"""
+def simple_html(md,version,title):
+    def inline(s):
+        s=html.escape(s)
+        s=re.sub(r"\x60([^\x60]+)\x60",r"<code>\1</code>",s)
+        s=re.sub(r"\*\*([^*]+)\*\*",r"<strong>\1</strong>",s)
+        s=re.sub(r"\[([^\]]+)\]\(([^)]+)\)",lambda m: f'<a href="{m[2].replace("../../","") if m[2].startswith("../../experiments/") else "case-studies/"+version+"/metrics.json" if m[2]=="metrics.json" else m[2]}">{m[1]}</a>' if (m[2].startswith("../../experiments/") or m[2]=="metrics.json") else m[1],s)
+        return s
+    parts=[];ls=md.splitlines();i=0
+    while i<len(ls):
+        l=ls[i];i+=1
+        if not l.strip():continue
+        if l.startswith("#"):
+            a,b=l.split(" ",1);n=min(len(a),6);parts.append(f"<h{n}>{inline(b)}</h{n}>");continue
+        if l.startswith("|") and i<len(ls) and re.match(r"^\|---",ls[i]):
+            cells=lambda x:[inline(v.strip()) for v in x.strip("|").split("|")]
+            parts.append('<div class="table-scroll"><table><thead><tr>'+''.join("<th scope='col'>"+x+"</th>" for x in cells(l))+"</tr></thead><tbody>");i+=1
+            while i<len(ls) and ls[i].startswith("|"):
+                parts.append("<tr>"+''.join("<td>"+x+"</td>" for x in cells(ls[i]))+"</tr>");i+=1
+            parts.append("</tbody></table></div>");continue
+        if l.startswith("- "):
+            parts.append("<ul><li>"+inline(l[2:])+"</li>")
+            while i<len(ls) and ls[i].startswith("- "):parts.append("<li>"+inline(ls[i][2:])+"</li>");i+=1
+            parts.append("</ul>");continue
+        parts.append("<p>"+inline(l)+"</p>")
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(title)+' | Outcome Commons</title><link rel="stylesheet" href="style.css"></head><body><header><nav><a class="wordmark" href="index.html">Outcome Commons.</a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="lab.html">Interactive lab</a><a href="mission.html">Mission</a><a href="paper-spec.html">Research standard</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="index.html#experiments">← All experiments</a>'+''.join(parts)+'</article></main><footer>Outcome Commons · Evidence-bound automatic technical report</footer></body></html>'
+def write(p,s):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s,encoding="utf-8")
+def publish(root,bundles):
+    catalog=readj(root/"catalog.json")
+    legacy=[r for r in catalog if int(r["id"].split("-")[1])<=30]
+    require(len(legacy)==30,"historical catalog must contain 30 studies")
+    recent=[]
+    for f,d in bundles:
+        r,c,h,m,manifest,lock=d;e=f.name
+        report=markdown(f,d);dest=root/"case-studies"/e
+        write(dest/"index.md",report);write(dest/"metrics.json",jtext(m));write(dest/"artifact-lock.json",jtext({"manifest_sha256":lock}))
+        write(root/(e+".html"),simple_html(report,e,r["title"]))
+        primary=[g for g in m["groups"] if g["policy"]==c["gate"]["policy"] and g["condition"]==c["gate"]["condition"]]
+        recent.append({"id":r["id"],"revision":r["revision"],"title":r["title"],"original_status":m["status"],"source_release":e,"summary":f"Primary candidate correct decisions: {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)}/{primary[0]['cases']} per repeat. Gate: {m['status']}.","limitations":r["limitations"],"next":r["next_hypothesis"],"path":f"case-studies/{e}/","html":e+".html"})
+    latest={}
+    for r in recent:
+        if r["id"] not in latest or r["revision"]>latest[r["id"]]["revision"]:latest[r["id"]]=r
+    for e,r in latest.items():
+        write(root/(e+".html"),(root/r["html"]).read_text())
+    write(root/"catalog.json",jtext(legacy+sorted(latest.values(),key=lambda x:int(x["id"].split("-")[1]))))
+    marker='<!-- AUTHOR:NEW-CASES:START -->';end='<!-- AUTHOR:NEW-CASES:END -->'
+    p=root/"index.html";s=p.read_text();require(s.count(marker)==s.count(end)==1,"homepage author markers absent")
+    items=[]
+    for r in sorted(latest.values(),key=lambda x:int(x["id"].split("-")[1]),reverse=True):
+        items.append(f'<article class="entry"><div class="meta">{html.escape(r["id"])} rev {r["revision"]} · {html.escape(r["original_status"])}</div><h3><a href="{r["html"]}">{html.escape(r["title"])} →</a></h3><p>{html.escape(r["summary"])}</p><p class="limit"><strong>Boundary:</strong> {html.escape(r["limitations"])}</p></article>')
+    s=s.split(marker)[0]+marker+''.join(items)+end+s.split(end)[1]
+    s=re.sub(r'(<p id="count" aria-live="polite">)\d+ studies',lambda m:m[1]+str(30+len(latest))+" studies",s)
+    write(p,s)
+    write(root/"RESEARCH_INDEX.md","# Research index\n\nHistorical EXP-001–030 are retrospective records with partial artifact evidence; see [catalog](catalog.json).\n\n## Evidence-bound versioned releases\n\n"+("\n".join(f"- [{r['source_release']} — {r['title']}](case-studies/{r['source_release']}/index.md): {r['original_status']}" for r in recent) if recent else "No new evidence-complete submission has been imported yet.")+"\n")
+    # Deterministic ZIP ordering and timestamps, no private files.
+    with zipfile.ZipFile(root/"research-archive.zip","w",zipfile.ZIP_DEFLATED) as z:
+        files=[p for p in (root/"case-studies").rglob("*") if p.is_file()]+[root/x for x in ("README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","catalog.json","RESEARCH_INDEX.md","lab.js","demo-test.cjs")]
+        for f,_ in bundles:files.extend(p for p in f.iterdir() if p.is_file())
+        for f in sorted(files):
+            info=zipfile.ZipInfo(f.relative_to(root).as_posix(),(2020,1,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
+            z.writestr(info,f.read_bytes())
+def stage(root,dest,bundles):
+    require(not dest.exists(),"staging destination must be new")
+    dest.mkdir(parents=True)
+    fixed=["index.html","mission.html","lab.html","lab.js","style.css","paper-spec.html","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","catalog.json","research-archive.zip",".nojekyll"]
+    for x in fixed:
+        p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
+    for i in range(1,31):
+        e=f"EXP-{i:03d}";shutil.copy2(root/(e+".html"),dest/(e+".html"))
+        for name in ("index.md","metrics.json"):
+            p=root/"case-studies"/e/name;target=dest/"case-studies"/e/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
+    for f,d in bundles:
+        e=f.name;r=d[0]
+        for name in (e+".html",r["id"]+".html"):shutil.copy2(root/name,dest/name)
+        for name in ("index.md","metrics.json","artifact-lock.json"):
+            p=root/"case-studies"/e/name;target=dest/"case-studies"/e/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
+        shutil.copytree(f,dest/"experiments"/e)
+def main():
+    ap=argparse.ArgumentParser();g=ap.add_mutually_exclusive_group(required=True);g.add_argument("--check",action="store_true");g.add_argument("--publish",action="store_true");g.add_argument("--stage",type=Path);g.add_argument("--calculate",type=Path);args=ap.parse_args()
+    try:
+        if args.calculate:
+            print(jtext(calculate(readj(args.calculate/"config.json"),(args.calculate/"results.jsonl").read_text())),end="");return
+        b=all_bundles(ROOT)
+        if args.publish:publish(ROOT,b)
+        if args.stage:stage(ROOT,args.stage,b)
+        print(f"Validated 30 frozen historical reports and {len(b)} evidence-complete versioned submissions." + (" Generated publication outputs." if args.publish else ""))
+    except (Invalid,ValueError,TypeError,OSError,KeyError) as e:
+        print(f"PUBLICATION BLOCKED: {e}",file=sys.stderr);sys.exit(1)
+if __name__=="__main__":main()

@@ -115,7 +115,7 @@ Original raw experiment files remain private until reviewed for safety, licensin
 
 ## 7. How the science works
 
-An automated research and technical-writing process is designed to continue in bounded sessions.
+An automated research and technical-writing process continues in bounded sessions. [Technical author and hard evidence gate](TECHNICAL_AUTHOR.md) explains the Copilot profile, automatic publication and the exact artifact contract. [Live research index](RESEARCH_INDEX.md) tracks additional versioned submissions.
 
 1. **Research:** Find relevant earlier inventions, standards and evidence. Write a precise question that can be proven wrong.
 2. **Design:** Choose a baseline, set inputs, conditions, thresholds and a stopping rule before running the experiment.
