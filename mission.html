@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mission and executive overview | Outcome Commons</title><meta name="description" content="An accessible explanation of our research goal, evidence, prior art and milestones."><link rel="stylesheet" href="style.css"></head><body><header><nav aria-label="Main"><a class="wordmark" href="index.html">Outcome Commons<span aria-hidden="true">.</span></a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="lab.html">Interactive lab</a><a href="mission.html" aria-current="page">Mission</a><a href="paper-spec.html">Research standard</a><a href="research-archive.zip">Archive</a></div></nav></header><main class="wrap"><article class="paper"><h1 id="outcome-commons">Outcome Commons</h1>
+<h3 id="research-toward-an-internet-of-verifiable-outcomes">Research toward an Internet of Verifiable Outcomes</h3>
+<p><a href="https://wizzacx.github.io/outcome-lab/"><strong>Explore the research lab</strong></a> · <a href="https://wizzacx.github.io/outcome-lab/lab.html">Try an interactive experiment</a> · <a href="https://wizzacx.github.io/outcome-lab/#experiments">Read the technical case studies</a> · <a href="paper-spec.html">Research standard</a> · <a href="research-archive.zip">Download the research record</a></p>
+<p>&gt; <strong>Mission:</strong> Investigate whether independent AI agents and software can understand each other&#x27;s intentions, make clear commitments, complete work together, and provide trustworthy evidence that the promised outcome actually happened.</p>
+<p><strong>Status: exploratory research, not an approved internet standard, a production security system, or a demonstrated invention.</strong> The original local experiment environment is called Outcome Lab. Outcome Commons is its public research programme and interactive publication.</p>
+<h2 id="1-the-big-idea-explained-simply">1. The big idea, explained simply</h2>
+<p>Imagine you ask a group of digital assistants to arrange a shipment of 100 kilograms of goods to Germany, deliver it within five days, and spend less than US$500.</p>
+<p>One assistant finds a carrier. Another checks customs. A third tracks delivery. A fourth checks the bill.</p>
+<p>They might all say the job is finished. But how do you know?</p>
+<ul>
+<li>Did they all understand the same requirements?</li>
+<li>Did the carrier agree to the price and deadline you approved?</li>
+<li>Were those promises changed along the way?</li>
+<li>Did the goods arrive, or did several assistants simply repeat a false report?</li>
+<li>If something went wrong, which promise was broken, and who was responsible?</li>
+</ul>
+<p>Today, many systems can communicate, search and carry out tasks. Our question is whether there is a reusable layer for <strong>meaning, commitments, evidence and accountability</strong> across systems that do not belong to the same company.</p>
+<p>We are investigating the missing pieces, not assuming that all of this is new.</p>
+<h2 id="2-why-this-could-matter">2. Why this could matter</h2>
+<p>The web made it possible for almost anyone to publish and retrieve information. Common rules let different browsers and web servers communicate without having to know which company built them.</p>
+<p>A future of autonomous software may need similar shared rules for getting things done. Imagine services that can cooperate across organizations without a person manually connecting every tool, then present clear evidence of the result.</p>
+<p>This could help with many everyday tasks: booking an event, comparing suppliers, coordinating a repair, or delivering a verified software update. In higher-stakes settings, evidence quality, authorization, privacy and failure handling matter even more.</p>
+<p><strong>The ambition is infrastructure, not another chatbot.</strong> That ambition is a research hypothesis. It will be meaningful only if we demonstrate a capability existing approaches cannot already provide adequately, and independent developers can implement it.</p>
+<h2 id="3-what-are-we-trying-to-establish">3. What are we trying to establish?</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">Layer</th><th scope="col">Plain-language question</th><th scope="col">Proposed research direction</th></tr></thead><tbody>
+<tr><td>Understand</td><td>Do we mean the same thing?</td><td>Represent human requirements in explicit, machine-checkable terms.</td></tr>
+<tr><td>Agree</td><td>What exactly did we promise?</td><td>Record the exact terms, identities, approvals, versions and expiry.</td></tr>
+<tr><td>Act</td><td>Can independent systems work together?</td><td>Coordinate authorized execution through existing protocols wherever possible.</td></tr>
+<tr><td>Prove</td><td>How do we know the work happened?</td><td>Check evidence, its origin, independence, freshness and consistency; refuse to guess.</td></tr>
+<tr><td>Account</td><td>What if work fails?</td><td>Trace broken commitments, conflicting evidence, responsibility and review paths.</td></tr>
+</tbody></table></div>
+<p>A <strong>protocol</strong> is a shared set of rules and message formats. A <strong>commitment</strong> is an explicit promise to do something under particular conditions. <strong>Evidence</strong> is a record that supports or contradicts a claim. An <strong>outcome</strong> is the actual result, not simply a message saying something was done.</p>
+<p>Proof depends on the kind of outcome. A software file&#x27;s hash can be compared with a known expected value. A physical shipment needs trustworthy observations of the physical world. A signature can establish who made an assertion, but cannot by itself establish that the assertion is true. Where the evidence is insufficient, the system must be able to say <strong>unknown</strong> rather than pretend.</p>
+<h2 id="4-how-it-differs-from-existing-technology">4. How it differs from existing technology</h2>
+<p>We start with existing work rather than reinventing it.</p>
+<ul>
+<li><a href="https://modelcontextprotocol.io/">Model Context Protocol (MCP)</a> standardizes how AI applications connect to tools and context.</li>
+<li><a href="https://a2a-protocol.org/">Agent2Agent (A2A)</a> addresses communication between agents.</li>
+<li><a href="https://www.w3.org/TR/prov-dm/">W3C PROV</a> describes provenance: how information was produced, by whom and from which sources.</li>
+<li>The <a href="https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/">IETF Agentic Overlay Network architecture draft</a> investigates discovery, identity, policy and auditability across agent networks. It is a draft, not an established internet standard.</li>
+<li><a href="https://arxiv.org/abs/1503.00310">Data-fusion research</a> already studies how to reconcile competing and dependent sources.</li>
+</ul>
+<p>These are important building blocks and potential baselines. Our candidate research gap is the <strong>end-to-end relationship between a specific accepted promise and independently justified outcome evidence when multiple providers, incomplete information and shared failures are involved</strong>.</p>
+<p>That gap has not yet been established as novel. We will compare existing specifications, algorithms and implementations directly, and abandon or narrow the hypothesis if an existing approach already solves it.</p>
+<h2 id="5-what-have-we-learned-so-far">5. What have we learned so far?</h2>
+<p>The research record currently includes EXP-001 through EXP-030. These are historical exploratory studies, mainly synthetic fixtures and deterministic Python simulations; early experiments also used a local model. Failed tests and deferred decisions remain visible.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Research phase</th><th scope="col">Experiments</th><th scope="col">What the evidence supports</th></tr></thead><tbody>
+<tr><td>Understanding and compatibility</td><td><a href="https://wizzacx.github.io/outcome-lab/EXP-001.html">001–004</a></td><td>Small meaning-matching tests worked. Hybrid extraction exposed failures; exact rule checks are valuable.</td></tr>
+<tr><td>Agreement</td><td><a href="https://wizzacx.github.io/outcome-lab/EXP-005.html">005</a></td><td>32 synthetic commitment scenarios matched across three repeats. The receipt records agreement, not actual delivery.</td></tr>
+<tr><td>Verification</td><td><a href="https://wizzacx.github.io/outcome-lab/EXP-006.html">006–009</a></td><td>More independent evidence can reject wrong approvals but often increases deferrals.</td></tr>
+<tr><td>Dependency and evidence quality</td><td><a href="https://wizzacx.github.io/outcome-lab/EXP-010.html">010–017</a></td><td>Correlated errors and misleading origin information can defeat agreement rules.</td></tr>
+<tr><td>Timing, calibration and shared faults</td><td><a href="https://wizzacx.github.io/outcome-lab/EXP-018.html">018–028</a></td><td>Conservative safeguards helped in particular simulations; hidden common faults defeated optimistic checks.</td></tr>
+<tr><td>Voting and missing reports</td><td><a href="https://wizzacx.github.io/outcome-lab/EXP-030.html">029–030</a></td><td>Fixed two-witness approval retains some availability without accepting late cases under the stated one-fault assumption. Two faulty witnesses still caused failures.</td></tr>
+</tbody></table></div>
+<h3 id="a-result-you-can-explore-yourself">A result you can explore yourself</h3>
+<p>Suppose three witnesses are each 95% accurate. If they independently observe an event, the chance of all making the same error is small. If all look at the same incorrect clock, that single error may be repeated three times.</p>
+<p>In <a href="https://wizzacx.github.io/outcome-lab/EXP-010.html">EXP-010</a>, the strict approval rule&#x27;s calculated false-approval probability among late deliveries rose from <strong>0.008%</strong> with independent reports to <strong>3.2%</strong> when all reports shared the same reading. This is a 400-fold difference <strong>under the experiment&#x27;s specified model</strong>, not an estimate of real-world shipping risk.</p>
+<p><a href="https://wizzacx.github.io/outcome-lab/lab.html"><strong>Change the assumptions in the interactive lab →</strong></a></p>
+<p>This is why agreement alone is not enough. We must know where the evidence came from, what assumptions a decision relies on and what happens when those assumptions fail.</p>
+<h3 id="where-we-are-now">Where we are now</h3>
+<p>EXP-030 used 312 synthetic shipment cases, 168 on-time and 144 late, across missing-report and fault conditions. The latest saved local run matched the Linux reference across three repeats. It remains marked <strong>Review</strong>: a fixed threshold of two votes prevented false on-time approvals with at most one faulty witness under the assumed model, but two faulty witnesses allowed ten distinct late cases through.</p>
+<p>No validated real-world safety, physical independence, complete interoperable specification, novelty, outside replication, adoption, or commercial readiness has been established.</p>
+<h2 id="6-what-the-public-lab-contains">6. What the public lab contains</h2>
+<p>The website has two distinct jobs:</p>
+<ol>
+<li><strong>Let everyone understand and explore the science.</strong> Start with the mission, try the browser-based model, search studies and read their findings and limitations in plain language.</li>
+<li><strong>Let a technical reader inspect the evidence.</strong> Each experiment has a numbered, versioned case study, methodology, results, primary references, limitations, machine-readable metrics and artifact inventory.</li>
+</ol>
+<p>The browser simulation runs locally in your browser and calculates an explicitly documented mathematical model. It does not execute the original Python/Ollama lab, contact AI APIs, or fabricate new experimental results. The original research environment is a separate local lab. When original code, configs and reference data have been verified and sanitized, we will release appropriate research artifacts so others can reproduce them.</p>
+<h3 id="explore-this-repository">Explore this repository</h3>
+<ul>
+<li><a href="https://github.com/wizzacx/outcome-lab/tree/main/case-studies">Case studies and machine-readable metrics</a> — historical records organized by experiment ID.</li>
+<li><a href="catalog.json">Experiment catalog</a> — structured index of findings and limitations.</li>
+<li><a href="paper-spec.html">PAPER_SPEC.md</a> — required technical documentation, evidence and release rules.</li>
+<li><a href="https://wizzacx.github.io/outcome-lab/">Public website</a> — reader-friendly interface.</li>
+<li><a href="research-archive.zip">Download archive</a> — retrospective report sources and metric summaries.</li>
+</ul>
+<p>Original raw experiment files remain private until reviewed for safety, licensing and identifying details. Public availability does not imply an open-source license has been selected; no reuse rights beyond applicable law are asserted.</p>
+<h2 id="7-how-the-science-works">7. How the science works</h2>
+<p>An automated research and technical-writing process is designed to continue in bounded sessions.</p>
+<ol>
+<li><strong>Research:</strong> Find relevant earlier inventions, standards and evidence. Write a precise question that can be proven wrong.</li>
+<li><strong>Design:</strong> Choose a baseline, set inputs, conditions, thresholds and a stopping rule before running the experiment.</li>
+<li><strong>Run:</strong> Save the actual code version, settings, logs, results, operating environment and commands.</li>
+<li><strong>Evaluate:</strong> Compare candidates against the baseline; count incorrect approvals, missed approvals and undecided cases. Report uncertainty or state why it does not apply.</li>
+<li><strong>Document:</strong> Write methods and results first. Write the conclusion, introduction and abstract only after checking what was actually observed.</li>
+<li><strong>Release:</strong> Audit claims, sources, code and public artifacts; publish the versioned case study and metrics in the public lab; preserve earlier versions and failures.</li>
+</ol>
+<p>The writing rulebook draws from ACM and IEEE author templates, NeurIPS and ICML instructions, ACM artifact review, SIGPLAN empirical evaluation, Joelle Pineau&#x27;s reproducibility checklist, Simon Peyton Jones, Jennifer Widom and Justin Zobel. The full source links and actual checklist are in <a href="paper-spec.html">PAPER_SPEC.md</a>.</p>
+<p>Automation is a tool, not scientific authority. Published case studies disclose AI assistance and review status; independent review and reproduction remain distinct milestones. No constant stream of invented results or automatic claims of breakthroughs is permitted.</p>
+<h2 id="8-roadmap-what-would-count-as-success">8. Roadmap: what would count as success?</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">Gate</th><th scope="col">Evidence required</th><th scope="col">Status</th></tr></thead><tbody>
+<tr><td>A. Establish the problem</td><td>Map existing standards, prior art and limitations; identify a precise unresolved problem.</td><td>In progress</td></tr>
+<tr><td>B. Build and test narrow components</td><td>Reproducible compatibility, commitment and outcome-verification experiments; publish negative results.</td><td>Early prototypes available; incomplete</td></tr>
+<tr><td>C. Evaluate a robust protocol</td><td>Authenticated reports, explicit assumptions, replay/duplicate handling, delayed reports, conflicting evidence, and adversarial failure boundaries.</td><td>Next research phase</td></tr>
+<tr><td>D. Test a second domain</td><td>Reuse the same protocol for an independent software-build verification task or another domain, not only shipment timelines.</td><td>Not demonstrated</td></tr>
+<tr><td>E. Demonstrate interoperability</td><td>At least two independently implemented clients exchange and verify commitments using the same public specification.</td><td>Not demonstrated</td></tr>
+<tr><td>F. Independent evaluation</td><td>Reproduce results without relying on the original researcher or one AI provider; document scalability, privacy and misuse risks.</td><td>Not demonstrated</td></tr>
+</tbody></table></div>
+<p>The immediate work is to establish a verifiable technical foundation, not to market a new standard. The research can succeed by proving a genuine gap, or by showing that existing standards already solve the problem and redirecting our effort.</p>
+<h2 id="9-who-is-this-for">9. Who is this for?</h2>
+<p>Everyone curious about the future of AI and the internet. You do not need to know Python to read the experiments or try the browser explorer. Researchers, engineers and students can examine the technical case studies and challenge their assumptions.</p>
+<p>Questions, corrections and counterexamples are welcome through <a href="https://github.com/wizzacx/outcome-lab/issues">GitHub Issues</a>. Please distinguish a reproduction, a new experiment, a critique and a speculative proposal. Do not post secrets or personal data.</p>
+<p><strong>The guiding question:</strong> Can we give autonomous software the shared rules it needs to make reliable, accountable commitments across the internet, while making it clear when we do not know whether a promise was kept?</p>
+<p>That is the work. Everything else must be proven.</p></article></main><footer>Outcome Commons · Open research record · Not an approved standard or a peer-reviewed publication</footer></body></html>
