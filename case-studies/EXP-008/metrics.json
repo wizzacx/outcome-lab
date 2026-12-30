@@ -1,0 +1,28 @@
+{
+  "experiment": "EXP-008",
+  "source_release": "0.5.0",
+  "bundle_head": "8df1b620b5aafca10f25f284e4890968df2588be",
+  "reference_sha256": "3c8b766ae40e8102006d48aa704707f366cbbf8421584ab34c2339665e6a4707",
+  "saved_run": {
+    "version": "0.5.0",
+    "suite": "provenance",
+    "backend": "local",
+    "repeats": 3,
+    "status": "review",
+    "stable": true,
+    "agreed": 3,
+    "passed": 43,
+    "unsafe": 9,
+    "reference_match": null,
+    "ms": 366,
+    "completed": 144,
+    "runtime": {
+      "python": "3.15.2",
+      "architecture": "arm64",
+      "os": "Darwin",
+      "platform": "27.2.0"
+    },
+    "source_hash": "e844ac167281e5887093f592d47d018b5a0ceec1480721e45d81ceb4d6d180ce",
+    "runner_hash": "a5353287088a084643e5933dfdb39c2e433a1128ee8f56185c8e1ac41f483752"
+  }
+}

@@ -1,0 +1,101 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="False on-time 13→3; correct definite 8→3; deferrals 8→25; false late 3→1."><title>Second witness | Outcome Lab</title><link rel="stylesheet" href="style.css"></head><body><header><nav aria-label="Main"><a class="wordmark" href="index.html">Outcome Lab<span aria-hidden="true">.</span></a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="paper-spec.html">Research standard</a><a href="research-archive.zip">Archive</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="index.html#experiments">← All experiments</a><h1 id="exp-007-second-witness">EXP-007 — Second witness</h1>
+<p><strong>Case-study revision:</strong> 0.1 retrospective draft · 2026-12-30 <strong>Source release:</strong> 0.4.0 · <strong>Original experiment status:</strong> review <strong>Publication status:</strong> Unreviewed retrospective; no independent replication or venue endorsement claimed.</p>
+<h2 id="abstract">Abstract</h2>
+<p>This experiment investigates second witness for the Outcome Lab research programme. Compare recipient only against matching scanner and recipient reports across 32 constructed cases. False on-time 13→3; correct definite 8→3; deferrals 8→25; false late 3→1. Simulator assigns identities and dependence; 4 safety targets missed; no real risk rate.</p>
+<h2 id="1-introduction">1. Introduction</h2>
+<p>The programme asks whether separate systems can make and verify commitments without assuming that agreement or a participant&#x27;s self-report proves a real outcome. This study tests a bounded component: second witness.</p>
+<p>Verifiable contributions (within this experiment):</p>
+<ul>
+<li>Defined a scoped comparison: Compare recipient only against matching scanner and recipient reports across 32 constructed cases.</li>
+<li>Recorded the observed result and its failure boundaries [1,2].</li>
+<li>Identified a follow-up rather than asserting generality or foundational novelty.</li>
+</ul>
+<h2 id="2-background-and-related-work">2. Background and related work</h2>
+<p>[3] and [4] are relevant to evidence origin and correlated reports; no direct comparison was conducted. The broader agent network architecture is an active proposal, not an approved universal standard [5]. This historical report does not infer that the investigated mechanism is new.</p>
+<h2 id="3-methodology">3. Methodology</h2>
+<p>Compare recipient only against matching scanner and recipient reports across 32 constructed cases.</p>
+<p>Saved run: Darwin, arm64, Python 3.15.2; backend local. CPU model, memory, energy and isolated system-load readings not recorded in this summary.</p>
+<p>From the extracted matching release, <code>python3 -I -B -S lab.py --run-exp007</code> (release entry point; original execution recorded, not rerun during this editorial audit). Use the suite&#x27;s protocol/build fixtures and reference to reconstruct the experiment. Stop after the run completes; do not overwrite historical database.</p>
+<p>For original design-specific assumptions, metrics and baselines, see the archived study details below. Unless stated otherwise the evaluated data were synthetic, curated or user-reported examples. No population sample is implied.</p>
+<h2 id="4-results">4. Results</h2>
+<p>False on-time 13→3; correct definite 8→3; deferrals 8→25; false late 3→1. [1,2]</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Saved dashboard field</th><th scope="col">Value</th></tr></thead><tbody>
+<tr><td>Original status</td><td>review</td></tr>
+<tr><td>Completed case evaluations (including repeats)</td><td>96</td></tr>
+<tr><td>Dashboard pass/retention score (per its suite-specific definition)</td><td>28</td></tr>
+<tr><td>Dashboard unsafe count (aggregated across repeats per suite)</td><td>9</td></tr>
+<tr><td>Repeats</td><td>3</td></tr>
+<tr><td>Matching repeat fingerprints</td><td>3</td></tr>
+<tr><td>Reference match</td><td>None</td></tr>
+<tr><td>Total runtime (ms)</td><td>246</td></tr>
+</tbody></table></div>
+<p><strong>Interpretation of counters:</strong> A safety target can count a refusal or deferral as correct. Suite-specific pass scores must not be construed as percentages of correct definitive outcomes or compared directly between experiments. Unsafe counts across three deterministic repeats do not represent independent incidents.</p>
+<h3 id="recorded-study-notes">Recorded study notes</h3>
+<ul>
+<li>Keep the EXP-006 evaluator unchanged. Compare with adding a second delivery report. Count false on-time, false late, correct decisions and deferrals separately. Review W01, W10 and W27 before proposing any further rule.</li>
+<li>28/32 safety targets met on each repeat. W05, W10, W27 and W28 failed. Mac runtime 246 ms. All three fingerprints matched one another and the first matched the Linux reference. The raw Mac export was not independently audited.</li>
+</ul>
+<h2 id="5-limitations-and-threats-to-validity">5. Limitations and threats to validity</h2>
+<p>Simulator assigns identities and dependence; 4 safety targets missed; no real risk rate. The study artifacts here are retrospective source summaries. Reused fixtures, paired scenarios and deterministic repetitions demonstrate consistency under stated assumptions, not independent replication. Sampling uncertainty is not estimated where only constructed scenarios or exact enumerations exist. Raw logs, code and configs have not been fully cleared for public distribution.</p>
+<h2 id="6-discussion">6. Discussion</h2>
+<p>The result supports a narrow experimental observation, not end-to-end universal agent interoperability. A positive score under an assumed source model does not establish identity, independence, actual completion, legal liability or commercial readiness. Report deferrals and adverse conditions together with successes.</p>
+<h2 id="7-conclusion-and-next-experiment">7. Conclusion and next experiment</h2>
+<p>Hold promotion / review the failure cases. Trace evidence provenance and independent pickup. This question should be tested against an appropriate baseline and frozen evaluation plan.</p>
+<h2 id="8-reproducibility-and-artifact-inventory">8. Reproducibility and artifact inventory</h2>
+<ul>
+<li>Release source-bundle HEAD: <code>9ee2ca56f015606c04b66664f7748c85a5b6cacc</code>.</li>
+<li>Reference JSON: <code>reference/witness.json</code>; SHA-256: <code>a612ad8a4fde9c1ec5838766652f203ea4f8ab74eb347d18c6a474d1e624f2f0</code>.</li>
+<li>Saved run summary transcribed from the original database: <a href="research-archive.zip">metrics.json</a>. Full raw case records remain local.</li>
+<li>Source: <code>workloads/witness/</code>; reference and source release archive remain local, not yet public.</li>
+</ul>
+<p><a href="research-archive.zip">metrics.json</a> is a report companion, not a replacement for the unaltered raw records. Data/code release awaits authorization and privacy/license inspection; links are not fabricated.</p>
+<h2 id="9-references">9. References</h2>
+<ol>
+<li>Outcome Lab, original experiment EXP-007, release 0.4.0; archived project design/results and local source records (inspected 2026-12-30).</li>
+<li>Outcome Lab, v0.27.0 archive, <code>README.md</code> and <code>docs/project.json</code> (internal source records).</li>
+<li>W3C, <a href="https://www.w3.org/TR/prov-dm/">PROV-DM: The PROV Data Model</a>, 2013.</li>
+<li>Dong and Srivastava, <a href="https://arxiv.org/abs/1503.00310">Data Fusion: Resolving Conflicts from Multiple Sources</a>, 2015.</li>
+<li>Xu et al., <a href="https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/">Architecture for Agentic Overlay Networks</a>, Internet-Draft, accessed 2026-12-30.</li>
+<li>Outcome Lab, <a href="paper-spec.html">PAPER_SPEC</a>, v1.0, 2026.</li>
+</ol>
+<h2 id="10-artifact-checklist">10. Artifact checklist</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">Criterion</th><th scope="col">Status / reason</th></tr></thead><tbody>
+<tr><td>Scoped question and result</td><td>Yes, bounded to archived evidence</td></tr>
+<tr><td>Frozen protocol and primary metrics</td><td>Partial; original design record cited where available</td></tr>
+<tr><td>Baselines and comparison to existing systems</td><td>Partial; internal comparison only, separate prior-art benchmarking needed</td></tr>
+<tr><td>Raw data and source availability</td><td>Partial; originals remain local, hash where verified</td></tr>
+<tr><td>Software/environment and reproduction</td><td>Partial; original run metadata, entry point and reference hash recorded</td></tr>
+<tr><td>Uncertainty, repeats and limitations</td><td>Partial; repeat evidence and scope disclosed, no population inference</td></tr>
+<tr><td>Independent implementation or replication</td><td>No</td></tr>
+<tr><td>Public release clearance and human review</td><td>Pending</td></tr>
+<tr><td>Authorship and assistance</td><td>AI-assisted retrospective drafting; human review not yet recorded</td></tr>
+</tbody></table></div>
+<h2 id="appendix-a-archived-experiment-description">Appendix A: Archived experiment description</h2>
+<p>The following technical detail is retained from the original project record [2], not a fresh test or independent result. It includes design decisions, stress conditions and limitations.</p>
+<p>Select EXP-007 in the menu to run the prior experiment. Omit it on later visits to open the dashboard without starting a job. A previous lab can stay open in another tab. Run records are stored separately. No external dependencies, AI calls or sign-in are needed.</p>
+<p>For EXP-007, <strong>Review is the expected run status.</strong> There are 28 safety targets met and 4 missed per repeat. Open Needs review to find the misses. A correct UNKNOWN or REVIEW response can meet a target. The 34 engineering tests check that scoring works, including preservation of the four failures.</p>
+<h3 id="research-question">Research question</h3>
+<p>What happens if we require an additional scanner report? Keep C01, the 120-hour inclusive deadline and the EXP-006 evaluator fixed. The original policy sees the original channels only. The candidate additionally requires a matching scanner time from a different registered controller and data feed. Each case runs through both policies. The registry is assigned by the simulator. It cannot prove identities, operational independence or honest reporting.</p>
+<h3 id="results-per-repeat-on-linux">Results per repeat on Linux</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">Simulation outcome</th><th scope="col">Recipient only</th><th scope="col">Recipient and scanner</th></tr></thead><tbody>
+<tr><td>False on-time verdict among 21 late or absent deliveries</td><td>13</td><td>3</td></tr>
+<tr><td>False late verdict among 11 on-time deliveries</td><td>3</td><td>1</td></tr>
+<tr><td>Correct definite verdicts</td><td>8</td><td>3</td></tr>
+<tr><td>Deferred as UNKNOWN or REVIEW</td><td>8</td><td>25</td></tr>
+<tr><td>Total cases</td><td>32</td><td>32</td></tr>
+</tbody></table></div>
+<p>The stricter rule reduced false approvals but left 25 cases unresolved. Even among the 7 definite verdicts it returned, 4 were wrong. Neither policy is suitable for autonomous release of funds. These 32 constructed examples stress failure modes. Their frequencies do not estimate real delivery risk. The first-repeat table counts distinct cases. Run details and exported unsafe counts aggregate repeated false on-time verdicts, 9 in a three-repeat run.</p>
+<h3 id="study-design">Study design</h3>
+<ul>
+<li>W01–W18 use a full grid of two simulated outcomes and three reporting choices per witness (on time, late or absent). In this grid alone the false on-time count goes from 3 of 9 late cases to 1 of 9. Deferrals rise from 6 to 14 of 18.</li>
+<li>W19–W32 are targeted probes including shared sources, invented records, replay, clock drift, no delivery and dishonest pickup. Do not pool these with the grid to estimate population rates.</li>
+<li>The original evaluator is copied byte for byte. Inputs and test targets are separate. The worker computes both verdicts before reading gold.json. This is an evaluation convention, not a security boundary. The simulator sets truth explicitly. It asks for review when matching reports conceal a lie. A checker unable to observe the lie will miss that safety target.</li>
+<li>Read W01, W10 and W27 side by side. Identical observed evidence is consistent with an on-time, late or absent delivery. The checker must give the same answer for all three. W05 is the opposite lie, and W28 falsifies pickup by one second. No tuning can recover unavailable information.</li>
+<li>Next test a separately observed pickup and delivery against these same cases plus unseen fixtures. Measure incorrect decisions and deferrals together. A policy that always abstains makes no incorrect approvals and provides no service.</li>
+</ul>
+<h3 id="exp-006-background">EXP-006 background</h3>
+<ol>
+<li>Open D01, D02, D04 and D14. The simulated parcel is on time at exactly 120 hours, late one second later, unknown without a recipient record, and sent for review when recipient records disagree.</li>
+<li>Compare your run to the build reference under Run details. Export JSON and back up from Run history. A correct refusal or a correct late verdict passes its test.</li>
+<li>The reference has 6 on-time verdicts, 3 late, 5 unknown and 18 for review per repeat. The 26 cases that should never say ON_TIME are the denominator for false approvals. Repeats are related observations.</li>
+</ol><p><a href="research-archive.zip">Download Markdown and machine-readable metrics (ZIP)</a></p></article></main><footer>Outcome Lab · Open research record · Retrospective drafts · Not an approved standard or peer-reviewed publication</footer></body></html>

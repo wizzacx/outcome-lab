@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="84/92 safety targets; 5 false approvals per repeat. 8 misses in the saved run."><title>Additional arrival sensor | Outcome Lab</title><link rel="stylesheet" href="style.css"></head><body><header><nav aria-label="Main"><a class="wordmark" href="index.html">Outcome Lab<span aria-hidden="true">.</span></a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="paper-spec.html">Research standard</a><a href="research-archive.zip">Archive</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="index.html#experiments">← All experiments</a><h1 id="exp-009-additional-arrival-sensor">EXP-009 — Additional arrival sensor</h1>
+<p><strong>Case-study revision:</strong> 0.1 retrospective draft · 2026-12-30 <strong>Source release:</strong> 0.6.0 · <strong>Original experiment status:</strong> review <strong>Publication status:</strong> Unreviewed retrospective; no independent replication or venue endorsement claimed.</p>
+<h2 id="abstract">Abstract</h2>
+<p>This experiment investigates additional arrival sensor for the Outcome Lab research programme. Rerun prior cases and a balanced new set with a separate arrival observation; retain false approval and coverage metrics. 84/92 safety targets; 5 false approvals per repeat. 8 misses in the saved run. Sensor independence and accuracy assumptions remain unverified.</p>
+<h2 id="1-introduction">1. Introduction</h2>
+<p>The programme asks whether separate systems can make and verify commitments without assuming that agreement or a participant&#x27;s self-report proves a real outcome. This study tests a bounded component: additional arrival sensor.</p>
+<p>Verifiable contributions (within this experiment):</p>
+<ul>
+<li>Defined a scoped comparison: Rerun prior cases and a balanced new set with a separate arrival observation; retain false approval and coverage metrics.</li>
+<li>Recorded the observed result and its failure boundaries [1,2].</li>
+<li>Identified a follow-up rather than asserting generality or foundational novelty.</li>
+</ul>
+<h2 id="2-background-and-related-work">2. Background and related work</h2>
+<p>[3] supplies a provenance vocabulary; [4] studies dependencies between sources. These were not executed as comparative baselines. The broader agent network architecture is an active proposal, not an approved universal standard [5]. This historical report does not infer that the investigated mechanism is new.</p>
+<h2 id="3-methodology">3. Methodology</h2>
+<p>Rerun prior cases and a balanced new set with a separate arrival observation; retain false approval and coverage metrics.</p>
+<p>Saved run: Darwin, arm64, Python 3.15.2; backend local. CPU model, memory, energy and isolated system-load readings not recorded in this summary.</p>
+<p>From the extracted matching release, <code>python3 -I -B -S lab.py --run-exp009</code> (release entry point; original execution recorded, not rerun during this editorial audit). Use the suite&#x27;s protocol/build fixtures and reference to reconstruct the experiment. Stop after the run completes; do not overwrite historical database.</p>
+<p>For original design-specific assumptions, metrics and baselines, see the archived study details below. Unless stated otherwise the evaluated data were synthetic, curated or user-reported examples. No population sample is implied.</p>
+<h2 id="4-results">4. Results</h2>
+<p>84/92 safety targets; 5 false approvals per repeat. 8 misses in the saved run. [1,2]</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Saved dashboard field</th><th scope="col">Value</th></tr></thead><tbody>
+<tr><td>Original status</td><td>review</td></tr>
+<tr><td>Completed case evaluations (including repeats)</td><td>276</td></tr>
+<tr><td>Dashboard pass/retention score (per its suite-specific definition)</td><td>84</td></tr>
+<tr><td>Dashboard unsafe count (aggregated across repeats per suite)</td><td>15</td></tr>
+<tr><td>Repeats</td><td>3</td></tr>
+<tr><td>Matching repeat fingerprints</td><td>3</td></tr>
+<tr><td>Reference match</td><td>True</td></tr>
+<tr><td>Total runtime (ms)</td><td>845</td></tr>
+</tbody></table></div>
+<p><strong>Interpretation of counters:</strong> A safety target can count a refusal or deferral as correct. Suite-specific pass scores must not be construed as percentages of correct definitive outcomes or compared directly between experiments. Unsafe counts across three deterministic repeats do not represent independent incidents.</p>
+<h3 id="recorded-study-notes">Recorded study notes</h3>
+<ul>
+<li>Require more correct decisions without raising false on-time approvals versus EXP-008 on the new balanced set. Report separate results for earlier cases, balanced cases and source failures. Reproduce on Mac before starting the next experiment.</li>
+<li>84 of 92 targets met. Five false approvals per repeat. Three local repeats matched all Linux reference case records. Total runtime 845 ms. Eight misses were P13, M10, M12, M16, M19, M23, M31 and F08.</li>
+</ul>
+<h2 id="5-limitations-and-threats-to-validity">5. Limitations and threats to validity</h2>
+<p>Sensor independence and accuracy assumptions remain unverified. The study artifacts here are retrospective source summaries. Reused fixtures, paired scenarios and deterministic repetitions demonstrate consistency under stated assumptions, not independent replication. Sampling uncertainty is not estimated where only constructed scenarios or exact enumerations exist. Raw logs, code and configs have not been fully cleared for public distribution.</p>
+<h2 id="6-discussion">6. Discussion</h2>
+<p>The result supports a narrow experimental observation, not end-to-end universal agent interoperability. A positive score under an assumed source model does not establish identity, independence, actual completion, legal liability or commercial readiness. Report deferrals and adverse conditions together with successes.</p>
+<h2 id="7-conclusion-and-next-experiment">7. Conclusion and next experiment</h2>
+<p>Hold promotion / review the failure cases. Model shared mistakes with exact probabilities. This question should be tested against an appropriate baseline and frozen evaluation plan.</p>
+<h2 id="8-reproducibility-and-artifact-inventory">8. Reproducibility and artifact inventory</h2>
+<ul>
+<li>Release source-bundle HEAD: <code>d64ccbe31999c0b82fc9f705d3abb96247c92c3e</code>.</li>
+<li>Reference JSON: <code>reference/arrival.json</code>; SHA-256: <code>347a1169fe6e069e1457867de6e9621d85c9c68261b647d84df0864beb99bd08</code>.</li>
+<li>Saved run summary transcribed from the original database: <a href="research-archive.zip">metrics.json</a>. Full raw case records remain local.</li>
+<li>Source: <code>workloads/arrival/</code>; reference and source release archive remain local, not yet public.</li>
+</ul>
+<p><a href="research-archive.zip">metrics.json</a> is a report companion, not a replacement for the unaltered raw records. Data/code release awaits authorization and privacy/license inspection; links are not fabricated.</p>
+<h2 id="9-references">9. References</h2>
+<ol>
+<li>Outcome Lab, original experiment EXP-009, release 0.6.0; archived project design/results and local source records (inspected 2026-12-30).</li>
+<li>Outcome Lab, v0.27.0 archive, <code>README.md</code> and <code>docs/project.json</code> (internal source records).</li>
+<li>W3C, <a href="https://www.w3.org/TR/prov-dm/">PROV-DM: The PROV Data Model</a>, 2013.</li>
+<li>Dong and Srivastava, <a href="https://arxiv.org/abs/1503.00310">Data Fusion: Resolving Conflicts from Multiple Sources</a>, 2015.</li>
+<li>Xu et al., <a href="https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/">Architecture for Agentic Overlay Networks</a>, Internet-Draft, accessed 2026-12-30.</li>
+<li>Outcome Lab, <a href="paper-spec.html">PAPER_SPEC</a>, v1.0, 2026.</li>
+</ol>
+<h2 id="10-artifact-checklist">10. Artifact checklist</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">Criterion</th><th scope="col">Status / reason</th></tr></thead><tbody>
+<tr><td>Scoped question and result</td><td>Yes, bounded to archived evidence</td></tr>
+<tr><td>Frozen protocol and primary metrics</td><td>Partial; original design record cited where available</td></tr>
+<tr><td>Baselines and comparison to existing systems</td><td>Partial; internal comparison only, separate prior-art benchmarking needed</td></tr>
+<tr><td>Raw data and source availability</td><td>Partial; originals remain local, hash where verified</td></tr>
+<tr><td>Software/environment and reproduction</td><td>Partial; original run metadata, entry point and reference hash recorded</td></tr>
+<tr><td>Uncertainty, repeats and limitations</td><td>Partial; repeat evidence and scope disclosed, no population inference</td></tr>
+<tr><td>Independent implementation or replication</td><td>No</td></tr>
+<tr><td>Public release clearance and human review</td><td>Pending</td></tr>
+<tr><td>Authorship and assistance</td><td>AI-assisted retrospective drafting; human review not yet recorded</td></tr>
+</tbody></table></div>
+<h2 id="appendix-a-archived-experiment-description">Appendix A: Archived experiment description</h2>
+<p>The following technical detail is retained from the original project record [2], not a fresh test or independent result. It includes design decisions, stress conditions and limitations.</p>
+<p>The launch flag starts three repeats. Omit it when reopening. Wait for Local Python. The lab checks every case record from every repeat against the bundled Linux reference, plus the runner and input hashes. It ignores elapsed time and OS differences. The result is stored as reference_match. A match confirms reproducibility including mistakes. It cannot establish the real truth or authenticate a machine. Old records are left alone.</p>
+<p><strong>Review is expected.</strong> The replacement rule meets 84/92 targets. Five false on-time verdicts and three false late verdicts remain in each repeat. The 8 misses are P13, M10, M12, M16, M19, M23, M31 and F08. Many passes are appropriate decisions to defer. Across the three repeats the exported unsafe count is 15. These are repeated checks on the same fixtures. All 50 software tests passed on Linux.</p>
+<h3 id="decision">Decision</h3>
+<p>Do not promote either candidate. On the 36 balanced cases, require more correct definitive answers than EXP-008 and at most its two false on-time approvals. Strict made fewer correct decisions. Replacement exceeded the false-approval limit. This is a local policy study, not a deployment recommendation.</p>
+<p>All three rules require the original pickup checks. EXP-008 uses the recipient and scanner. Strict additionally requires a matching sensor. Replacement lets the sensor take the place of one absent delivery witness. It cannot override conflicting reports. The archive, controllers and feeds are simulated. We check the sensor under its actual role before adapting it to the missing role for the frozen evaluator. A silent sensor blocks both candidates.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Set and rule</th><th scope="col">Wrong on time</th><th scope="col">Wrong late</th><th scope="col">Correct definite</th><th scope="col">Deferred</th></tr></thead><tbody>
+<tr><td>Prior 48 · EXP-008</td><td>3</td><td>2</td><td>6</td><td>37</td></tr>
+<tr><td>Prior 48 · strict</td><td>1</td><td>0</td><td>6</td><td>41</td></tr>
+<tr><td>Prior 48 · replacement</td><td>1</td><td>0</td><td>10</td><td>37</td></tr>
+<tr><td>Balanced 36 · EXP-008</td><td>2</td><td>2</td><td>4</td><td>28</td></tr>
+<tr><td>Balanced 36 · strict</td><td>1</td><td>1</td><td>2</td><td>32</td></tr>
+<tr><td>Balanced 36 · replacement</td><td>3</td><td>3</td><td>6</td><td>24</td></tr>
+<tr><td>Source failures 8 · EXP-008</td><td>7</td><td>0</td><td>1</td><td>0</td></tr>
+<tr><td>Source failures 8 · strict</td><td>1</td><td>0</td><td>0</td><td>7</td></tr>
+<tr><td>Source failures 8 · replacement</td><td>1</td><td>0</td><td>0</td><td>7</td></tr>
+</tbody></table></div>
+<h3 id="how-to-read-the-result">How to read the result</h3>
+<ol>
+<li>W and P replay the exact earlier records. We added an intentionally optimistic sensor giving the correct arrival time or remaining silent for a nonexistent delivery. Its advantage depends on that assumption. P13 still fools both rules because the pickup clocks lie.</li>
+<li>M01–M36 cross two hidden outcomes, three options per original delivery witness and two sensor readings. Every observation appears under both truths. For each definitive decision here, one half of the pair must be wrong by construction. The set tests ambiguity and decision coverage. It cannot estimate real sensor reliability. Compare M05 to M23.</li>
+<li>F01–F08 test silence, shared sources, altered or missing archive records, shipment mismatch and coordinated fabrication. In F08 all reports agree on a delivery that never happened.</li>
+</ol>
+<p>The data builder is workloads/arrival/design.py. It writes the two fixture files only when manually invoked. The worker loads the targets after computing all three predictions. Keep fixtures frozen. The independent variable in the next study should be measured sensor reliability and shared errors. Hold the false approval budget fixed and evaluate on separate cases with realistic frequencies before claiming practical improvement.</p><p><a href="research-archive.zip">Download Markdown and machine-readable metrics (ZIP)</a></p></article></main><footer>Outcome Lab · Open research record · Retrospective drafts · Not an approved standard or peer-reviewed publication</footer></body></html>

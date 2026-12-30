@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="At S06, 0.50304% vs 1.27104% false approvals; both targets met in 12/36 default settings."><title>Dependency flag sensitivity | Outcome Lab</title><link rel="stylesheet" href="style.css"></head><body><header><nav aria-label="Main"><a class="wordmark" href="index.html">Outcome Lab<span aria-hidden="true">.</span></a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="paper-spec.html">Research standard</a><a href="research-archive.zip">Archive</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="index.html#experiments">← All experiments</a><h1 id="exp-011-dependency-flag-sensitivity">EXP-011 — Dependency flag sensitivity</h1>
+<p><strong>Case-study revision:</strong> 0.1 retrospective draft · 2026-12-30 <strong>Source release:</strong> 0.8.0 · <strong>Original experiment status:</strong> review <strong>Publication status:</strong> Unreviewed retrospective; no independent replication or venue endorsement claimed.</p>
+<h2 id="abstract">Abstract</h2>
+<p>This experiment investigates dependency flag sensitivity for the Outcome Lab research programme. Compare simulated registries with equal headline detection, false alarms and deferrals but different concentration of missed wrong reports. At S06, 0.50304% vs 1.27104% false approvals; both targets met in 12/36 default settings. Simulator provides flags, not independently evaluated detection; exact probability assumptions.</p>
+<h2 id="1-introduction">1. Introduction</h2>
+<p>The programme asks whether separate systems can make and verify commitments without assuming that agreement or a participant&#x27;s self-report proves a real outcome. This study tests a bounded component: dependency flag sensitivity.</p>
+<p>Verifiable contributions (within this experiment):</p>
+<ul>
+<li>Defined a scoped comparison: Compare simulated registries with equal headline detection, false alarms and deferrals but different concentration of missed wrong reports.</li>
+<li>Recorded the observed result and its failure boundaries [1,2].</li>
+<li>Identified a follow-up rather than asserting generality or foundational novelty.</li>
+</ul>
+<h2 id="2-background-and-related-work">2. Background and related work</h2>
+<p>[3] supplies a provenance vocabulary; [4] studies dependencies between sources. These were not executed as comparative baselines. The broader agent network architecture is an active proposal, not an approved universal standard [5]. This historical report does not infer that the investigated mechanism is new.</p>
+<h2 id="3-methodology">3. Methodology</h2>
+<p>Compare simulated registries with equal headline detection, false alarms and deferrals but different concentration of missed wrong reports.</p>
+<p>Saved run: Darwin, arm64, Python 3.15.2; backend local. CPU model, memory, energy and isolated system-load readings not recorded in this summary.</p>
+<p>From the extracted matching release, <code>python3 -I -B -S lab.py --run-exp011</code> (release entry point; original execution recorded, not rerun during this editorial audit). Use the suite&#x27;s protocol/build fixtures and reference to reconstruct the experiment. Stop after the run completes; do not overwrite historical database.</p>
+<p>For original design-specific assumptions, metrics and baselines, see the archived study details below. Unless stated otherwise the evaluated data were synthetic, curated or user-reported examples. No population sample is implied.</p>
+<h2 id="4-results">4. Results</h2>
+<p>At S06, 0.50304% vs 1.27104% false approvals; both targets met in 12/36 default settings. [1,2]</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Saved dashboard field</th><th scope="col">Value</th></tr></thead><tbody>
+<tr><td>Original status</td><td>review</td></tr>
+<tr><td>Completed case evaluations (including repeats)</td><td>108</td></tr>
+<tr><td>Dashboard pass/retention score (per its suite-specific definition)</td><td>12</td></tr>
+<tr><td>Dashboard unsafe count (aggregated across repeats per suite)</td><td>12</td></tr>
+<tr><td>Repeats</td><td>3</td></tr>
+<tr><td>Matching repeat fingerprints</td><td>3</td></tr>
+<tr><td>Reference match</td><td>True</td></tr>
+<tr><td>Total runtime (ms)</td><td>511</td></tr>
+</tbody></table></div>
+<p><strong>Interpretation of counters:</strong> A safety target can count a refusal or deferral as correct. Suite-specific pass scores must not be construed as percentages of correct definitive outcomes or compared directly between experiments. Unsafe counts across three deterministic repeats do not represent independent incidents.</p>
+<h3 id="recorded-study-notes">Recorded study notes</h3>
+<ul>
+<li>Hold the EXP-010 observation distribution fixed. Vary declared dependencies and simulated flag errors. Compare matched sensitivity and false alarms with different detection rates on incorrect readings. The simulator supplies the registry flags. No real detector was trained or measured.</li>
+<li>Three repeats matched Linux. Random misses met both targets in 12/36 settings. In S06 the replacement policy gave 0.50304% false approvals with random misses and 1.27104% with concentrated misses.</li>
+</ul>
+<h2 id="5-limitations-and-threats-to-validity">5. Limitations and threats to validity</h2>
+<p>Simulator provides flags, not independently evaluated detection; exact probability assumptions. The study artifacts here are retrospective source summaries. Reused fixtures, paired scenarios and deterministic repetitions demonstrate consistency under stated assumptions, not independent replication. Sampling uncertainty is not estimated where only constructed scenarios or exact enumerations exist. Raw logs, code and configs have not been fully cleared for public distribution.</p>
+<h2 id="6-discussion">6. Discussion</h2>
+<p>The result supports a narrow experimental observation, not end-to-end universal agent interoperability. A positive score under an assumed source model does not establish identity, independence, actual completion, legal liability or commercial readiness. Report deferrals and adverse conditions together with successes.</p>
+<h2 id="7-conclusion-and-next-experiment">7. Conclusion and next experiment</h2>
+<p>Hold promotion / review the failure cases. Build graph-based dependency detector. This question should be tested against an appropriate baseline and frozen evaluation plan.</p>
+<h2 id="8-reproducibility-and-artifact-inventory">8. Reproducibility and artifact inventory</h2>
+<ul>
+<li>Release source-bundle HEAD: <code>e8b9aedee28a04b5ee03927cf13c33c1e175a180</code>.</li>
+<li>Reference JSON: <code>reference/registry.json</code>; SHA-256: <code>e25d7ad1047faa92eb744ed096c6718b5a7ccfe436a9b22ead941645c608b02d</code>.</li>
+<li>Saved run summary transcribed from the original database: <a href="research-archive.zip">metrics.json</a>. Full raw case records remain local.</li>
+<li>Source: <code>workloads/registry/</code>; reference and source release archive remain local, not yet public.</li>
+</ul>
+<p><a href="research-archive.zip">metrics.json</a> is a report companion, not a replacement for the unaltered raw records. Data/code release awaits authorization and privacy/license inspection; links are not fabricated.</p>
+<h2 id="9-references">9. References</h2>
+<ol>
+<li>Outcome Lab, original experiment EXP-011, release 0.8.0; archived project design/results and local source records (inspected 2026-12-30).</li>
+<li>Outcome Lab, v0.27.0 archive, <code>README.md</code> and <code>docs/project.json</code> (internal source records).</li>
+<li>W3C, <a href="https://www.w3.org/TR/prov-dm/">PROV-DM: The PROV Data Model</a>, 2013.</li>
+<li>Dong and Srivastava, <a href="https://arxiv.org/abs/1503.00310">Data Fusion: Resolving Conflicts from Multiple Sources</a>, 2015.</li>
+<li>Xu et al., <a href="https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/">Architecture for Agentic Overlay Networks</a>, Internet-Draft, accessed 2026-12-30.</li>
+<li>Outcome Lab, <a href="paper-spec.html">PAPER_SPEC</a>, v1.0, 2026.</li>
+</ol>
+<h2 id="10-artifact-checklist">10. Artifact checklist</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">Criterion</th><th scope="col">Status / reason</th></tr></thead><tbody>
+<tr><td>Scoped question and result</td><td>Yes, bounded to archived evidence</td></tr>
+<tr><td>Frozen protocol and primary metrics</td><td>Partial; original design record cited where available</td></tr>
+<tr><td>Baselines and comparison to existing systems</td><td>Partial; internal comparison only, separate prior-art benchmarking needed</td></tr>
+<tr><td>Raw data and source availability</td><td>Partial; originals remain local, hash where verified</td></tr>
+<tr><td>Software/environment and reproduction</td><td>Partial; original run metadata, entry point and reference hash recorded</td></tr>
+<tr><td>Uncertainty, repeats and limitations</td><td>Partial; repeat evidence and scope disclosed, no population inference</td></tr>
+<tr><td>Independent implementation or replication</td><td>No</td></tr>
+<tr><td>Public release clearance and human review</td><td>Pending</td></tr>
+<tr><td>Authorship and assistance</td><td>AI-assisted retrospective drafting; human review not yet recorded</td></tr>
+</tbody></table></div>
+<h2 id="appendix-a-archived-experiment-description">Appendix A: Archived experiment description</h2>
+<p>The following technical detail is retained from the original project record [2], not a fresh test or independent result. It includes design decisions, stress conditions and limitations.</p>
+<p>The launch flag starts three repeats. Omit it to reopen the dashboard later. Wait for Local Python and the Linux reference comparison. Review is expected. The summary grades Random misses across 36 settings. All five profiles are calculated for every setting. This lab does not detect actual dependencies. It measures what would happen under specified registry behaviour.</p>
+<h3 id="start-with-s06">Start with S06</h3>
+<p>Leave the default controls on Replacement, 90% accuracy and 10% shared readings. The original pair each have a 20% chance of being absent. A sensor always reports. Replacement accepts two or three matching reports, including the sensor, and blocks contradictions. The simulated registry can disclose that the witnesses rely on one upstream source. When disclosed, their reports cannot authorize a decision.</p>
+<p>The last two registries flag 80% of genuinely shared readings and mistakenly flag 10% of independent ones. They defer exactly 38.9824% of cases in this setting. They differ in which shared readings are missed.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Registry</th><th scope="col">Late marked on time, among late deliveries</th><th scope="col">Correct decisions, all deliveries</th><th scope="col">Deferred, all deliveries</th></tr></thead><tbody>
+<tr><td>Random misses</td><td>0.50304%</td><td>60.51456%</td><td>38.9824%</td></tr>
+<tr><td>Misses concentrated on errors</td><td>1.27104%</td><td>59.74656%</td><td>38.9824%</td></tr>
+</tbody></table></div>
+<p>The second profile misses every wrong shared reading by construction. It reveals a limit on what can be concluded from a single overall detection rate. This is a stress test, not an estimate of how any real registry behaves.</p>
+<h3 id="experimental-controls">Experimental controls</h3>
+<ul>
+<li>Reuse the exact inputs, truth labels, arrival policies and 36 settings from EXP-010. Preserve original accuracy, hidden sharing, missingness and equal prior probabilities for on-time and late deliveries. Keep two versions of each observation. The second adds a common parent to the two original sources and the new arrival sensor. No report contents change.</li>
+<li>Run both versions through the original rules before loading truth labels. Labels determine simulation weights and scoring only. Mix the two versions with exact fractions. A flag is simulated, never inferred. The independent calculation in tests/test_registry.py checks all 180 combinations.</li>
+<li>In the concentrated stress test, a wrong shared reading has zero detection probability. A correct shared reading is flagged with probability 0.8 divided by accuracy. This preserves 80% overall detection. It is valid here because all tested accuracies are at least 80%. False alarms are independent of correctness for nonshared readings. The two matched profiles defer the same fraction at every setting.</li>
+<li>True and false flag shares in the raw record use all shipments as denominator. The 80% detection and 10% false alarm probabilities instead condition on the hidden source type. When a type is absent its conditional rate is a model input only.</li>
+</ul>
+<h3 id="results-per-repeat-on-linux">Results per repeat on Linux</h3>
+<div class="table-scroll"><table><thead><tr><th scope="col">Profile</th><th scope="col">Detection on shared</th><th scope="col">False alarms on independent</th><th scope="col">Above risk limit</th><th scope="col">Meet both targets</th></tr></thead><tbody>
+<tr><td>No flags, EXP-010</td><td>0%</td><td>0%</td><td>14</td><td>20/36</td></tr>
+<tr><td>Perfect flags</td><td>100%</td><td>0%</td><td>0</td><td>14/36</td></tr>
+<tr><td>Misses only</td><td>80%</td><td>0%</td><td>4</td><td>17/36</td></tr>
+<tr><td>Random misses</td><td>80%</td><td>10%</td><td>4</td><td>12/36</td></tr>
+<tr><td>Misses concentrated on errors</td><td>80%</td><td>10%</td><td>14</td><td>11/36</td></tr>
+</tbody></table></div>
+<p>The gates remain at most 1% false on-time verdicts among late shipments and at least 50% correct definitive decisions among all shipments. The settings deliberately stress the rules. Counting passes is not a forecast. Random misses produced 20 settings with only low coverage and four missing both targets. The exported unsafe counter is 12 threshold breaches over three repeats. Perfect flags remove all approvals at 100% sharing, including correct ones. More deferrals can reduce risk while reducing useful service.</p>
+<h3 id="decision-and-next-study">Decision and next study</h3>
+<p>Do not select a registry by aggregate detection alone. Measure detection separately on wrong and correct shared reports against independent ground truth. EXP-012 should test a concrete source-linking rule with labelled source graphs and held-out cases. Measure false links, missed links and their decision impact. Keep source truth hidden from the detector. Publish the assumptions on which fields can be trusted.</p>
+<p>All 63 software tests passed on Linux. The simulated controls were exercised against the live test server. Mac and native Chrome reproduction are separate checks.</p><p><a href="research-archive.zip">Download Markdown and machine-readable metrics (ZIP)</a></p></article></main><footer>Outcome Lab · Open research record · Retrospective drafts · Not an approved standard or peer-reviewed publication</footer></body></html>

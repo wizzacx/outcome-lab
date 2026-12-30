@@ -1,0 +1,6 @@
+{
+  "experiment": "EXP-001",
+  "status": "exploratory / historical evidence",
+  "result_summary": "3/3 fixture classifications and 5/5 unit tests passed on the reference run.",
+  "artifact_availability": "partial; no unverified numeric fields invented"
+}

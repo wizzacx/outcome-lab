@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Random veto: 7 right, 1 false on-time, 56 deferred; concentrated veto: 10 right, 4 false on-time, 46 deferred."><title>Third witness veto or majority | Outcome Lab</title><link rel="stylesheet" href="style.css"></head><body><header><nav aria-label="Main"><a class="wordmark" href="index.html">Outcome Lab<span aria-hidden="true">.</span></a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="paper-spec.html">Research standard</a><a href="research-archive.zip">Archive</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="index.html#experiments">← All experiments</a><h1 id="exp-014-third-witness-veto-or-majority">EXP-014 — Third witness veto or majority</h1>
+<p><strong>Case-study revision:</strong> 0.1 retrospective draft · 2026-12-30 <strong>Source release:</strong> 0.11.0 · <strong>Original experiment status:</strong> review <strong>Publication status:</strong> Unreviewed retrospective; no independent replication or venue endorsement claimed.</p>
+<h2 id="abstract">Abstract</h2>
+<p>This experiment investigates third witness veto or majority for the Outcome Lab research programme. Compare a third-witness veto and majority under fixed random and concentrated error patterns on the same 64 shipments. Random veto: 7 right, 1 false on-time, 56 deferred; concentrated veto: 10 right, 4 false on-time, 46 deferred. One fixed draw per pattern; neither policy met both targets.</p>
+<h2 id="1-introduction">1. Introduction</h2>
+<p>The programme asks whether separate systems can make and verify commitments without assuming that agreement or a participant&#x27;s self-report proves a real outcome. This study tests a bounded component: third witness veto or majority.</p>
+<p>Verifiable contributions (within this experiment):</p>
+<ul>
+<li>Defined a scoped comparison: Compare a third-witness veto and majority under fixed random and concentrated error patterns on the same 64 shipments.</li>
+<li>Recorded the observed result and its failure boundaries [1,2].</li>
+<li>Identified a follow-up rather than asserting generality or foundational novelty.</li>
+</ul>
+<h2 id="2-background-and-related-work">2. Background and related work</h2>
+<p>[3] and [4] are relevant to evidence origin and correlated reports; no direct comparison was conducted. The broader agent network architecture is an active proposal, not an approved universal standard [5]. This historical report does not infer that the investigated mechanism is new.</p>
+<h2 id="3-methodology">3. Methodology</h2>
+<p>Compare a third-witness veto and majority under fixed random and concentrated error patterns on the same 64 shipments.</p>
+<p>Saved run: Darwin, arm64, Python 3.15.2; backend local. CPU model, memory, energy and isolated system-load readings not recorded in this summary.</p>
+<p>From the extracted matching release, <code>python3 -I -B -S lab.py --run-exp014</code> (release entry point; original execution recorded, not rerun during this editorial audit). Use the suite&#x27;s protocol/build fixtures and reference to reconstruct the experiment. Stop after the run completes; do not overwrite historical database.</p>
+<p>For original design-specific assumptions, metrics and baselines, see the archived study details below. Unless stated otherwise the evaluated data were synthetic, curated or user-reported examples. No population sample is implied.</p>
+<h2 id="4-results">4. Results</h2>
+<p>Random veto: 7 right, 1 false on-time, 56 deferred; concentrated veto: 10 right, 4 false on-time, 46 deferred. [1,2]</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Saved dashboard field</th><th scope="col">Value</th></tr></thead><tbody>
+<tr><td>Original status</td><td>review</td></tr>
+<tr><td>Completed case evaluations (including repeats)</td><td>192</td></tr>
+<tr><td>Dashboard pass/retention score (per its suite-specific definition)</td><td>7</td></tr>
+<tr><td>Dashboard unsafe count (aggregated across repeats per suite)</td><td>3</td></tr>
+<tr><td>Repeats</td><td>3</td></tr>
+<tr><td>Matching repeat fingerprints</td><td>3</td></tr>
+<tr><td>Reference match</td><td>True</td></tr>
+<tr><td>Total runtime (ms)</td><td>453</td></tr>
+</tbody></table></div>
+<p><strong>Interpretation of counters:</strong> A safety target can count a refusal or deferral as correct. Suite-specific pass scores must not be construed as percentages of correct definitive outcomes or compared directly between experiments. Unsafe counts across three deterministic repeats do not represent independent incidents.</p>
+<h3 id="recorded-study-notes">Recorded study notes</h3>
+<ul>
+<li>Veto reduced false approvals to 1 or 4 but lost 3 correct decisions in the random draw. Majority missed all 11 original wrong agreements. Next measure a targeted independent check under a fixed review budget.</li>
+<li>Three repeats matched Linux. Random veto gave 7 right, 1 false approval and 56 deferrals. Clustered veto gave 10 right, 4 false approvals and 46 deferrals.</li>
+</ul>
+<h2 id="5-limitations-and-threats-to-validity">5. Limitations and threats to validity</h2>
+<p>One fixed draw per pattern; neither policy met both targets. The study artifacts here are retrospective source summaries. Reused fixtures, paired scenarios and deterministic repetitions demonstrate consistency under stated assumptions, not independent replication. Sampling uncertainty is not estimated where only constructed scenarios or exact enumerations exist. Raw logs, code and configs have not been fully cleared for public distribution.</p>
+<h2 id="6-discussion">6. Discussion</h2>
+<p>The result supports a narrow experimental observation, not end-to-end universal agent interoperability. A positive score under an assumed source model does not establish identity, independence, actual completion, legal liability or commercial readiness. Report deferrals and adverse conditions together with successes.</p>
+<h2 id="7-conclusion-and-next-experiment">7. Conclusion and next experiment</h2>
+<p>Hold promotion / review the failure cases. Allocate limited observations more effectively. This question should be tested against an appropriate baseline and frozen evaluation plan.</p>
+<h2 id="8-reproducibility-and-artifact-inventory">8. Reproducibility and artifact inventory</h2>
+<ul>
+<li>Release source-bundle HEAD: <code>d09556cb3af6b0f3158428718f08e839ef1381ae</code>.</li>
+<li>Reference JSON: <code>reference/third.json</code>; SHA-256: <code>4059d92c4e9aa12316eb38eb7947e287d058179eae2a4add98c94b7fd7ab8a34</code>.</li>
+<li>Saved run summary transcribed from the original database: <a href="research-archive.zip">metrics.json</a>. Full raw case records remain local.</li>
+<li>Source: <code>workloads/third/</code>; reference and source release archive remain local, not yet public.</li>
+</ul>
+<p><a href="research-archive.zip">metrics.json</a> is a report companion, not a replacement for the unaltered raw records. Data/code release awaits authorization and privacy/license inspection; links are not fabricated.</p>
+<h2 id="9-references">9. References</h2>
+<ol>
+<li>Outcome Lab, original experiment EXP-014, release 0.11.0; archived project design/results and local source records (inspected 2026-12-30).</li>
+<li>Outcome Lab, v0.27.0 archive, <code>README.md</code> and <code>docs/project.json</code> (internal source records).</li>
+<li>W3C, <a href="https://www.w3.org/TR/prov-dm/">PROV-DM: The PROV Data Model</a>, 2013.</li>
+<li>Dong and Srivastava, <a href="https://arxiv.org/abs/1503.00310">Data Fusion: Resolving Conflicts from Multiple Sources</a>, 2015.</li>
+<li>Xu et al., <a href="https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/">Architecture for Agentic Overlay Networks</a>, Internet-Draft, accessed 2026-12-30.</li>
+<li>Outcome Lab, <a href="paper-spec.html">PAPER_SPEC</a>, v1.0, 2026.</li>
+</ol>
+<h2 id="10-artifact-checklist">10. Artifact checklist</h2>
+<div class="table-scroll"><table><thead><tr><th scope="col">Criterion</th><th scope="col">Status / reason</th></tr></thead><tbody>
+<tr><td>Scoped question and result</td><td>Yes, bounded to archived evidence</td></tr>
+<tr><td>Frozen protocol and primary metrics</td><td>Partial; original design record cited where available</td></tr>
+<tr><td>Baselines and comparison to existing systems</td><td>Partial; internal comparison only, separate prior-art benchmarking needed</td></tr>
+<tr><td>Raw data and source availability</td><td>Partial; originals remain local, hash where verified</td></tr>
+<tr><td>Software/environment and reproduction</td><td>Partial; original run metadata, entry point and reference hash recorded</td></tr>
+<tr><td>Uncertainty, repeats and limitations</td><td>Partial; repeat evidence and scope disclosed, no population inference</td></tr>
+<tr><td>Independent implementation or replication</td><td>No</td></tr>
+<tr><td>Public release clearance and human review</td><td>Pending</td></tr>
+<tr><td>Authorship and assistance</td><td>AI-assisted retrospective drafting; human review not yet recorded</td></tr>
+</tbody></table></div>
+<h2 id="appendix-a-archived-experiment-description">Appendix A: Archived experiment description</h2>
+<p>The following technical detail is retained from the original project record [2], not a fresh test or independent result. It includes design decisions, stress conditions and limitations.</p>
+<p>See workloads/third/protocol.md for the frozen plan. This replays 64 known synthetic shipments, including 32 late ones. Each third witness schedule has 4 incorrect readings in each class. Random means one fixed draw. Concentrated means mistakes deliberately selected from separate pairs already in error. Different observation IDs allow common errors. We assume the registry is accurate. The public test key only authenticates synthetic source lists. Reported seconds are supplied separately.</p>
+<p>Run fixtures.py in a disposable copy of workloads/third with inputs.json absent and sibling origin present to reproduce the inputs. Labels shape the simulated readings. The isolated policy process receives shuffled observations without labels or schedule names. Repeats check reproducibility only.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Rule</th><th scope="col">Right</th><th scope="col">False on-time</th><th scope="col">False late</th><th scope="col">Deferred</th></tr></thead><tbody>
+<tr><td>Original pair</td><td>10</td><td>7</td><td>4</td><td>43</td></tr>
+<tr><td>Random veto</td><td>7</td><td>1</td><td>0</td><td>56</td></tr>
+<tr><td>Concentrated veto</td><td>10</td><td>4</td><td>4</td><td>46</td></tr>
+<tr><td>Random majority</td><td>15</td><td>9</td><td>4</td><td>36</td></tr>
+<tr><td>Concentrated majority</td><td>17</td><td>7</td><td>4</td><td>36</td></tr>
+</tbody></table></div>
+<p>Neither policy passes both targets. The random veto caught 10 of 11 wrong agreements but also blocked 3 of 10 right decisions. The concentrated veto caught 3 of 11 and blocked no right decisions. Majority cannot overturn two equal votes.</p>
+<p>Across all uniform schedules, any one delivery has a 7/8 chance of a correct third vote. Expected veto counts are therefore 10 × 7/8 = 8.75 correct, 7 × 1/8 = 0.875 false on-time, 4 × 1/8 = 0.5 false late and 53.875 deferred. These are averages under the simulator assumptions. No new real deliveries were measured.</p><p><a href="research-archive.zip">Download Markdown and machine-readable metrics (ZIP)</a></p></article></main><footer>Outcome Lab · Open research record · Retrospective drafts · Not an approved standard or peer-reviewed publication</footer></body></html>

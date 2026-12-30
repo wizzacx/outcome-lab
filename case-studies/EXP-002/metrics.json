@@ -1,0 +1,6 @@
+{
+  "experiment": "EXP-002",
+  "status": "exploratory / historical evidence",
+  "result_summary": "2/2 expected labels matched, with explanations.",
+  "artifact_availability": "partial; no unverified numeric fields invented"
+}

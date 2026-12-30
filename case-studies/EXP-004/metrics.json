@@ -1,0 +1,6 @@
+{
+  "experiment": "EXP-004",
+  "status": "exploratory / historical evidence",
+  "result_summary": "Offline Python: 40/40 and 15/15 unit tests. Project record: local Qwen 33/40 complete checks, 0/30 false approvals; seven labels matched through fallback.",
+  "artifact_availability": "partial; no unverified numeric fields invented"
+}
