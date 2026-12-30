@@ -1,0 +1,13 @@
+{
+  "baseline": "receipt-only",
+  "candidate": "bound-evidence",
+  "conditions": ["digital-build", "equipment-reservation"],
+  "deterministic": true,
+  "repeats": 3,
+  "seeds": [31031,31031,31031],
+  "inputs": "Constructed matched scenarios derived from the fixed definitions in fixtures.json. Each synthetic service has the same adversarial scenario families; labels are visible only to the scoring harness, not the verifier.",
+  "generator": "python3 run_exp031.py --input fixtures.json --config config.json --output output; fixture creation is deterministic, no external samples.",
+  "model_settings": "Not applicable; the Python and JavaScript policy implementations do not invoke models. Ollama critique informed the research agenda only.",
+  "uncertainty_method": "Exact finite constructed case grid; repeated identical inputs test implementation consistency, not population estimates or independently sampled variation.",
+  "gate": {"condition":"digital-build","policy":"bound-evidence","min_correct":12,"max_false_approvals":0,"max_false_rejections":0,"max_deferrals":4}
+}

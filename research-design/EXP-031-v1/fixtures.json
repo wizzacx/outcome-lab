@@ -1,0 +1,23 @@
+{
+  "schema":"synthetic-service-lifecycle-v1",
+  "domains": {
+    "digital-build":{"origin":"https://build.example.invalid","service":"verify-build","promised_artifact":"sha256:fixture-build","unit":"build-verification"},
+    "equipment-reservation":{"origin":"https://rental.example.invalid","service":"reserve-equipment","promised_artifact":"reservation-ready","unit":"reservation"}
+  },
+  "clock":110,
+  "scenarios":[
+    {"id":"clean","truth":"met","description":"All test identities and terms bound; independent delivery evidence complete."},
+    {"id":"duplicate-evidence","truth":"met","description":"Identical signed evidence retransmitted; deduplicate exact bytes."},
+    {"id":"no-authorization","truth":"not_met","description":"No authorization record supplied."},
+    {"id":"expired-authorization","truth":"not_met","description":"Acceptance occurs after the authorized end tick."},
+    {"id":"changed-terms","truth":"not_met","description":"Merchant commitment changes the amount after the authorization signed the original terms."},
+    {"id":"forged-receipt","truth":"not_met","description":"Completion receipt body altered after fixture signature."},
+    {"id":"wrong-origin","truth":"not_met","description":"Discovered service origin differs from expected synthetic origin."},
+    {"id":"missing-evidence","truth":"unknown","description":"Only merchant completion assertion is available."},
+    {"id":"shared-source","truth":"unknown","description":"Observer report is validly tagged but declared to use merchant upstream source."},
+    {"id":"conflicting-evidence","truth":"unknown","description":"Distinct observers report incompatible fulfillment outcomes."},
+    {"id":"verified-failure","truth":"not_met","description":"Merchant and independent observer records both indicate failure."},
+    {"id":"replay-other-transaction","truth":"not_met","description":"Evidence refers to a different transaction despite a valid fixture tag."},
+    {"id":"partial-fulfilment","truth":"unknown","description":"Independent observer reports only partial fulfillment."}
+  ]
+}
