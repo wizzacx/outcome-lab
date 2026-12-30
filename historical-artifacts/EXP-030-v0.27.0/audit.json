@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-30",
+  "original_release": "v0.27.0",
+  "original_bundle_tag_commit": "269c4cf78dc991f3993b1e736b30d6731dcdf32f",
+  "source_files": {
+    "cases.json": {
+      "sha256": "27403d3a6834a20e0ebf80a5237072e33edf27b501978cfc90bf15664d451436",
+      "original_manifest_match": true
+    },
+    "policy.py": {
+      "sha256": "7a7f016fe05d5da72051d7e3cbf95073a388b56bfa3e3a0e0d8d8f9188458ee4",
+      "original_manifest_match": true
+    },
+    "vote.py": {
+      "sha256": "7bcebf64ee028924de9dfcce0d8ddf54d9fd9412b02300186f569797885400e6",
+      "original_manifest_match": true
+    },
+    "worker.py": {
+      "sha256": "ffa5e818904d005b36c9921a8568695b60001a292e6b9167041c7c2797b3b429",
+      "original_manifest_match": true
+    },
+    "protocol.md": {
+      "sha256": "dd45a57144c1cb8433860a1e0efa576470e20428d8d34b8b4bbc5b62badb8059",
+      "original_manifest_match": null
+    }
+  },
+  "replay": {
+    "runtime": {
+      "python": "3.15.2",
+      "architecture": "arm64",
+      "os": "Darwin",
+      "platform": "27.2.0"
+    },
+    "cases": 312,
+    "on_time": 168,
+    "late": 144,
+    "retained": 120,
+    "distinct_unsafe": 10,
+    "matched_reference_cases": 312,
+    "archived_reference_repeats": 3,
+    "archived_reference_case_records_equal": true,
+    "normalized_case_rows_sha256": "31ed9cdb50f98ba2e4cbc8f39cbad99b5129f041c09afa47b6cba02c4ea6927b"
+  },
+  "scope": "Synthetic deterministic replay; same project review; no independent reproduction, raw database, original full source bundle or upstream fixture generation released."
+}

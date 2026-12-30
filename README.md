@@ -139,6 +139,8 @@ Automation is a tool, not scientific authority. Published case studies disclose 
 
 ## 8. Roadmap: what would count as success?
 
+Read the [research director decision record](RESEARCH_DECISIONS.md) for the concrete existing-standards comparison and foundational-technology tests. The [EXP-030 reproducibility supplement](historical-artifacts/EXP-030-v0.27.0/README.md) includes original synthetic fixtures and evaluator with a verified read-only replay.
+
 | Gate | Evidence required | Status |
 |---|---|---|
 | A. Establish the problem | Map existing standards, prior art and limitations; identify a precise unresolved problem. | In progress |

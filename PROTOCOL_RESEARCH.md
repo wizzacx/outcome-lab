@@ -12,6 +12,8 @@ The long-term ambition is a widely adoptable protocol and reference implementati
 
 ## Important prior art: avoid reinventing the web
 
+See the [research director decision record](RESEARCH_DECISIONS.md) for the expanded stack comparison (MCP, UCP order and idempotency, ACP, AP2, x402, MPP, identity, provenance and durable recovery) and measurable foundational-technology tests.
+
 | Existing technology | Documented capability | Research treatment |
 |---|---|---|
 | [WebMCP](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp) | Website exposes structured browser tools for discovery and execution. | Prefer as an optional browser adapter. A button alone is not new. |
