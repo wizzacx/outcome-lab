@@ -24,6 +24,7 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -v
           node demo-test.cjs
+          node landing-test.cjs
       - name: Validate historical and new research
         run: python3 tools/author.py --check
   build:

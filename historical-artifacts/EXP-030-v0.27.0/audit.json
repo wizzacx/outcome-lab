@@ -41,5 +41,18 @@
     "archived_reference_case_records_equal": true,
     "normalized_case_rows_sha256": "31ed9cdb50f98ba2e4cbc8f39cbad99b5129f041c09afa47b6cba02c4ea6927b"
   },
-  "scope": "Synthetic deterministic replay; same project review; no independent reproduction, raw database, original full source bundle or upstream fixture generation released."
+  "scope": "Synthetic deterministic replay; same project review; no independent reproduction, raw database, original full source bundle or upstream fixture generation released.",
+  "public_checkout_replay": {
+    "runtime": {
+      "python": "3.12.16",
+      "architecture": "x86_64",
+      "os": "Linux",
+      "platform": "6.18.64"
+    },
+    "cases": 312,
+    "retained": 120,
+    "distinct_unsafe": 10,
+    "all_source_hashes_match": true,
+    "normalized_case_rows_sha256": "31ed9cdb50f98ba2e4cbc8f39cbad99b5129f041c09afa47b6cba02c4ea6927b"
+  }
 }

@@ -93,7 +93,9 @@ class GateTests(unittest.TestCase):
         # Copy just the public assets and historic reports, not working private artifacts.
         for name in ("index.html","catalog.json","README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","lab.js","demo-test.cjs"):
             shutil.copy2(a.ROOT/name,self.root/name)
-        shutil.copytree(a.ROOT/"case-studies",self.root/"case-studies")
+        for k in range(1,31):
+            name=f"EXP-{k:03d}"
+            shutil.copytree(a.ROOT/"case-studies"/name,self.root/"case-studies"/name)
         shutil.copy2(a.ROOT/"legacy-archive.json",self.root/"legacy-archive.json")
         bundles=a.all_bundles(self.root);a.publish(self.root,bundles)
         self.assertIn("EXP-031-v1", (self.root/"index.html").read_text())

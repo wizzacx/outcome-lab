@@ -307,7 +307,7 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    fixed=["index.html","mission.html","lab.html","lab.js","style.css","paper-spec.html","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","catalog.json","research-archive.zip",".nojekyll"]
+    fixed=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","paper-spec.html","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","catalog.json","research-archive.zip",".nojekyll"]
     for x in fixed:
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
     for i in range(1,31):

@@ -12,15 +12,15 @@ Python 3.10 or later; standard library only. In this directory:
 
 ```sh
 python3 -I -B -S -c 'import runpy; runpy.run_path("worker.py")["main"]("availability")' > replay.jsonl
-````
+```
 
-The worker emits a runtime row, 312 case records and a completion row. The input contains 168 on-time and 144 late synthetic shipments. For each shipment, nine fault scenarios and eight report subsets compare three voting policies (67,392 policy decisions). A new read-only replay on Darwin 27.2.0, arm64, Python 3.15.2 exactly matched all 312 case records in the first archived reference repeat. All three archived reference repeats had equal case records. The replay retained 120 cases and flagged 10 distinct late cases with unsafe approval in at least one condition. The latter are not ten independent observed incidents or a real-world probability. No new physical observations were made.
+The worker emits a runtime row, 312 case records and a completion row. The input contains 168 on-time and 144 late synthetic shipments. For each shipment, nine fault scenarios and eight report subsets compare three voting policies (67,392 policy decisions). A new read-only replay on Darwin 27.2.0, arm64, Python 3.15.2 exactly matched all 312 case records in the first archived reference repeat. All three archived reference repeats had equal case records. A second replay from the public GitHub checkout on Linux 6.18.64, x86_64, Python 3.12.16 matched the identical normalized case hash and all five released file hashes. The replay retained 120 cases and flagged 10 distinct late cases with unsafe approval in at least one condition. The latter are not ten independent observed incidents or a real-world probability. No new physical observations were made.
 
 Verify the normalized case-record hash:
 
 ```sh
 python3 -c 'import json,hashlib; a=[json.loads(l) for l in open("replay.jsonl")]; r=[x["case"] for x in a if "case" in x]; print(len(r),sum(x["ok"] for x in r),sum(x["unsafe"] for x in r),hashlib.sha256(json.dumps(r,sort_keys=True,separators=(",",":")).encode()).hexdigest())'
-````
+```
 
 Expected count / retained / unsafe: `312 120 10`. Expected normalized SHA-256: `31ed9cdb50f98ba2e4cbc8f39cbad99b5129f041c09afa47b6cba02c4ea6927b`.
 
