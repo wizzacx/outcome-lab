@@ -298,5 +298,17 @@
     "source_release": "0.27.0",
     "summary": "Fixed two retained 120/168 on-time when one report missing, backup slow and at most one witness faulty; 74/168 clean; 0/144 late up to one fault, ten under two.",
     "title": "Missing witness reports"
+  },
+  {
+    "html": "EXP-031-v1.html",
+    "id": "EXP-031",
+    "limitations": "The fixture labels and failure families are constructed, the keys are public test keys, the identities and clocks are supplied by the harness, and both implementations are authored by the same project. Declared source separation does not establish physical independence. No network, real transactions, independent third party reproduction or production load are tested.",
+    "next": "Evaluate delayed and duplicate transaction messages with actual state transitions and replay protection, then compare a standards compatible adapter and measure scaling using controlled concurrent service requests.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-031-v1/",
+    "revision": 1,
+    "source_release": "EXP-031-v1",
+    "summary": "Primary candidate correct decisions: 13–13/13 per repeat. Gate: passed-under-model.",
+    "title": "Model independent cross domain commitment and evidence"
   }
 ]
