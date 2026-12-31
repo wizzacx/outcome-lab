@@ -1,0 +1,290 @@
+[
+  {
+    "domain": "digital-data-normalization",
+    "case": "accepted_no_receipt",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-digital-data-normalization</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>digital-data-normalization</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-accepted_no_receipt</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-digital-data-normalization</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "accepted-response-claim",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "digital-data-normalization",
+    "case": "wrong_order_reference",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-digital-data-normalization</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>digital-data-normalization</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-wrong_order_reference</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>OTHER</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "refused-or-unbound",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "digital-data-normalization",
+    "case": "rejected",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-digital-data-normalization</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>digital-data-normalization</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-rejected</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>RE</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-digital-data-normalization</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "refused-or-unbound",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "digital-data-normalization",
+    "case": "received_claim",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-digital-data-normalization</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>digital-data-normalization</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-received_claim</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-digital-data-normalization</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "ReceiptAdvice",
+        "xml": "<ReceiptAdvice xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:ReceiptAdvice-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RCPT-received_claim</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:OrderReference><cbc:ID>ORDER-digital-data-normalization</cbc:ID></cac:OrderReference><cac:DeliveryCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DeliveryCustomerParty><cac:DespatchSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DespatchSupplierParty><cac:ReceiptLine><cbc:ID>1</cbc:ID><cbc:ReceivedQuantity>1</cbc:ReceivedQuantity></cac:ReceiptLine></ReceiptAdvice>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "accepted-response-claim",
+    "receipt": "matching-receipt-claim",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "digital-data-normalization",
+    "case": "mismatched_receipt",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-digital-data-normalization</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>digital-data-normalization</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-mismatched_receipt</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-digital-data-normalization</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "ReceiptAdvice",
+        "xml": "<ReceiptAdvice xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:ReceiptAdvice-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RCPT-mismatched_receipt</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:OrderReference><cbc:ID>OTHER</cbc:ID></cac:OrderReference><cac:DeliveryCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DeliveryCustomerParty><cac:DespatchSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DespatchSupplierParty><cac:ReceiptLine><cbc:ID>1</cbc:ID><cbc:ReceivedQuantity>1</cbc:ReceivedQuantity></cac:ReceiptLine></ReceiptAdvice>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "accepted-response-claim",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "digital-data-normalization",
+    "case": "zero_received",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-digital-data-normalization</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>digital-data-normalization</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-zero_received</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-digital-data-normalization</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "ReceiptAdvice",
+        "xml": "<ReceiptAdvice xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:ReceiptAdvice-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RCPT-zero_received</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:OrderReference><cbc:ID>ORDER-digital-data-normalization</cbc:ID></cac:OrderReference><cac:DeliveryCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DeliveryCustomerParty><cac:DespatchSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DespatchSupplierParty><cac:ReceiptLine><cbc:ID>1</cbc:ID><cbc:ReceivedQuantity>0</cbc:ReceivedQuantity></cac:ReceiptLine></ReceiptAdvice>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "accepted-response-claim",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "accepted_no_receipt",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-equipment-reservation</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>equipment-reservation</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-accepted_no_receipt</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-equipment-reservation</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "accepted-response-claim",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "wrong_order_reference",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-equipment-reservation</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>equipment-reservation</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-wrong_order_reference</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>OTHER</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "refused-or-unbound",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "rejected",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-equipment-reservation</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>equipment-reservation</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-rejected</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>RE</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-equipment-reservation</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "refused-or-unbound",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "received_claim",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-equipment-reservation</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>equipment-reservation</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-received_claim</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-equipment-reservation</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "ReceiptAdvice",
+        "xml": "<ReceiptAdvice xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:ReceiptAdvice-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RCPT-received_claim</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:OrderReference><cbc:ID>ORDER-equipment-reservation</cbc:ID></cac:OrderReference><cac:DeliveryCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DeliveryCustomerParty><cac:DespatchSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DespatchSupplierParty><cac:ReceiptLine><cbc:ID>1</cbc:ID><cbc:ReceivedQuantity>1</cbc:ReceivedQuantity></cac:ReceiptLine></ReceiptAdvice>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "accepted-response-claim",
+    "receipt": "matching-receipt-claim",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "mismatched_receipt",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-equipment-reservation</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>equipment-reservation</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-mismatched_receipt</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-equipment-reservation</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "ReceiptAdvice",
+        "xml": "<ReceiptAdvice xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:ReceiptAdvice-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RCPT-mismatched_receipt</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:OrderReference><cbc:ID>OTHER</cbc:ID></cac:OrderReference><cac:DeliveryCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DeliveryCustomerParty><cac:DespatchSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DespatchSupplierParty><cac:ReceiptLine><cbc:ID>1</cbc:ID><cbc:ReceivedQuantity>1</cbc:ReceivedQuantity></cac:ReceiptLine></ReceiptAdvice>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "accepted-response-claim",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "zero_received",
+    "documents": [
+      {
+        "kind": "Order",
+        "xml": "<Order xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:Order-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>ORDER-equipment-reservation</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:OrderLine><cac:LineItem><cbc:ID>1</cbc:ID><cac:Item><cbc:Name>equipment-reservation</cbc:Name></cac:Item></cac:LineItem></cac:OrderLine></Order>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "OrderResponse",
+        "xml": "<OrderResponse xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:OrderResponse-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RESP-zero_received</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cbc:OrderResponseCode>AP</cbc:OrderResponseCode><cac:OrderReference><cbc:ID>ORDER-equipment-reservation</cbc:ID></cac:OrderReference><cac:SellerSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:SellerSupplierParty><cac:BuyerCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:BuyerCustomerParty></OrderResponse>",
+        "schema_valid": true,
+        "errors": []
+      },
+      {
+        "kind": "ReceiptAdvice",
+        "xml": "<ReceiptAdvice xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:ReceiptAdvice-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\"><cbc:ID>RCPT-zero_received</cbc:ID><cbc:IssueDate>2026-12-31</cbc:IssueDate><cac:OrderReference><cbc:ID>ORDER-equipment-reservation</cbc:ID></cac:OrderReference><cac:DeliveryCustomerParty><cac:Party><cac:PartyIdentification><cbc:ID>buyer-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DeliveryCustomerParty><cac:DespatchSupplierParty><cac:Party><cac:PartyIdentification><cbc:ID>merchant-example</cbc:ID></cac:PartyIdentification></cac:Party></cac:DespatchSupplierParty><cac:ReceiptLine><cbc:ID>1</cbc:ID><cbc:ReceivedQuantity>0</cbc:ReceivedQuantity></cac:ReceiptLine></ReceiptAdvice>",
+        "schema_valid": true,
+        "errors": []
+      }
+    ],
+    "order_response": "accepted-response-claim",
+    "receipt": "missing-or-inadequate",
+    "verified_fulfillment": "not-established"
+  }
+]

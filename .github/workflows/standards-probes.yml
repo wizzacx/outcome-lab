@@ -1,0 +1,75 @@
+name: Independent standards implementation probes
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'research-design/EXP-041-v1/**'
+      - '.github/workflows/standards-probes.yml'
+permissions:
+  contents: read
+jobs:
+  oauth-rar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@v6
+        with:
+          go-version: '1.27.5'
+          cache: false
+      - name: Exercise actual pinned OAuth RAR parser and assignment
+        run: |
+          git clone https://github.com/authelia/oauth2-provider.git "$RUNNER_TEMP/rar"
+          git -C "$RUNNER_TEMP/rar" checkout --detach 2ed833ace30e226bac9a82202345a6a2511e1199
+          cp research-design/EXP-041-v1/rar/outcome_rar_test.go "$RUNNER_TEMP/rar/"
+          cd "$RUNNER_TEMP/rar"
+          go test . -run '^TestOutcomeRARProfile$' -count=1 -v
+  policy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Compare actual ODRL policy evaluator
+        run: |
+          git clone https://github.com/SolidLabResearch/ODRL-Evaluator.git "$RUNNER_TEMP/odrl"
+          git -C "$RUNNER_TEMP/odrl" checkout --detach 194894a045886dd8ac5ceda9e0df5b9ddb7a2d52
+          npm ci --prefix "$RUNNER_TEMP/odrl" --ignore-scripts --no-audit --no-fund
+          npm run build --prefix "$RUNNER_TEMP/odrl"
+          node research-design/EXP-041-v1/odrl/run.cjs "$RUNNER_TEMP/odrl" "$RUNNER_TEMP/odrl-broad"
+          node research-design/EXP-041-v1/odrl/narrow.cjs "$RUNNER_TEMP/odrl" "$RUNNER_TEMP/odrl-narrow"
+          python3 research-design/EXP-041-v1/check_probes.py --odrl-broad "$RUNNER_TEMP/odrl-broad" --odrl-narrow "$RUNNER_TEMP/odrl-narrow"
+  procurement-and-transparency:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Validate documents with official UBL schema
+        run: |
+          curl -fL https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip -o "$RUNNER_TEMP/ubl.zip"
+          echo "5c90bbd9380cb9a3acf7aa357722c13fc61c1fff63cbf3f3b9649b91bef53f5d  $RUNNER_TEMP/ubl.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/ubl.zip" 'os-UBL-2.5/xsd/*' -d "$RUNNER_TEMP/ubl"
+          python -m pip install --disable-pip-version-check lxml==6.1.1
+          python research-design/EXP-041-v1/ubl/run.py --schema-dir "$RUNNER_TEMP/ubl/os-UBL-2.5/xsd/maindoc" --output "$RUNNER_TEMP/ubl-check"
+          python research-design/EXP-041-v1/check_probes.py --ubl "$RUNNER_TEMP/ubl-check"
+      - name: Exercise actual transparency API and cryptographic receipts
+        run: |
+          git clone https://github.com/vcon-dev/scittles.git "$RUNNER_TEMP/scittles"
+          git -C "$RUNNER_TEMP/scittles" checkout --detach 6653ab2da4ef5cebf5a02688be124c5759087b30
+          python -m venv "$RUNNER_TEMP/scitt-venv"
+          "$RUNNER_TEMP/scitt-venv/bin/python" -m pip install --disable-pip-version-check -r research-design/EXP-041-v1/scitt/requirements-resolved.txt
+          "$RUNNER_TEMP/scitt-venv/bin/python" -m pip install --disable-pip-version-check --no-deps -e "$RUNNER_TEMP/scittles"
+          PYTHONPATH="$RUNNER_TEMP/scittles" "$RUNNER_TEMP/scitt-venv/bin/python" research-design/EXP-041-v1/scitt/run.py --output "$RUNNER_TEMP/scitt-check"
+          python research-design/EXP-041-v1/check_probes.py --scitt "$RUNNER_TEMP/scitt-check"

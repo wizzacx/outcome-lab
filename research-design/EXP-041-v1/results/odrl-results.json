@@ -1,0 +1,1272 @@
+[
+  {
+    "domain": "data-cleaning",
+    "case": "match",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:data-cleaning; odrl:assignee ex:buyer; odrl:assigner ex:merchant.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:buyer; odrl:action odrl:use; odrl:target ex:data-cleaning.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Active"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:202618af-899d-9a87-d104-687e7ba3191f",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:202618af-899d-9a87-d104-687e7ba3191f",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:202618af-899d-9a87-d104-687e7ba3191f",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:202618af-899d-9a87-d104-687e7ba3191f",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:202618af-899d-9a87-d104-687e7ba3191f",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:f0182012-1759-b38c-3f27-1fd6b2e5f563",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:ce6b5e48-024e-a8ea-e3cc-f21b5e202332",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:edb8b7e0-c9bf-bf79-8abf-c2b4342e367d",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:f0182012-1759-b38c-3f27-1fd6b2e5f563",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:f0182012-1759-b38c-3f27-1fd6b2e5f563",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ce6b5e48-024e-a8ea-e3cc-f21b5e202332",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ce6b5e48-024e-a8ea-e3cc-f21b5e202332",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:edb8b7e0-c9bf-bf79-8abf-c2b4342e367d",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:edb8b7e0-c9bf-bf79-8abf-c2b4342e367d",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1107d947-7357-f962-7d3e-3a5e39fe8153",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Active",
+        "t": "NamedNode"
+      }
+    ],
+    "active": true
+  },
+  {
+    "domain": "data-cleaning",
+    "case": "wrong_party",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:data-cleaning; odrl:assignee ex:buyer; odrl:assigner ex:merchant.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:intruder; odrl:action odrl:use; odrl:target ex:data-cleaning.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Inactive"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:46dab442-dd02-b588-34a7-9395aaba3f8c",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:46dab442-dd02-b588-34a7-9395aaba3f8c",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:46dab442-dd02-b588-34a7-9395aaba3f8c",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:46dab442-dd02-b588-34a7-9395aaba3f8c",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:46dab442-dd02-b588-34a7-9395aaba3f8c",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:2419ab7d-affe-ca75-32bc-e93507921e64",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:9b5c2f0a-2562-4ebc-6f53-66ea94808df3",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:84b1b383-14c5-b19c-bea3-2db9cf773f33",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:2419ab7d-affe-ca75-32bc-e93507921e64",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:2419ab7d-affe-ca75-32bc-e93507921e64",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:9b5c2f0a-2562-4ebc-6f53-66ea94808df3",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:84b1b383-14c5-b19c-bea3-2db9cf773f33",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:84b1b383-14c5-b19c-bea3-2db9cf773f33",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:31e87f79-a1ed-b593-51a8-51c6dd7f1c5b",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Inactive",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:9b5c2f0a-2562-4ebc-6f53-66ea94808df3",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Unsatisfied",
+        "t": "NamedNode"
+      }
+    ],
+    "active": false
+  },
+  {
+    "domain": "data-cleaning",
+    "case": "wrong_asset",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:data-cleaning; odrl:assignee ex:buyer; odrl:assigner ex:merchant.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:buyer; odrl:action odrl:use; odrl:target ex:other.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Inactive"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:b9dedfb8-6cd8-843b-a7d1-e894b088844e",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:b9dedfb8-6cd8-843b-a7d1-e894b088844e",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:b9dedfb8-6cd8-843b-a7d1-e894b088844e",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:b9dedfb8-6cd8-843b-a7d1-e894b088844e",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:b9dedfb8-6cd8-843b-a7d1-e894b088844e",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:0ec19beb-0cd6-78bb-f2ff-3b36f3d8136e",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:061961b5-3d6f-7a51-ddc4-2e9002072ff1",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:996f8270-7340-2cb5-8758-6929aac212ac",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ec19beb-0cd6-78bb-f2ff-3b36f3d8136e",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:061961b5-3d6f-7a51-ddc4-2e9002072ff1",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:061961b5-3d6f-7a51-ddc4-2e9002072ff1",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:996f8270-7340-2cb5-8758-6929aac212ac",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:996f8270-7340-2cb5-8758-6929aac212ac",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:22dc2cfd-cedf-887a-2fc2-3244eca306d5",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Inactive",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ec19beb-0cd6-78bb-f2ff-3b36f3d8136e",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Unsatisfied",
+        "t": "NamedNode"
+      }
+    ],
+    "active": false
+  },
+  {
+    "domain": "data-cleaning",
+    "case": "wrong_action",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:data-cleaning; odrl:assignee ex:buyer; odrl:assigner ex:merchant.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:buyer; odrl:action odrl:delete; odrl:target ex:data-cleaning.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Active"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:06bdb317-8825-b0d2-516b-af3217278c9f",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:06bdb317-8825-b0d2-516b-af3217278c9f",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:06bdb317-8825-b0d2-516b-af3217278c9f",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:06bdb317-8825-b0d2-516b-af3217278c9f",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:06bdb317-8825-b0d2-516b-af3217278c9f",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:8a510184-24cb-d2b4-f525-7b5c2d3bdc52",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:58b3d2a1-64f3-8a12-0157-b2c67a1d01db",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:13c9bed6-879b-c515-dbde-08d545687e9f",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:8a510184-24cb-d2b4-f525-7b5c2d3bdc52",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:8a510184-24cb-d2b4-f525-7b5c2d3bdc52",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58b3d2a1-64f3-8a12-0157-b2c67a1d01db",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58b3d2a1-64f3-8a12-0157-b2c67a1d01db",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:13c9bed6-879b-c515-dbde-08d545687e9f",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:13c9bed6-879b-c515-dbde-08d545687e9f",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:11bfa1c1-ced8-e3fd-e90d-ddbbdb35e243",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Active",
+        "t": "NamedNode"
+      }
+    ],
+    "active": true
+  },
+  {
+    "domain": "data-cleaning",
+    "case": "unproven_payment_duty",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:data-cleaning; odrl:assignee ex:buyer; odrl:assigner ex:merchant; odrl:duty ex:payment. ex:payment a odrl:Duty; odrl:action odrl:compensate; odrl:target ex:fee; odrl:assignee ex:buyer.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:buyer; odrl:action odrl:use; odrl:target ex:data-cleaning.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Active"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:d75efcb3-b038-1663-599d-1f1f883f7e57",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:d75efcb3-b038-1663-599d-1f1f883f7e57",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:d75efcb3-b038-1663-599d-1f1f883f7e57",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:d75efcb3-b038-1663-599d-1f1f883f7e57",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:d75efcb3-b038-1663-599d-1f1f883f7e57",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:5c4daa67-6338-f5b6-0c66-74642b9cce84",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:ea9db85a-3fd0-6423-e26a-83f222b41996",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:bae6b96b-7ac1-85af-5110-b55809a97293",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:5c4daa67-6338-f5b6-0c66-74642b9cce84",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:5c4daa67-6338-f5b6-0c66-74642b9cce84",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ea9db85a-3fd0-6423-e26a-83f222b41996",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ea9db85a-3fd0-6423-e26a-83f222b41996",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bae6b96b-7ac1-85af-5110-b55809a97293",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bae6b96b-7ac1-85af-5110-b55809a97293",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:e2441efb-95f0-3f9c-ade0-7e105d2fd7e2",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Active",
+        "t": "NamedNode"
+      }
+    ],
+    "active": true
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "match",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:equipment-reservation; odrl:assignee ex:buyer; odrl:assigner ex:merchant.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:buyer; odrl:action odrl:use; odrl:target ex:equipment-reservation.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Active"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:b0ec0f1a-b41a-72f7-32cc-8dbf36fa6396",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:b0ec0f1a-b41a-72f7-32cc-8dbf36fa6396",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:b0ec0f1a-b41a-72f7-32cc-8dbf36fa6396",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:b0ec0f1a-b41a-72f7-32cc-8dbf36fa6396",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:b0ec0f1a-b41a-72f7-32cc-8dbf36fa6396",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:bd400e67-0b87-15e4-f627-80640d4686a9",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:ce70f1b5-20f3-4509-2c98-1286cb8e76c1",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:1c89ad06-7c5c-97a8-4319-89b44bf6f4a7",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bd400e67-0b87-15e4-f627-80640d4686a9",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bd400e67-0b87-15e4-f627-80640d4686a9",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ce70f1b5-20f3-4509-2c98-1286cb8e76c1",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ce70f1b5-20f3-4509-2c98-1286cb8e76c1",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1c89ad06-7c5c-97a8-4319-89b44bf6f4a7",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:1c89ad06-7c5c-97a8-4319-89b44bf6f4a7",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ddc4a5eb-6b42-54e1-03f9-7d95522fc947",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Active",
+        "t": "NamedNode"
+      }
+    ],
+    "active": true
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "wrong_party",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:equipment-reservation; odrl:assignee ex:buyer; odrl:assigner ex:merchant.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:intruder; odrl:action odrl:use; odrl:target ex:equipment-reservation.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Inactive"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:38bd536b-bba1-cde2-de14-e0274f14bfb0",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:38bd536b-bba1-cde2-de14-e0274f14bfb0",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:38bd536b-bba1-cde2-de14-e0274f14bfb0",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:38bd536b-bba1-cde2-de14-e0274f14bfb0",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:38bd536b-bba1-cde2-de14-e0274f14bfb0",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:3773236c-071a-6124-8083-1efeab3b19aa",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:a2f9461a-537b-e123-2d7c-7bf2ae11f62c",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:4418135e-6981-26c9-b707-acd4fe8a6e97",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:3773236c-071a-6124-8083-1efeab3b19aa",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:3773236c-071a-6124-8083-1efeab3b19aa",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:a2f9461a-537b-e123-2d7c-7bf2ae11f62c",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:4418135e-6981-26c9-b707-acd4fe8a6e97",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:4418135e-6981-26c9-b707-acd4fe8a6e97",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:48aa04e3-0135-1be3-efd9-a3406328229c",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Inactive",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:a2f9461a-537b-e123-2d7c-7bf2ae11f62c",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Unsatisfied",
+        "t": "NamedNode"
+      }
+    ],
+    "active": false
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "wrong_asset",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:equipment-reservation; odrl:assignee ex:buyer; odrl:assigner ex:merchant.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:buyer; odrl:action odrl:use; odrl:target ex:other.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Inactive"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:ab617c51-ad4a-5a39-a9c5-7e7afa8a1b80",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ab617c51-ad4a-5a39-a9c5-7e7afa8a1b80",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:ab617c51-ad4a-5a39-a9c5-7e7afa8a1b80",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ab617c51-ad4a-5a39-a9c5-7e7afa8a1b80",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ab617c51-ad4a-5a39-a9c5-7e7afa8a1b80",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:4458c5ab-9e2f-03fa-cf4f-501170c488ee",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:61c07e0d-ccc9-d152-edd4-b4dc9432c799",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:bfe39558-0bc3-99b8-41b5-b792840d6b6e",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:4458c5ab-9e2f-03fa-cf4f-501170c488ee",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:61c07e0d-ccc9-d152-edd4-b4dc9432c799",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:61c07e0d-ccc9-d152-edd4-b4dc9432c799",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bfe39558-0bc3-99b8-41b5-b792840d6b6e",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bfe39558-0bc3-99b8-41b5-b792840d6b6e",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:0ce0d927-4a2a-215b-a695-4c9bf2dd61e7",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Inactive",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:4458c5ab-9e2f-03fa-cf4f-501170c488ee",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Unsatisfied",
+        "t": "NamedNode"
+      }
+    ],
+    "active": false
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "wrong_action",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:equipment-reservation; odrl:assignee ex:buyer; odrl:assigner ex:merchant.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:buyer; odrl:action odrl:delete; odrl:target ex:equipment-reservation.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Active"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:ff5864a8-f4b0-4070-c728-80ae3e577709",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ff5864a8-f4b0-4070-c728-80ae3e577709",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:ff5864a8-f4b0-4070-c728-80ae3e577709",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ff5864a8-f4b0-4070-c728-80ae3e577709",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:ff5864a8-f4b0-4070-c728-80ae3e577709",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:159c5550-40fe-334f-9aef-046833d7cdc3",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:2865b902-cc49-f875-e26e-44adf8d9b7f2",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:4e969bb4-4bb8-5d38-c509-6c27c5b80e03",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:159c5550-40fe-334f-9aef-046833d7cdc3",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:159c5550-40fe-334f-9aef-046833d7cdc3",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:2865b902-cc49-f875-e26e-44adf8d9b7f2",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:2865b902-cc49-f875-e26e-44adf8d9b7f2",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:4e969bb4-4bb8-5d38-c509-6c27c5b80e03",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:4e969bb4-4bb8-5d38-c509-6c27c5b80e03",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:bef2b48b-2011-b33f-4916-ab2105baa33e",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Active",
+        "t": "NamedNode"
+      }
+    ],
+    "active": true
+  },
+  {
+    "domain": "equipment-reservation",
+    "case": "unproven_payment_duty",
+    "policy": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:policy a odrl:Agreement; odrl:permission ex:permission. ex:permission a odrl:Permission; odrl:action odrl:use; odrl:target ex:equipment-reservation; odrl:assignee ex:buyer; odrl:assigner ex:merchant; odrl:duty ex:payment. ex:payment a odrl:Duty; odrl:action odrl:compensate; odrl:target ex:fee; odrl:assignee ex:buyer.",
+    "request": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. ex:request a odrl:Request; odrl:permission ex:asked. ex:asked a odrl:Permission; odrl:assignee ex:buyer; odrl:action odrl:use; odrl:target ex:equipment-reservation.",
+    "world": "@prefix odrl: <http://www.w3.org/ns/odrl/2/>. @prefix ex: <https://example.invalid/outcome/>. @prefix dct: <http://purl.org/dc/terms/>. @prefix xsd: <http://www.w3.org/2001/XMLSchema#>. @prefix temp: <http://example.com/request/>. temp:currentTime dct:issued \"2026-12-31T12:00:00Z\"^^xsd:dateTime.",
+    "states": [
+      "https://w3id.org/force/compliance-report#Active"
+    ],
+    "report": [
+      {
+        "s": "urn:uuid:c236f8af-4acd-011a-e368-1a2f712c0bd0",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PolicyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:c236f8af-4acd-011a-e368-1a2f712c0bd0",
+        "p": "http://purl.org/dc/terms/created",
+        "o": "2026-12-31T12:00:00Z",
+        "t": "Literal"
+      },
+      {
+        "s": "urn:uuid:c236f8af-4acd-011a-e368-1a2f712c0bd0",
+        "p": "https://w3id.org/force/compliance-report#policy",
+        "o": "https://example.invalid/outcome/policy",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:c236f8af-4acd-011a-e368-1a2f712c0bd0",
+        "p": "https://w3id.org/force/compliance-report#policyRequest",
+        "o": "https://example.invalid/outcome/request",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:c236f8af-4acd-011a-e368-1a2f712c0bd0",
+        "p": "https://w3id.org/force/compliance-report#ruleReport",
+        "o": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PermissionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "p": "https://w3id.org/force/compliance-report#attemptState",
+        "o": "https://w3id.org/force/compliance-report#Attempted",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "p": "https://w3id.org/force/compliance-report#rule",
+        "o": "https://example.invalid/outcome/permission",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "p": "https://w3id.org/force/compliance-report#ruleRequest",
+        "o": "https://example.invalid/outcome/asked",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:6ca48d2d-6449-0dcc-40f1-269fbfa5dfbf",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:922bb039-1ce2-4f63-49de-20433d09850a",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "p": "https://w3id.org/force/compliance-report#premiseReport",
+        "o": "urn:uuid:78785621-7c85-bed9-3433-d79dd3d3c2fd",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:6ca48d2d-6449-0dcc-40f1-269fbfa5dfbf",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#TargetReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:6ca48d2d-6449-0dcc-40f1-269fbfa5dfbf",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:922bb039-1ce2-4f63-49de-20433d09850a",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#PartyReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:922bb039-1ce2-4f63-49de-20433d09850a",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:78785621-7c85-bed9-3433-d79dd3d3c2fd",
+        "p": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "o": "https://w3id.org/force/compliance-report#ActionReport",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:78785621-7c85-bed9-3433-d79dd3d3c2fd",
+        "p": "https://w3id.org/force/compliance-report#satisfactionState",
+        "o": "https://w3id.org/force/compliance-report#Satisfied",
+        "t": "NamedNode"
+      },
+      {
+        "s": "urn:uuid:58baff07-9fed-5a05-0d83-53e75d0c8119",
+        "p": "https://w3id.org/force/compliance-report#activationState",
+        "o": "https://w3id.org/force/compliance-report#Active",
+        "t": "NamedNode"
+      }
+    ],
+    "active": true
+  }
+]

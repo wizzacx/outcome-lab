@@ -81,6 +81,10 @@ jobs:
           "$RUNNER_TEMP/outcome-kernel/bin/python" research-design/EXP-040-v1/canonical/run.py --output "$RUNNER_TEMP/jcs-check"
           "$RUNNER_TEMP/outcome-kernel/bin/python" research-design/EXP-040-v1/stateful/run.py --output "$RUNNER_TEMP/stateful-check"
           python tools/research_update.py --check
+          "$RUNNER_TEMP/outcome-kernel/bin/python" research-design/EXP-041-v1/portable/run.py --output "$RUNNER_TEMP/portable-check"
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/EXP-041-v1/assessment/run.py --trace "$RUNNER_TEMP/contract-results/contract-trace.json" --output "$RUNNER_TEMP/assessment-check"
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/EXP-041-v1/assessment/check.py "$RUNNER_TEMP/assessment-check"
+          python tools/standards_gap.py --check
       - name: Validate historical and new research
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check

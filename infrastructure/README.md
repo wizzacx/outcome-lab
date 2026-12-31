@@ -178,3 +178,10 @@ python tools/kernel_regression.py /tmp/outcome-kernel-new
 ```
 
 Use a new output directory for every run. Reproduction erratum: the frozen EXP-038 dependency file pins the signing packages but omitted the pre-existing UCP JSON Schema dependency from an ambient environment. Install the aggregate infrastructure requirements (including jsonschema) or both archived kernel and EXP-033 requirements; frozen evidence remains unchanged. The historical results will vary with scheduling; the candidate invariant is mandatory in every domain and repeat. The runner binds local test-only role keys and starts actual HTTP processes; no credentials or external services are required. Inspect the signed raw request histories and observed rows and compare the results with the archived evidence. This is a local transaction safety test, not a claim of independent organizations or physical fulfillment.
+
+## Portable standards assessment (preliminary next integration)
+
+- `canonical_contract.py` uses RFC 8785 JCS for a **new versioned profile**; legacy accepted digests must not change.
+- `portable_authority.py` checks actual signed access-token fixtures with RAR-shaped authorization details, exact action, resource, buyer, terms digest and amount. It is a separate tested authorization component, not yet an OAuth deployment or a merchant commit proof; the existing live service kernel remains the effect gate.
+- `assess_bundle.py` wraps the existing full in-toto approval gate and emits separate enforcement, evidence binding, fulfillment and witness consistency. Invalid binding or absent evidence never proves failure of the business service. The supported digitally inspectable predicates are still bounded.
+- [Prior-art test kit](../research-design/EXP-041-v1/README.md) records actual ODRL, UBL and SCITT comparison and external operator acceptance cases. Reuse supported implementations, not unsupported duty or semantics decisions. Do not expose loopback prototype publicly.

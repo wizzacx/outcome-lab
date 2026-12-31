@@ -1,0 +1,15 @@
+{
+  "initial": {
+    "pycose": "1.1.0",
+    "cbor2": "6.4.0",
+    "registration_status": 400,
+    "error": "Bytes cannot be decoded as COSE message",
+    "local_roundtrip": "tagged CBOR decoded to tuple but PyCOSE expected list"
+  },
+  "pinned_retry": {
+    "pycose": "1.1.0",
+    "cbor2": "5.6.5",
+    "status": "three registered and independently verified"
+  },
+  "scope": "Actual source-specific dependency incompatibility; not a SCITT protocol flaw"
+}

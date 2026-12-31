@@ -1,0 +1,83 @@
+{
+  "rows": [
+    {
+      "claim": {
+        "transaction": "tx-1",
+        "kind": "commitment",
+        "grant": "A"
+      },
+      "payload_hex": "7b226772616e74223a2241222c226b696e64223a22636f6d6d69746d656e74222c227472616e73616374696f6e223a2274782d31227d",
+      "statement_hex": "d28443a10126a058367b226772616e74223a2241222c226b696e64223a22636f6d6d69746d656e74222c227472616e73616374696f6e223a2274782d31227d5840233ad0a46f2a32037f9e691d09da250f91bcdd962eca2d995979cd8976555802dac9b2bb27dfed7fcecf6af8dba713a08e42fe8f51d295521e06068568c9ff03",
+      "entry_id": "17642062ae5dda7a4952595eccff233a8c982ac0653caef59e34d972c3e97b31",
+      "registration_status": 201,
+      "receipt_hex": "d2845838a40126044674732d6b657919018b010fa101782468747470733a2f2f7472616e73706172656e63792e6578616d706c652e696e76616c6964a119018ca120815848830300825820a519f6fd56f83799173fa512f1bba5db57ca06d5e88a08ff7152c03b698be12c5820aefce2ade5cf5b871b8c98d115c0a69263d84ca34eb1cc297ee4c83fd6237595f658404e86721a6ad017637e0978e7171e4e66e75a2aae3054326aead503e17a6019d9b9f183ff325b2bd1d499aa74c2d93d9e767b4ed30e9696c804f94f413ecf763e",
+      "returned_original": true,
+      "issuer_signature_valid": true,
+      "receipt_signature_valid": true,
+      "tampered_payload_receipt_valid": false,
+      "leaf_index": 0,
+      "tree_size": 3,
+      "root_hex": "aeaa1d8e77b081364fbdea8bbe88db57b98821c0da6d5a307102ffdfb4cc0083",
+      "proof_hex": [
+        "a519f6fd56f83799173fa512f1bba5db57ca06d5e88a08ff7152c03b698be12c",
+        "aefce2ade5cf5b871b8c98d115c0a69263d84ca34eb1cc297ee4c83fd6237595"
+      ]
+    },
+    {
+      "claim": {
+        "transaction": "tx-1",
+        "kind": "commitment",
+        "grant": "B"
+      },
+      "payload_hex": "7b226772616e74223a2242222c226b696e64223a22636f6d6d69746d656e74222c227472616e73616374696f6e223a2274782d31227d",
+      "statement_hex": "d28443a10126a058367b226772616e74223a2242222c226b696e64223a22636f6d6d69746d656e74222c227472616e73616374696f6e223a2274782d31227d5840a47a811c1f914a5d5d7c8858c1de821e82982c6a535f71354a6e0a2d4c3eb3145e86608673e386501b53f40d07468b314e78078dd27cbfcbd31296439d1694c8",
+      "entry_id": "636820f29e6dd02a35f0f6fe21cc91ee047c6c8e1b72b22d7d4777a2bf84d064",
+      "registration_status": 201,
+      "receipt_hex": "d2845838a40126044674732d6b657919018b010fa101782468747470733a2f2f7472616e73706172656e63792e6578616d706c652e696e76616c6964a119018ca120815848830301825820230fb2371c20f2362a59c92a3a477cf2a57ed4f903e26d6ca64a1418d9329b335820aefce2ade5cf5b871b8c98d115c0a69263d84ca34eb1cc297ee4c83fd6237595f658404e86721a6ad017637e0978e7171e4e66e75a2aae3054326aead503e17a6019d9b9f183ff325b2bd1d499aa74c2d93d9e767b4ed30e9696c804f94f413ecf763e",
+      "returned_original": true,
+      "issuer_signature_valid": true,
+      "receipt_signature_valid": true,
+      "tampered_payload_receipt_valid": false,
+      "leaf_index": 1,
+      "tree_size": 3,
+      "root_hex": "aeaa1d8e77b081364fbdea8bbe88db57b98821c0da6d5a307102ffdfb4cc0083",
+      "proof_hex": [
+        "230fb2371c20f2362a59c92a3a477cf2a57ed4f903e26d6ca64a1418d9329b33",
+        "aefce2ade5cf5b871b8c98d115c0a69263d84ca34eb1cc297ee4c83fd6237595"
+      ]
+    },
+    {
+      "claim": {
+        "transaction": "tx-1",
+        "kind": "fulfillment-claim",
+        "status": "met",
+        "evidence": "absent"
+      },
+      "payload_hex": "7b2265766964656e6365223a22616273656e74222c226b696e64223a2266756c66696c6c6d656e742d636c61696d222c22737461747573223a226d6574222c227472616e73616374696f6e223a2274782d31227d",
+      "statement_hex": "d28443a10126a058547b2265766964656e6365223a22616273656e74222c226b696e64223a2266756c66696c6c6d656e742d636c61696d222c22737461747573223a226d6574222c227472616e73616374696f6e223a2274782d31227d5840cb4d45232128b79fff124b8871912afa4798199f6e512081f24156c41a3ccbc8fac5f1709143af50cf2062d9f9ed8eab858d00761498cfa9d7b6344f293f2c7a",
+      "entry_id": "7092b1c1c5656501df43f2292a0d25ae950e30aaa1e6d5e6d698227f2ad703bb",
+      "registration_status": 201,
+      "receipt_hex": "d2845838a40126044674732d6b657919018b010fa101782468747470733a2f2f7472616e73706172656e63792e6578616d706c652e696e76616c6964a119018ca120815826830302815820127fcbe749543105686ba203eb7edefa37f03bede5c312d817a81702abe949bbf658404e86721a6ad017637e0978e7171e4e66e75a2aae3054326aead503e17a6019d9b9f183ff325b2bd1d499aa74c2d93d9e767b4ed30e9696c804f94f413ecf763e",
+      "returned_original": true,
+      "issuer_signature_valid": true,
+      "receipt_signature_valid": true,
+      "tampered_payload_receipt_valid": false,
+      "leaf_index": 2,
+      "tree_size": 3,
+      "root_hex": "aeaa1d8e77b081364fbdea8bbe88db57b98821c0da6d5a307102ffdfb4cc0083",
+      "proof_hex": [
+        "127fcbe749543105686ba203eb7edefa37f03bede5c312d817a81702abe949bb"
+      ]
+    }
+  ],
+  "duplicate_payload_other_signer_status": 400,
+  "issuer_public": {
+    "x": "a7d4f727cd1e1353dcae604d8bd56caa83791279edb885654ba2af1a65df1ff9",
+    "y": "1731ccd1f97baa01f70841a42f5fee2d076d6c842f0276d64c90844b75d7fdb8"
+  },
+  "transparency_public": {
+    "x": "d1db7ed44636d279a1b934f07c7421d5387430254f05b116c460adc4e806122b",
+    "y": "78bbc4d9b3ebf4e910da273ee840a8a6446e89c503881dc525ac94da2acb645e"
+  },
+  "scope": "Local ASGI API, separate transparency storage, synthetic signed claims; no organizational independence, actual truth or full conformance."
+}

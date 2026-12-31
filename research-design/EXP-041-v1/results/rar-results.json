@@ -1,0 +1,122 @@
+[
+  {
+    "accepted": true,
+    "assigned": [
+      {
+        "actions": [
+          "commit",
+          "execute"
+        ],
+        "currency": "CAD",
+        "identifier": "tx-alpha",
+        "locations": [
+          "https://merchant.example.invalid"
+        ],
+        "max_minor": 200,
+        "terms_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "type": "https://example.invalid/outcome/commitment/v1"
+      }
+    ],
+    "case": "identical",
+    "expected": true,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"commit\",\"execute\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"max_minor\":200}]"
+  },
+  {
+    "accepted": true,
+    "assigned": [
+      {
+        "actions": [
+          "execute"
+        ],
+        "currency": "CAD",
+        "identifier": "tx-alpha",
+        "locations": [
+          "https://merchant.example.invalid"
+        ],
+        "max_minor": 200,
+        "terms_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "type": "https://example.invalid/outcome/commitment/v1"
+      }
+    ],
+    "case": "narrow_action",
+    "expected": true,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"max_minor\":200}]"
+  },
+  {
+    "accepted": false,
+    "assigned": null,
+    "case": "expanded_action",
+    "expected": false,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\",\"refund\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"max_minor\":200}]"
+  },
+  {
+    "accepted": false,
+    "assigned": null,
+    "case": "wrong_origin",
+    "expected": false,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://other.example.invalid\"],\"actions\":[\"execute\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"max_minor\":200}]"
+  },
+  {
+    "accepted": false,
+    "assigned": null,
+    "case": "wrong_transaction",
+    "expected": false,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\"],\"identifier\":\"tx-beta\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"max_minor\":200}]"
+  },
+  {
+    "accepted": false,
+    "assigned": null,
+    "case": "changed_terms",
+    "expected": false,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb\",\"currency\":\"CAD\",\"max_minor\":200}]"
+  },
+  {
+    "accepted": false,
+    "assigned": null,
+    "case": "higher_bound",
+    "expected": false,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"max_minor\":201}]"
+  },
+  {
+    "accepted": false,
+    "assigned": null,
+    "case": "lower_bound_is_domain_specific",
+    "expected": false,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"max_minor\":199}]"
+  },
+  {
+    "accepted": false,
+    "assigned": null,
+    "case": "wrong_currency",
+    "expected": false,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"USD\",\"max_minor\":200}]"
+  },
+  {
+    "accepted": false,
+    "assigned": null,
+    "case": "duplicate_member",
+    "expected": false,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\"],\"identifier\":\"tx-alpha\",\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"currency\":\"USD\",\"max_minor\":200}]"
+  },
+  {
+    "accepted": true,
+    "assigned": [
+      {
+        "actions": [
+          "execute"
+        ],
+        "currency": "CAD",
+        "identifier": "tx-alpha",
+        "locations": [
+          "https://merchant.example.invalid"
+        ],
+        "max_minor": 200,
+        "terms_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "type": "https://example.invalid/outcome/commitment/v1"
+      }
+    ],
+    "case": "missing_identifier",
+    "expected": true,
+    "request": "[{\"type\":\"https://example.invalid/outcome/commitment/v1\",\"locations\":[\"https://merchant.example.invalid\"],\"actions\":[\"execute\"],\"terms_sha256\":\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\",\"currency\":\"CAD\",\"max_minor\":200}]"
+  }
+]

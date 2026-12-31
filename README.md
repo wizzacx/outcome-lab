@@ -16,7 +16,9 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 > **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. A real local merchant website button and two separately implemented official SDK clients now exercise the same invoice service. The two local model roles now also drive that SDK path; their over-budget mistakes show why independent authorization is necessary. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
 
-[**Latest research update: what changed, how and why**](https://wizzacx.github.io/outcome-lab/update-2026-12-31.html) · [Runnable standards-backed follow-up](research-design/EXP-040-v1/README.md)
+[**Research update: what changed, how and why**](https://wizzacx.github.io/outcome-lab/update-2026-12-31.html) · [Runnable standards-backed follow-up](research-design/EXP-040-v1/README.md)
+
+[**Prior-art fit-gap findings**](https://wizzacx.github.io/outcome-lab/update-standards-2026-12-31.html) · [Independent operator test kit](research-design/EXP-041-v1/README.md)
 
 ## Adversarial commitment test (EXP-038)
 

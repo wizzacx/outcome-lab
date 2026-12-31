@@ -1,0 +1,15 @@
+{
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "lxml": "6.1.1",
+  "go": "1.27.5 auto toolchain",
+  "node": "24.24.0",
+  "rar_upstream": "2ed833ace30e226bac9a82202345a6a2511e1199",
+  "odrl_upstream": "194894a045886dd8ac5ceda9e0df5b9ddb7a2d52",
+  "scittles_upstream": "6653ab2da4ef5cebf5a02688be124c5759087b30",
+  "ubl_sha256": "5c90bbd9380cb9a3acf7aa357722c13fc61c1fff63cbf3f3b9649b91bef53f5d",
+  "in_toto": "3.1.0",
+  "pyjwt": "2.13.0",
+  "rfc8785": "0.1.4",
+  "scope": "Actual controlled upstream implementation and schema tests; separate code adapters remain preliminary."
+}

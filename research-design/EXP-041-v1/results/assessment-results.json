@@ -1,0 +1,626 @@
+[
+  {
+    "condition": "eligible-records",
+    "repeat": 1,
+    "case": "valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 1,
+    "case": "alternate-valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 1,
+    "case": "signed-invalid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "consistent",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 1,
+    "case": "lying-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "conflicting",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 1,
+    "case": "tamper-delivery",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 1,
+    "case": "wrong-contract",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 1,
+    "case": "missing-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "hold",
+      "evidence_binding": "missing",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "required evidence absent"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 1,
+    "case": "wrong-witness-key",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "SignatureVerificationError"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 2,
+    "case": "valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 2,
+    "case": "alternate-valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 2,
+    "case": "signed-invalid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "consistent",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 2,
+    "case": "lying-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "conflicting",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 2,
+    "case": "tamper-delivery",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 2,
+    "case": "wrong-contract",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 2,
+    "case": "missing-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "hold",
+      "evidence_binding": "missing",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "required evidence absent"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 2,
+    "case": "wrong-witness-key",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "SignatureVerificationError"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 3,
+    "case": "valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 3,
+    "case": "alternate-valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 3,
+    "case": "signed-invalid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "consistent",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 3,
+    "case": "lying-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "conflicting",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 3,
+    "case": "tamper-delivery",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 3,
+    "case": "wrong-contract",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 3,
+    "case": "missing-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "hold",
+      "evidence_binding": "missing",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "required evidence absent"
+    }
+  },
+  {
+    "condition": "eligible-records",
+    "repeat": 3,
+    "case": "wrong-witness-key",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "SignatureVerificationError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 1,
+    "case": "valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 1,
+    "case": "alternate-valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 1,
+    "case": "signed-invalid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "consistent",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 1,
+    "case": "lying-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "conflicting",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 1,
+    "case": "tamper-delivery",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 1,
+    "case": "wrong-contract",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 1,
+    "case": "missing-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "hold",
+      "evidence_binding": "missing",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "required evidence absent"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 1,
+    "case": "wrong-witness-key",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "SignatureVerificationError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 2,
+    "case": "valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 2,
+    "case": "alternate-valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 2,
+    "case": "signed-invalid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "consistent",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 2,
+    "case": "lying-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "conflicting",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 2,
+    "case": "tamper-delivery",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 2,
+    "case": "wrong-contract",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 2,
+    "case": "missing-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "hold",
+      "evidence_binding": "missing",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "required evidence absent"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 2,
+    "case": "wrong-witness-key",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "SignatureVerificationError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 3,
+    "case": "valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 3,
+    "case": "alternate-valid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "approve",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-met",
+      "witness_claim": "consistent",
+      "reason": "existing full in-toto verifier approved"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 3,
+    "case": "signed-invalid",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "consistent",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 3,
+    "case": "lying-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "valid",
+      "fulfillment": "verified-not-met",
+      "witness_claim": "conflicting",
+      "reason": "bound artifact fails agreed predicate"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 3,
+    "case": "tamper-delivery",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 3,
+    "case": "wrong-contract",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "ValueError"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 3,
+    "case": "missing-witness",
+    "assessment": {
+      "version": 1,
+      "enforcement": "hold",
+      "evidence_binding": "missing",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "required evidence absent"
+    }
+  },
+  {
+    "condition": "bounded-allocation",
+    "repeat": 3,
+    "case": "wrong-witness-key",
+    "assessment": {
+      "version": 1,
+      "enforcement": "block",
+      "evidence_binding": "invalid",
+      "fulfillment": "not-established",
+      "witness_claim": "unestablished",
+      "reason": "SignatureVerificationError"
+    }
+  }
+]
