@@ -310,5 +310,17 @@
     "source_release": "EXP-031-v1",
     "summary": "Primary candidate correct decisions: 13–13/13 per repeat. Gate: passed-under-model.",
     "title": "Model independent cross domain commitment and evidence"
+  },
+  {
+    "html": "EXP-032-v1.html",
+    "id": "EXP-032",
+    "limitations": "The separate mock sink is a local database rather than an independently operated network service. Its durable atomic insertion and declared capability are trusted. All inputs are constructed with public test authentication and a supplied clock. The observer reports existence rather than duplicate count and is simulated. Process exits are not machine power failures, concurrency, storage corruption or physical transactions. Timing includes process and database startup. No independent replication, real identity or Internet scale is established.",
+    "next": "Implement a narrow documented transport adapter with independently written clients and separate mock service processes, then test delayed and reordered observations, crash recovery and multiple concurrent merchants under controlled load. Compare with existing compatible protocols and do not infer a new standard from the known deduplication mechanism.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-032-v1/",
+    "revision": 1,
+    "source_release": "EXP-032-v1",
+    "summary": "Primary candidate correct decisions: 12–12/12 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 4 with the baseline.",
+    "title": "Durable recovery after lost service acknowledgments"
   }
 ]

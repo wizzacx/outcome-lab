@@ -5,3 +5,4 @@ Historical EXP-001–030 are retrospective records with partial artifact evidenc
 ## Evidence-bound versioned releases
 
 - [EXP-031-v1 — Model independent cross domain commitment and evidence](case-studies/EXP-031-v1/index.md): passed-under-model
+- [EXP-032-v1 — Durable recovery after lost service acknowledgments](case-studies/EXP-032-v1/index.md): passed-under-model
