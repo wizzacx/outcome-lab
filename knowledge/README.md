@@ -138,6 +138,34 @@ SHA-256 of inspected file: `87623394d8a879e448914a50f7481e1ca0d79904f82c690f4495
 
 **Limit:** Paper review, not reproduced performance; distributed data operations have different assumptions from physical service fulfillment.
 
+### ucp-negotiation-code · UCP reference capability negotiation implementation
+
+[Primary source](https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/business/negotiation.py) · 803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e · source inspected and actual subset executed · reviewed 2026-12-30
+
+**Location:** negotiate and relevant functions, reference/business/negotiation.py
+
+**Source claim (paraphrased):** The unmodified function selects the highest mutually supported capability version and prunes orphaned extensions. The relevant function filters response capabilities. Both are executed by the reusable merchant adapter.
+
+**Research impact:** Promoted exact pinned source into infrastructure/ as an Apache-licensed vendored component. EXP-033 tests the actual function over loopback HTTP in both service domains and rejects unsupported versions/orphans. Do not design a replacement negotiation algorithm.
+
+**Limit:** Only these functions executed in our own local transport; upstream generated schemas, full reference server, transport and conformance tests not executed.
+
+SHA-256 of inspected file: `e2c48bab34312c5e049a3130d5b5e491130d6bc0e2f1697305de6012cdf8eec0`
+
+### ucp-negotiation-checks · UCP reference negotiation checks and regression examples
+
+[Primary source](https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/check/negotiation.py) · 803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e · source test cases inspected · reviewed 2026-12-30
+
+**Location:** check_negotiation, hand-worked intersection cases and relevance checks
+
+**Source claim (paraphrased):** The upstream suite explicitly checks unsupported versions, orphan extensions, highest common versions and operation relevance.
+
+**Research impact:** Use upstream failure examples to derive actual architecture tests rather than inventing unsupported-version semantics. EXP-033 uses its own fixed cross-client cases for unsupported protocol and orphaned extension.
+
+**Limit:** Upstream tests inspected, not executed: complete harness depends on generated schema artifacts and unavailable ucp-schema toolchain.
+
+SHA-256 of inspected file: `9300533a38d2833666a8638014c82e627f07c701e8265d5afcddbecb730d4ec5`
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -166,6 +194,18 @@ Metrics SHA-256: `db22439a048ebe91ac098f485c390d9fedd246eae8e96a6deff1bdb967c670
 
 Structured checks are in [ledger.json](ledger.json).
 
+### EXP-033-v1
+
+**Claim:** Each of six bound-observer groups correctly classified twenty of twenty HTTP cases; each of six merchant-signed groups classified twelve of twenty. Both policies recorded twelve expected receiver effects in every group; no extra, missing or unauthorized effect rows.
+
+**Limit:** Two local server domains, same-project independent Python and JS client programs, public fixture role keys and shared receiver observer, no full upstream conformance, independent organization, concurrency or production guarantee.
+
+[Metrics](../experiments/EXP-033-v1/metrics.json) · [Manifest](../experiments/EXP-033-v1/manifest.json) · [Case study](../case-studies/EXP-033-v1/index.md)
+
+Metrics SHA-256: `05fc8ba100f77b9f3e4037ab2aff5e6fa35a00e4f029055185ee2f59780208b1`
+
+Structured checks are in [ledger.json](ledger.json).
+
 ## Open hypotheses
 
 ### H-01 — Unproved
@@ -174,7 +214,7 @@ A standards-compatible profile could bind heterogeneous service commitments to i
 
 **Test:** Compare a capable existing transport and attestation composition against an explicit commitment-bound profile across service domains; count integration mappings, test errors and record effect counts.
 
-Source IDs: xing2001, telang-singh, ucp-reference, ucp-samples, acp, acp-webhook, attestation, kudu
+Source IDs: xing2001, telang-singh, ucp-reference, ucp-samples, acp, acp-webhook, attestation, kudu, ucp-negotiation-code
 
 ### H-02 — Unproved
 
@@ -182,8 +222,8 @@ The opt-in button might provide a reusable integration surface across service ca
 
 **Test:** Use two separately coded clients and merchant implementations, measure discovery, authorization and full lifecycle conformance, then test concurrency and integration effort.
 
-Source IDs: ucp-reference, ucp-samples
+Source IDs: ucp-reference, ucp-samples, ucp-negotiation-code
 
 ## How to verify
 
-From the repository root: `python3 tools/knowledge.py --check`, `python3 tools/author.py --check`, `python3 tools/architecture.py --check`. For pinned GitHub files use the linked commit's raw file and compare SHA-256. No outside implementation has yet been executed by this source audit. Report incorrect interpretations or missing citations through GitHub Issues. No claim receives independent credibility simply because CI passes.
+From the repository root: `python3 tools/knowledge.py --check`, `python3 tools/author.py --check`, `python3 tools/architecture.py --check`. For pinned GitHub files use the linked commit's raw file and compare SHA-256. A reviewed or exercised subset of upstream code is not a full conformance test; inspect the individual source review depths. Report incorrect interpretations or missing citations through GitHub Issues. No claim receives independent credibility simply because CI passes.

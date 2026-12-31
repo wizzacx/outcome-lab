@@ -322,5 +322,17 @@
     "source_release": "EXP-032-v1",
     "summary": "Primary candidate correct decisions: 12–12/12 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 4 with the baseline.",
     "title": "Durable recovery after lost service acknowledgments"
+  },
+  {
+    "html": "EXP-033-v1.html",
+    "id": "EXP-033",
+    "limitations": "All business actions and grants are constructed; the public shared authentication keys and fixed clock are not production identity. The observer reads the receiver ledger and is not independently administered. The simulated acknowledgement failure is an HTTP error after insertion rather than a severed connection or process crash. The profiles and endpoints use a narrow project contract with no full commerce schema or header conformance, and the full upstream integration checks were not executed. Clients are independently coded within the same project. Actual loopback HTTP is not Internet scale, and sequential timing does not establish scalability. The fixed scenarios include no commit conflict, revocation or real service outcome.",
+    "next": "Replace fixture authority with a scoped authenticated delegation implementation and test real lost connections and concurrent retries across distinct merchant and observer processes. Compare an actual upstream conforming commerce transport and existing attestation predicate composition before introducing a broader protocol profile.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-033-v1/",
+    "revision": 1,
+    "source_release": "EXP-033-v1",
+    "summary": "Primary candidate correct decisions: 20–20/20 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 0 with the baseline.",
+    "title": "Networked synthetic service lifecycle with reused capability negotiation"
   }
 ]

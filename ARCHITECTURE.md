@@ -1,10 +1,10 @@
 # Architecture and evidence map
 
-Updated 2026-12-30 — **Component validation**.
+Updated 2026-12-30 — **Working loopback prototype**.
 
-We have rule and recovery prototypes with measured boundaries. We do not yet have one interoperable service protocol that connects businesses and clients.
+The first reusable infrastructure now exchanges service profiles, authorized commitments, effects and evidence over local HTTP using two ordinary clients. It reuses actual UCP negotiation code. Production identity, independently operated services, transport conformance and load remain unproved.
 
-**Next:** Publish a minimal versioned wire contract and run the same authorized service flow between separate mock merchants and two independently implemented clients.
+**Next:** Compare against a complete compatible upstream transport and attestation implementation; add authenticated delegation and real interruption/concurrent retry tests before widening integration.
 
 [Interactive architecture map](https://wizzacx.github.io/outcome-lab/architecture.html) · [Research decisions](RESEARCH_DECISIONS.md)
 
@@ -16,75 +16,75 @@ Discovery → Authorization → Commitment → Execution and recovery → Verifi
 
 ## Component-by-component progress
 
-### 1. Discover — Concept only
+### 1. Discover — Loopback tested
 
 **Actors:** Business website → client  
 **Input:** Opt-in service description; capability and version  
 **Output:** Machine-readable offer
 
-**Evidence:** An interactive browser illustration exists. Early compatibility tests show that typed requirements are useful, but no network discovery is tested.
+**Evidence:** Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid.
 
-**Missing:** No actual common discovery endpoint, merchant integration, version negotiation or UCP/WebMCP adapter.
+**Missing:** No real participating websites or complete UCP profile/header conformance; the prototype uses a request body and reserved example capabilities.
 
 **Acceptance test:** Two separate mock business origins expose a documented service profile. Both clients discover the same capabilities and reject unsupported versions.
 
-Evidence groups: [Understanding requirements](#evidence-meaning)
+Evidence groups: [Understanding requirements](#evidence-meaning), [A working cross-client service lifecycle](#evidence-transport)
 
-### 2. Authorize — Fixture-tested
+### 2. Authorize — Loopback tested
 
 **Actors:** User → client and merchant  
 **Input:** Bounded permission, identity, terms, expiry  
 **Output:** Scoped authorization or refusal
 
-**Evidence:** Constructed expiry, changed terms and absent permission cases exercise the deterministic policy; model output does not control the decision.
+**Evidence:** Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy.
 
-**Missing:** No deployed identity, revocation across organizations, real signing keys or standards-compatible delegation.
+**Missing:** Public fixture HMAC and fixed clock are not real identity, revocation, delegation or trusted user consent.
 
 **Acceptance test:** Verify a scoped authorization from a separate client; stale, revoked, replayed and altered authorizations must not trigger effects.
 
-Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain)
+Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport)
 
-### 3. Commit — Fixture-tested
+### 3. Commit — Loopback tested
 
 **Actors:** Client ↔ merchant  
 **Input:** Offer + approved exact terms  
 **Output:** Stable commitment ID and accepted conditions
 
-**Evidence:** Historical EXP-005 recorded 32 synthetic scenarios across three repeats. EXP-031 bound evidence to exact terms in two domains; receipt-only decisions failed nine of thirteen cases.
+**Evidence:** Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases.
 
-**Missing:** No shared production wire format, independent implementation of negotiation or inter-organizational agreement semantics.
+**Missing:** No production canonical form, independent organization, general contract language, or negotiated third-party profile.
 
 **Acceptance test:** Clients and merchants using only a versioned contract agree on identical canonical terms, refuse changes and bind authorized effects to the commitment.
 
-Evidence groups: [Understanding requirements](#evidence-meaning), [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain)
+Evidence groups: [Understanding requirements](#evidence-meaning), [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport)
 
-### 4. Execute & recover — Local recovery tested
+### 4. Execute & recover — Loopback tested
 
 **Actors:** Merchant → service receiver  
 **Input:** Authorized commitment + stable effect identity  
 **Output:** Durable effect or explicit unresolved state
 
-**Evidence:** EXP-032 measured actual local mock effect rows. Merchant-local retry produced fourteen effects for ten intended; cooperative receiver-bound recovery produced ten, with no extras per domain and repeat.
+**Evidence:** Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies.
 
-**Missing:** No real transport, independent merchant/receiver operations, concurrent correctness, crash consistency across machines or noncooperative completion guarantee.
+**Missing:** Injected HTTP error not real dropped connection; no concurrent or machine failure test and no noncooperative service guarantee.
 
 **Acceptance test:** Separate services recover after lost acknowledgments and reject conflicting or duplicate effects; noncooperative uncertainty must remain unresolved, not silently repeat work.
 
-Evidence groups: [Execution can fail even when a receipt is correct](#evidence-recovery)
+Evidence groups: [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport)
 
-### 5. Verify — Fixture-tested
+### 5. Verify — Loopback tested
 
 **Actors:** Merchant + observer → verifier  
 **Input:** Commitment-bound claims, observations and provenance  
 **Output:** Met, not met, or unknown
 
-**Evidence:** EXP-031 classified thirteen of thirteen cases per domain and repeat; receipt-only classified four. Earlier simulations exposed correlated evidence and fault-bound violations. Python and JavaScript decisions agreed within the same project.
+**Evidence:** Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline.
 
-**Missing:** Physical independence, trustworthy observation, realistic malicious inputs, and external reproduction remain unproved. A signature establishes an assertion's origin, not its truth.
+**Missing:** Observer is on receiver process; fixture keys and supplied clock do not demonstrate organizational or physical independence. No full attestation conformance.
 
 **Acceptance test:** Separate observer and verifier validate bound evidence under missing, delayed, duplicate and adversarial conditions; independently reproduced tests must report false approvals and deferrals.
 
-Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Apparent independence can be misleading](#evidence-dependency), [Review budgets and decision safeguards](#evidence-triage), [Reliable time and calibration](#evidence-timing), [Missing and faulty evidence](#evidence-faults), [Same rules, two service categories](#evidence-cross-domain)
+Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Apparent independence can be misleading](#evidence-dependency), [Review budgets and decision safeguards](#evidence-triage), [Reliable time and calibration](#evidence-timing), [Missing and faulty evidence](#evidence-faults), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport)
 
 ### 6. Audit & account — Fixture-tested
 
@@ -92,13 +92,13 @@ Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Appa
 **Input:** Commitment, effect records, evidence and decision  
 **Output:** Traceable outcome, dispute or next review step
 
-**Evidence:** EXP-005 archived audit replays; EXP-031 and EXP-032 retain structured case traces, evidence and dispositions. These are laboratory records rather than an externally consumable business receipt.
+**Evidence:** Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab.
 
-**Missing:** No portable independently verifiable receipt, production privacy rules, retention policy, dispute procedure or liability framework.
+**Missing:** No portable production receipt, external auditor, private retention rules or dispute/liability procedure.
 
 **Acceptance test:** A distinct verifier reconstructs the lifecycle from a portable evidence record without trusting the client summary; incomplete history is explicitly flagged.
 
-Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [Execution can fail even when a receipt is correct](#evidence-recovery)
+Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport)
 
 ## Evidence to engineering decisions
 
@@ -226,6 +226,17 @@ Each study has a primary evidence group; multiple architectural components may r
 
 - [EXP-032-v1: Durable recovery after lost service acknowledgments](case-studies/EXP-032-v1/index.md): Primary candidate correct decisions: 12–12/12 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 4 with the baseline. Boundary: The separate mock sink is a local database rather than an independently operated network service. Its durable atomic insertion and declared capability are trusted. All inputs are constructed with public test authentication and a supplied clock. The observer reports existence rather than duplicate count and is simulated. Process exits are not machine power failures, concurrency, storage corruption or physical transactions. Timing includes process and database startup. No independent replication, real identity or Internet scale is established.
 
+<a id="evidence-transport"></a>
+### A working cross-client service lifecycle
+
+**Finding:** 240 matched synthetic HTTP cases; Python and Node decisions matched on all 120 paired cases. Candidate correctly classified 20/20 vs 12/20 for the signed-merchant baseline in each domain and repeat; both recorded 12 intended effects, zero extra. The actual upstream UCP intersection function was used.
+
+**Design decision:** Promote reusable merchant/receiver servers and independently coded clients into infrastructure/, with protocol/CONTRACT.md. Reuse the existing negotiation algorithm; do not invent it.
+
+**Boundary:** Separate local HTTP processes, same project clients, fixture HMAC, observer reads receiver ledger; not full UCP/in-toto compliance, externally administered services, actual connection loss, concurrency or market evidence.
+
+- [EXP-033-v1: Networked synthetic service lifecycle with reused capability negotiation](case-studies/EXP-033-v1/index.md): Primary candidate correct decisions: 20–20/20 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 0 with the baseline. Boundary: All business actions and grants are constructed; the public shared authentication keys and fixed clock are not production identity. The observer reads the receiver ledger and is not independently administered. The simulated acknowledgement failure is an HTTP error after insertion rather than a severed connection or process crash. The profiles and endpoints use a narrow project contract with no full commerce schema or header conformance, and the full upstream integration checks were not executed. Clients are independently coded within the same project. Actual loopback HTTP is not Internet scale, and sequential timing does not establish scalability. The fixed scenarios include no commit conflict, revocation or real service outcome.
+
 ## Road to the mission
 
 No percentage is assigned. Gates close on evidence, not on study count.
@@ -238,31 +249,31 @@ Prior-art matrix exists. The benefit over capable UCP/ACP, provenance and transa
 
 ### Narrow components — Partial evidence
 
-Thirty historical studies plus two evidence-complete versioned studies; cross-domain rules and local effect recovery tested.
+Reusable loopback sandbox with documented interface, UCP negotiation source, separate service processes and independently coded clients now passes the frozen case grid.
 
 **Done when:** The tested components are composed under a documented contract with known trust and failure bounds.
 
-### End-to-end interoperability — Next acceptance test
+### End-to-end interoperability — Partial evidence
 
-Same-project Python and JavaScript decision agreement, but no separate client-to-merchant service exchange.
+Actual loopback HTTP exchange and 120/120 Python/Node decision-pair agreement; no independent third-party client, ratified full transport conformance or deployed merchant.
 
 **Done when:** Two separate clients and two mock merchants exchange identical semantics using a versioned contract; all negative cases are measured.
 
-### Independent evidence and security — Not established
+### Independent evidence and security — Next acceptance test
 
-Constructed evidence, public test keys and trusted mock sinks only.
+Role-distinct signed claims and observer records over loopback; receiver observer and public fixture keys are not independent trust administration.
 
 **Done when:** Separate verifier/observer and realistic trust boundaries, authenticated evidence, scoped authority, adversarial tests and independent reproduction.
 
 ### Scalable implementation — Not established
 
-Local sequential timing only; no concurrency or throughput evidence.
+Measured sequential loopback request timings and payload sizes, but no concurrency or throughput evidence.
 
 **Done when:** Measured correctness, throughput, latency, CPU, memory, storage and recovery under controlled concurrent load; no central AI dependency.
 
 ### Merchant adoption and SDK — Not established
 
-Landing-page simulator only. No actual merchant installs or third-party adoption.
+Working documented local reference sandbox; no merchant SDK installation or real adoption.
 
 **Done when:** A reusable opt-in integration is compared with a competent existing baseline for integration effort and compatibility; independent users can reproduce the setup.
 
