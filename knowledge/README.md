@@ -412,6 +412,102 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 **Limit:** One generated local workload; no statistical sampling guarantee.
 
+### rar-implementation · Authelia OAuth2 provider authorization details
+
+[Primary source](https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199) · 2ed833ace30e226bac9a82202345a6a2511e1199 · primary standard/documentation reviewed; actual implementation exercised where specified · reviewed 2026-12-31
+
+**Location:** authorization_details.go; authorization_details_type_handler.go
+
+**Source claim (paraphrased):** Actual parser and typed assignment narrow common fields and preserve exact type-specific extra members.
+
+**Research impact:** Reuse RAR shape and explicit resource policy; do not infer budget ordering in generic assignment.
+
+**Limit:** Local actual Go tests, no OAuth server or remote token flow.
+
+### odrl-evaluator · SolidLab Research ODRL Evaluator
+
+[Primary source](https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52) · 194894a045886dd8ac5ceda9e0df5b9ddb7a2d52 · primary standard/documentation reviewed; actual implementation exercised where specified · reviewed 2026-12-31
+
+**Location:** ODRL-Support.md and ODRLEngineMultipleSteps
+
+**Source claim (paraphrased):** Actual reasoner computes activation and premises; upstream duty support absent.
+
+**Research impact:** Reuse vocabulary with explicit narrow action, add duty/evidence appraisal separately.
+
+**Limit:** Tested implementation subset, not a flaw of ODRL specification.
+
+### odrl-22 · ODRL Information Model
+
+[Primary source](https://www.w3.org/TR/odrl-model/) · W3C Recommendation 2.2 · primary standard/documentation reviewed; actual implementation exercised where specified · reviewed 2026-12-31
+
+**Location:** Permission, duties, constraints
+
+**Source claim (paraphrased):** Policy vocabulary supports permissions, prohibitions, duties and constraints.
+
+**Research impact:** Compare and reuse compatible permission vocabulary.
+
+**Limit:** No general contractual or legal inference.
+
+### ubl-25 · OASIS UBL
+
+[Primary source](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html) · 2.5 OASIS Standard · primary standard/documentation reviewed; actual implementation exercised where specified · reviewed 2026-12-31
+
+**Location:** Order, OrderResponse, ReceiptAdvice XSD
+
+**Source claim (paraphrased):** Actual official schema validates structures including mismatched references.
+
+**Research impact:** Adopt procurement references, check exact accepted contract and evidence across messages separately.
+
+**Limit:** No Peppol conformance or commercial/legal fulfillment.
+
+### peppol-ordering · Peppol BIS Ordering
+
+[Primary source](https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering/) · 3.3 · primary standard/documentation reviewed; actual implementation exercised where specified · reviewed 2026-12-31
+
+**Location:** Process, service ordering, response codes and references
+
+**Source claim (paraphrased):** Order exchange includes accepted, rejected and changed responses.
+
+**Research impact:** Compare exact procurement lifecycle using versioned profile before choosing new exchange semantics.
+
+**Limit:** Documentation fit-gap only; not actual Peppol profile validation.
+
+### scitt-rfc · SCITT Architecture
+
+[Primary source](https://datatracker.ietf.org/doc/rfc9943/) · RFC 9943 · primary standard/documentation reviewed; actual implementation exercised where specified · reviewed 2026-12-31
+
+**Location:** Issuer, transparency service, signed statement receipt
+
+**Source claim (paraphrased):** Transparency provides auditable registration; not the truth of statements.
+
+**Research impact:** Attach inclusion receipts to signed evidence as optional accountability layer.
+
+**Limit:** Not a commitment consensus or external witness.
+
+### scittles · Scittles transparency service
+
+[Primary source](https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30) · 6653ab2da4ef5cebf5a02688be124c5759087b30 · primary standard/documentation reviewed; actual implementation exercised where specified · reviewed 2026-12-31
+
+**Location:** API register and receipt, core receipts and Merkle tree
+
+**Source claim (paraphrased):** Actual service accepted conflicting signed claims, independently recomputed receipt proof and verified signatures.
+
+**Research impact:** Keep issuance policy and contract assessment outside transparency inclusion.
+
+**Limit:** Local ASGI API and test issuer keys; current payload hash deduplication, not general conformance.
+
+### nist-7878 · Combinatorial Coverage Measurement
+
+[Primary source](https://csrc.nist.gov/pubs/ir/7878/final) · NIST IR 7878 · primary standard/documentation reviewed; actual implementation exercised where specified · reviewed 2026-12-31
+
+**Location:** t-way interaction coverage
+
+**Source claim (paraphrased):** Coverage measures factor combinations, not merely test count.
+
+**Research impact:** Report feasible pairwise coverage of frozen authorization grid plus mandatory attacks.
+
+**Limit:** No probabilistic reliability inference.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.

@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 86,
+    "exact_url_spellings": 100,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
-    "planned_or_supplement_only": 1,
-    "reviewed_ledger_entries": 31,
-    "studies": 40,
-    "unique_references": 86,
+    "planned_or_supplement_only": 2,
+    "reviewed_ledger_entries": 39,
+    "studies": 41,
+    "unique_references": 100,
     "versioned_experiment_records": 9
   },
   "historical_source_records": [
@@ -2498,6 +2498,49 @@
     },
     {
       "experiments": [],
+      "id": "REF-dcf64d035e77",
+      "key": "https://csrc.nist.gov/pubs/ir/7878/final",
+      "kind": "documentation / guidance",
+      "labels": [
+        "Combinatorial Coverage Measurement"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No probabilistic reliability inference.",
+          "bytes": null,
+          "claim": "Coverage measures factor combinations, not merely test count.",
+          "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
+          "id": "nist-7878",
+          "impact": "Report feasible pairwise coverage of frozen authorization grid plus mandatory attacks.",
+          "locator": "t-way interaction coverage",
+          "reviewed": "2026-12-31",
+          "revision": "NIST IR 7878",
+          "sha256": null,
+          "title": "Combinatorial Coverage Measurement"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://csrc.nist.gov/pubs/ir/7878/final",
+          "experiment": null,
+          "label": "Combinatorial Coverage Measurement",
+          "location": "/sources/38",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "Combinatorial Coverage Measurement",
+      "urls": [
+        "https://csrc.nist.gov/pubs/ir/7878/final"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-61cf2a5aecde",
       "key": "https://ucp.dev/draft/specification/shopping/order",
       "kind": "documentation / guidance",
@@ -2682,6 +2725,69 @@
     },
     {
       "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-694ed2453c0a",
+      "key": "http://local/",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://local",
+          "experiment": "EXP-041-v1",
+          "location": "line 40",
+          "path": "research-design/EXP-041-v1/scitt/run.py",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://local",
+      "urls": [
+        "http://local"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-106ad64aed9b",
+      "key": "http://purl.org/dc/terms",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://purl.org/dc/terms/",
+          "experiment": "EXP-041-v1",
+          "location": "line 6",
+          "path": "research-design/EXP-041-v1/odrl/narrow.cjs",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://purl.org/dc/terms/",
+          "experiment": "EXP-041-v1",
+          "location": "line 6",
+          "path": "research-design/EXP-041-v1/odrl/run.cjs",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://purl.org/dc/terms/",
+      "urls": [
+        "http://purl.org/dc/terms/"
+      ]
+    },
+    {
+      "experiments": [
         "EXP-033-v1",
         "EXP-038-v1"
       ],
@@ -2857,6 +2963,34 @@
       "title": "https://a2a-protocol.org/v0.3.0/specification/",
       "urls": [
         "https://a2a-protocol.org/v0.3.0/specification/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-35609ae8f568",
+      "key": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+          "experiment": "EXP-041-v1",
+          "location": "line 10",
+          "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+      "urls": [
+        "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip"
       ]
     },
     {
@@ -3152,6 +3286,61 @@
     },
     {
       "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-6612ef771198",
+      "key": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "OASIS UBL",
+        "OASIS UBL 2.5"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No Peppol conformance or commercial/legal fulfillment.",
+          "bytes": null,
+          "claim": "Actual official schema validates structures including mismatched references.",
+          "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
+          "id": "ubl-25",
+          "impact": "Adopt procurement references, check exact accepted contract and evidence across messages separately.",
+          "locator": "Order, OrderResponse, ReceiptAdvice XSD",
+          "reviewed": "2026-12-31",
+          "revision": "2.5 OASIS Standard",
+          "sha256": null,
+          "title": "OASIS UBL"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html",
+          "experiment": null,
+          "label": "OASIS UBL",
+          "location": "/sources/34",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html",
+          "experiment": "EXP-041-v1",
+          "label": "OASIS UBL 2.5",
+          "location": "line 10",
+          "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "OASIS UBL",
+      "urls": [
+        "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html"
+      ]
+    },
+    {
+      "experiments": [
         "EXP-034-v1",
         "EXP-037-v1"
       ],
@@ -3307,6 +3496,61 @@
       ]
     },
     {
+      "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-778b58fad96d",
+      "key": "https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering",
+      "kind": "documentation / guidance",
+      "labels": [
+        "Peppol BIS Ordering",
+        "Peppol BIS Ordering 3.3"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Documentation fit-gap only; not actual Peppol profile validation.",
+          "bytes": null,
+          "claim": "Order exchange includes accepted, rejected and changed responses.",
+          "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
+          "id": "peppol-ordering",
+          "impact": "Compare exact procurement lifecycle using versioned profile before choosing new exchange semantics.",
+          "locator": "Process, service ordering, response codes and references",
+          "reviewed": "2026-12-31",
+          "revision": "3.3",
+          "sha256": null,
+          "title": "Peppol BIS Ordering"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering/",
+          "experiment": null,
+          "label": "Peppol BIS Ordering",
+          "location": "/sources/35",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering/",
+          "experiment": "EXP-041-v1",
+          "label": "Peppol BIS Ordering 3.3",
+          "location": "line 10",
+          "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "Peppol BIS Ordering",
+      "urls": [
+        "https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering/"
+      ]
+    },
+    {
       "experiments": [],
       "id": "REF-d7850e5472a5",
       "key": "https://www.acm.org/publications/proceedings-template",
@@ -3366,6 +3610,49 @@
       "title": "PyJWT API reference",
       "urls": [
         "https://pyjwt.readthedocs.io/en/stable/api.html"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-19c7af6b294d",
+      "key": "https://datatracker.ietf.org/doc/rfc9943",
+      "kind": "documentation / guidance",
+      "labels": [
+        "SCITT Architecture"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Not a commitment consensus or external witness.",
+          "bytes": null,
+          "claim": "Transparency provides auditable registration; not the truth of statements.",
+          "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
+          "id": "scitt-rfc",
+          "impact": "Attach inclusion receipts to signed evidence as optional accountability layer.",
+          "locator": "Issuer, transparency service, signed statement receipt",
+          "reviewed": "2026-12-31",
+          "revision": "RFC 9943",
+          "sha256": null,
+          "title": "SCITT Architecture"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://datatracker.ietf.org/doc/rfc9943/",
+          "experiment": null,
+          "label": "SCITT Architecture",
+          "location": "/sources/36",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "SCITT Architecture",
+      "urls": [
+        "https://datatracker.ietf.org/doc/rfc9943/"
       ]
     },
     {
@@ -3687,7 +3974,7 @@
           "context": "- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.",
           "experiment": null,
           "label": "A2A protocol and SDK",
-          "location": "line 129",
+          "location": "line 131",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -3831,7 +4118,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "ACP",
-          "location": "line 128",
+          "location": "line 130",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -4032,6 +4319,61 @@
     },
     {
       "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-df807bb58a27",
+      "key": "https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199",
+      "kind": "repository / source",
+      "labels": [
+        "Authelia OAuth2 provider authorization details",
+        "commit 2ed833ace30e226bac9a82202345a6a2511e1199"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Local actual Go tests, no OAuth server or remote token flow.",
+          "bytes": null,
+          "claim": "Actual parser and typed assignment narrow common fields and preserve exact type-specific extra members.",
+          "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
+          "id": "rar-implementation",
+          "impact": "Reuse RAR shape and explicit resource policy; do not infer budget ordering in generic assignment.",
+          "locator": "authorization_details.go; authorization_details_type_handler.go",
+          "reviewed": "2026-12-31",
+          "revision": "2ed833ace30e226bac9a82202345a6a2511e1199",
+          "sha256": null,
+          "title": "Authelia OAuth2 provider authorization details"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199",
+          "experiment": null,
+          "label": "Authelia OAuth2 provider authorization details",
+          "location": "/sources/31",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199",
+          "experiment": "EXP-041-v1",
+          "label": "commit 2ed833ace30e226bac9a82202345a6a2511e1199",
+          "location": "line 7",
+          "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "Authelia OAuth2 provider authorization details",
+      "urls": [
+        "https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199"
+      ]
+    },
+    {
+      "experiments": [
         "EXP-039-v1"
       ],
       "id": "REF-4c8ff8d2450a",
@@ -4113,7 +4455,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "in-toto attestation",
-          "location": "line 130",
+          "location": "line 132",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -4795,6 +5137,147 @@
     },
     {
       "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-2875eeb1545c",
+      "key": "https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30",
+      "kind": "repository / source",
+      "labels": [
+        "Scittles commit 6653ab2da4ef5cebf5a02688be124c5759087b30",
+        "Scittles transparency service"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Local ASGI API and test issuer keys; current payload hash deduplication, not general conformance.",
+          "bytes": null,
+          "claim": "Actual service accepted conflicting signed claims, independently recomputed receipt proof and verified signatures.",
+          "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
+          "id": "scittles",
+          "impact": "Keep issuance policy and contract assessment outside transparency inclusion.",
+          "locator": "API register and receipt, core receipts and Merkle tree",
+          "reviewed": "2026-12-31",
+          "revision": "6653ab2da4ef5cebf5a02688be124c5759087b30",
+          "sha256": null,
+          "title": "Scittles transparency service"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30",
+          "experiment": null,
+          "label": "Scittles transparency service",
+          "location": "/sources/37",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30",
+          "experiment": "EXP-041-v1",
+          "label": "Scittles commit 6653ab2da4ef5cebf5a02688be124c5759087b30",
+          "location": "line 11",
+          "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "Scittles transparency service",
+      "urls": [
+        "https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-10e8745a4210",
+      "key": "https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52",
+      "kind": "repository / source",
+      "labels": [
+        "SolidLab Research ODRL Evaluator",
+        "SolidLab Research ODRL Evaluator commit 194894a045886dd8ac5ceda9e0df5b9ddb7a2d52"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Tested implementation subset, not a flaw of ODRL specification.",
+          "bytes": null,
+          "claim": "Actual reasoner computes activation and premises; upstream duty support absent.",
+          "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
+          "id": "odrl-evaluator",
+          "impact": "Reuse vocabulary with explicit narrow action, add duty/evidence appraisal separately.",
+          "locator": "ODRL-Support.md and ODRLEngineMultipleSteps",
+          "reviewed": "2026-12-31",
+          "revision": "194894a045886dd8ac5ceda9e0df5b9ddb7a2d52",
+          "sha256": null,
+          "title": "SolidLab Research ODRL Evaluator"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52",
+          "experiment": null,
+          "label": "SolidLab Research ODRL Evaluator",
+          "location": "/sources/32",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52",
+          "experiment": "EXP-041-v1",
+          "label": "SolidLab Research ODRL Evaluator commit 194894a045886dd8ac5ceda9e0df5b9ddb7a2d52",
+          "location": "line 9",
+          "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "SolidLab Research ODRL Evaluator",
+      "urls": [
+        "https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-1ecdd1321e12",
+      "key": "https://github.com/SolidLabResearch/ODRL-Evaluator/blob/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52/ODRL-Support.md",
+      "kind": "repository / source",
+      "labels": [
+        "support statement"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/SolidLabResearch/ODRL-Evaluator/blob/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52/ODRL-Support.md",
+          "experiment": "EXP-041-v1",
+          "label": "support statement",
+          "location": "line 9",
+          "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "support statement",
+      "urls": [
+        "https://github.com/SolidLabResearch/ODRL-Evaluator/blob/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52/ODRL-Support.md"
+      ]
+    },
+    {
+      "experiments": [
         "EXP-040-v1"
       ],
       "id": "REF-ae3b75775f8c",
@@ -5097,7 +5580,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "UCP reference implementation",
-          "location": "line 128",
+          "location": "line 130",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -5506,7 +5989,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "RIFL",
-          "location": "line 130",
+          "location": "line 132",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -5664,7 +6147,7 @@
           "context": "- [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.",
           "experiment": null,
           "label": "Xing et al. (2001)",
-          "location": "line 127",
+          "location": "line 129",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -5695,6 +6178,76 @@
       "title": "Xing, Wan, Rustogi & Singh — A Commitment-Based Approach for Business Process Interoperation",
       "urls": [
         "https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-ff40d4d876c8",
+      "key": "http://www.w3.org/2001/XMLSchema",
+      "kind": "standard / recommendation",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": "EXP-041-v1",
+          "location": "line 6",
+          "path": "research-design/EXP-041-v1/odrl/narrow.cjs",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": "EXP-041-v1",
+          "location": "line 6",
+          "path": "research-design/EXP-041-v1/odrl/run.cjs",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://www.w3.org/2001/XMLSchema#",
+      "urls": [
+        "http://www.w3.org/2001/XMLSchema#"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-9cca8b373805",
+      "key": "http://www.w3.org/ns/odrl/2",
+      "kind": "standard / recommendation",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://www.w3.org/ns/odrl/2/",
+          "experiment": "EXP-041-v1",
+          "location": "line 6",
+          "path": "research-design/EXP-041-v1/odrl/narrow.cjs",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/odrl/2/",
+          "experiment": "EXP-041-v1",
+          "location": "line 6",
+          "path": "research-design/EXP-041-v1/odrl/run.cjs",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://www.w3.org/ns/odrl/2/",
+      "urls": [
+        "http://www.w3.org/ns/odrl/2/"
       ]
     },
     {
@@ -5848,6 +6401,49 @@
       "title": "OAuth Rich Authorization Requests",
       "urls": [
         "https://www.rfc-editor.org/rfc/rfc9396.html"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-35323998a0a9",
+      "key": "https://www.w3.org/TR/odrl-model",
+      "kind": "standard / recommendation",
+      "labels": [
+        "ODRL Information Model"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No general contractual or legal inference.",
+          "bytes": null,
+          "claim": "Policy vocabulary supports permissions, prohibitions, duties and constraints.",
+          "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
+          "id": "odrl-22",
+          "impact": "Compare and reuse compatible permission vocabulary.",
+          "locator": "Permission, duties, constraints",
+          "reviewed": "2026-12-31",
+          "revision": "W3C Recommendation 2.2",
+          "sha256": null,
+          "title": "ODRL Information Model"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/TR/odrl-model/",
+          "experiment": null,
+          "label": "ODRL Information Model",
+          "location": "/sources/33",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "ODRL Information Model",
+      "urls": [
+        "https://www.w3.org/TR/odrl-model/"
       ]
     },
     {
@@ -6700,6 +7296,23 @@
       "references": [
         "REF-ae3b75775f8c",
         "REF-fa9e58c882be"
+      ],
+      "status": "research design / implementation mention only; no published experiment reference record"
+    },
+    {
+      "experiment": "EXP-041-v1",
+      "references": [
+        "REF-106ad64aed9b",
+        "REF-10e8745a4210",
+        "REF-1ecdd1321e12",
+        "REF-2875eeb1545c",
+        "REF-35609ae8f568",
+        "REF-6612ef771198",
+        "REF-694ed2453c0a",
+        "REF-778b58fad96d",
+        "REF-9cca8b373805",
+        "REF-df807bb58a27",
+        "REF-ff40d4d876c8"
       ],
       "status": "research design / implementation mention only; no published experiment reference record"
     }

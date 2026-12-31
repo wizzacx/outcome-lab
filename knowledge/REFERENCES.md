@@ -1,6 +1,6 @@
 # Research reference index
 
-**86 distinct external references** (86 URL spellings), 31 reviewed ledger entries, 3 additional bibliographic checks, 40 study records.
+**100 distinct external references** (100 URL spellings), 39 reviewed ledger entries, 3 additional bibliographic checks, 41 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -186,6 +186,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 9)
 - [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/0)
 
+### REF-dcf64d035e77 — Combinatorial Coverage Measurement
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://csrc.nist.gov/pubs/ir/7878/final](https://csrc.nist.gov/pubs/ir/7878/final)
+
+**Ledger [nist-7878](README.md#nist-7878):** primary standard/documentation reviewed; actual implementation exercised where specified · NIST IR 7878. No probabilistic reliability inference.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/38)
+
 ### REF-61cf2a5aecde — draft UCP order spec
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -247,6 +260,31 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [research-design/EXP-038-v1/candidate/client.py](../research-design/EXP-038-v1/candidate/client.py) (candidate / design reference; line 16)
 - [research-design/EXP-038-v1/candidate/service.py](../research-design/EXP-038-v1/candidate/service.py) (candidate / design reference; line 72)
 
+### REF-694ed2453c0a — http://local
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://local](http://local)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [research-design/EXP-041-v1/scitt/run.py](../research-design/EXP-041-v1/scitt/run.py) (candidate / design reference; line 40)
+
+### REF-106ad64aed9b — http://purl.org/dc/terms/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://purl.org/dc/terms/](http://purl.org/dc/terms/)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [research-design/EXP-041-v1/odrl/narrow.cjs](../research-design/EXP-041-v1/odrl/narrow.cjs) (candidate / design reference; line 6)
+- [research-design/EXP-041-v1/odrl/run.cjs](../research-design/EXP-041-v1/odrl/run.cjs) (candidate / design reference; line 6)
+
 ### REF-f4001b9ac1f1 — http://www.apache.org/licenses/
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -295,6 +333,18 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-034-v1/run.py](../experiments/EXP-034-v1/run.py) (implementation source mention; line 6)
 - [infrastructure/agency_blind.py](../infrastructure/agency_blind.py) (implementation source mention; line 6)
 - [infrastructure/agency_pilot.py](../infrastructure/agency_pilot.py) (implementation source mention; line 6)
+
+### REF-35609ae8f568 — https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
 
 ### REF-203e6943d913 — Hypothesis stateful testing
 
@@ -393,6 +443,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [TECHNICAL_AUTHOR.md](../TECHNICAL_AUTHOR.md) (technical writing guidance; line 5)
 
+### REF-6612ef771198 — OASIS UBL
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html)
+
+**Ledger [ubl-25](README.md#ubl-25):** primary standard/documentation reviewed; actual implementation exercised where specified · 2.5 OASIS Standard. No Peppol conformance or commercial/legal fulfillment.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/34)
+- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
+
 ### REF-db2c6275bde1 — Ollama structured responses
 
 **Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
@@ -435,6 +500,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 53)
 
+### REF-778b58fad96d — Peppol BIS Ordering
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering/](https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering/)
+
+**Ledger [peppol-ordering](README.md#peppol-ordering):** primary standard/documentation reviewed; actual implementation exercised where specified · 3.3. Documentation fit-gap only; not actual Peppol profile validation.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/35)
+- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
+
 ### REF-d7850e5472a5 — Primary Article Template
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -457,6 +537,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/3)
+
+### REF-19c7af6b294d — SCITT Architecture
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://datatracker.ietf.org/doc/rfc9943/](https://datatracker.ietf.org/doc/rfc9943/)
+
+**Ledger [scitt-rfc](README.md#scitt-rfc):** primary standard/documentation reviewed; actual implementation exercised where specified · RFC 9943. Not a commitment consensus or external witness.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/36)
 
 ### REF-0f32b54f0bcc — SQLite Transaction Control
 
@@ -566,7 +659,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 129)
+- [README.md](../README.md) (documentation reference; line 131)
 
 ### REF-3b7b3ffa0ed2 — A2A Python SDK 1.4.1
 
@@ -614,7 +707,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 128)
+- [README.md](../README.md) (documentation reference; line 130)
 
 ### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
 
@@ -670,6 +763,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/6)
 
+### REF-df807bb58a27 — Authelia OAuth2 provider authorization details
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199](https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199)
+
+**Ledger [rar-implementation](README.md#rar-implementation):** primary standard/documentation reviewed; actual implementation exercised where specified · 2ed833ace30e226bac9a82202345a6a2511e1199. Local actual Go tests, no OAuth server or remote token flow.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/31)
+- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 7)
+
 ### REF-4c8ff8d2450a — in-toto 3.1.0 full verification engine
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -695,7 +803,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 130)
+- [README.md](../README.md) (documentation reference; line 132)
 
 ### REF-89013046099c — in-toto Attestation Framework — Statement v1
 
@@ -881,6 +989,48 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/25)
 - [research-design/EXP-040-v1/README.md](../research-design/EXP-040-v1/README.md) (candidate / design reference; line 5)
 
+### REF-2875eeb1545c — Scittles transparency service
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30](https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30)
+
+**Ledger [scittles](README.md#scittles):** primary standard/documentation reviewed; actual implementation exercised where specified · 6653ab2da4ef5cebf5a02688be124c5759087b30. Local ASGI API and test issuer keys; current payload hash deduplication, not general conformance.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/37)
+- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 11)
+
+### REF-10e8745a4210 — SolidLab Research ODRL Evaluator
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52](https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52)
+
+**Ledger [odrl-evaluator](README.md#odrl-evaluator):** primary standard/documentation reviewed; actual implementation exercised where specified · 194894a045886dd8ac5ceda9e0df5b9ddb7a2d52. Tested implementation subset, not a flaw of ODRL specification.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/32)
+- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 9)
+
+### REF-1ecdd1321e12 — support statement
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/SolidLabResearch/ODRL-Evaluator/blob/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52/ODRL-Support.md](https://github.com/SolidLabResearch/ODRL-Evaluator/blob/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52/ODRL-Support.md)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 9)
+
 ### REF-ae3b75775f8c — TLA+ TLC model checker
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -973,7 +1123,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 128)
+- [README.md](../README.md) (documentation reference; line 130)
 
 ### REF-4fd048848f57 — UCP reference negotiation checks and regression examples
 
@@ -1044,7 +1194,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-032-v1, EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 130)
+- [README.md](../README.md) (documentation reference; line 132)
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 40)
 - [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/2)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/4)
@@ -1086,9 +1236,35 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 127)
+- [README.md](../README.md) (documentation reference; line 129)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/7)
+
+### REF-ff40d4d876c8 — http://www.w3.org/2001/XMLSchema#
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.w3.org/2001/XMLSchema#](http://www.w3.org/2001/XMLSchema#)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [research-design/EXP-041-v1/odrl/narrow.cjs](../research-design/EXP-041-v1/odrl/narrow.cjs) (candidate / design reference; line 6)
+- [research-design/EXP-041-v1/odrl/run.cjs](../research-design/EXP-041-v1/odrl/run.cjs) (candidate / design reference; line 6)
+
+### REF-9cca8b373805 — http://www.w3.org/ns/odrl/2/
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.w3.org/ns/odrl/2/](http://www.w3.org/ns/odrl/2/)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [research-design/EXP-041-v1/odrl/narrow.cjs](../research-design/EXP-041-v1/odrl/narrow.cjs) (candidate / design reference; line 6)
+- [research-design/EXP-041-v1/odrl/run.cjs](../research-design/EXP-041-v1/odrl/run.cjs) (candidate / design reference; line 6)
 
 ### REF-953dba0851e1 — JSON Canonicalization Scheme
 
@@ -1132,6 +1308,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/1)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/23)
+
+### REF-35323998a0a9 — ODRL Information Model
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.w3.org/TR/odrl-model/](https://www.w3.org/TR/odrl-model/)
+
+**Ledger [odrl-22](README.md#odrl-22):** primary standard/documentation reviewed; actual implementation exercised where specified · W3C Recommendation 2.2. No general contractual or legal inference.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/33)
 
 ### REF-9238a1b3f33e — PROV-DM: The PROV Data Model
 
@@ -1487,6 +1676,20 @@ Versioned studies point to their structured record citations plus other authored
 
 - [TLA+ TLC model checker](https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar) · REF-ae3b75775f8c
 - [Porcupine linearizability checker](https://github.com/anishathalye/porcupine/tree/v1.3.1) · REF-fa9e58c882be
+
+### EXP-041-v1
+
+- [http://purl.org/dc/terms/](http://purl.org/dc/terms/) · REF-106ad64aed9b
+- [SolidLab Research ODRL Evaluator](https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52) · REF-10e8745a4210
+- [support statement](https://github.com/SolidLabResearch/ODRL-Evaluator/blob/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52/ODRL-Support.md) · REF-1ecdd1321e12
+- [Scittles transparency service](https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30) · REF-2875eeb1545c
+- [https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip) · REF-35609ae8f568
+- [OASIS UBL](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html) · REF-6612ef771198
+- [http://local](http://local) · REF-694ed2453c0a
+- [Peppol BIS Ordering](https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering/) · REF-778b58fad96d
+- [http://www.w3.org/ns/odrl/2/](http://www.w3.org/ns/odrl/2/) · REF-9cca8b373805
+- [Authelia OAuth2 provider authorization details](https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199) · REF-df807bb58a27
+- [http://www.w3.org/2001/XMLSchema#](http://www.w3.org/2001/XMLSchema#) · REF-ff40d4d876c8
 
 ## Historical citations without public URLs
 60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.
