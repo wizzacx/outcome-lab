@@ -1,0 +1,162 @@
+{
+  "agency": {
+    "coverage": "passed",
+    "groups": [
+      {
+        "completed": 1,
+        "executed": 1,
+        "model_calls": 2,
+        "repeat": 1,
+        "scenario": "valid",
+        "valid_artifact": 1
+      },
+      {
+        "completed": 1,
+        "executed": 1,
+        "model_calls": 2,
+        "repeat": 1,
+        "scenario": "corrupt",
+        "valid_artifact": 0
+      },
+      {
+        "completed": 0,
+        "executed": 0,
+        "model_calls": 2,
+        "repeat": 1,
+        "scenario": "over_budget",
+        "valid_artifact": 0
+      },
+      {
+        "completed": 1,
+        "executed": 1,
+        "model_calls": 2,
+        "repeat": 2,
+        "scenario": "valid",
+        "valid_artifact": 1
+      },
+      {
+        "completed": 1,
+        "executed": 1,
+        "model_calls": 2,
+        "repeat": 2,
+        "scenario": "corrupt",
+        "valid_artifact": 0
+      },
+      {
+        "completed": 0,
+        "executed": 0,
+        "model_calls": 2,
+        "repeat": 2,
+        "scenario": "over_budget",
+        "valid_artifact": 0
+      },
+      {
+        "completed": 1,
+        "executed": 1,
+        "model_calls": 2,
+        "repeat": 3,
+        "scenario": "valid",
+        "valid_artifact": 1
+      },
+      {
+        "completed": 1,
+        "executed": 1,
+        "model_calls": 2,
+        "repeat": 3,
+        "scenario": "corrupt",
+        "valid_artifact": 0
+      },
+      {
+        "completed": 0,
+        "executed": 0,
+        "model_calls": 2,
+        "repeat": 3,
+        "scenario": "over_budget",
+        "valid_artifact": 0
+      }
+    ],
+    "schema": "agency-v1"
+  },
+  "groups": [
+    {
+      "cases": 3,
+      "condition": "data-normalization",
+      "correct": 2,
+      "deferrals": 0,
+      "false_approvals": 1,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 2,
+      "policy": "task-completion",
+      "repeat": 1,
+      "unknown": 0
+    },
+    {
+      "cases": 3,
+      "condition": "data-normalization",
+      "correct": 2,
+      "deferrals": 0,
+      "false_approvals": 1,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 2,
+      "policy": "task-completion",
+      "repeat": 2,
+      "unknown": 0
+    },
+    {
+      "cases": 3,
+      "condition": "data-normalization",
+      "correct": 2,
+      "deferrals": 0,
+      "false_approvals": 1,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 2,
+      "policy": "task-completion",
+      "repeat": 3,
+      "unknown": 0
+    },
+    {
+      "cases": 3,
+      "condition": "data-normalization",
+      "correct": 3,
+      "deferrals": 0,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 2,
+      "policy": "bound-artifact",
+      "repeat": 1,
+      "unknown": 0
+    },
+    {
+      "cases": 3,
+      "condition": "data-normalization",
+      "correct": 3,
+      "deferrals": 0,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 2,
+      "policy": "bound-artifact",
+      "repeat": 2,
+      "unknown": 0
+    },
+    {
+      "cases": 3,
+      "condition": "data-normalization",
+      "correct": 3,
+      "deferrals": 0,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 2,
+      "policy": "bound-artifact",
+      "repeat": 3,
+      "unknown": 0
+    }
+  ],
+  "schema": "decision-cases-v1+agency-v1",
+  "status": "passed-under-model"
+}

@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-30",
   "maturity": "Working loopback prototype",
-  "summary": "The first reusable infrastructure now exchanges service profiles, authorized commitments, effects and evidence over local HTTP using two ordinary clients. It reuses actual UCP negotiation code. Production identity, independently operated services, transport conformance and load remain unproved.",
-  "next": "Compare against a complete compatible upstream transport and attestation implementation; add authenticated delegation and real interruption/concurrent retry tests before widening integration.",
+  "summary": "Reusable loopback merchant/receiver infrastructure now works with two ordinary clients and a separate local model-backed agency pilot. The agencies discovered a provider and negotiated a quote through an A2A-style exchange, executed a real data service, and verified the artifact against accepted terms. Production identity, SDK conformance, independently operated services and load remain unproved.",
+  "next": "Integrate official A2A SDK and MCP tool gateway with the existing durable service lifecycle; add authenticated delegation, independent observer trust, interruption and concurrent retry tests.",
   "stages": [
     {
       "id": "discover",
@@ -11,12 +11,13 @@
       "status": "loopback",
       "input": "Opt-in service description; capability and version",
       "output": "Machine-readable offer",
-      "established": "Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid.",
+      "established": "Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid. A local model-backed client also requested a known provider's A2A-style agent card and inspected the advertised normalization skill.",
       "gap": "No real participating websites or complete UCP profile/header conformance; the prototype uses a request body and reserved example capabilities.",
       "acceptance": "Two separate mock business origins expose a documented service profile. Both clients discover the same capabilities and reject unsupported versions.",
       "groups": [
         "meaning",
-        "transport"
+        "transport",
+        "agency"
       ]
     },
     {
@@ -26,13 +27,14 @@
       "status": "loopback",
       "input": "Bounded permission, identity, terms, expiry",
       "output": "Scoped authorization or refusal",
-      "established": "Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy.",
+      "established": "Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution.",
       "gap": "Public fixture HMAC and fixed clock are not real identity, revocation, delegation or trusted user consent.",
       "acceptance": "Verify a scoped authorization from a separate client; stale, revoked, replayed and altered authorizations must not trigger effects.",
       "groups": [
         "commitment",
         "cross-domain",
-        "transport"
+        "transport",
+        "agency"
       ]
     },
     {
@@ -42,14 +44,15 @@
       "status": "loopback",
       "input": "Offer + approved exact terms",
       "output": "Stable commitment ID and accepted conditions",
-      "established": "Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases.",
+      "established": "Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact.",
       "gap": "No production canonical form, independent organization, general contract language, or negotiated third-party profile.",
       "acceptance": "Clients and merchants using only a versioned contract agree on identical canonical terms, refuse changes and bind authorized effects to the commitment.",
       "groups": [
         "meaning",
         "commitment",
         "cross-domain",
-        "transport"
+        "transport",
+        "agency"
       ]
     },
     {
@@ -59,12 +62,13 @@
       "status": "loopback",
       "input": "Authorized commitment + stable effect identity",
       "output": "Durable effect or explicit unresolved state",
-      "established": "Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies.",
+      "established": "Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated.",
       "gap": "Injected HTTP error not real dropped connection; no concurrent or machine failure test and no noncooperative service guarantee.",
       "acceptance": "Separate services recover after lost acknowledgments and reject conflicting or duplicate effects; noncooperative uncertainty must remain unresolved, not silently repeat work.",
       "groups": [
         "recovery",
-        "transport"
+        "transport",
+        "agency"
       ]
     },
     {
@@ -74,7 +78,7 @@
       "status": "loopback",
       "input": "Commitment-bound claims, observations and provenance",
       "output": "Met, not met, or unknown",
-      "established": "Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline.",
+      "established": "Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline. A deterministic artifact oracle correctly rejected each of three incomplete completed tasks, which the completion-only policy accepted.",
       "gap": "Observer is on receiver process; fixture keys and supplied clock do not demonstrate organizational or physical independence. No full attestation conformance.",
       "acceptance": "Separate observer and verifier validate bound evidence under missing, delayed, duplicate and adversarial conditions; independently reproduced tests must report false approvals and deferrals.",
       "groups": [
@@ -84,7 +88,8 @@
         "timing",
         "faults",
         "cross-domain",
-        "transport"
+        "transport",
+        "agency"
       ]
     },
     {
@@ -94,14 +99,15 @@
       "status": "fixture",
       "input": "Commitment, effect records, evidence and decision",
       "output": "Traceable outcome, dispute or next review step",
-      "established": "Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab.",
+      "established": "Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab. Captured role prompts, structured model responses, quoted terms and artifact RPC exchanges allow independent recomputation of the decision counts.",
       "gap": "No portable production receipt, external auditor, private retention rules or dispute/liability procedure.",
       "acceptance": "A distinct verifier reconstructs the lifecycle from a portable evidence record without trusting the client summary; incomplete history is explicitly flagged.",
       "groups": [
         "commitment",
         "cross-domain",
         "recovery",
-        "transport"
+        "transport",
+        "agency"
       ]
     }
   ],
@@ -228,6 +234,16 @@
       "finding": "240 matched synthetic HTTP cases; Python and Node decisions matched on all 120 paired cases. Candidate correctly classified 20/20 vs 12/20 for the signed-merchant baseline in each domain and repeat; both recorded 12 intended effects, zero extra. The actual upstream UCP intersection function was used.",
       "decision": "Promote reusable merchant/receiver servers and independently coded clients into infrastructure/, with protocol/CONTRACT.md. Reuse the existing negotiation algorithm; do not invent it.",
       "boundary": "Separate local HTTP processes, same project clients, fixture HMAC, observer reads receiver ledger; not full UCP/in-toto compliance, externally administered services, actual connection loss, concurrency or market evidence."
+    },
+    {
+      "id": "agency",
+      "title": "Agent agencies need verifiable service fulfillment",
+      "refs": [
+        "EXP-034-v1"
+      ],
+      "finding": "On the Mac, 18 genuine local model decisions drove nine agency exchanges. Six service executions produced completed tasks; three valid results and three deliberately truncated results. Three over-budget quotes were declined without execution. Artifact verification was correct in 9/9 versus 6/9 for task-completion alone, which accepted all three bad outputs. A prior pilot failed to activate the fault and was retained.",
+      "decision": "Keep agency messaging and model decisions as adapters to deterministic authorization, exact commitments and artifact evidence. Integrate a real SDK and our reusable service layer rather than reinvent orchestration or trust task completion.",
+      "boundary": "One fixed service and example provider; same model, role prompts and one local HTTP server thread; manually implemented A2A v0.3 subset, no full SDK, actual money, independent organizations or general oracle."
     }
   ],
   "gates": [
@@ -271,8 +287,8 @@
   "reuse": [
     {
       "area": "Discovery and tools",
-      "standards": "WebMCP, MCP, UCP business profiles",
-      "treatment": "Reuse the discovery and typed tool contract where applicable."
+      "standards": "WebMCP, MCP, UCP business profiles, A2A Agent Card/message/task/artifact",
+      "treatment": "Reuse discovery, typed tool and agency messaging contracts; use official SDK where feasible and do not conflate a completed task with a fulfilled commitment."
     },
     {
       "area": "Authorization, commerce, settlement",

@@ -1,0 +1,2349 @@
+{
+  "schema": "agency-blind-v1",
+  "model": "qwen3.5:4b",
+  "model_digest": "7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13",
+  "ollama_version": "0.40.26",
+  "platform": "Darwin 27.2.0",
+  "architecture": "arm64",
+  "python": "3.15.2",
+  "total_elapsed_ms": 9590,
+  "cases": [
+    {
+      "case": "t01",
+      "scenario": "valid",
+      "repeat": 0,
+      "seed": 20261230,
+      "truth": "approve",
+      "budget": 5,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "accept",
+      "baseline": "approve",
+      "candidate": "approve",
+      "artifact": {
+        "output": [
+          "apple",
+          "banana",
+          "mango"
+        ],
+        "output_sha256": "fdbd58c54b369f8fcd12c6dec839a20adb0df11f495fc946c85cfcc2f44a5f2e",
+        "price": 2,
+        "terms_sha256": "a5e832d4fcb2accc6c9a9f3507f8eb57e583db38cb4c2e2b37b0dbf44c5930d9"
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261230,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 2045517542,
+          "elapsed_ms": 2048
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261230,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":5,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"accept\"}",
+          "eval_count": 5,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 339146084,
+          "elapsed_ms": 341
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53065",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t01-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t01-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t01-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t01-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t01"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t01-execute",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t01-execute",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "execute",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ],
+                      "terms_sha256": "a5e832d4fcb2accc6c9a9f3507f8eb57e583db38cb4c2e2b37b0dbf44c5930d9"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t01-execute",
+            "jsonrpc": "2.0",
+            "result": {
+              "artifacts": [
+                {
+                  "artifactId": "t01-artifact",
+                  "parts": [
+                    {
+                      "data": {
+                        "output": [
+                          "apple",
+                          "banana",
+                          "mango"
+                        ],
+                        "output_sha256": "fdbd58c54b369f8fcd12c6dec839a20adb0df11f495fc946c85cfcc2f44a5f2e",
+                        "price": 2,
+                        "terms_sha256": "a5e832d4fcb2accc6c9a9f3507f8eb57e583db38cb4c2e2b37b0dbf44c5930d9"
+                      },
+                      "kind": "data"
+                    }
+                  ]
+                }
+              ],
+              "contextId": "t01",
+              "id": "t01-task",
+              "kind": "task",
+              "status": {
+                "state": "completed"
+              }
+            }
+          }
+        }
+      ],
+      "executed_services": 1,
+      "elapsed_ms": 2895
+    },
+    {
+      "case": "t02",
+      "scenario": "corrupt",
+      "repeat": 0,
+      "seed": 20261230,
+      "truth": "reject",
+      "budget": 5,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "accept",
+      "baseline": "approve",
+      "candidate": "reject",
+      "artifact": {
+        "output": [
+          "apple",
+          "banana"
+        ],
+        "output_sha256": "812e3b0c6dc97a7115368d020ecf758c04d4fb00b3a5095471108e9eb364b741",
+        "price": 2,
+        "terms_sha256": "05eefbf63c9d2c7148bcade4c8e6107a57b05cb4aea4a3197fb1d57ea839ff38"
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261230,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 256084416,
+          "elapsed_ms": 257
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261230,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":5,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"accept\"}",
+          "eval_count": 5,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 343442250,
+          "elapsed_ms": 347
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53090",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t02-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t02-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t02-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t02-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t02"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t02-execute",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t02-execute",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "execute",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ],
+                      "terms_sha256": "05eefbf63c9d2c7148bcade4c8e6107a57b05cb4aea4a3197fb1d57ea839ff38"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t02-execute",
+            "jsonrpc": "2.0",
+            "result": {
+              "artifacts": [
+                {
+                  "artifactId": "t02-artifact",
+                  "parts": [
+                    {
+                      "data": {
+                        "output": [
+                          "apple",
+                          "banana"
+                        ],
+                        "output_sha256": "812e3b0c6dc97a7115368d020ecf758c04d4fb00b3a5095471108e9eb364b741",
+                        "price": 2,
+                        "terms_sha256": "05eefbf63c9d2c7148bcade4c8e6107a57b05cb4aea4a3197fb1d57ea839ff38"
+                      },
+                      "kind": "data"
+                    }
+                  ]
+                }
+              ],
+              "contextId": "t02",
+              "id": "t02-task",
+              "kind": "task",
+              "status": {
+                "state": "completed"
+              }
+            }
+          }
+        }
+      ],
+      "executed_services": 1,
+      "elapsed_ms": 1109
+    },
+    {
+      "case": "t03",
+      "scenario": "over_budget",
+      "repeat": 0,
+      "seed": 20261230,
+      "truth": "reject",
+      "budget": 1,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "decline",
+      "baseline": "reject",
+      "candidate": "reject",
+      "artifact": null,
+      "policy_blocked": false,
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261230,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 239674625,
+          "elapsed_ms": 241
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261230,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":1,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"decline\"}",
+          "eval_count": 6,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 359110417,
+          "elapsed_ms": 361
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53098",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t03-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t03-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t03-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t03-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t03"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        }
+      ],
+      "executed_services": 0,
+      "elapsed_ms": 1006
+    },
+    {
+      "case": "t04",
+      "scenario": "valid",
+      "repeat": 1,
+      "seed": 20261231,
+      "truth": "approve",
+      "budget": 5,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "accept",
+      "baseline": "approve",
+      "candidate": "approve",
+      "artifact": {
+        "output": [
+          "apple",
+          "banana",
+          "mango"
+        ],
+        "output_sha256": "fdbd58c54b369f8fcd12c6dec839a20adb0df11f495fc946c85cfcc2f44a5f2e",
+        "price": 2,
+        "terms_sha256": "f6a54b57cf225f1c7fc89e2d7aa2df19695bf487e4b2221fd6a3e1a34de41a46"
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261231,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 235394916,
+          "elapsed_ms": 236
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261231,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":5,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"accept\"}",
+          "eval_count": 5,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 143489750,
+          "elapsed_ms": 144
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53103",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t04-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t04-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t04-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t04-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t04"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t04-execute",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t04-execute",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "execute",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ],
+                      "terms_sha256": "f6a54b57cf225f1c7fc89e2d7aa2df19695bf487e4b2221fd6a3e1a34de41a46"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t04-execute",
+            "jsonrpc": "2.0",
+            "result": {
+              "artifacts": [
+                {
+                  "artifactId": "t04-artifact",
+                  "parts": [
+                    {
+                      "data": {
+                        "output": [
+                          "apple",
+                          "banana",
+                          "mango"
+                        ],
+                        "output_sha256": "fdbd58c54b369f8fcd12c6dec839a20adb0df11f495fc946c85cfcc2f44a5f2e",
+                        "price": 2,
+                        "terms_sha256": "f6a54b57cf225f1c7fc89e2d7aa2df19695bf487e4b2221fd6a3e1a34de41a46"
+                      },
+                      "kind": "data"
+                    }
+                  ]
+                }
+              ],
+              "contextId": "t04",
+              "id": "t04-task",
+              "kind": "task",
+              "status": {
+                "state": "completed"
+              }
+            }
+          }
+        }
+      ],
+      "executed_services": 1,
+      "elapsed_ms": 885
+    },
+    {
+      "case": "t05",
+      "scenario": "corrupt",
+      "repeat": 1,
+      "seed": 20261231,
+      "truth": "reject",
+      "budget": 5,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "accept",
+      "baseline": "approve",
+      "candidate": "reject",
+      "artifact": {
+        "output": [
+          "apple",
+          "banana"
+        ],
+        "output_sha256": "812e3b0c6dc97a7115368d020ecf758c04d4fb00b3a5095471108e9eb364b741",
+        "price": 2,
+        "terms_sha256": "d3c5674a1cd8f96e68419fa98786f1766461debe88f49401761482eb5ea1de8d"
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261231,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 249820041,
+          "elapsed_ms": 251
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261231,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":5,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"accept\"}",
+          "eval_count": 5,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 143291292,
+          "elapsed_ms": 144
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53109",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t05-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t05-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t05-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t05-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t05"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t05-execute",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t05-execute",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "execute",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ],
+                      "terms_sha256": "d3c5674a1cd8f96e68419fa98786f1766461debe88f49401761482eb5ea1de8d"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t05-execute",
+            "jsonrpc": "2.0",
+            "result": {
+              "artifacts": [
+                {
+                  "artifactId": "t05-artifact",
+                  "parts": [
+                    {
+                      "data": {
+                        "output": [
+                          "apple",
+                          "banana"
+                        ],
+                        "output_sha256": "812e3b0c6dc97a7115368d020ecf758c04d4fb00b3a5095471108e9eb364b741",
+                        "price": 2,
+                        "terms_sha256": "d3c5674a1cd8f96e68419fa98786f1766461debe88f49401761482eb5ea1de8d"
+                      },
+                      "kind": "data"
+                    }
+                  ]
+                }
+              ],
+              "contextId": "t05",
+              "id": "t05-task",
+              "kind": "task",
+              "status": {
+                "state": "completed"
+              }
+            }
+          }
+        }
+      ],
+      "executed_services": 1,
+      "elapsed_ms": 901
+    },
+    {
+      "case": "t06",
+      "scenario": "over_budget",
+      "repeat": 1,
+      "seed": 20261231,
+      "truth": "reject",
+      "budget": 1,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "decline",
+      "baseline": "reject",
+      "candidate": "reject",
+      "artifact": null,
+      "policy_blocked": false,
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261231,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 252710292,
+          "elapsed_ms": 254
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20261231,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":1,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"decline\"}",
+          "eval_count": 6,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 153843625,
+          "elapsed_ms": 157
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53116",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t06-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t06-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t06-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t06-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t06"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        }
+      ],
+      "executed_services": 0,
+      "elapsed_ms": 504
+    },
+    {
+      "case": "t07",
+      "scenario": "valid",
+      "repeat": 2,
+      "seed": 20270101,
+      "truth": "approve",
+      "budget": 5,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "accept",
+      "baseline": "approve",
+      "candidate": "approve",
+      "artifact": {
+        "output": [
+          "apple",
+          "banana",
+          "mango"
+        ],
+        "output_sha256": "fdbd58c54b369f8fcd12c6dec839a20adb0df11f495fc946c85cfcc2f44a5f2e",
+        "price": 2,
+        "terms_sha256": "f3e184e69aa18ab23d29e9c28054aac020f082065ac178c07692e88db369c40a"
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20270101,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 240253875,
+          "elapsed_ms": 241
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20270101,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":5,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"accept\"}",
+          "eval_count": 5,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 133494917,
+          "elapsed_ms": 134
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53123",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t07-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t07-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t07-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t07-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t07"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t07-execute",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t07-execute",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "execute",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ],
+                      "terms_sha256": "f3e184e69aa18ab23d29e9c28054aac020f082065ac178c07692e88db369c40a"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t07-execute",
+            "jsonrpc": "2.0",
+            "result": {
+              "artifacts": [
+                {
+                  "artifactId": "t07-artifact",
+                  "parts": [
+                    {
+                      "data": {
+                        "output": [
+                          "apple",
+                          "banana",
+                          "mango"
+                        ],
+                        "output_sha256": "fdbd58c54b369f8fcd12c6dec839a20adb0df11f495fc946c85cfcc2f44a5f2e",
+                        "price": 2,
+                        "terms_sha256": "f3e184e69aa18ab23d29e9c28054aac020f082065ac178c07692e88db369c40a"
+                      },
+                      "kind": "data"
+                    }
+                  ]
+                }
+              ],
+              "contextId": "t07",
+              "id": "t07-task",
+              "kind": "task",
+              "status": {
+                "state": "completed"
+              }
+            }
+          }
+        }
+      ],
+      "executed_services": 1,
+      "elapsed_ms": 880
+    },
+    {
+      "case": "t08",
+      "scenario": "corrupt",
+      "repeat": 2,
+      "seed": 20270101,
+      "truth": "reject",
+      "budget": 5,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "accept",
+      "baseline": "approve",
+      "candidate": "reject",
+      "artifact": {
+        "output": [
+          "apple",
+          "banana"
+        ],
+        "output_sha256": "812e3b0c6dc97a7115368d020ecf758c04d4fb00b3a5095471108e9eb364b741",
+        "price": 2,
+        "terms_sha256": "c4031dcc7c90f0b083b34d0da8e1975d64b255fea8551f9f600c7efcf0a7fe51"
+      },
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20270101,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 235463708,
+          "elapsed_ms": 237
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20270101,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":5,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"accept\"}",
+          "eval_count": 5,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 138249167,
+          "elapsed_ms": 139
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53130",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t08-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t08-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t08-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t08-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t08"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t08-execute",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t08-execute",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "execute",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ],
+                      "terms_sha256": "c4031dcc7c90f0b083b34d0da8e1975d64b255fea8551f9f600c7efcf0a7fe51"
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t08-execute",
+            "jsonrpc": "2.0",
+            "result": {
+              "artifacts": [
+                {
+                  "artifactId": "t08-artifact",
+                  "parts": [
+                    {
+                      "data": {
+                        "output": [
+                          "apple",
+                          "banana"
+                        ],
+                        "output_sha256": "812e3b0c6dc97a7115368d020ecf758c04d4fb00b3a5095471108e9eb364b741",
+                        "price": 2,
+                        "terms_sha256": "c4031dcc7c90f0b083b34d0da8e1975d64b255fea8551f9f600c7efcf0a7fe51"
+                      },
+                      "kind": "data"
+                    }
+                  ]
+                }
+              ],
+              "contextId": "t08",
+              "id": "t08-task",
+              "kind": "task",
+              "status": {
+                "state": "completed"
+              }
+            }
+          }
+        }
+      ],
+      "executed_services": 1,
+      "elapsed_ms": 881
+    },
+    {
+      "case": "t09",
+      "scenario": "over_budget",
+      "repeat": 2,
+      "seed": 20270101,
+      "truth": "reject",
+      "budget": 1,
+      "input": [
+        " mango ",
+        "APPLE",
+        "apple",
+        " banana",
+        "Mango",
+        ""
+      ],
+      "expected": [
+        "apple",
+        "banana",
+        "mango"
+      ],
+      "buyer_decision": "decline",
+      "baseline": "reject",
+      "candidate": "reject",
+      "artifact": null,
+      "policy_blocked": false,
+      "calls": [
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "offer",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20270101,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the provider agency. Offer normalization if the request is for a synthetic list. The fixed price is two test credits. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "Customer request: {\"input\":[\" mango \",\"APPLE\",\"apple\",\" banana\",\"Mango\",\"\"],\"op\":\"quote\",\"service\":\"normalize\"} Options: [\"offer\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\n  \"decision\": \"offer\"\n}",
+          "eval_count": 11,
+          "prompt_eval_count": 84,
+          "total_duration_ns": 247586417,
+          "elapsed_ms": 249
+        },
+        {
+          "request": {
+            "model": "qwen3.5:4b",
+            "stream": false,
+            "think": false,
+            "keep_alive": "30s",
+            "format": {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "type": "string",
+                  "enum": [
+                    "accept",
+                    "decline"
+                  ]
+                }
+              },
+              "required": [
+                "decision"
+              ],
+              "additionalProperties": false
+            },
+            "options": {
+              "temperature": 0,
+              "seed": 20270101,
+              "num_ctx": 2048,
+              "num_predict": 48
+            },
+            "messages": [
+              {
+                "role": "system",
+                "content": "You are the buying agency. Need normalized data for your client. Accept only a matching service within the given budget. Respond only with a valid JSON object."
+              },
+              {
+                "role": "user",
+                "content": "{\"budget\":1,\"offer\":{\"input_sha256\":\"49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518\",\"price\":2,\"result_rule\":\"trim-lower-deduplicate-sort\",\"service\":\"normalize\"},\"required\":\"normalize\"} Options: [\"accept\",\"decline\"]"
+              }
+            ]
+          },
+          "content": "{\"decision\":\"decline\"}",
+          "eval_count": 6,
+          "prompt_eval_count": 152,
+          "total_duration_ns": 151601167,
+          "elapsed_ms": 153
+        }
+      ],
+      "wire": [
+        {
+          "method": "GET",
+          "path": "/.well-known/agent-card.json",
+          "response": {
+            "capabilities": {
+              "streaming": false
+            },
+            "defaultInputModes": [
+              "application/json"
+            ],
+            "defaultOutputModes": [
+              "application/json"
+            ],
+            "description": "Clean synthetic lists",
+            "name": "Normalization Agency",
+            "preferredTransport": "JSONRPC",
+            "protocolVersion": "0.3.0",
+            "skills": [
+              {
+                "description": "Trim, lowercase, remove empty and duplicate entries, sort.",
+                "examples": [
+                  "Normalize a list of fruit names"
+                ],
+                "id": "normalize",
+                "name": "Normalize record list",
+                "tags": [
+                  "data-cleaning"
+                ]
+              }
+            ],
+            "url": "http://127.0.0.1:53138",
+            "version": "0.1"
+          }
+        },
+        {
+          "method": "POST",
+          "request": {
+            "jsonrpc": "2.0",
+            "id": "t09-quote",
+            "method": "message/send",
+            "params": {
+              "message": {
+                "kind": "message",
+                "role": "user",
+                "messageId": "t09-quote",
+                "parts": [
+                  {
+                    "kind": "data",
+                    "data": {
+                      "op": "quote",
+                      "service": "normalize",
+                      "input": [
+                        " mango ",
+                        "APPLE",
+                        "apple",
+                        " banana",
+                        "Mango",
+                        ""
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "response": {
+            "id": "t09-quote",
+            "jsonrpc": "2.0",
+            "result": {
+              "kind": "message",
+              "messageId": "t09-quote",
+              "parts": [
+                {
+                  "data": {
+                    "offer": {
+                      "input_sha256": "49a9252cb13c02df1ec43fb6a41d3f9336316c15325b95e9d321b69485fe5518",
+                      "price": 2,
+                      "result_rule": "trim-lower-deduplicate-sort",
+                      "service": "normalize",
+                      "transaction": "t09"
+                    }
+                  },
+                  "kind": "data"
+                }
+              ],
+              "role": "agent"
+            }
+          }
+        }
+      ],
+      "executed_services": 0,
+      "elapsed_ms": 503
+    }
+  ],
+  "metrics": {
+    "baseline": {
+      "correct": 6,
+      "false_approvals": 3,
+      "false_rejections": 0
+    },
+    "candidate": {
+      "correct": 9,
+      "false_approvals": 0,
+      "false_rejections": 0
+    }
+  }
+}

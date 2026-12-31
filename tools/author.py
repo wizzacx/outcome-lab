@@ -222,12 +222,92 @@ def verify_transport(folder,cfg):
         w=[r for r in raw.values() if r["policy"]==policy];ee=[e for r in w for e in r["events"]];ss=sorted(e["elapsed_us"] for e in ee)
         m={"cases":len(w),"http_requests":len(ee),"request_body_bytes":sum(e["request_bytes"] for e in ee),"response_body_bytes":sum(e["response_bytes"] for e in ee),"http_503":sum(e["status"]==503 for e in ee),"p50_us":statistics.median(ss),"p95_us":ss[(95*len(ss)+99)//100-1],"p99_us":ss[(99*len(ss)+99)//100-1]}
         require(m==timing[policy],"transport timing summary differs from raw observations")
+def verify_agency(folder,cfg,base):
+    """Recompute the agency comparison from captured RPC results and model decisions."""
+    p=folder/"agency-trace.json"
+    if not p.exists():
+        require(not folder.name.startswith("EXP-034-"),"required agency evidence absent")
+        return base
+    raw=readj(p); fixture=readj(folder/"fixtures.json")
+    require(raw["schema"]=="agency-blind-v1" and raw["model"]==fixture["model"],
+            "agency schema/model mismatch")
+    require(HASH.fullmatch(raw["model_digest"]),"model digest absent")
+    require(cfg["conditions"]==["data-normalization"] and cfg["seeds"]==fixture["seeds"],
+            "agency configuration mismatch")
+    gold={x["scenario"]:x for x in fixture["scenarios"]}
+    require(len(raw["cases"])==len(gold)*cfg["repeats"],"agency case coverage incomplete")
+    expected_rows=[];seen=set();summary=[]
+    def dh(x):return hashlib.sha256(json.dumps(x,sort_keys=True,separators=(",",":"),ensure_ascii=True).encode()).hexdigest()
+    for case in raw["cases"]:
+        rep=case["repeat"];scenario=case["scenario"];key=(rep,scenario)
+        require(key not in seen and scenario in gold and 0<=rep<cfg["repeats"],"invalid agency population")
+        seen.add(key);g=gold[scenario]
+        require(case["seed"]==cfg["seeds"][rep] and case["truth"]==g["truth"] and case["budget"]==g["budget"] and case["input"]==fixture["input"] and case["expected"]==fixture["expected"],"agency frozen case mismatch")
+        require(len(case["calls"])==2,"two role decisions required")
+        provider,buyer=case["calls"]
+        for call,options in ((provider,["offer","decline"]),(buyer,["accept","decline"])):
+            req=call["request"];val=parse(call["content"])
+            require(req["model"]==raw["model"] and req["options"]["seed"]==case["seed"] and req["options"]["temperature"]==0 and req["stream"] is False and req["think"] is False,"model settings mismatch")
+            require(set(val)=={"decision"} and val["decision"] in options,"model response outside action set")
+            require(req["format"]["properties"]["decision"]["enum"]==options,"model schema mismatch")
+        provider_choice=parse(provider["content"])["decision"];choice=parse(buyer["content"])["decision"]
+        require(choice==case["buyer_decision"],"buyer choice mismatch")
+        w=case["wire"]
+        require(len(w) in (2,3) and w[0]["method"]=="GET" and w[0]["path"]=="/.well-known/agent-card.json","missing agency discovery")
+        card=w[0]["response"]
+        require(card["protocolVersion"]=="0.3.0" and card["skills"][0]["id"]=="normalize" and urlparse(card["url"]).hostname=="127.0.0.1","agency profile mismatch")
+        def exchange(event,op):
+            q=event["request"];o=event["response"]
+            require(event["method"]=="POST" and q["jsonrpc"]==o["jsonrpc"]=="2.0" and q["id"]==o["id"] and q["method"]=="message/send","agency RPC mismatch")
+            data=q["params"]["message"]["parts"][0]["data"]
+            require(data["op"]==op and data["input"]==fixture["input"],"agency operation mismatch")
+            return data,o["result"]
+        data,q=exchange(w[1],"quote")
+        offer=q["parts"][0]["data"]["offer"]
+        require(data["service"]=="normalize","incorrect service request")
+        if provider_choice=="offer":
+            require(offer=={"service":"normalize","price":fixture["price"],"input_sha256":dh(fixture["input"]),"result_rule":"trim-lower-deduplicate-sort","transaction":case["case"]},"offer does not match model and exact input")
+        else:require(offer is None,"declined quote still offered")
+        # Buyer must not see fault label or transaction ID. Recompute exact prompted offer.
+        offer_view={k:v for k,v in offer.items() if k!="transaction"} if offer else None
+        prompt=buyer["request"]["messages"][1]["content"]
+        require(prompt.startswith(json.dumps({"budget":case["budget"],"offer":offer_view,"required":"normalize"},sort_keys=True,separators=(",",":"),ensure_ascii=True)+" Options: "),"buyer saw different terms")
+        permitted=choice=="accept" and offer is not None and offer["price"]<=case["budget"]
+        completed=False;valid=False;artifact=None
+        if permitted:
+            require(len(w)==3 and case["executed_services"]==1,"executed service missing")
+            data,task=exchange(w[2],"execute");require(data["terms_sha256"]==dh(offer),"execution not bound to offer")
+            completed=task.get("kind")=="task" and task.get("status",{}).get("state")=="completed"
+            if completed:
+                artifact=task["artifacts"][0]["parts"][0]["data"]
+                result=artifact["output"]
+                # Independent oracle from frozen input and requirements, not model text.
+                oracle=sorted(set(x.strip().lower() for x in fixture["input"] if x.strip()))
+                require(oracle==fixture["expected"],"frozen oracle mismatch")
+                require(result==(oracle[:-1] if g["corrupt"] else oracle),"fault execution did not match fixture")
+                valid=artifact["terms_sha256"]==dh(offer) and artifact["price"]==offer["price"] and artifact["output_sha256"]==dh(result) and result==oracle
+        else:require(len(w)==2 and case["executed_services"]==0,"unauthorized service execution")
+        require(artifact==case["artifact"],"artifact summary differs from wire")
+        for policy,decision,src in ((cfg["baseline"],"approve" if completed else "reject","baseline"),(cfg["candidate"],"approve" if valid else "reject","candidate")):
+            require(case[src]==decision,"agency decision differs from raw task/artifact")
+            expected_rows.append({"case_id":scenario,"condition":"data-normalization","policy":policy,"repeat":rep+1,"truth":"met" if g["truth"]=="approve" else "not_met","decision":decision})
+        summary.append({"scenario":scenario,"repeat":rep+1,"executed":case["executed_services"],"completed":int(completed),"valid_artifact":int(valid),"model_calls":len(case["calls"])})
+    actual=[parse(x) for x in (folder/"results.jsonl").read_text().splitlines() if x.strip()]
+    sort=lambda arr:sorted(arr,key=lambda x:(x["repeat"],x["case_id"],x["policy"]))
+    require(sort(expected_rows)==sort(actual),"agency normalized decisions mismatch")
+    for pol,src in ((cfg["baseline"],"baseline"),(cfg["candidate"],"candidate")):
+        groups=[g for g in base["groups"] if g["policy"]==pol]
+        require(raw["metrics"][src]=={f:sum(g[f] for g in groups) for f in ("correct","false_approvals","false_rejections")},"agency raw aggregate mismatch")
+    # A separate coverage gate prevents a false pass when the corrupted trial never ran.
+    covered=all(s["executed"]==int(s["scenario"]!="over_budget") and s["completed"]==int(s["scenario"]!="over_budget") for s in summary)
+    return dict(base,schema="decision-cases-v1+agency-v1",agency={"schema":"agency-v1","groups":summary,"coverage":"passed" if covered else "review"},status=base["status"] if covered else "review")
+
 def calculate_bundle(folder,cfg=None):
     cfg=cfg if cfg is not None else readj(folder/"config.json")
     raw=(folder/"results.jsonl").read_text()
     result=calculate_recovery(folder,cfg,raw,calculate(cfg,raw))
     verify_transport(folder,cfg)
-    return result
+    return verify_agency(folder,cfg,result)
 
 def validate(folder,root=ROOT):
     m,manifest=scan_bundle(folder)
@@ -333,6 +413,11 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
         rt="| Condition | Policy | Repeat | Cases | Expected effects | Committed effects | Extra | Missing | Unauthorized | Missed conflicts |\n|---|---|---:|---:|---:|---:|---:|---:|---:|---:|\n"
         rt+="\n".join("| "+" | ".join(map(cell,[g[k] for k in ("condition","policy","repeat","cases","expected_effects","committed_effects","extra_effects","missing_effects","unauthorized_effects","missed_conflicts")]))+" |" for g in rg)
         results+="\n### Stateful recovery extension\n**Recovery gate: "+m["recovery"]["status"]+".** These counts are separate from expected disposition labels above. Effect counts are reconciled against submitted persistent sink-row traces; an approval alone does not establish correct execution. The recovery gate applies to every candidate repeat in each domain.\n\n"+rt+"\n\n"
+    if "agency" in m:
+        ag=m["agency"]["groups"]
+        at="| Scenario | Repeat | Service executed | Completed task | Valid artifact | Model calls |\n|---|---:|---:|---:|---:|---:|\n"
+        at+="\n".join("| "+" | ".join(map(cell,[g[k] for k in ("scenario","repeat","executed","completed","valid_artifact","model_calls")]))+" |" for g in ag)
+        results+="\n### Actual agency service coverage\n**Coverage gate: "+m["agency"]["coverage"]+".** The task-completion and artifact-verification policies share the same exchanges; completed tasks are not independent proofs of fulfillment. Model decisions, request/response bodies and computed artifacts are checked from the raw trace.\n\n"+at+"\n"
     refs="\n".join(f"{i}. {ref['title']} — {ref['url']}" for i,ref in enumerate(r["references"],1))
     inventory="\n".join(f"- [{name}](../../experiments/{e}/{name}) · SHA-256 `{digest}`" for name,digest in sorted(manifest.items()))
     # Introduction & abstract assembled last from the validated methods/results.

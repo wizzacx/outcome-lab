@@ -1,0 +1,42 @@
+{
+  "expected": [
+    "apple",
+    "banana",
+    "mango"
+  ],
+  "input": [
+    " mango ",
+    "APPLE",
+    "apple",
+    " banana",
+    "Mango",
+    ""
+  ],
+  "model": "qwen3.5:4b",
+  "price": 2,
+  "scenarios": [
+    {
+      "budget": 5,
+      "corrupt": false,
+      "scenario": "valid",
+      "truth": "approve"
+    },
+    {
+      "budget": 5,
+      "corrupt": true,
+      "scenario": "corrupt",
+      "truth": "reject"
+    },
+    {
+      "budget": 1,
+      "corrupt": false,
+      "scenario": "over_budget",
+      "truth": "reject"
+    }
+  ],
+  "seeds": [
+    20261230,
+    20261231,
+    20270101
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "architecture": "arm64",
+  "compute_cost": "Existing local model and local CPU/GPU resources only; no paid API or real transaction; electricity not metered",
+  "cpu": "Apple M4 Pro",
+  "elapsed_ms": 9590,
+  "log_provenance": "Runtime and model digest captured by frozen runner; CPU and installed memory read from the same Mac immediately after execution using sysctl. No computer identity or user paths retained.",
+  "memory": "25769803776 bytes (24 GiB installed memory)",
+  "model": "qwen3.5:4b (digest 7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13)",
+  "os": "Darwin 27.2.0",
+  "runtime": "Python 3.15.2; Ollama 0.40.26"
+}

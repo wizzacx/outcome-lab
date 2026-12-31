@@ -12,7 +12,7 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 </div>
 
-> **Research status: working loopback prototype.** The repository now contains reusable merchant/receiver HTTP processes and two ordinary clients, with actual pinned UCP capability negotiation and scoped synthetic commitments. The lab tests this infrastructure in bounded synthetic experiments. It is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
+> **Research status: working loopback prototype.** The repository now contains reusable merchant/receiver HTTP processes and two ordinary clients, with actual pinned UCP capability negotiation and scoped synthetic commitments. A separate local Ollama agency adapter now exchanges A2A-style quotes and delivers inspectable service artifacts. The lab tests this infrastructure in bounded synthetic experiments. It is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
 
 ## The problem
 
@@ -36,6 +36,7 @@ flowchart LR
 
 | Measured result | What it tells us | Evidence |
 | --- | --- | --- |
+| 9/9 vs 6/9 | Two local model-backed agencies transacted a real synthetic data service; checking accepted terms and content rejected all three incomplete completed tasks. | [EXP-034](case-studies/EXP-034-v1/index.md) |
 | 20/20 vs 12/20 | Two client implementations verified the bound-observation policy across actual loopback HTTP; both recorded all twelve expected effects per domain and repeat. | [EXP-033](case-studies/EXP-033-v1/index.md) |
 | 13/13 vs 4/13 | Commitment-bound verification outperformed receipt-only classification in each matched synthetic domain and repeat. | [EXP-031](case-studies/EXP-031-v1/index.md) |
 | 10 vs 14 actual mock effects | Local receiver-bound recovery avoided four extra effects per domain and repeat when responses were lost. | [EXP-032](case-studies/EXP-032-v1/index.md) |
@@ -45,7 +46,7 @@ These results concern constructed cases, not capable industry baselines or produ
 
 ## Run the infrastructure
 
-The [implementation](infrastructure/) and [draft transport contract](protocol/CONTRACT.md) are separate from the research reports. The service reuses the actual pinned UCP negotiation function rather than implementing it again; it does not claim full UCP compliance. Use the instructions in [infrastructure/README.md](infrastructure/README.md) to reproduce the synthetic local run.
+The [implementation](infrastructure/) and [draft transport contract](protocol/CONTRACT.md) are separate from the research reports. The service reuses the actual pinned UCP negotiation function rather than implementing it again; it does not claim full UCP compliance. Use the instructions in [infrastructure/README.md](infrastructure/README.md) to reproduce the synthetic local run and the [two agency experiment](experiments/EXP-034-v1/). The agency sample uses locally installed Ollama and an A2A v0.3-shaped subset; it is not full A2A SDK conformance.
 
 ## Try it and check the evidence
 
@@ -79,6 +80,7 @@ The [source and claim ledger](knowledge/README.md) records primary papers, concr
 
 - [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.
 - [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.
+- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.
 - [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.
 
 The candidate gap is **independently assessed fulfillment tied to an exact accepted promise across services under failure**. Existing work may already solve it; the project must demonstrate otherwise or pursue a compatible implementation.

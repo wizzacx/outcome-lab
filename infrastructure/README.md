@@ -14,3 +14,15 @@ python3 -B research-design/EXP-033-v1/run.py --implementation infrastructure --o
 ```
 
 The runner launches two service categories, delivers only synthetic grants, records HTTP events and actual sink rows, and compares candidate and signed-merchant baseline. No external services or real transactions are contacted. Use a new output directory for each run. This is research infrastructure with a narrow experimental contract, not a public standard or production security system.
+
+## Two model-backed service agencies
+
+[EXP-034](../experiments/EXP-034-v1/) is a working local buying agency and provider agency. It uses an existing Ollama model and A2A v0.3-shaped Agent Card, JSON-RPC messages and task artifacts. The provider actually normalizes synthetic data and the buyer checks the delivered result against the accepted quote. No paid APIs, real purchases, or external service calls. The agents share the same installed model; the transport is a narrow handwritten subset, not the official SDK.
+
+On a machine with idle Ollama and an already installed qwen3.5:4b model:
+
+```sh
+python3 infrastructure/agency_blind.py > agency-run.json
+```
+
+The original pilot is `agency_pilot.py`; its fault label leaked into the buyer prompt and the corrupted service was not executed. The blinded follow-up fixes that flaw; inspect the frozen source, raw role messages, RPC exchanges, metrics and coverage gate. Next: SDK-backed agencies and the durable service receiver under an authenticated commitment contract.

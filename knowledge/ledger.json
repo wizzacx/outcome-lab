@@ -164,6 +164,34 @@
       "claim": "The upstream suite explicitly checks unsupported versions, orphan extensions, highest common versions and operation relevance.",
       "impact": "Use upstream failure examples to derive actual architecture tests rather than inventing unsupported-version semantics. EXP-033 uses its own fixed cross-client cases for unsupported protocol and orphaned extension.",
       "boundary": "Upstream tests inspected, not executed: complete harness depends on generated schema artifacts and unavailable ucp-schema toolchain."
+    },
+    {
+      "id": "a2a-v03",
+      "revision": "8d57eba286de756176892518a8fc39b0ac2ccefb",
+      "url": "https://github.com/a2aproject/A2A/blob/8d57eba286de756176892518a8fc39b0ac2ccefb/docs/specification.md",
+      "sha256": "ce35a9f331ef3e679bc7834c98149d42129ab0b87d552bcb7446faa941d81329",
+      "bytes": 85298,
+      "title": "Agent2Agent v0.3 protocol specification",
+      "reviewed": "2026-12-30",
+      "depth": "versioned specification inspected; narrow handwritten subset exercised",
+      "locator": "§5 agent discovery and well-known Agent Card; §6 message, parts and artifact; §7 message/send; authentication requirements",
+      "claim": "Agent Cards describe capabilities, skills, endpoints and authentication; messages carry data parts and artifacts represent generated task outputs. The specification also addresses authentication.",
+      "impact": "Use existing agent messaging structures for buyer/provider interaction; add exact terms and deterministic artifact checking as application semantics, not new transport.",
+      "boundary": "Our stdlib loopback pilot uses a narrow synchronous subset without complete authentication, error handling or conformance. No claim the specification prevents verified artifacts."
+    },
+    {
+      "id": "a2a-sdk",
+      "revision": "b2d1b4b0353fc82be091435103a163f8a95f5344",
+      "url": "https://github.com/a2aproject/a2a-python/blob/b2d1b4b0353fc82be091435103a163f8a95f5344/README.md",
+      "sha256": "f3c8bde1f66c70d1f0cd0e9d95b1bee1515dbfd6e3b537b983d5b7ccb496298c",
+      "bytes": 6041,
+      "title": "Official Python SDK for A2A",
+      "reviewed": "2026-12-30",
+      "depth": "pinned README inspected",
+      "locator": "Compatibility matrix lines 43–51; install options lines 65–77; license line 123",
+      "claim": "The Apache-licensed SDK documents v1.0 transports with v0.3 compatibility mode and installable core/server extras.",
+      "impact": "Next compare actual SDK-backed independently runnable agents rather than maintain a handwritten transport. The current sample is a boundary test only.",
+      "boundary": "README only; SDK not installed or executed in EXP-034."
     }
   ],
   "hypotheses": [
@@ -336,6 +364,88 @@
         }
       ],
       "boundary": "Two local server domains, same-project independent Python and JS client programs, public fixture role keys and shared receiver observer, no full upstream conformance, independent organization, concurrency or production guarantee."
+    },
+    {
+      "study": "EXP-034-v1",
+      "claim": "In each of three seeded repeats the candidate correctly classified three of three agency cases versus two of three completed-task baseline cases. All three corrupt artifacts completed but did not satisfy the commitment; all three over-budget cases executed zero services. Each of nine exchanges recorded two model calls.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "bound-artifact"
+          },
+          "count": 3,
+          "equals": {
+            "correct": 3,
+            "cases": 3,
+            "false_approvals": 0
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "task-completion"
+          },
+          "count": 3,
+          "equals": {
+            "correct": 2,
+            "cases": 3,
+            "false_approvals": 1
+          }
+        },
+        {
+          "path": [
+            "agency",
+            "groups"
+          ],
+          "where": {
+            "scenario": "corrupt"
+          },
+          "count": 3,
+          "equals": {
+            "executed": 1,
+            "completed": 1,
+            "valid_artifact": 0,
+            "model_calls": 2
+          }
+        },
+        {
+          "path": [
+            "agency",
+            "groups"
+          ],
+          "where": {
+            "scenario": "valid"
+          },
+          "count": 3,
+          "equals": {
+            "executed": 1,
+            "completed": 1,
+            "valid_artifact": 1,
+            "model_calls": 2
+          }
+        },
+        {
+          "path": [
+            "agency",
+            "groups"
+          ],
+          "where": {
+            "scenario": "over_budget"
+          },
+          "count": 3,
+          "equals": {
+            "executed": 0,
+            "completed": 0,
+            "model_calls": 2
+          }
+        }
+      ],
+      "boundary": "Local synthetic model roles share one Ollama model; paired comparison of task-state vs artifact check on a fixed service, not comparison against official A2A SDK, no generalization or real financial transaction."
     }
   ]
 }

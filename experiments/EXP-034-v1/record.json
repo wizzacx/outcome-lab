@@ -1,0 +1,34 @@
+{
+  "assumptions": "All inputs and prices are synthetic, no currency or settlement is involved, and a simple deterministic oracle can independently recompute the exact requested transformation. The buyer and provider run separate role prompts in the same local model and process environment. The provider website address is known to the local harness, not discovered across the public Internet. The service type and terms are narrowly hard coded.",
+  "date": "2026-12-30",
+  "design_commit": "e64181525a6e26c68999b4f16646b4277266cb72",
+  "hypothesis": "A local buying agency and service agency can exchange a synthetic scoped offer and execute a real normalization tool. A deterministic check of the accepted terms and output should reject incomplete artifacts even if the task is marked completed.",
+  "id": "EXP-034",
+  "input_file": "fixtures.json",
+  "limitations": "The initial pilot is exploratory and does not exercise the intended corrupt artifact. The follow-up uses constructed inputs, a fixed provider and fixed price, same model and local thread based HTTP server, no independently operated agencies, no persistent ledger or cryptographic identity, no actual payment, and no production service discovery or full protocol conformance. The artifact check uses a complete deterministic oracle for a simple task; more complex services may not have such an oracle. No broad novelty, independent reproduction, scalability or general model reliability is established.",
+  "method": "The buying agency discovers a provider card over local HTTP then requests a scoped quote over the versioned agent messaging pattern. The provider model chooses to offer or decline a fixed price service. The buyer model chooses accept or decline against a synthetic budget. Deterministic scope checks gate execution. The provider runs a real list cleaning function and returns a structured task artifact. Compare task completion alone with exact terms, artifact hash and independently recomputed expected output checks on the same exchanges. The initial pilot leaked the fault label through the transaction identifier; its corrupted case was declined before execution. Preserve the pilot trace and freeze the follow-up that removes transaction identifiers from the model prompt before execution. Check actual execution coverage separately so an untested fault cannot be interpreted as success.",
+  "next_hypothesis": "Use the official free agent messaging SDK and a public tool protocol in separate independently runnable agency processes, compose them with the existing durable merchant and receiver layer, add authenticated delegated spending scope and observer evidence, and test a second service with less trivial verification. Compare integration friction and concurrency against a competent existing baseline.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can a pair of model backed agencies use an existing agent messaging structure to exchange a real service artifact while preserving bounded authorization and distinguishing completed tasks from fulfilled commitments?",
+  "references": [
+    {
+      "title": "A2A v0.3 specification (pinned release source)",
+      "url": "https://github.com/a2aproject/A2A/blob/8d57eba286de756176892518a8fc39b0ac2ccefb/docs/specification.md"
+    },
+    {
+      "title": "Official A2A Python SDK compatibility documentation (pinned source)",
+      "url": "https://github.com/a2aproject/a2a-python/blob/b2d1b4b0353fc82be091435103a163f8a95f5344/README.md"
+    },
+    {
+      "title": "Ollama structured outputs",
+      "url": "https://docs.ollama.com/capabilities/structured-outputs"
+    }
+  ],
+  "related_work": "The published Agent to Agent protocol already supports a discoverable agent card, capability information, messages, tasks and artifacts. Its official Python library has compatibility support for the messaging version used here. The prototype manually implements a narrow synchronous subset and retains agent messaging rather than creating a new transport. Structured model outputs provide an action proposal; they do not establish authorization or outcome truth. This is an application-level comparison, not a benchmark against the official SDK or evidence that the existing protocol cannot carry verified artifacts.",
+  "revision": 1,
+  "run_command": "python3 run.py > agency-trace.json",
+  "source_commit": "e64181525a6e26c68999b4f16646b4277266cb72",
+  "source_file": "run.py",
+  "source_license": "Project-generated source publicly disclosed by authorization; no project-wide license selected. No upstream code copied into this experiment.",
+  "title": "Model backed agencies transact a bounded data service"
+}
