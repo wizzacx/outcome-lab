@@ -1,4 +1,4 @@
-const {falseApproval:f,votePolicies:v}=require('./lab.js');
+const {falseApproval:f,votePolicies:v}=require('./site/lab.js');
 const assert=require('node:assert/strict');
 for(const [shared,expectedPercent] of [[0,.008],[.1,.3272],[.5,1.604],[1,3.2]]) {
   assert(Math.abs(f(.95,shared)*100-expectedPercent)<1e-10);

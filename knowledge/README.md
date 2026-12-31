@@ -1,0 +1,189 @@
+# Source and claim ledger
+
+Updated 2026-12-30. This is not independent peer review. It identifies exactly what was read or inspected and what it changes. A pinned file digest verifies bytes, not truth; the release workflow checks local numerical assertions, not the correctness of natural-language inference.
+
+## External evidence
+
+### okfctl · okfctl — Chris West
+
+[Primary source](https://github.com/cwest/okfctl/blob/c7471ce8be2bfefcb067413a179b56456d5f9c5d/README.md) · c7471ce8be2bfefcb067413a179b56456d5f9c5d · documentation inspected · reviewed 2026-12-30
+
+**Location:** README lines 9–17, 28–48, 58–81, 95 onward
+
+**Source claim (paraphrased):** The documented CLI validates Markdown knowledge bundles, detects missing cross-references in strict linting, and records source IDs for citations.
+
+**Research impact:** Adopt source identifiers, cross-references and a failing CI check. Use its organization and runnable quickstart as the repository quality target.
+
+**Limit:** README inspection only; we have not installed or run okfctl or claimed OKF conformance.
+
+SHA-256 of inspected file: `8e1f44d8ff08a6e1cd2864309d385bbf957b6875aaf54a1e877dac87965358bb`
+
+### ucp-reference · UCP reference implementation
+
+[Primary source](https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/README.md) · 803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e · documentation inspected · reviewed 2026-12-30
+
+**Location:** reference/README.md lines 1–26, 177–218, 270–302
+
+**Source claim (paraphrased):** The in-tree example derives operations from a business profile, negotiates capabilities, supports REST and MCP, validates payloads and replays matching idempotency keys.
+
+**Research impact:** Use the pinned example and its conformance cases as a competent baseline for discovery, schema negotiation and transport. Do not introduce a competing discovery protocol without a measured need.
+
+**Limit:** Read source documentation at exact revision; upstream make check has not been run by us. Draft-coupled, in-memory example.
+
+SHA-256 of inspected file: `0bd90e96ccdb8c796ad860b0045ccbe7d9559b4d4212f87afde0333f9d1a3940`
+
+### ucp-samples · UCP merchant sample
+
+[Primary source](https://github.com/Universal-Commerce-Protocol/samples/blob/34c6ca8cbb03f42aeb1af40a5ca536580958c04b/README.md) · 34c6ca8cbb03f42aeb1af40a5ca536580958c04b · documentation inspected · reviewed 2026-12-30
+
+**Location:** README lines 19–64, Current Samples
+
+**Source claim (paraphrased):** The repository documents an existing transitional Python Flower Shop with a FastAPI/SQLite server and client; the larger Sample Store is described as forthcoming.
+
+**Research impact:** Inspect and exercise the existing local sample, not a nonexistent full-stack store. Compare integration code and error cases against relevant UCP schemas.
+
+**Limit:** Transitional sample targets 2026-04-08; no third-party checkout executed and no upstream tests run here.
+
+SHA-256 of inspected file: `0766112ae1645974162d19867fd825d837487fe959a2c2184ae91c55ab749b24`
+
+### acp · Agentic Commerce Protocol — checkout schema
+
+[Primary source](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout.yaml) · 7fdd78df677a94dce04c770644b0fbbb1401272b · schema inspected · reviewed 2026-12-30
+
+**Location:** Checkout create responses lines 78–109; components.responses lines 464–496
+
+**Source claim (paraphrased):** The versioned checkout schema defines replayed success, in-flight collisions and conflicting idempotency payloads.
+
+**Research impact:** Do not describe retry handling as absent from ACP. Compare a capable schema-matching baseline with receiver-side service completion.
+
+**Limit:** Schema inspection only, not a merchant conformance result.
+
+SHA-256 of inspected file: `2a0aa239b4aed50732461d9b7e443ad98d5c2d3431277899433ead07cbd4fc55`
+
+### acp-webhook · Agentic Commerce Protocol — order webhook schema
+
+[Primary source](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout_webhook.yaml) · 7fdd78df677a94dce04c770644b0fbbb1401272b · schema inspected · reviewed 2026-12-30
+
+**Location:** lines 8–43, 77–153; order_update examples
+
+**Source claim (paraphrased):** Signed merchant webhook events include order and fulfillment state; order progress is not absent from ACP.
+
+**Research impact:** Compare signed merchant order snapshots with separately justified evidence; do not equate a merchant assertion with independent observation.
+
+**Limit:** Not a claim that ACP cannot express additional evidence; no live webhook or signature test.
+
+SHA-256 of inspected file: `10f84a9a20658d1990bd514017c8ad8494d8c65bd30568f476da1883b747c1c9`
+
+### attestation · in-toto Attestation Framework — Statement v1
+
+[Primary source](https://github.com/in-toto/attestation/blob/e3812a5945cb419e3829a416ea7fbed3e725bae2/spec/v1/statement.md) · e3812a5945cb419e3829a416ea7fbed3e725bae2 · schema inspected · reviewed 2026-12-30
+
+**Location:** lines 1–24, 34–61
+
+**Source claim (paraphrased):** An attestation statement relates a typed predicate to an identified subject; the subject is intended to remain immutable.
+
+**Research impact:** Compare a commitment digest as the subject of an existing attestation shape and use a different domain predicate rather than inventing an evidence envelope.
+
+**Limit:** Specification inspection only; no claim of standard-conformant implementation or physical truth.
+
+SHA-256 of inspected file: `cbe684a18b812b8b613d9202eb43b2ea24477f91a2ad6ca5be935185a455ebea`
+
+### kudu · Apache Kudu retry and failover design
+
+[Primary source](https://github.com/apache/kudu/blob/ccdb6dab8887d19c4e5402ecff61a925f0e4153c/docs/design-docs/rpc-retry-and-failover.md) · ccdb6dab8887d19c4e5402ecff61a925f0e4153c · design inspected · reviewed 2026-12-30
+
+**Location:** Motivation and problem breakdown, lines 23–35; Design options lines 37–65
+
+**Source claim (paraphrased):** The design explicitly derives four retry problems from RIFL: request identity, durable completion information, locating completion after retry, and cleanup.
+
+**Research impact:** Extend recovery tests to include state relocation, record reclamation and bounded retry windows. EXP-032 is a known-mechanism local test, not a novel retry algorithm.
+
+**Limit:** Design document review, not proof of current Kudu runtime guarantees; Kudu has not been executed.
+
+SHA-256 of inspected file: `87623394d8a879e448914a50f7481e1ca0d79904f82c690f4495ba6137a42815`
+
+### xing2001 · Xing, Wan, Rustogi & Singh — A Commitment-Based Approach for Business Process Interoperation
+
+[Primary source](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf) · IEICE E84-D(10), October 2001 · paper sections read · reviewed 2026-12-30
+
+**Location:** Abstract and Introduction, pp. 1324–1325
+
+**Source claim (paraphrased):** The paper describes heterogeneous autonomous business partners, commitment manipulation and revision, a service-agreement metamodel and persistent dynamic re-execution.
+
+**Research impact:** Withdraw any suggestion that decentralized business commitments and revisions are themselves novel. Compare explicit commitment lifecycle states and exception semantics before drafting ours.
+
+**Limit:** Read abstract and introductory contribution description; did not reproduce its implementation or establish whether contemporary systems use it.
+
+### telang-singh · Telang & Singh — Specifying and Verifying Cross-Organizational Business Models: An Agent-Oriented Approach
+
+[Primary source](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/TSC-12-business.pdf) · Author-hosted manuscript, accepted 2010 per manuscript · paper sections read · reviewed 2026-12-30
+
+**Location:** Abstract and Introduction, pp. 1–2
+
+**Source claim (paraphrased):** The authors describe declarative commitments, mapping to operational models, temporal model checking and a quote-to-cash evaluation.
+
+**Research impact:** Separate promised business outcomes from particular message ordering; evaluate whether existing commitment patterns and model checking already supply the semantics we need.
+
+**Limit:** Reviewed abstract and introductory claims, not all formal proofs or evaluation data; no replica run.
+
+### rifl2015 · Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency
+
+[Primary source](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf) · SOSP 2015 · paper sections read · reviewed 2026-12-30
+
+**Location:** Abstract, Section 3; author's Stanford publication list
+
+**Source claim (paraphrased):** RIFL uses an execution identity and durable completion metadata associated with data so retried calls can recover the prior result; leasing controls completion-record reclamation.
+
+**Research impact:** Use RIFL as recovery prior art and test bounded cleanup and retry behavior. Do not assert novelty for downstream deduplication.
+
+**Limit:** Paper review, not reproduced performance; distributed data operations have different assumptions from physical service fulfillment.
+
+## Local measured claims
+
+Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
+
+### EXP-031-v1
+
+**Claim:** All six candidate groups classified thirteen of thirteen; all six receipt-only groups classified four of thirteen.
+
+**Limit:** Two synthetic domains and three deterministic repeats; not external reproduction.
+
+[Metrics](../experiments/EXP-031-v1/metrics.json) · [Manifest](../experiments/EXP-031-v1/manifest.json) · [Case study](../case-studies/EXP-031-v1/index.md)
+
+Metrics SHA-256: `56061c0284d0109c0278d0a0712615dbf94c3fa172b138bfc0abc525f47e8c35`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-032-v1
+
+**Claim:** Each of six candidate recovery groups committed ten effects; each of six merchant-local recovery groups committed fourteen effects for ten expected.
+
+**Limit:** Local SQLite sink and subprocess faults, not independent deployed merchants; known recovery mechanism.
+
+[Metrics](../experiments/EXP-032-v1/metrics.json) · [Manifest](../experiments/EXP-032-v1/manifest.json) · [Case study](../case-studies/EXP-032-v1/index.md)
+
+Metrics SHA-256: `db22439a048ebe91ac098f485c390d9fedd246eae8e96a6deff1bdb967c67071`
+
+Structured checks are in [ledger.json](ledger.json).
+
+## Open hypotheses
+
+### H-01 — Unproved
+
+A standards-compatible profile could bind heterogeneous service commitments to independently assessed outcome evidence and safely recover from uncertainty with less integration effort.
+
+**Test:** Compare a capable existing transport and attestation composition against an explicit commitment-bound profile across service domains; count integration mappings, test errors and record effect counts.
+
+Source IDs: xing2001, telang-singh, ucp-reference, ucp-samples, acp, acp-webhook, attestation, kudu
+
+### H-02 — Unproved
+
+The opt-in button might provide a reusable integration surface across service categories without requiring central AI.
+
+**Test:** Use two separately coded clients and merchant implementations, measure discovery, authorization and full lifecycle conformance, then test concurrency and integration effort.
+
+Source IDs: ucp-reference, ucp-samples
+
+## How to verify
+
+From the repository root: `python3 tools/knowledge.py --check`, `python3 tools/author.py --check`, `python3 tools/architecture.py --check`. For pinned GitHub files use the linked commit's raw file and compare SHA-256. No outside implementation has yet been executed by this source audit. Report incorrect interpretations or missing citations through GitHub Issues. No claim receives independent credibility simply because CI passes.

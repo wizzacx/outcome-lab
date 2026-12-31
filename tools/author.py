@@ -350,17 +350,17 @@ def publish(root,bundles):
         r,c,h,m,manifest,lock=d;e=f.name
         report=markdown(f,d);dest=root/"case-studies"/e
         write(dest/"index.md",report);write(dest/"metrics.json",jtext(m));write(dest/"artifact-lock.json",jtext({"manifest_sha256":lock}))
-        write(root/(e+".html"),simple_html(report,e,r["title"]))
+        write(root/"site"/(e+".html"),simple_html(report,e,r["title"]))
         primary=[g for g in m["groups"] if g["policy"]==c["gate"]["policy"] and g["condition"]==c["gate"]["condition"]]
         recent.append({"id":r["id"],"revision":r["revision"],"title":r["title"],"original_status":m["status"],"source_release":e,"summary":f"Primary candidate correct decisions: {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)}/{primary[0]['cases']} per repeat. Gate: {m['status']}."+((" "+recovery_summary(m,c)) if "recovery" in m else ""),"limitations":r["limitations"],"next":r["next_hypothesis"],"path":f"case-studies/{e}/","html":e+".html"})
     latest={}
     for r in recent:
         if r["id"] not in latest or r["revision"]>latest[r["id"]]["revision"]:latest[r["id"]]=r
     for e,r in latest.items():
-        write(root/(e+".html"),(root/r["html"]).read_text())
+        write(root/"site"/(e+".html"),(root/"site"/r["html"]).read_text())
     write(root/"catalog.json",jtext(legacy+sorted(latest.values(),key=lambda x:int(x["id"].split("-")[1]))))
     marker='<!-- AUTHOR:NEW-CASES:START -->';end='<!-- AUTHOR:NEW-CASES:END -->'
-    p=root/"index.html";s=p.read_text();require(s.count(marker)==s.count(end)==1,"homepage author markers absent")
+    p=root/"site"/"index.html";s=p.read_text();require(s.count(marker)==s.count(end)==1,"homepage author markers absent")
     items=[]
     for r in sorted(latest.values(),key=lambda x:int(x["id"].split("-")[1]),reverse=True):
         items.append(f'<article class="entry"><div class="meta">{html.escape(r["id"])} rev {r["revision"]} · {html.escape(r["original_status"])}</div><h3><a href="{r["html"]}">{html.escape(r["title"])} →</a></h3><p>{html.escape(r["summary"])}</p><p class="limit"><strong>Boundary:</strong> {html.escape(r["limitations"])}</p></article>')
@@ -370,7 +370,7 @@ def publish(root,bundles):
     write(root/"RESEARCH_INDEX.md","# Research index\n\nHistorical EXP-001–030 are retrospective records with partial artifact evidence; see [catalog](catalog.json).\n\n## Evidence-bound versioned releases\n\n"+("\n".join(f"- [{r['source_release']} — {r['title']}](case-studies/{r['source_release']}/index.md): {r['original_status']}" for r in recent) if recent else "No new evidence-complete submission has been imported yet.")+"\n")
     # Deterministic ZIP ordering and timestamps, no private files.
     with zipfile.ZipFile(root/"research-archive.zip","w",zipfile.ZIP_DEFLATED) as z:
-        files=[p for p in (root/"case-studies").rglob("*") if p.is_file()]+[root/x for x in ("README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","catalog.json","RESEARCH_INDEX.md","lab.js","demo-test.cjs")]
+        files=[p for p in (root/"case-studies").rglob("*") if p.is_file()]+[root/x for x in ("README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","catalog.json","RESEARCH_INDEX.md","site/lab.js","demo-test.cjs")]
         for f,_ in bundles:files.extend(p for p in f.iterdir() if p.is_file())
         for f in sorted(files):
             info=zipfile.ZipInfo(f.relative_to(root).as_posix(),(2020,1,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
@@ -378,16 +378,21 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    fixed=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","architecture.json","ARCHITECTURE.md","paper-spec.html","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","catalog.json","research-archive.zip",".nojekyll"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html"]
+    for x in site_files:
+        p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
+    fixed=["architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]
     for x in fixed:
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
+    for x in ("knowledge/README.md","knowledge/ledger.json","docs/EXECUTIVE_OVERVIEW.md","docs/README.md"):
+        p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");target=dest/x;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
     for i in range(1,31):
-        e=f"EXP-{i:03d}";shutil.copy2(root/(e+".html"),dest/(e+".html"))
+        e=f"EXP-{i:03d}";shutil.copy2(root/"site"/(e+".html"),dest/(e+".html"))
         for name in ("index.md","metrics.json"):
             p=root/"case-studies"/e/name;target=dest/"case-studies"/e/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
     for f,d in bundles:
         e=f.name;r=d[0]
-        for name in (e+".html",r["id"]+".html"):shutil.copy2(root/name,dest/name)
+        for name in (e+".html",r["id"]+".html"):shutil.copy2(root/"site"/name,dest/name)
         for name in ("index.md","metrics.json","artifact-lock.json"):
             p=root/"case-studies"/e/name;target=dest/"case-studies"/e/name;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
         shutil.copytree(f,dest/"experiments"/e)

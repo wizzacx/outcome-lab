@@ -1,0 +1,243 @@
+{
+  "schema": "outcome-knowledge-v1",
+  "as_of": "2026-12-30",
+  "sources": [
+    {
+      "id": "okfctl",
+      "revision": "c7471ce8be2bfefcb067413a179b56456d5f9c5d",
+      "url": "https://github.com/cwest/okfctl/blob/c7471ce8be2bfefcb067413a179b56456d5f9c5d/README.md",
+      "sha256": "8e1f44d8ff08a6e1cd2864309d385bbf957b6875aaf54a1e877dac87965358bb",
+      "bytes": 14047,
+      "title": "okfctl — Chris West",
+      "reviewed": "2026-12-30",
+      "depth": "documentation inspected",
+      "locator": "README lines 9–17, 28–48, 58–81, 95 onward",
+      "claim": "The documented CLI validates Markdown knowledge bundles, detects missing cross-references in strict linting, and records source IDs for citations.",
+      "impact": "Adopt source identifiers, cross-references and a failing CI check. Use its organization and runnable quickstart as the repository quality target.",
+      "boundary": "README inspection only; we have not installed or run okfctl or claimed OKF conformance."
+    },
+    {
+      "id": "ucp-reference",
+      "revision": "803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e",
+      "url": "https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/README.md",
+      "sha256": "0bd90e96ccdb8c796ad860b0045ccbe7d9559b4d4212f87afde0333f9d1a3940",
+      "bytes": 14282,
+      "title": "UCP reference implementation",
+      "reviewed": "2026-12-30",
+      "depth": "documentation inspected",
+      "locator": "reference/README.md lines 1–26, 177–218, 270–302",
+      "claim": "The in-tree example derives operations from a business profile, negotiates capabilities, supports REST and MCP, validates payloads and replays matching idempotency keys.",
+      "impact": "Use the pinned example and its conformance cases as a competent baseline for discovery, schema negotiation and transport. Do not introduce a competing discovery protocol without a measured need.",
+      "boundary": "Read source documentation at exact revision; upstream make check has not been run by us. Draft-coupled, in-memory example."
+    },
+    {
+      "id": "ucp-samples",
+      "revision": "34c6ca8cbb03f42aeb1af40a5ca536580958c04b",
+      "url": "https://github.com/Universal-Commerce-Protocol/samples/blob/34c6ca8cbb03f42aeb1af40a5ca536580958c04b/README.md",
+      "sha256": "0766112ae1645974162d19867fd825d837487fe959a2c2184ae91c55ab749b24",
+      "bytes": 5865,
+      "title": "UCP merchant sample",
+      "reviewed": "2026-12-30",
+      "depth": "documentation inspected",
+      "locator": "README lines 19–64, Current Samples",
+      "claim": "The repository documents an existing transitional Python Flower Shop with a FastAPI/SQLite server and client; the larger Sample Store is described as forthcoming.",
+      "impact": "Inspect and exercise the existing local sample, not a nonexistent full-stack store. Compare integration code and error cases against relevant UCP schemas.",
+      "boundary": "Transitional sample targets 2026-04-08; no third-party checkout executed and no upstream tests run here."
+    },
+    {
+      "id": "acp",
+      "revision": "7fdd78df677a94dce04c770644b0fbbb1401272b",
+      "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout.yaml",
+      "sha256": "2a0aa239b4aed50732461d9b7e443ad98d5c2d3431277899433ead07cbd4fc55",
+      "bytes": 113758,
+      "title": "Agentic Commerce Protocol — checkout schema",
+      "reviewed": "2026-12-30",
+      "depth": "schema inspected",
+      "locator": "Checkout create responses lines 78–109; components.responses lines 464–496",
+      "claim": "The versioned checkout schema defines replayed success, in-flight collisions and conflicting idempotency payloads.",
+      "impact": "Do not describe retry handling as absent from ACP. Compare a capable schema-matching baseline with receiver-side service completion.",
+      "boundary": "Schema inspection only, not a merchant conformance result."
+    },
+    {
+      "id": "acp-webhook",
+      "revision": "7fdd78df677a94dce04c770644b0fbbb1401272b",
+      "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout_webhook.yaml",
+      "sha256": "10f84a9a20658d1990bd514017c8ad8494d8c65bd30568f476da1883b747c1c9",
+      "bytes": 10991,
+      "title": "Agentic Commerce Protocol — order webhook schema",
+      "reviewed": "2026-12-30",
+      "depth": "schema inspected",
+      "locator": "lines 8–43, 77–153; order_update examples",
+      "claim": "Signed merchant webhook events include order and fulfillment state; order progress is not absent from ACP.",
+      "impact": "Compare signed merchant order snapshots with separately justified evidence; do not equate a merchant assertion with independent observation.",
+      "boundary": "Not a claim that ACP cannot express additional evidence; no live webhook or signature test."
+    },
+    {
+      "id": "attestation",
+      "revision": "e3812a5945cb419e3829a416ea7fbed3e725bae2",
+      "url": "https://github.com/in-toto/attestation/blob/e3812a5945cb419e3829a416ea7fbed3e725bae2/spec/v1/statement.md",
+      "sha256": "cbe684a18b812b8b613d9202eb43b2ea24477f91a2ad6ca5be935185a455ebea",
+      "bytes": 2492,
+      "title": "in-toto Attestation Framework — Statement v1",
+      "reviewed": "2026-12-30",
+      "depth": "schema inspected",
+      "locator": "lines 1–24, 34–61",
+      "claim": "An attestation statement relates a typed predicate to an identified subject; the subject is intended to remain immutable.",
+      "impact": "Compare a commitment digest as the subject of an existing attestation shape and use a different domain predicate rather than inventing an evidence envelope.",
+      "boundary": "Specification inspection only; no claim of standard-conformant implementation or physical truth."
+    },
+    {
+      "id": "kudu",
+      "revision": "ccdb6dab8887d19c4e5402ecff61a925f0e4153c",
+      "url": "https://github.com/apache/kudu/blob/ccdb6dab8887d19c4e5402ecff61a925f0e4153c/docs/design-docs/rpc-retry-and-failover.md",
+      "sha256": "87623394d8a879e448914a50f7481e1ca0d79904f82c690f4495ba6137a42815",
+      "bytes": 13629,
+      "title": "Apache Kudu retry and failover design",
+      "reviewed": "2026-12-30",
+      "depth": "design inspected",
+      "locator": "Motivation and problem breakdown, lines 23–35; Design options lines 37–65",
+      "claim": "The design explicitly derives four retry problems from RIFL: request identity, durable completion information, locating completion after retry, and cleanup.",
+      "impact": "Extend recovery tests to include state relocation, record reclamation and bounded retry windows. EXP-032 is a known-mechanism local test, not a novel retry algorithm.",
+      "boundary": "Design document review, not proof of current Kudu runtime guarantees; Kudu has not been executed."
+    },
+    {
+      "id": "xing2001",
+      "title": "Xing, Wan, Rustogi & Singh — A Commitment-Based Approach for Business Process Interoperation",
+      "revision": "IEICE E84-D(10), October 2001",
+      "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf",
+      "sha256": null,
+      "reviewed": "2026-12-30",
+      "depth": "paper sections read",
+      "locator": "Abstract and Introduction, pp. 1324–1325",
+      "claim": "The paper describes heterogeneous autonomous business partners, commitment manipulation and revision, a service-agreement metamodel and persistent dynamic re-execution.",
+      "impact": "Withdraw any suggestion that decentralized business commitments and revisions are themselves novel. Compare explicit commitment lifecycle states and exception semantics before drafting ours.",
+      "boundary": "Read abstract and introductory contribution description; did not reproduce its implementation or establish whether contemporary systems use it."
+    },
+    {
+      "id": "telang-singh",
+      "title": "Telang & Singh — Specifying and Verifying Cross-Organizational Business Models: An Agent-Oriented Approach",
+      "revision": "Author-hosted manuscript, accepted 2010 per manuscript",
+      "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/TSC-12-business.pdf",
+      "sha256": null,
+      "reviewed": "2026-12-30",
+      "depth": "paper sections read",
+      "locator": "Abstract and Introduction, pp. 1–2",
+      "claim": "The authors describe declarative commitments, mapping to operational models, temporal model checking and a quote-to-cash evaluation.",
+      "impact": "Separate promised business outcomes from particular message ordering; evaluate whether existing commitment patterns and model checking already supply the semantics we need.",
+      "boundary": "Reviewed abstract and introductory claims, not all formal proofs or evaluation data; no replica run."
+    },
+    {
+      "id": "rifl2015",
+      "title": "Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency",
+      "revision": "SOSP 2015",
+      "url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf",
+      "sha256": null,
+      "reviewed": "2026-12-30",
+      "depth": "paper sections read",
+      "locator": "Abstract, Section 3; author's Stanford publication list",
+      "claim": "RIFL uses an execution identity and durable completion metadata associated with data so retried calls can recover the prior result; leasing controls completion-record reclamation.",
+      "impact": "Use RIFL as recovery prior art and test bounded cleanup and retry behavior. Do not assert novelty for downstream deduplication.",
+      "boundary": "Paper review, not reproduced performance; distributed data operations have different assumptions from physical service fulfillment."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "H-01",
+      "statement": "A standards-compatible profile could bind heterogeneous service commitments to independently assessed outcome evidence and safely recover from uncertainty with less integration effort.",
+      "sources": [
+        "xing2001",
+        "telang-singh",
+        "ucp-reference",
+        "ucp-samples",
+        "acp",
+        "acp-webhook",
+        "attestation",
+        "kudu"
+      ],
+      "status": "unproved",
+      "test": "Compare a capable existing transport and attestation composition against an explicit commitment-bound profile across service domains; count integration mappings, test errors and record effect counts."
+    },
+    {
+      "id": "H-02",
+      "statement": "The opt-in button might provide a reusable integration surface across service categories without requiring central AI.",
+      "sources": [
+        "ucp-reference",
+        "ucp-samples"
+      ],
+      "status": "unproved",
+      "test": "Use two separately coded clients and merchant implementations, measure discovery, authorization and full lifecycle conformance, then test concurrency and integration effort."
+    }
+  ],
+  "measurements": [
+    {
+      "study": "EXP-031-v1",
+      "claim": "All six candidate groups classified thirteen of thirteen; all six receipt-only groups classified four of thirteen.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "bound-evidence"
+          },
+          "count": 6,
+          "equals": {
+            "correct": 13,
+            "cases": 13
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "receipt-only"
+          },
+          "count": 6,
+          "equals": {
+            "correct": 4,
+            "cases": 13
+          }
+        }
+      ],
+      "boundary": "Two synthetic domains and three deterministic repeats; not external reproduction."
+    },
+    {
+      "study": "EXP-032-v1",
+      "claim": "Each of six candidate recovery groups committed ten effects; each of six merchant-local recovery groups committed fourteen effects for ten expected.",
+      "checks": [
+        {
+          "path": [
+            "recovery",
+            "groups"
+          ],
+          "where": {
+            "policy": "bound-idempotent-sink"
+          },
+          "count": 6,
+          "equals": {
+            "committed_effects": 10,
+            "expected_effects": 10,
+            "extra_effects": 0
+          }
+        },
+        {
+          "path": [
+            "recovery",
+            "groups"
+          ],
+          "where": {
+            "policy": "merchant-local-only"
+          },
+          "count": 6,
+          "equals": {
+            "committed_effects": 14,
+            "expected_effects": 10,
+            "extra_effects": 4
+          }
+        }
+      ],
+      "boundary": "Local SQLite sink and subprocess faults, not independent deployed merchants; known recovery mechanism."
+    }
+  ]
+}

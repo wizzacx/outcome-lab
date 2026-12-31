@@ -29,6 +29,7 @@ jobs:
         run: |
           python3 tools/author.py --check
           python3 tools/architecture.py --check
+          python3 tools/knowledge.py --check
   build:
     needs: validate
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -42,9 +43,10 @@ jobs:
         run: |
           python3 tools/author.py --publish
           python3 tools/architecture.py --publish
+          python3 tools/knowledge.py --publish
       - name: Commit versioned generated case studies
         run: |
-          git add -- case-studies catalog.json index.html research-archive.zip RESEARCH_INDEX.md ARCHITECTURE.md architecture.html 'EXP-*.html'
+          git add -- case-studies catalog.json site research-archive.zip RESEARCH_INDEX.md ARCHITECTURE.md knowledge/README.md
           if ! git diff --cached --quiet; then
             git -c user.name='research-author[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'docs: generate evidence-validated case studies'
             git push origin HEAD:main

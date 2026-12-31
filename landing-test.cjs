@@ -1,6 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict');
-const {initial,advance,presentation,receipt,services,scenarios}=require('./landing.js');
+const {initial,advance,presentation,receipt,services,scenarios}=require('./site/landing.js');
 for(const service of Object.keys(services)) for(const scenario of scenarios){
   let s=initial(service,scenario);assert.equal(s.effects,0);assert.equal(s.step,0);assert.throws(()=>receipt(s));
   for(let step=1;step<=6;step++){
