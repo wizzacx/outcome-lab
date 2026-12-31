@@ -1,0 +1,65 @@
+{
+  "domains": [
+    "invoice-validation"
+  ],
+  "schemas": {
+    "invoice-validation": {
+      "type": "object",
+      "required": [
+        "invoice",
+        "total"
+      ],
+      "properties": {
+        "invoice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "documents": {
+    "invoice-validation": {
+      "invoice": "demo-invoice",
+      "total": -1
+    }
+  },
+  "expected": {
+    "invoice-validation": {
+      "domain": "invoice-validation",
+      "valid": false,
+      "errors": [
+        {
+          "path": "/total",
+          "rule": "minimum"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "success",
+      "truth": "met",
+      "expected_effects": 1
+    },
+    {
+      "id": "tamper",
+      "truth": "not_met",
+      "expected_effects": 1
+    },
+    {
+      "id": "missing-observation",
+      "truth": "unknown",
+      "expected_effects": 1
+    }
+  ],
+  "clients": [
+    "python-sdk",
+    "typescript-sdk"
+  ],
+  "repeats": 3
+}

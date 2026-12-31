@@ -55,7 +55,7 @@ def serve_receiver(args):
         """Validate a synthetic document against the scoped schema and persist one idempotent result."""
         return receiver(args.db,args.authority,fixture["schemas"],terms,document,grant)
     uvicorn.run(sdk.streamable_http_app(json_response=True,stateless_http=True),host="127.0.0.1",port=args.port,log_level="warning")
-def serve_provider(args):
+def serve_provider(args, extra_routes=()):
     import uvicorn
     from mcp import Client
     from mcp.client.streamable_http import streamable_http_client
@@ -133,7 +133,7 @@ def serve_provider(args):
         capabilities=p.AgentCapabilities(streaming=False),default_input_modes=["application/json"],default_output_modes=["application/json"],
         skills=[p.AgentSkill(id="schema-check",name="Schema validation",description="Return a deterministic validation report",tags=["validation"])])
     handler=DefaultRequestHandler(Provider(),InMemoryTaskStore(),card)
-    app=Starlette(routes=create_agent_card_routes(card)+create_jsonrpc_routes(handler,"/rpc"))
+    app=Starlette(routes=create_agent_card_routes(card)+create_jsonrpc_routes(handler,"/rpc")+list(extra_routes))
     uvicorn.run(app,host="127.0.0.1",port=args.port,log_level="warning")
 def observe(args):
     # The observer key is generated inside this distinct short-lived process.
