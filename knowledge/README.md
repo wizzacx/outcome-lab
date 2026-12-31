@@ -620,6 +620,18 @@ Metrics SHA-256: `06d666fbc11c33c0f4593f912080612427d02a1470658285670576d4dd3550
 
 Structured checks are in [ledger.json](ledger.json).
 
+### EXP-042-v1
+
+**Claim:** Direct and envelope both classified all seventy-two actual matched cases correctly, each with thirty-six durable effects and no unauthorized effects. Both used the complete in-toto gate; no correctness advantage of packaging.
+
+**Limit:** Same service/verification engines, matched actual local SDK exchanges and separate witness HTTP sources. Not independent organizations or physical fulfillment.
+
+[Metrics](../experiments/EXP-042-v1/metrics.json) · [Manifest](../experiments/EXP-042-v1/manifest.json) · [Case study](../case-studies/EXP-042-v1/index.md)
+
+Metrics SHA-256: `86dd2f5153976b731b2f2bf7771ea22efe076d21606be1be5065616c73b1110e`
+
+Structured checks are in [ledger.json](ledger.json).
+
 ## Open hypotheses
 
 ### H-01 — Unproved

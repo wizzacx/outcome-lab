@@ -1,6 +1,6 @@
 # Research reference index
 
-**100 distinct external references** (100 URL spellings), 39 reviewed ledger entries, 3 additional bibliographic checks, 41 study records.
+**101 distinct external references** (101 URL spellings), 39 reviewed ledger entries, 3 additional bibliographic checks, 42 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -378,12 +378,13 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **URL:** [https://in-toto.io/docs/specs/](https://in-toto.io/docs/specs/)
 
 **Role(s):** candidate / design reference, versioned experiment citation
-**Study references:** EXP-031-v1
+**Study references:** EXP-031-v1, EXP-042-v1
 
 **Recorded at:**
 - [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 26)
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 14)
 - [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/5)
+- [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/5)
 
 ### REF-3d4143b24f94 — in-toto verification documentation
 
@@ -650,16 +651,18 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-033-v1/client.py](../experiments/EXP-033-v1/client.py) (protocol identifier in implementation; line 11)
 - [experiments/EXP-033-v1/service.py](../experiments/EXP-033-v1/service.py) (protocol identifier in implementation; line 31)
 
-### REF-07c3361977f8 — A2A protocol and SDK
+### REF-07c3361977f8 — A2A Python SDK
 
 **Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
 
 **URL:** [https://github.com/a2aproject/a2a-python](https://github.com/a2aproject/a2a-python)
 
-**Role(s):** documentation reference
+**Role(s):** documentation reference, versioned experiment citation
+**Study references:** EXP-042-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 131)
+- [README.md](../README.md) (documentation reference; line 135)
+- [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/3)
 
 ### REF-3b7b3ffa0ed2 — A2A Python SDK 1.4.1
 
@@ -707,7 +710,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 130)
+- [README.md](../README.md) (documentation reference; line 134)
 
 ### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
 
@@ -803,7 +806,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 132)
+- [README.md](../README.md) (documentation reference; line 136)
 
 ### REF-89013046099c — in-toto Attestation Framework — Statement v1
 
@@ -855,6 +858,18 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 12)
+
+### REF-b275ec28fddd — MCP Python SDK
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk)
+
+**Role(s):** versioned experiment citation
+**Study references:** EXP-042-v1
+
+**Recorded at:**
+- [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/4)
 
 ### REF-23dbe5cd4460 — MCP Python SDK 2.4.1
 
@@ -1123,7 +1138,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 130)
+- [README.md](../README.md) (documentation reference; line 134)
 
 ### REF-4fd048848f57 — UCP reference negotiation checks and regression examples
 
@@ -1194,7 +1209,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-032-v1, EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 132)
+- [README.md](../README.md) (documentation reference; line 136)
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 40)
 - [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/2)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/4)
@@ -1236,7 +1251,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 129)
+- [README.md](../README.md) (documentation reference; line 133)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/7)
 
@@ -1274,9 +1289,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [jcs](README.md#jcs):** primary source or installed upstream implementation inspected and exercised in preliminary checks · RFC 8785. Only generated inputs and strict local validation subset tested.
 
-**Role(s):** reviewed ledger source
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-042-v1
 
 **Recorded at:**
+- [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/1)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/27)
 
 ### REF-1c6a1cf4e259 — JWT Best Current Practices
@@ -1288,10 +1305,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Ledger [jwt-bcp](README.md#jwt-bcp):** primary specification or documentation reviewed; bounded method exercised · RFC 8725. No full conformance, production deployment or cross-organization trust claim.
 
 **Role(s):** reviewed ledger source, versioned experiment citation
-**Study references:** EXP-038-v1
+**Study references:** EXP-038-v1, EXP-042-v1
 
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/0)
+- [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/22)
 
 ### REF-91994435c327 — OAuth Rich Authorization Requests
@@ -1303,10 +1321,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Ledger [rar](README.md#rar):** primary specification or documentation reviewed; bounded method exercised · RFC 9396. No full conformance, production deployment or cross-organization trust claim.
 
 **Role(s):** reviewed ledger source, versioned experiment citation
-**Study references:** EXP-038-v1
+**Study references:** EXP-038-v1, EXP-042-v1
 
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/1)
+- [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/0)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/23)
 
 ### REF-35323998a0a9 — ODRL Information Model
@@ -1690,6 +1709,15 @@ Versioned studies point to their structured record citations plus other authored
 - [http://www.w3.org/ns/odrl/2/](http://www.w3.org/ns/odrl/2/) · REF-9cca8b373805
 - [Authelia OAuth2 provider authorization details](https://github.com/authelia/oauth2-provider/tree/2ed833ace30e226bac9a82202345a6a2511e1199) · REF-df807bb58a27
 - [http://www.w3.org/2001/XMLSchema#](http://www.w3.org/2001/XMLSchema#) · REF-ff40d4d876c8
+
+### EXP-042-v1
+
+- [A2A Python SDK](https://github.com/a2aproject/a2a-python) · REF-07c3361977f8
+- [JWT Best Current Practices](https://www.rfc-editor.org/rfc/rfc8725.html) · REF-1c6a1cf4e259
+- [in-toto specifications](https://in-toto.io/docs/specs/) · REF-7679305a1d66
+- [OAuth Rich Authorization Requests](https://www.rfc-editor.org/rfc/rfc9396.html) · REF-91994435c327
+- [JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785.html) · REF-953dba0851e1
+- [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) · REF-b275ec28fddd
 
 ## Historical citations without public URLs
 60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.

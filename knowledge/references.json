@@ -1,14 +1,14 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 100,
+    "exact_url_spellings": 101,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
     "reviewed_ledger_entries": 39,
-    "studies": 41,
-    "unique_references": 100,
-    "versioned_experiment_records": 9
+    "studies": 42,
+    "unique_references": 101,
+    "versioned_experiment_records": 10
   },
   "historical_source_records": [
     {
@@ -3070,13 +3070,15 @@
     },
     {
       "experiments": [
-        "EXP-031-v1"
+        "EXP-031-v1",
+        "EXP-042-v1"
       ],
       "id": "REF-7679305a1d66",
       "key": "https://in-toto.io/docs/specs",
       "kind": "documentation / guidance",
       "labels": [
         "in-toto",
+        "in-toto specification",
         "in-toto specifications"
       ],
       "ledger_records": [],
@@ -3107,6 +3109,15 @@
           "label": "in-toto specifications",
           "location": "/references/5",
           "path": "experiments/EXP-031-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://in-toto.io/docs/specs/",
+          "experiment": "EXP-042-v1",
+          "generated_report": "case-studies/EXP-042-v1/index.md",
+          "label": "in-toto specification",
+          "location": "/references/5",
+          "path": "experiments/EXP-042-v1/record.json",
           "role": "versioned experiment citation"
         }
       ],
@@ -3959,11 +3970,14 @@
       ]
     },
     {
-      "experiments": [],
+      "experiments": [
+        "EXP-042-v1"
+      ],
       "id": "REF-07c3361977f8",
       "key": "https://github.com/a2aproject/a2a-python",
       "kind": "repository / source",
       "labels": [
+        "A2A Python SDK",
         "A2A protocol and SDK"
       ],
       "ledger_records": [],
@@ -3974,16 +3988,26 @@
           "context": "- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.",
           "experiment": null,
           "label": "A2A protocol and SDK",
-          "location": "line 131",
+          "location": "line 135",
           "path": "README.md",
           "role": "documentation reference"
+        },
+        {
+          "cited_url": "https://github.com/a2aproject/a2a-python",
+          "experiment": "EXP-042-v1",
+          "generated_report": "case-studies/EXP-042-v1/index.md",
+          "label": "A2A Python SDK",
+          "location": "/references/3",
+          "path": "experiments/EXP-042-v1/record.json",
+          "role": "versioned experiment citation"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
       "roles": [
-        "documentation reference"
+        "documentation reference",
+        "versioned experiment citation"
       ],
-      "title": "A2A protocol and SDK",
+      "title": "A2A Python SDK",
       "urls": [
         "https://github.com/a2aproject/a2a-python"
       ]
@@ -4118,7 +4142,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "ACP",
-          "location": "line 130",
+          "location": "line 134",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -4455,7 +4479,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "in-toto attestation",
-          "location": "line 132",
+          "location": "line 136",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -4627,6 +4651,38 @@
       "title": "Machine Payments Protocol",
       "urls": [
         "https://github.com/tempoxyz/mpp-specs/blob/main/README.md"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-042-v1"
+      ],
+      "id": "REF-b275ec28fddd",
+      "key": "https://github.com/modelcontextprotocol/python-sdk",
+      "kind": "repository / source",
+      "labels": [
+        "MCP Python SDK"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/modelcontextprotocol/python-sdk",
+          "experiment": "EXP-042-v1",
+          "generated_report": "case-studies/EXP-042-v1/index.md",
+          "label": "MCP Python SDK",
+          "location": "/references/4",
+          "path": "experiments/EXP-042-v1/record.json",
+          "role": "versioned experiment citation"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "versioned experiment citation"
+      ],
+      "title": "MCP Python SDK",
+      "urls": [
+        "https://github.com/modelcontextprotocol/python-sdk"
       ]
     },
     {
@@ -5580,7 +5636,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "UCP reference implementation",
-          "location": "line 130",
+          "location": "line 134",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -5989,7 +6045,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "RIFL",
-          "location": "line 132",
+          "location": "line 136",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -6147,7 +6203,7 @@
           "context": "- [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.",
           "experiment": null,
           "label": "Xing et al. (2001)",
-          "location": "line 129",
+          "location": "line 133",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -6251,7 +6307,9 @@
       ]
     },
     {
-      "experiments": [],
+      "experiments": [
+        "EXP-042-v1"
+      ],
       "id": "REF-953dba0851e1",
       "key": "https://www.rfc-editor.org/rfc/rfc8785.html",
       "kind": "standard / recommendation",
@@ -6277,6 +6335,15 @@
       "occurrences": [
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc8785.html",
+          "experiment": "EXP-042-v1",
+          "generated_report": "case-studies/EXP-042-v1/index.md",
+          "label": "JSON Canonicalization Scheme",
+          "location": "/references/1",
+          "path": "experiments/EXP-042-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8785.html",
           "experiment": null,
           "label": "JSON Canonicalization Scheme",
           "location": "/sources/27",
@@ -6286,7 +6353,8 @@
       ],
       "review_status": "ledger-reviewed (see depth and boundary)",
       "roles": [
-        "reviewed ledger source"
+        "reviewed ledger source",
+        "versioned experiment citation"
       ],
       "title": "JSON Canonicalization Scheme",
       "urls": [
@@ -6295,7 +6363,8 @@
     },
     {
       "experiments": [
-        "EXP-038-v1"
+        "EXP-038-v1",
+        "EXP-042-v1"
       ],
       "id": "REF-1c6a1cf4e259",
       "key": "https://www.rfc-editor.org/rfc/rfc8725.html",
@@ -6331,6 +6400,15 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc8725.html",
+          "experiment": "EXP-042-v1",
+          "generated_report": "case-studies/EXP-042-v1/index.md",
+          "label": "JWT Best Current Practices",
+          "location": "/references/2",
+          "path": "experiments/EXP-042-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8725.html",
           "experiment": null,
           "label": "JWT Best Current Practices",
           "location": "/sources/22",
@@ -6350,7 +6428,8 @@
     },
     {
       "experiments": [
-        "EXP-038-v1"
+        "EXP-038-v1",
+        "EXP-042-v1"
       ],
       "id": "REF-91994435c327",
       "key": "https://www.rfc-editor.org/rfc/rfc9396.html",
@@ -6382,6 +6461,15 @@
           "label": "OAuth Rich Authorization Requests",
           "location": "/references/1",
           "path": "experiments/EXP-038-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc9396.html",
+          "experiment": "EXP-042-v1",
+          "generated_report": "case-studies/EXP-042-v1/index.md",
+          "label": "OAuth Rich Authorization Requests",
+          "location": "/references/0",
+          "path": "experiments/EXP-042-v1/record.json",
           "role": "versioned experiment citation"
         },
         {
@@ -7315,6 +7403,18 @@
         "REF-ff40d4d876c8"
       ],
       "status": "research design / implementation mention only; no published experiment reference record"
+    },
+    {
+      "experiment": "EXP-042-v1",
+      "references": [
+        "REF-07c3361977f8",
+        "REF-1c6a1cf4e259",
+        "REF-7679305a1d66",
+        "REF-91994435c327",
+        "REF-953dba0851e1",
+        "REF-b275ec28fddd"
+      ],
+      "status": "recorded versioned study sources; check per-source review depth"
     }
   ]
 }
