@@ -172,9 +172,9 @@ Re-run from repository root (Python 3.12):
 ```sh
 python -m venv .venv-kernel
 . .venv-kernel/bin/activate
-python -m pip install -r research-design/EXP-038-v1/kernel-requirements.txt
+python -m pip install -r infrastructure/requirements.txt
 python -B research-design/EXP-038-v1/run.py --implementation infrastructure --legacy experiments/EXP-033-v1/service.py --output /tmp/outcome-kernel-new
 python tools/kernel_regression.py /tmp/outcome-kernel-new
 ```
 
-Use a new output directory for every run. The historical results will vary with scheduling; the candidate invariant is mandatory in every domain and repeat. The runner binds local test-only role keys and starts actual HTTP processes; no credentials or external services are required. Inspect the signed raw request histories and observed rows and compare the results with the archived evidence. This is a local transaction safety test, not a claim of independent organizations or physical fulfillment.
+Use a new output directory for every run. Reproduction erratum: the frozen EXP-038 dependency file pins the signing packages but omitted the pre-existing UCP JSON Schema dependency from an ambient environment. Install the aggregate infrastructure requirements (including jsonschema) or both archived kernel and EXP-033 requirements; frozen evidence remains unchanged. The historical results will vary with scheduling; the candidate invariant is mandatory in every domain and repeat. The runner binds local test-only role keys and starts actual HTTP processes; no credentials or external services are required. Inspect the signed raw request histories and observed rows and compare the results with the archived evidence. This is a local transaction safety test, not a claim of independent organizations or physical fulfillment.

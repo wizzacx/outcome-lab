@@ -62,7 +62,7 @@ jobs:
       - name: Re-run adverse commitment and receiver races
         run: |
           python3 -m venv "$RUNNER_TEMP/outcome-kernel"
-          "$RUNNER_TEMP/outcome-kernel/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r research-design/EXP-038-v1/kernel-requirements.txt
+          "$RUNNER_TEMP/outcome-kernel/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r infrastructure/requirements.txt
           "$RUNNER_TEMP/outcome-kernel/bin/python" -B research-design/EXP-038-v1/run.py --implementation infrastructure --legacy experiments/EXP-033-v1/service.py --output "$RUNNER_TEMP/kernel-results"
           "$RUNNER_TEMP/outcome-kernel/bin/python" tools/kernel_regression.py "$RUNNER_TEMP/kernel-results"
       - uses: actions/setup-go@v6
