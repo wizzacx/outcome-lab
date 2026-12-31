@@ -4,6 +4,8 @@
 
 ### One button. Any agent. A traceable outcome.
 
+**Project lead: Mayank Badole**
+
 Researching a provider-neutral way for software to discover what businesses offer,<br>act with permission, and verify that an agreed service was actually delivered.
 
 [**Explore the lab**](https://wizzacx.github.io/outcome-lab/) · [Architecture](https://wizzacx.github.io/outcome-lab/architecture.html) · [Sources & claims](https://wizzacx.github.io/outcome-lab/knowledge.html) · [Executive guide](docs/EXECUTIVE_OVERVIEW.md)
@@ -108,6 +110,6 @@ The first documented loopback exchange now works. Next: compare against a comple
 
 [Full executive guide](docs/EXECUTIVE_OVERVIEW.md) · [Research decisions](RESEARCH_DECISIONS.md) · [Research index](RESEARCH_INDEX.md) · [Contribution guide](CONTRIBUTING.md) · [Security boundaries](SECURITY.md) · [Download research record](research-archive.zip)
 
-A public repository is not automatically open-source licensed. No project license has yet been selected; inspect and reproduce within rights granted by applicable law. Third-party materials retain their respective terms.
+**Copyright © 2026 Mayank Badole. All rights reserved** in original project materials to the extent that he holds those rights. Public access is not an open-source license. See [LICENSE](LICENSE) for the scope of this notice and [third-party terms](infrastructure/THIRD_PARTY.md) for separately licensed components. Existing legal rights and permissions are unaffected.
 
 <sub>Outcome Commons is a research programme. Outcome Lab is the original experiment environment.</sub>

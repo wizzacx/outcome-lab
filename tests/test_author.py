@@ -91,7 +91,7 @@ class GateTests(unittest.TestCase):
         self.assertEqual(a.verify_legacy(a.ROOT),30)
     def test_publication_in_disposable_fixture(self):
         # Copy just the public assets and historic reports, not working private artifacts.
-        for name in ("site/index.html","catalog.json","README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","site/lab.js","demo-test.cjs"):
+        for name in ("LICENSE","site/index.html","catalog.json","README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","site/lab.js","demo-test.cjs"):
             (self.root/name).parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(a.ROOT/name,self.root/name)
         for k in range(1,31):
@@ -101,6 +101,9 @@ class GateTests(unittest.TestCase):
         bundles=a.all_bundles(self.root);a.publish(self.root,bundles)
         self.assertIn("EXP-031-v1", (self.root/"site"/"index.html").read_text())
         self.assertTrue((self.root/"case-studies"/"EXP-031-v1"/"index.md").is_file())
+        import zipfile
+        with zipfile.ZipFile(self.root/"research-archive.zip") as z:
+            self.assertEqual(z.read("LICENSE"),(self.root/"LICENSE").read_bytes())
         before=a.sha(self.root/"research-archive.zip");a.publish(self.root,a.all_bundles(self.root));self.assertEqual(before,a.sha(self.root/"research-archive.zip"))
         self.assertEqual(len(a.readj(self.root/"catalog.json")),31)
 if __name__=="__main__":unittest.main()

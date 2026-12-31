@@ -13,4 +13,4 @@ We welcome reproducibility reports, prior-art corrections, falsifying examples a
 
 Run the commands in [README.md](README.md). New experiments require a matching architecture entry and numerical claim check. A source claim requires its primary URL, revision, reviewed location, review depth, design impact and evidence boundary. CI catches missing references and mismatched numbers; humans must still review interpretation and scientific merit.
 
-Do not post passwords, private keys, personal data, real commerce records, or private local archives. Use synthetic fixtures. If you propose source code, identify its origin and applicable license; do not assume this public repository currently grants reuse rights.
+Do not post passwords, private keys, personal data, real commerce records, or private local archives. Use synthetic fixtures. If you propose source code, identify its origin and applicable license; do not assume this public repository grants general reuse rights. See [LICENSE](LICENSE). Third-party licenses and permissions remain in force.

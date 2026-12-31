@@ -1,0 +1,25 @@
+Outcome Commons — Copyright and reservation of rights
+
+Copyright © 2026 Mayank Badole. All rights reserved in the original
+Outcome Commons materials to the extent that Mayank Badole holds those rights.
+
+No general open-source or other reuse license is granted for those materials.
+Public availability of this repository and its research site does not, by
+itself, grant permission to reproduce, modify, redistribute, sublicense, or
+commercialize protected project materials. Obtain separate permission from
+the applicable rights holder where required.
+
+Nothing in this notice limits rights provided by applicable law, GitHub's
+Terms of Service (including public repository viewing and forking), or a
+separately applicable license or permission.
+
+Third-party materials remain subject to their own copyright notices and
+license terms. In particular, the upstream UCP negotiation implementation
+and its copies in experiment bundles remain Apache-2.0-licensed; see
+infrastructure/THIRD_PARTY.md, infrastructure/UCP-LICENSE.txt and the
+corresponding bundle notices. This reservation does not supersede those
+licenses, transfer third-party rights, or assert copyright or patent rights
+over ideas, facts, standards, or material not protectable under applicable law.
+
+Project lead and rights contact: Mayank Badole
+Project repository: https://github.com/wizzacx/outcome-lab

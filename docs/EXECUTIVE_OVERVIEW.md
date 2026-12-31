@@ -1,6 +1,8 @@
 # Outcome Commons
 ### Research toward an Internet of Verifiable Outcomes
 
+**Project lead:** Mayank Badole
+
 [**Architecture and progress**](../ARCHITECTURE.md) · [Visual architecture map](https://wizzacx.github.io/outcome-lab/architecture.html) · [Explore the research lab](https://wizzacx.github.io/outcome-lab/) · [Try an interactive experiment](https://wizzacx.github.io/outcome-lab/lab.html) · [Read the technical case studies](https://wizzacx.github.io/outcome-lab/#experiments) · [Research standard](../PAPER_SPEC.md) · [Download the research record](../research-archive.zip)
 
 > **Mission:** Investigate whether independent AI agents and software can understand each other's intentions, make clear commitments, complete work together, and provide trustworthy evidence that the promised outcome actually happened.
@@ -132,7 +134,7 @@ The browser simulation runs locally in your browser and calculates an explicitly
 - [Public website](https://wizzacx.github.io/outcome-lab/) — reader-friendly interface.
 - [Download archive](../research-archive.zip) — retrospective report sources and metric summaries.
 
-Original raw experiment files remain private until reviewed for safety, licensing and identifying details. Public availability does not imply an open-source license has been selected; no reuse rights beyond applicable law are asserted.
+Original raw experiment files remain private until reviewed for safety, licensing and identifying details. Public availability does not grant a general open-source license. See the [copyright and reservation of rights](../LICENSE) for original project materials and the separate terms for third-party materials.
 
 ## 7. How the science works
 
