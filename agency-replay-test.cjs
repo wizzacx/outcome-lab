@@ -23,3 +23,9 @@ for(const c of sdk.cases){
  if(x.scenario==='concurrent-retry'){assert.ok(frame(x,3).chips.includes('Replays: 1'));}
 }
 console.log('SDK replay: all 48 captured transactions and actual retries checked.');
+const portal=require('./experiments/EXP-036-v1/portal-trace.json');
+for(const c of portal.cases){
+ const x={kind:'sdk',portal:true,domain:c.client,scenario:c.case,repeat:c.repeat-1,skill:'Schema validation',offer:c.offer,budget:c.grant.body.max_cost,executed:1,states:[c.task.status.state],replays:0,artifact:c.task.artifacts[0].parts[0].data,expected:fixtures.expected['invoice-validation'],truth:gold[c.case],baseline:c.baseline,candidate:c.candidate};
+ assert.match(frame(x,0).title,/website/);assert.ok(outcome(x,x.candidate).correct);assert.ok(frame(x,4).title);
+}
+console.log('Portal replay: all 18 actual SDK peer cases checked.');

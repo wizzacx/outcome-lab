@@ -1,0 +1,8 @@
+{
+ "baseline":"task-completion","candidate":"bound-observation","conditions":["python-sdk","typescript-sdk"],"deterministic":true,"repeats":3,"seeds":[36036,36036,36036],
+ "inputs":"One frozen invoice below the schema minimum; three service-evidence cases per SDK and repeat, plus a separate browser flow each repeat. Shared actual SDK exchange for both decision policies.",
+ "generator":"python run.py --implementation . --output NEW_DIRECTORY",
+ "model_settings":"None. Python a2a-sdk 1.4.1 and official TypeScript SDK 1.3.0; MCP 2.4.1; Chromium automated by Playwright; fixed synthetic authority; no model inference.",
+ "uncertainty_method":"Fixed constructed case grid and repeated deterministic disposition checks; timing is descriptive only, no independent population inference.",
+ "gate":{"condition":"python-sdk","policy":"bound-observation","min_correct":3,"max_false_approvals":0,"max_false_rejections":0,"max_deferrals":1}
+}

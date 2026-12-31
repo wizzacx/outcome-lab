@@ -54,7 +54,7 @@ def scan_bundle(folder):
     require(len(names)<=30,"too many files; use a reviewed schema")
     for name,digest in manifest.items():
         slug(name,"artifact filename")
-        require(name.endswith((".json",".jsonl",".txt",".md",".py",".csv",".yaml",".yml",".js",".ts",".cjs",".log")), "artifact must be inspectable text")
+        require(name.endswith((".json",".jsonl",".txt",".md",".py",".csv",".yaml",".yml",".js",".ts",".cjs",".mjs",".log")), "artifact must be inspectable text")
         p=folder/name;check_public(p)
         require(type(digest) is str and HASH.fullmatch(digest) and sha(p)==digest,f"{name}: hash mismatch")
     check_public(folder/"manifest.json")
@@ -443,12 +443,126 @@ def verify_sdk_agency(folder,cfg,base):
     status=base["status"] if all(g["correct"]==g["cases"] and g["false_approvals"]==g["false_rejections"]==0 for g in all_candidate) else "review"
     return dict(base,schema="decision-cases-v1+sdk-agency-v1",sdk={"groups":coverage,"a2a":payload(r["wire"]),"mcp":payload(r["mcp_wire"]),"timing":timing,"total_observed_effects":len(obs)},status=status)
 
+def verify_portal(folder,cfg,base):
+    """Recompute portal interoperability coverage from actual SDK wire and signed rows."""
+    p=folder/"portal-trace.json"
+    if not p.exists():
+        require(not folder.name.startswith("EXP-036-"),"required merchant portal trace absent")
+        return base
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+    from cryptography.exceptions import InvalidSignature
+    def norm(v):
+        if type(v) is dict:return {k:norm(x) for k,x in v.items()}
+        if type(v) is list:return [norm(x) for x in v]
+        if type(v) is float and v.is_integer():return int(v)
+        return v
+    def canonical(v):return json.dumps(norm(v),sort_keys=True,separators=(",",":"),ensure_ascii=True,allow_nan=False).encode()
+    def digest(v):return hashlib.sha256(canonical(v)).hexdigest()
+    def proof(key,packet):
+        try:
+            Ed25519PublicKey.from_public_bytes(bytes.fromhex(key)).verify(bytes.fromhex(packet["signature"]),canonical(packet["body"]))
+            return packet["body"]
+        except (KeyError,ValueError,TypeError,InvalidSignature):return None
+    r=readj(p);f=readj(folder/"fixtures.json")
+    require(r["schema"]=="merchant-portal-v1" and r["runtime"]["packages"]["a2a-sdk"]=="1.4.1" and r["runtime"]["packages"]["mcp"]=="2.4.1" and r["runtime"]["typescript_sdk"]=="1.3.0","portal SDK/runtime mismatch")
+    require(HASH.fullmatch(r["authority_public"]) and HASH.fullmatch(r["observer_public"]) and r["authority_public"]!=r["observer_public"],"portal trust keys not distinct")
+    domain="invoice-validation";doc=f["documents"][domain];expected=f["expected"][domain]
+    modes={c["id"]:c["truth"] for c in f["cases"]}
+    require(modes=={"success":"met","tamper":"not_met","missing-observation":"unknown"} and cfg["conditions"]==f["clients"]==["python-sdk","typescript-sdk"] and cfg["repeats"]==f["repeats"],"unexpected portal fixture grid")
+    obs={}
+    for packet in r["observations"]:
+        a=proof(r["observer_public"],packet)
+        require(a and a["transaction"] not in obs and a["report"]==expected and a["report_sha256"]==digest(expected),"portal signed effect mismatch")
+        obs[a["transaction"]]=packet
+    mcp={}
+    for w in r["mcp_wire"]:
+        q,a=w["request"],w["response"]
+        require(w["path"]=="/mcp" and w["status"]==200 and q["jsonrpc"]==a["jsonrpc"]=="2.0" and q["id"]==a["id"],"portal MCP wire mismatch")
+        require(q["params"]["_meta"]["io.modelcontextprotocol/protocolVersion"]=="2026-07-28","portal MCP protocol mismatch")
+        mcp.setdefault(w["transaction"],[]).append(w)
+    used=set();rows=[];coverage=[];seen=set()
+    def card(w):
+        response=w["response"]
+        require(w["method"]=="GET" and w["path"]=="/.well-known/agent-card.json" and w["status"]==200 and response["skills"][0]["id"]=="schema-check","portal card fetch failed")
+        interface=response["supportedInterfaces"][0]
+        require(interface["protocolBinding"]=="JSONRPC" and interface["protocolVersion"]=="1.0" and re.fullmatch(r"http://127\.0\.0\.1:\d+/rpc",interface["url"]),"portal card interface mismatch")
+    def rpc(w,tx,op,task,body):
+        q,a=w["request"],w["response"]
+        require(w["method"]=="POST" and w["path"]=="/rpc" and w["status"]==200 and q["jsonrpc"]==a["jsonrpc"]=="2.0" and q["id"]==a["id"] and q["method"]=="SendMessage","portal RPC mismatch")
+        msg=q["params"]["message"]
+        require(msg["messageId"]==tx+"-"+op and norm(msg["parts"][0]["data"])==body and norm(a["result"]["task"])==norm(task),"portal SDK extracted task or request differs from wire")
+        require(task["status"]["state"]=="TASK_STATE_COMPLETED","portal completed task missing")
+    def execution(tx,offer,grant,task,changed):
+        require(tx not in used,"portal transaction reused");used.add(tx)
+        require(offer=={"transaction":tx,"domain":domain,"service":"schema-check","cost":2,"input_sha256":digest(doc)},"portal exact terms differ")
+        g=proof(r["authority_public"],grant)
+        require(g and g["aud"]=="outcome-schema-receiver" and g["transaction"]==tx and g["terms_sha256"]==digest(offer) and g["max_cost"]==2,"portal signed scope mismatch")
+        ww=mcp.get(tx,[])
+        require([w["request"]["method"] for w in ww]==["server/discover","tools/list","tools/call"] and all(w["a2a_message"]==tx+"-execute" for w in ww),"missing MCP discovery/listing/execution")
+        require("2026-07-28" in ww[0]["response"]["result"]["supportedVersions"] and [t["name"] for t in ww[1]["response"]["result"]["tools"]]==["perform"],"portal MCP capabilities mismatch")
+        q=ww[2]["request"]["params"];a=ww[2]["response"]["result"]
+        require(q["name"]=="perform" and q["arguments"]=={"terms":offer,"document":doc,"grant":grant},"portal MCP arguments diverge")
+        tool=a.get("structuredContent")
+        if tool is None:tool=parse(a["content"][0]["text"])
+        require(tool["state"]=="done" and tool["replayed"] is False and tool["report"]==expected and type(tool["checked_at"]) is int and 0<g["expires"]-tool["checked_at"]<=120,"portal authorized effect or expiry differs")
+        art=task["artifacts"][0]["parts"][0]["data"];report={"domain":domain,"valid":True,"errors":[]} if changed else expected
+        require(art["tool"]==tool and art["mcp"]["version"]=="2026-07-28" and art["mcp"]["tools"]==["perform"] and art["report"]==report and art["report_sha256"]==digest(report) and art["terms_sha256"]==digest(offer),"portal task artifact or injected change differs")
+        packet=obs.get(tx)
+        require(packet and packet["body"]["terms_sha256"]==digest(offer),"portal final signed row missing")
+        return packet,art
+    for c in r["cases"]:
+        condition,rep,mode=c["client"],c["repeat"],c["case"]
+        k=(condition,rep,mode)
+        require(condition in cfg["conditions"] and 1<=rep<=cfg["repeats"] and mode in modes and k not in seen,"portal peer case grid differs")
+        seen.add(k);tx=f"{condition}-{rep}-{mode}";require(c["transaction"]==tx and c["authority_public"]==r["authority_public"],"portal peer identity differs")
+        require(c["link"]=="/.well-known/agent-card.json","same-origin link absent")
+        ww=c["wire"];require(len(ww)==5 and ww[0]["method"]=="GET" and ww[0]["path"]=="/" and ww[0]["status"]==200 and '<link rel="alternate" type="application/json" title="A2A Agent Card" href="/.well-known/agent-card.json">' in ww[0]["response"],"website card link not captured")
+        card(ww[1]);offer=c["offer"];grant=c["grant"]
+        rpc(ww[2],tx,"quote",c["quote"],{"op":"quote","transaction":tx,"domain":domain,"document":doc})
+        require(c["quote"]["artifacts"][0]["parts"][0]["data"]["offer"]==offer,"portal quote extraction differs")
+        require(ww[3]["method"]=="POST" and ww[3]["path"]=="/demo/authorize" and ww[3]["status"]==200 and ww[3]["request"]==offer and ww[3]["response"]=={"grant":grant,"authority_public":r["authority_public"]},"portal local issuer wire differs")
+        rpc(ww[4],tx,"execute",c["task"],{"op":"execute","terms":offer,"document":doc,"grant":grant,"fault":"tamper" if mode=="tamper" else ""})
+        packet,art=execution(tx,offer,grant,c["task"],mode=="tamper")
+        provided=None if mode=="missing-observation" else packet
+        require(c["receiver_observation"]==packet and c["delivered_observation"]==provided,"portal observation delivery differs")
+        a=proof(r["observer_public"],provided) if provided else None
+        candidate="defer" if a is None else ("approve" if a["report"]==art["report"]==expected and a["report_sha256"]==art["report_sha256"] and a["terms_sha256"]==art["terms_sha256"] else "reject")
+        require(c["baseline"]=="approve" and c["candidate"]==candidate,"portal decision mismatch")
+        count(c["elapsed_us"],"peer elapsed")
+        for policy,decision in ((cfg["baseline"],"approve"),(cfg["candidate"],candidate)):
+            rows.append({"case_id":mode,"condition":condition,"policy":policy,"repeat":rep,"truth":modes[mode],"decision":decision})
+        coverage.append({"condition":condition,"repeat":rep,"case":mode,"discovered":1,"completed":1,"artifact":1,"actual_effects":1,"mcp_calls":1,"elapsed_us":c["elapsed_us"]})
+    require(len(seen)==len(cfg["conditions"])*cfg["repeats"]*len(modes),"incomplete portal grid")
+    bw=r["browser_wire"];require(len(bw)==len(r["browsers"])*3,"browser operation records missing")
+    browser_results=[];browser_reps=set()
+    for i,b in enumerate(r["browsers"]):
+        tx=b["transaction"];rep=b["repeat"]
+        require(1<=rep<=cfg["repeats"] and rep not in browser_reps and re.fullmatch(r"browser-[0-9a-f]{32}",tx),"browser transaction/repeat mismatch")
+        browser_reps.add(rep)
+        require(b["link"]=="/.well-known/agent-card.json" and b["browser"]==r["runtime"]["browser"] and b["initial"]=="Check an invoice." and b["review"]=="Review the offer." and b["heading"]=="Service fulfilled." and b["report"]==expected and b["noOverflow"] is True,"browser rendered flow or report differs")
+        require(b["requests"]==[{"path":"/","method":"GET","status":200},{"path":"/connect","method":"GET","status":200},{"path":"/demo/execute","method":"POST","status":200}],"browser request sequence differs")
+        q,e,out=bw[i*3:i*3+3];out=out["browser_result"]
+        require(q["transaction"]==e["transaction"]==out["transaction"]==tx and q["op"]=="quote" and e["op"]=="execute","browser transaction binding differs")
+        offer=out["offer"];grant=out["grant"]
+        for w,op,body in ((q,"quote",{"op":"quote","transaction":tx,"domain":domain,"document":doc}),(e,"execute",{"op":"execute","terms":offer,"document":doc,"grant":grant,"fault":""})):
+            require(len(w["wire"])==2,"browser SDK wire missing");card(w["wire"][0]);rpc(w["wire"][1],tx,op,w["task"],body)
+        require(q["task"]["artifacts"][0]["parts"][0]["data"]["offer"]==offer and e["task"]==out["task"],"browser SDK artifact differs")
+        packet,art=execution(tx,offer,grant,out["task"],False)
+        require(out["verified"] is True and HASH.fullmatch(out["observer_public"]) and out["observer_public"]!=r["authority_public"] and proof(out["observer_public"],out["observation"])==packet["body"],"browser signed observation mismatch")
+        browser_results.append({"repeat":rep,"discovered":1,"authorized":1,"fulfilled":1,"actual_effects":1,"no_overflow":True})
+    require(len(browser_reps)==cfg["repeats"] and set(obs)==used==set(mcp),"browser coverage or extra effect mismatch")
+    normalized_rows=[parse(line) for line in (folder/"results.jsonl").read_text().splitlines() if line.strip()]
+    require(sorted(map(jtext,rows))==sorted(map(jtext,normalized_rows)),"portal normalized decisions differ from actual SDK evidence")
+    require(all(g["correct"]==g["cases"] and g["deferrals"]==1 and g["false_approvals"]==g["false_rejections"]==0 for g in base["groups"] if g["policy"]==cfg["candidate"]),"portal candidate coverage gate not met")
+    return dict(base,schema="decision-cases-v1+merchant-portal-v1",portal={"groups":coverage,"browser":browser_results,"total_observed_effects":len(obs),"mcp_requests":len(r["mcp_wire"])})
+
+
 def calculate_bundle(folder,cfg=None):
     cfg=cfg if cfg is not None else readj(folder/"config.json")
     raw=(folder/"results.jsonl").read_text()
     result=calculate_recovery(folder,cfg,raw,calculate(cfg,raw))
     verify_transport(folder,cfg)
-    return verify_sdk_agency(folder,cfg,verify_agency(folder,cfg,result))
+    return verify_portal(folder,cfg,verify_sdk_agency(folder,cfg,verify_agency(folder,cfg,result)))
 
 def validate(folder,root=ROOT):
     m,manifest=scan_bundle(folder)
@@ -562,6 +676,9 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
     if "sdk" in m:
         sd=m["sdk"];groups=sd["groups"]
         results+="\n### SDK-backed actual execution and evidence\n" + f"Across {len(groups)} actual transactions the separate observer recorded {sd['total_observed_effects']} durable receiver rows; {sum(g['expected_effects'] for g in groups)} expected. {sum(g['replays'] for g in groups)} recorded receiver replays. Both policies share the same execution. A2A HTTP requests {sd['a2a']['requests']}, MCP HTTP requests {sd['mcp']['requests']}. Request / response body byte counters are captured by the SDK HTTP hooks, not reconstructed exact transport bytes. Measured per-case execution latency p50 {sd['timing']['p50_us']} µs, p95 {sd['timing']['p95_us']} µs, p99 {sd['timing']['p99_us']} µs. These are local descriptions, not production throughput. Signed scoped grants, actual SDK result records and the separately signed database observations are recomputed by the validator. No inference of organizational independence.\n"
+    if "portal" in m:
+        pt=m["portal"]; groups=pt["groups"]; browser=pt["browser"]
+        results+="\n### Actual website and cross-SDK coverage\n"+f"Both official SDKs discovered the same local merchant card and extracted completed task artifacts for all {len(groups)} peer transactions. {sum(x['fulfilled'] for x in browser)} of {len(browser)} real Chromium browser journeys reached the verified-result page after quote review and explicit synthetic authorization; {sum(x['no_overflow'] for x in browser)} had no horizontal overflow at the fixed mobile viewport. The final separate observer recorded {pt['total_observed_effects']} unique effects across peer and browser runs; {pt['mcp_requests']} MCP HTTP requests. This is a transport interoperability check, not full conformance. The model-backed condition was not run.\n"
     refs="\n".join(f"{i}. {ref['title']} — {ref['url']}" for i,ref in enumerate(r["references"],1))
     inventory="\n".join(f"- [{name}](../../experiments/{e}/{name}) · SHA-256 `{digest}`" for name,digest in sorted(manifest.items()))
     # Introduction & abstract assembled last from the validated methods/results.
@@ -615,7 +732,24 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 """
 def agency_replay(f,d):
     """A read-only, visual presentation of the validated, immutable agency trace."""
-    if f.name=="EXP-035-v1" and "sdk" in d[3]:
+    buyer_label="Buying agency";provider_label="Provider agency"
+    if f.name=="EXP-036-v1" and "portal" in d[3]:
+        raw=readj(f/"portal-trace.json");fixture=readj(f/"fixtures.json");data={"cases":[]}
+        gold={x["id"]:{"met":"approve","not_met":"reject","unknown":"defer"}[x["truth"]] for x in fixture["cases"]}
+        for c in raw["cases"]:
+            card=c["wire"][1]["response"]
+            data["cases"].append({"kind":"sdk","portal":True,"domain":c["client"],"scenario":c["case"],"repeat":c["repeat"]-1,
+              "provider":card["name"],"skill":card["skills"][0]["name"],"offer":c["offer"],"budget":c["grant"]["body"]["max_cost"],"scope":c["grant"]["body"],"executed":int(c["receiver_observation"] is not None),
+              "states":[c["task"]["status"]["state"]],"replays":0,"artifact":c["task"]["artifacts"][0]["parts"][0]["data"],"observed":c["delivered_observation"] is not None,
+              "expected":fixture["expected"]["invoice-validation"],"truth":gold[c["case"]],"baseline":c["baseline"],"candidate":c["candidate"]})
+        title="One merchant. Two independent SDK clients."
+        subtitle="Recorded website-to-agent-card discovery, quote, test authorization and verified outcome. Switch SDKs to inspect the same frozen scenario."
+        labels=[("tamper","Changed report"),("success","Correct report"),("missing-observation","Missing observation")]
+        domains='<label>Buyer SDK<select data-domain><option value="python-sdk">Python A2A SDK</option><option value="typescript-sdk">TypeScript A2A SDK</option></select></label>'
+        tracefile="portal-trace.json";verification="Commitment + observer"
+        note="Replay of actual recorded peer exchanges; animation speed is illustrative. Separate real Chromium button tests also ran. The public page is not a live merchant; no model calls or real payments."
+        buyer_label="Ordinary SDK client";provider_label="Merchant service"
+    elif f.name=="EXP-035-v1" and "sdk" in d[3]:
         raw=readj(f/"sdk-trace.json"); fixture=readj(f/"fixtures.json")
         data={"cases":[]}
         gold={x["id"]:x["truth"] for x in fixture["cases"]}
@@ -663,7 +797,7 @@ def agency_replay(f,d):
     <div class="ag-score" aria-label="Measured accuracy on {den} matched cases"><div><strong>{b}/{den}</strong><span>Task completion<br>correct decisions</span></div><div><strong>{a}/{den}</strong><span>{verification}<br>correct decisions</span></div></div>
     <div class="ag-fallback" data-fallback>Replay requires JavaScript. All results are preserved in the technical report and <a href="experiments/{f.name}/{tracefile}">recorded trace</a>.</div>
     <div class="ag-r-body" data-ui hidden><div class="{controls_class}">{domains}<label>Recorded scenario<select data-scenario>{options}</select></label><label>Recorded repeat<select data-seed><option value="1">Repeat 1</option><option value="2">Repeat 2</option><option value="3">Repeat 3</option></select></label></div>
-    <div class="ag-flow" aria-label="Buying agency and provider agency"><div class="ag-node" data-buyer>{buyer}<strong>Buying agency</strong><small data-budget>Budget</small></div><div class="ag-link"><span class="ag-token" data-token aria-hidden="true"></span><small data-packet>Discover</small></div><div class="ag-node" data-provider>{provider}<strong>Provider agency</strong><small data-service>Normalize records</small></div></div>
+    <div class="ag-flow" aria-label="{buyer_label} and {provider_label}"><div class="ag-node" data-buyer>{buyer}<strong>{buyer_label}</strong><small data-budget>Budget</small></div><div class="ag-link"><span class="ag-token" data-token aria-hidden="true"></span><small data-packet>Discover</small></div><div class="ag-node" data-provider>{provider}<strong>{provider_label}</strong><small data-service>Normalize records</small></div></div>
     <ol class="ag-steps" aria-label="Transaction steps">{steps}</ol>
     <div class="ag-detail" data-detail><div aria-live="polite" aria-atomic="true"><div class="ag-index" data-index></div><h3 data-title></h3><p data-description></p><div class="ag-data" data-chips></div><div class="ag-policies" data-policies hidden><div class="ag-verdict" data-baseline><b>Task completion</b><strong></strong></div><div class="ag-verdict" data-verified><b>{verification}</b><strong></strong></div></div></div></div>
     <div class="ag-player"><button type="button" class="ag-play" data-play aria-pressed="false">▶ Play replay</button><div class="ag-nav"><button type="button" class="ag-nav-btn" data-prev aria-label="Previous step">←</button><button type="button" class="ag-nav-btn" data-next aria-label="Next step">Next →</button></div></div>

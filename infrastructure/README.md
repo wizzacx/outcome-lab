@@ -50,3 +50,45 @@ The adapter is a research-only local application of existing protocols, not a
 full conformance implementation, a deployed trust service or an independently
 operated observer. Its tools enforce a synthetic authorization scope rather
 than using AI to decide whether a commitment was fulfilled.
+
+## Real local merchant website
+
+The [EXP-036 portal](merchant_portal.py) exposes a visible **Connect an agent**
+control, the same-origin official A2A Agent Card, a review of exact synthetic
+terms and a consent form. The server uses the existing A2A/MCP adapter; a
+separate receiver commits one actual JSON Schema validation result, and a
+separate observer signs it. The local fixture issuer is intentionally open for
+the fixed invoice example — it is not authentication, a wallet or a production
+deployment. No arbitrary data or real payment is intended.
+
+After installing the pinned Python SDK virtual environment above, start it:
+
+```sh
+/tmp/outcome-sdk/bin/python infrastructure/merchant_portal.py \
+  --fixtures research-design/EXP-036-v1/fixtures.json \
+  --run-dir /tmp/outcome-merchant-demo
+```
+
+Open **http://127.0.0.1:8765/** on the same machine. Click Connect an agent,
+review the quote, and authorize the synthetic service. The invoice is invalid;
+the service is fulfilled if its report truthfully says that. Stop with Ctrl+C.
+Each subsequent run needs a fresh directory. The service must remain loopback.
+
+To exercise the independent official TypeScript SDK implementation (Node 20+
+for the SDK; use Node 24 on Linux for the packaged Chromium test):
+
+```sh
+cd infrastructure/merchant-web
+npm ci
+node peer.mjs http://127.0.0.1:8765 peer-example success
+cd ../..
+/tmp/outcome-sdk/bin/python research-design/EXP-036-v1/run.py \
+  --implementation infrastructure --output /tmp/outcome-portal-run
+/tmp/outcome-sdk/bin/python tools/portal_regression.py /tmp/outcome-portal-run
+```
+
+The complete experimental runner includes real headless Chromium mobile
+navigation, and uses separate ports and a throwaway database. See the
+[case study](../case-studies/EXP-036-v1/index.md). Both clients are ordinary
+deterministic software. Two model-backed roles on this official SDK path remain
+a future experiment. GitHub Pages displays a recording, not the running backend.

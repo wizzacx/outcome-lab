@@ -53,3 +53,17 @@ The restricted integral JSON encoding normalizes whole-valued protobuf numbers
 before hashing; do not claim general JSON canonicalization. Actual service and
 tool HTTP messages are captured in the evidence bundle. No production settlement,
 user identity, revocation, TLS or real connection loss is represented.
+
+### Optional merchant website entry (EXP-036)
+
+The local merchant hosts a visible `Connect an agent` link leading to quote
+review and a separate explicit synthetic authorization form. Its HTML advertises
+the existing same-origin A2A `/.well-known/agent-card.json` via a JSON alternate
+link (the HTML discovery convention is project-defined, not an A2A standard).
+The actual Python and TypeScript SDKs resolve the same card and native JSON-RPC
+interface, then send the existing `quote` and `execute` data parts. Both share
+the existing receiver and signed evidence rule. Browser authorization and the
+open loopback fixture issuer are deliberately synthetic; neither establishes
+production authorization or delegation. Discovery, task completion, artifact
+extraction and verification are separately recorded. The public Pages replay
+does not claim to provide a live service endpoint.

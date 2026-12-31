@@ -43,6 +43,14 @@ jobs:
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" research-design/EXP-035-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/sdk-results"
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/sdk_regression.py "$RUNNER_TEMP/sdk-results"
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - name: Re-run merchant website, separate official SDKs and real Chromium
+        run: |
+          npm ci --prefix infrastructure/merchant-web
+          "$RUNNER_TEMP/outcome-sdk/bin/python" research-design/EXP-036-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/portal-results"
+          "$RUNNER_TEMP/outcome-sdk/bin/python" tools/portal_regression.py "$RUNNER_TEMP/portal-results"
       - name: Validate historical and new research
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check

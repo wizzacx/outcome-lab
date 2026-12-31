@@ -1,0 +1,18 @@
+{
+  "PLAN.md": "95294830d9c47518cebee4063302fa1828d38d8169daec132b823ebe61ca32b3",
+  "browser-test.mjs": "37a1cbb3887282f019a4e9baff60de1c608116d79ef2849fbfbb9c894ba74dff",
+  "config.json": "7d3449ee1e039418e8b5d3b8ef1a24cd1921e2d201a0fe1220e5fa9907949605",
+  "fixtures.json": "8d8f5fe5a7d2314e93ccd23bec5d210ead91076ea5d89f4f74abcbc041b2bca4",
+  "hardware.json": "c6f4cbe2e99c2186703b746581cc7f2c09d64cfbb9b3c7d30ff5c98a43511ce3",
+  "merchant_portal.py": "8a2a0048888f30cee5c6378a04181daa32cb6667978e882148317dffe8370ad8",
+  "metrics.json": "43d0e3658a0c43b5c07fea09fde2639fdf889f86d552f5ca878d40fdf214bc98",
+  "package-lock.json": "caa688fc45a020546e6ef163f2d9d53a78bfdeb0f54afcf5eefa42707fcff0ab",
+  "package.json": "9a91d79fa965686916dd3a21e1aa30c1d6d673c767ed9384c46e7a75546e7d88",
+  "peer.mjs": "f81b5a3ecb89711e03a520a855701ada6a83d81027188ab49d9ba5524817b27b",
+  "portal-trace.json": "0b2958884d80d5f51c67cb212b412ae979d641e55f9a0849633f84831a3d59ef",
+  "record.json": "6833f2e7ff891216ce7afe5f28af794deb2dedba986dfecc309f8107219fe2df",
+  "results.jsonl": "3854ae9c06b720cc645cef3836bdd033b228f2531abd709dbe94cf545849e3cd",
+  "run.py": "0104e51601d67ebd25082faeebe102cec0a7e759cfa8d956d0a28eebfdafc039",
+  "sdk-requirements.txt": "752ce9f987c3d48d9704ca955154b05aa3b16ff2c1389fcf436141e42ea4259d",
+  "sdk_agency.py": "97b22e2ed54af8245110027f80ae8e1e950005f8100e4bca69cae0548d4aa707"
+}

@@ -1,0 +1,38 @@
+{
+  "assumptions": "The fixture schema and expected invalid invoice report are frozen. The local authority and final observer keys are obtained from the harness. The browser uses a separate observer signature at execution time and the final audit observer signs the same row. No private keys, browser consent tokens, database files or real user records are published. The verifier assumes the receiver ledger and pinned local trust anchor are authoritative for this synthetic service.",
+  "date": "2026-12-30",
+  "design_commit": "89d4e8a627bec90dfc388a3309010183de1b1c8d",
+  "hypothesis": "A visible website entry and machine readable agent card can lead ordinary software and human visitors to the same service contract. An observation bound policy should detect changed returns and defer withheld evidence without depending on a model.",
+  "id": "EXP-036",
+  "input_file": "fixtures.json",
+  "limitations": "The website and service are local synthetic fixtures on a single host under one test administration. The local issuer allows clients to request fixed fixture authority; browser confirmation is not verified real consent. The signed observer reads the same receiver ledger and is not an independent organization. Only a single invoice service is tested on the website; the earlier cross domain tests are separate. Actual model roles were not available in this run, and no fallback is counted as a model run. No full conformance suite, process loss, revocation, portable identity, real payments, adoption or sustained load is evaluated. Browser checks cover a narrow mobile viewport and do not establish accessibility conformance. The raw network records are parsed payloads, not packet captures.",
+  "method": "Run a local merchant website on the actual Python agent SDK server and a separate tool SDK receiver. The webpage links the same origin card and offers a real button that opens a quote review before a synthetic authorization form. Each ordinary SDK peer reads the website link and discovers the card using its own official SDK, sends the same frozen quote and execute operations, and obtains a scoped grant from the deliberately open fixture issuer. The receiver commits a unique SQLite validation result. An observer subprocess independently generates a fixture signing key and reads the ledger. Compare a task completion policy and a policy checking the exact accepted terms, returned artifact and signed observation. Run actual Chromium on a mobile viewport through the visible quote and confirmation controls. Record the HTTP payloads as parsed data, terminal tasks, browser response sequence, rendered report, public signatures, and the final unique rows. Smoke tests exposed a browser origin policy mismatch that was fixed before freezing.",
+  "next_hypothesis": "Combine the actual local model roles with the official SDK merchant website when available, add portable standard evidence, and test delegated authority, revocation, actual network and process interruption and independent service deployment.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can a real local merchant website expose a service to separately implemented official agent clients while reporting fulfilled, changed or unknown outcomes correctly?",
+  "references": [
+    {
+      "title": "Official A2A Python SDK v1.4.1 pinned README",
+      "url": "https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md"
+    },
+    {
+      "title": "Official A2A TypeScript SDK v1.3.0 README",
+      "url": "https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/README.md"
+    },
+    {
+      "title": "Official A2A TypeScript SDK client factory",
+      "url": "https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/src/client/factory.ts"
+    },
+    {
+      "title": "Official MCP Python SDK pinned README",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md"
+    }
+  ],
+  "related_work": "Existing agent cards define discovery and messaging interfaces; the official Python and TypeScript SDKs implement the same protocol independently. The existing tool SDK handles actual receiver communication. This experiment composes those maintained implementations; the custom website link and fixture quote and grant are a narrow application contract, not a new discovery standard. The baseline checks completed tasks rather than all evidence features of upstream protocols.",
+  "revision": 1,
+  "run_command": "python -m pip install -r sdk-requirements.txt; npm ci; python run.py --implementation . --output NEW_DIRECTORY",
+  "source_commit": "89d4e8a627bec90dfc388a3309010183de1b1c8d",
+  "source_file": "run.py",
+  "source_license": "Original project software is Apache-2.0 to the extent held by Mayank Badole; separate upstream packages retain their own terms. Research narrative and non-code evidence remain reserved where applicable. No upstream package code or browser binary bundled.",
+  "title": "Merchant website discovery with separate official client SDKs"
+}

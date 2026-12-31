@@ -248,6 +248,34 @@
       "claim": "The new protocol version passes version and client capability metadata per request; server/discover replaces the older initialization handshake for current clients.",
       "impact": "Archive actual server/discover, tools/list and tools/call records with per-request protocol metadata; avoid conflating the older handshake with the current one.",
       "boundary": "Observed actual 2026-07-28 interactions in EXP-035; did not test old client fallback."
+    },
+    {
+      "id": "a2a-typescript-sdk",
+      "revision": "29417a5bb4038f804f310ce4fffd267a9375aa90",
+      "url": "https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/README.md",
+      "sha256": "17c91c04c633c92f0466da5d644f5c902e7e14038f4c341271d0463524a147fe",
+      "bytes": 18107,
+      "title": "Official A2A TypeScript SDK",
+      "reviewed": "2026-12-30",
+      "depth": "pinned release installed and exercised",
+      "locator": "README compatibility and client overview",
+      "claim": "The official SDK implements native A2A protocol version one with JSON-RPC, REST and gRPC client and server support.",
+      "impact": "Use the installed pinned SDK native JSON-RPC client as a separately implemented peer, not handwritten protocol emulation.",
+      "boundary": "Actual SDK package version 1.3.0 with npm integrity locked, one local invoice application and native JSON-RPC; not full conformance or separately operated business."
+    },
+    {
+      "id": "a2a-typescript-factory",
+      "revision": "29417a5bb4038f804f310ce4fffd267a9375aa90",
+      "url": "https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/src/client/factory.ts",
+      "sha256": "04d4d7385da6e041288db36407fab9340447b1ec67a9633c06d85f83cc4ccfac",
+      "bytes": 7860,
+      "title": "Official TypeScript SDK ClientFactory",
+      "reviewed": "2026-12-30",
+      "depth": "pinned release installed and exercised",
+      "locator": "src/client/factory.ts ClientFactory.createFromUrl and transport selection",
+      "claim": "The client factory resolves a published card then selects a transport from supported interfaces.",
+      "impact": "Reuse native card resolution and transport matching while capturing actual peer exchanges.",
+      "boundary": "Actual SDK package version 1.3.0 with npm integrity locked, one local invoice application and native JSON-RPC; not full conformance or separately operated business."
     }
   ],
   "hypotheses": [
@@ -657,6 +685,89 @@
         }
       ],
       "boundary": "Actual SDKs and separate local processes with synthetic keys and fixed validation oracle. Both policies share receiver, grants and retry logic. No full upstream conformance, organizational independence, real transactions or sustained throughput."
+    },
+    {
+      "study": "EXP-036-v1",
+      "claim": "Both official SDK peers scored 3/3 versus 1/3 per repeat for signed observation vs task completion; 18 peer transactions, three real Chromium flows and 21 observed receiver effects across both.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "bound-observation"
+          },
+          "count": 6,
+          "equals": {
+            "cases": 3,
+            "correct": 3,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 1
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "task-completion"
+          },
+          "count": 6,
+          "equals": {
+            "cases": 3,
+            "correct": 1,
+            "false_approvals": 2
+          }
+        },
+        {
+          "path": [
+            "portal",
+            "groups"
+          ],
+          "where": {
+            "condition": "python-sdk"
+          },
+          "count": 9,
+          "equals": {
+            "discovered": 1,
+            "completed": 1,
+            "artifact": 1,
+            "actual_effects": 1
+          }
+        },
+        {
+          "path": [
+            "portal",
+            "groups"
+          ],
+          "where": {
+            "condition": "typescript-sdk"
+          },
+          "count": 9,
+          "equals": {
+            "discovered": 1,
+            "completed": 1,
+            "artifact": 1,
+            "actual_effects": 1
+          }
+        },
+        {
+          "path": [
+            "portal",
+            "browser"
+          ],
+          "where": {
+            "fulfilled": 1
+          },
+          "count": 3,
+          "equals": {
+            "actual_effects": 1,
+            "no_overflow": true
+          }
+        }
+      ],
+      "boundary": "Actual Python and TypeScript SDK libraries, one synthetic invoice merchant on loopback, separate local receiver and signed observer, real Chromium at fixed mobile viewport. No model calls, real money, independent operators or full conformance."
     }
   ]
 }

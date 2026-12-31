@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "Free installed packages and local hosted sandbox only; no paid API or real payment",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 21944,
+  "log_provenance": "Actual SDK HTTP hooks, real Chromium responses and visible report, signed observer subprocess, runtime and package logs. Parsed JSON records, no raw packet capture.",
+  "memory": "10206448 kB",
+  "model": "None; ordinary deterministic official SDK clients",
+  "os": "Linux 6.18.64",
+  "runtime": "Python 3.12.16; a2a-sdk 1.4.1, cryptography 50.0.0, httpx 0.28.1, jsonschema 4.26.0, mcp 2.4.1, uvicorn 0.52.1; Node v24.24.0; TypeScript A2A SDK 1.3.0; Chromium 158.0.8127.0; Playwright Core 1.66.1"
+}

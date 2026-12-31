@@ -14,7 +14,7 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 </div>
 
-> **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. Combining those model roles with the official SDK path and a working merchant website button is a next milestone, not a released capability. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
+> **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. A real local merchant website button and two separately implemented official SDK clients now exercise the same invoice service. Combining the model roles with that SDK path remains a next milestone. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
 
 ## See it catch something
 
@@ -60,6 +60,7 @@ flowchart LR
 
 | Measured result | What it tells us | Evidence |
 | --- | --- | --- |
+| 18/18 vs 6/18 | Real merchant website discovery using official Python and TypeScript A2A SDKs; three real Chromium button journeys, 21 unique effects. | [EXP-036](case-studies/EXP-036-v1/index.md) |
 | 8/8 vs 6/8 | Actual official agency and tool SDKs, signed scoped grants, separately signed receiver observations and durable retry; each domain/repeat recorded five intended effects. | [EXP-035](case-studies/EXP-035-v1/index.md) |
 | 9/9 vs 6/9 | Two local model-backed agencies transacted a real synthetic data service; checking accepted terms and content rejected all three incomplete completed tasks. | [EXP-034](case-studies/EXP-034-v1/index.md) |
 | 20/20 vs 12/20 | Two client implementations verified the bound-observation policy across actual loopback HTTP; both recorded all twelve expected effects per domain and repeat. | [EXP-033](case-studies/EXP-033-v1/index.md) |
@@ -70,6 +71,8 @@ flowchart LR
 These results concern constructed cases, not capable industry baselines or production systems. They do not establish that we invented commitments, recovery or evidence-based verification. [See precisely what's missing and the next acceptance tests.](ARCHITECTURE.md)
 
 ## Run the infrastructure
+
+**Try the real merchant button locally.** [Start the local website](infrastructure/README.md#real-local-merchant-website) and authorize the synthetic invoice service; no AI account or payment is needed. [Watch the recorded SDK transactions](https://wizzacx.github.io/outcome-lab/EXP-036-v1.html#agency-replay) on the public site without installing anything.
 
 The [implementation](infrastructure/) and [draft transport contract](protocol/CONTRACT.md) are separate from the research reports. The service reuses the actual pinned UCP negotiation function rather than implementing it again; it does not claim full UCP compliance. Use the instructions in [infrastructure/README.md](infrastructure/README.md) to reproduce the synthetic local run, [two agency experiment](experiments/EXP-034-v1/) and [official A2A/MCP SDK adapter](experiments/EXP-035-v1/). The agency sample uses locally installed Ollama and an A2A v0.3-shaped subset; it is not full A2A SDK conformance.
 
@@ -131,7 +134,7 @@ The candidate gap is **independently assessed fulfillment tied to an exact accep
 
 ## Research and contribution
 
-The loopback exchange and official SDK adapter now work. Next: connect a real local merchant website discovery button to those SDKs, combine the two local model roles with that transport, test an independently implemented client, strengthen portable trust and authorization, and measure real interruptions, recovery and integration effort.
+The loopback exchange and official SDK adapter now work. The merchant discovery button and two independent SDK implementations have now been tested on one local service. Next: combine the two local model roles with that transport, strengthen portable trust and authorization, test distinct independently operated service origins, and measure real interruptions, recovery and integration effort.
 
 [Full executive guide](docs/EXECUTIVE_OVERVIEW.md) · [Research decisions](RESEARCH_DECISIONS.md) · [Research index](RESEARCH_INDEX.md) · [Contribution guide](CONTRIBUTING.md) · [Security boundaries](SECURITY.md) · [Download research record](research-archive.zip)
 
