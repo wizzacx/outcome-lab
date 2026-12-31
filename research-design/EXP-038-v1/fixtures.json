@@ -1,0 +1,23 @@
+{
+  "domains": [
+    "digital-build",
+    "equipment-reservation"
+  ],
+  "repeats": 3,
+  "races_per_group": 34,
+  "scenarios": [
+    "valid",
+    "direct-uncommitted",
+    "forged-receipt",
+    "cross-transaction",
+    "expired",
+    "altered-scope",
+    "over-budget-proof",
+    "wrong-audience"
+  ],
+  "seeds": [
+    38001,
+    38002,
+    38003
+  ]
+}
