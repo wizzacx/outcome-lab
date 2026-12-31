@@ -1,6 +1,6 @@
 # Research reference index
 
-**128 distinct external references** (128 URL spellings), 61 reviewed ledger entries, 3 additional bibliographic checks, 46 study records.
+**143 distinct external references** (143 URL spellings), 63 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -515,6 +515,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/34)
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
 
+### REF-bf102fe8a697 — official component documentation
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ui.shadcn.com/docs](https://ui.shadcn.com/docs)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 59)
+
 ### REF-db2c6275bde1 — Ollama structured responses
 
 **Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
@@ -560,6 +571,22 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 10)
+
+### REF-fd497e48fca7 — Ory Hydra token introspection
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.ory.com/docs/hydra/guides/oauth2-token-introspection](https://www.ory.com/docs/hydra/guides/oauth2-token-introspection)
+
+**Ledger [hydra-introspection](README.md#hydra-introspection):** endpoint documentation and actual local API probe · official documentation. Local dev admin endpoint only; does not prove user delegation or atomic effects.
+
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-047-v1
+
+**Recorded at:**
+- [experiments/EXP-047-v1/record.json](../experiments/EXP-047-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/62)
+- [research-design/EXP-047-v1/PLAN.md](../research-design/EXP-047-v1/PLAN.md) (candidate / design reference; line 27)
 
 ### REF-0a9e98b69bab — Paper Checklist
 
@@ -784,6 +811,83 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-033-v1/client.py](../experiments/EXP-033-v1/client.py) (protocol identifier in implementation; line 11)
 - [experiments/EXP-033-v1/service.py](../experiments/EXP-033-v1/service.py) (protocol identifier in implementation; line 31)
 
+### REF-3a0dcac1c04d — 033b4aa…/skills/taste-skill/SKILL.md
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md](https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 52)
+
+### REF-dbf7fde73986 — 18e8440…/skills/web-design-guidelines/SKILL.md
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 55)
+
+### REF-915391d99f7d — 3ee2f06…/skills/emil-design-eng/SKILL.md
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/emil-design-eng/SKILL.md](https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/emil-design-eng/SKILL.md)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 53)
+
+### REF-3097f5f9cde8 — 434b7f9…
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md](https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 55)
+
+### REF-3271ca4cc62e — 719bc4d…/skills/frontend-design/SKILL.md
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 51)
+
+### REF-e3aab5a758cf — 719bc4d…/skills/skill-creator/SKILL.md
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 56)
+
+### REF-0eb940efee85 — 98b3a9d…/plugin/skills/impeccable/SKILL.md
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 54)
+
 ### REF-07c3361977f8 — A2A Python SDK
 
 **Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
@@ -794,7 +898,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-042-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 153)
+- [docs/HISTORICAL_OVERVIEW_2026-12-31.md](../docs/HISTORICAL_OVERVIEW_2026-12-31.md) (documentation reference; line 157)
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/3)
 
 ### REF-3b7b3ffa0ed2 — A2A Python SDK 1.4.1
@@ -843,7 +947,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 152)
+- [docs/HISTORICAL_OVERVIEW_2026-12-31.md](../docs/HISTORICAL_OVERVIEW_2026-12-31.md) (documentation reference; line 156)
 
 ### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
 
@@ -914,6 +1018,41 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/31)
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 7)
 
+### REF-c2aae576c745 — c018488…/AGENTS.md
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 57)
+
+### REF-354cb89ae948 — https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt](https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-047-v1
+
+**Recorded at:**
+- [research-design/EXP-047-v1/README.md](../research-design/EXP-047-v1/README.md) (candidate / design reference; line 15)
+
+### REF-02b7af2abcf8 — https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz](https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-047-v1
+
+**Recorded at:**
+- [research-design/EXP-047-v1/README.md](../research-design/EXP-047-v1/README.md) (candidate / design reference; line 14)
+
 ### REF-4c8ff8d2450a — in-toto 3.1.0 full verification engine
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -939,7 +1078,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 154)
+- [docs/HISTORICAL_OVERVIEW_2026-12-31.md](../docs/HISTORICAL_OVERVIEW_2026-12-31.md) (documentation reference; line 158)
 
 ### REF-89013046099c — in-toto Attestation Framework — Statement v1
 
@@ -1137,6 +1276,22 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/0)
 
+### REF-9d19d9107426 — Ory Hydra v2.3.0 release
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/ory/hydra/releases/tag/v2.3.0](https://github.com/ory/hydra/releases/tag/v2.3.0)
+
+**Ledger [hydra-release-v230](README.md#hydra-release-v230):** actual upstream binary checksum-verified and exercised · v2.3.0; source ee8c339ddada3a42529c0416897abc32bad03bbb. Official checksum matched, not vendor signature validation; synthetic machine credentials and local dev mode only.
+
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-047-v1
+
+**Recorded at:**
+- [experiments/EXP-047-v1/record.json](../experiments/EXP-047-v1/record.json) (versioned experiment citation; /references/0)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/61)
+- [research-design/EXP-047-v1/PLAN.md](../research-design/EXP-047-v1/PLAN.md) (candidate / design reference; line 26)
+
 ### REF-fa9e58c882be — Porcupine linearizability checker
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1328,7 +1483,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 152)
+- [docs/HISTORICAL_OVERVIEW_2026-12-31.md](../docs/HISTORICAL_OVERVIEW_2026-12-31.md) (documentation reference; line 156)
 
 ### REF-4fd048848f57 — UCP reference negotiation checks and regression examples
 
@@ -1399,8 +1554,8 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-032-v1, EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 154)
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 40)
+- [docs/HISTORICAL_OVERVIEW_2026-12-31.md](../docs/HISTORICAL_OVERVIEW_2026-12-31.md) (documentation reference; line 158)
 - [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/2)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/4)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/9)
@@ -1441,7 +1596,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 151)
+- [docs/HISTORICAL_OVERVIEW_2026-12-31.md](../docs/HISTORICAL_OVERVIEW_2026-12-31.md) (documentation reference; line 155)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/7)
 
@@ -1592,6 +1747,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/7)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/23)
 
+### REF-8b0a8d60bcb3 — OAuth token introspection
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc7662](https://www.rfc-editor.org/rfc/rfc7662)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-047-v1
+
+**Recorded at:**
+- [experiments/EXP-047-v1/record.json](../experiments/EXP-047-v1/record.json) (versioned experiment citation; /references/2)
+- [research-design/EXP-047-v1/PLAN.md](../research-design/EXP-047-v1/PLAN.md) (candidate / design reference; line 28)
+
 ### REF-80790969b697 — OAuth token introspection
 
 **Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
@@ -1606,6 +1774,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/60)
+
+### REF-fb809888a902 — OAuth token revocation
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc7009](https://www.rfc-editor.org/rfc/rfc7009)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-047-v1
+
+**Recorded at:**
+- [experiments/EXP-047-v1/record.json](../experiments/EXP-047-v1/record.json) (versioned experiment citation; /references/3)
+- [research-design/EXP-047-v1/PLAN.md](../research-design/EXP-047-v1/PLAN.md) (candidate / design reference; line 29)
 
 ### REF-6de02dfd2c80 — OAuth token revocation
 
@@ -2158,6 +2339,15 @@ Versioned studies point to their structured record citations plus other authored
 - [OAuth token revocation](https://www.rfc-editor.org/rfc/rfc7009.html) · REF-6de02dfd2c80
 - [OAuth token introspection](https://www.rfc-editor.org/rfc/rfc7662.html) · REF-80790969b697
 - [Python TUF reference implementation](https://github.com/theupdateframework/python-tuf) · REF-82b4ab26ab6d
+
+### EXP-047-v1
+
+- [https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz](https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz) · REF-02b7af2abcf8
+- [https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt](https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt) · REF-354cb89ae948
+- [OAuth token introspection](https://www.rfc-editor.org/rfc/rfc7662) · REF-8b0a8d60bcb3
+- [Ory Hydra v2.3.0 release](https://github.com/ory/hydra/releases/tag/v2.3.0) · REF-9d19d9107426
+- [OAuth token revocation](https://www.rfc-editor.org/rfc/rfc7009) · REF-fb809888a902
+- [Ory Hydra token introspection](https://www.ory.com/docs/hydra/guides/oauth2-token-introspection) · REF-fd497e48fca7
 
 ## Historical citations without public URLs
 60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.

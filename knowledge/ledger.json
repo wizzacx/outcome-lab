@@ -838,6 +838,32 @@
       "impact": "Next benchmark for live authority in independently administered systems.",
       "boundary": "Reviewed RFC, not executed here.",
       "sha256": null
+    },
+    {
+      "id": "hydra-release-v230",
+      "title": "Ory Hydra v2.3.0 release",
+      "url": "https://github.com/ory/hydra/releases/tag/v2.3.0",
+      "revision": "v2.3.0; source ee8c339ddada3a42529c0416897abc32bad03bbb",
+      "reviewed": "2026-12-31",
+      "depth": "actual upstream binary checksum-verified and exercised",
+      "locator": "Official Linux SQLite release binary and checksums.txt",
+      "claim": "Ory Hydra supplies an OAuth authorization server implementing token endpoints.",
+      "impact": "Use actual live introspection/revocation instead of inventing a new authority service.",
+      "boundary": "Official checksum matched, not vendor signature validation; synthetic machine credentials and local dev mode only.",
+      "sha256": null
+    },
+    {
+      "id": "hydra-introspection",
+      "title": "Ory Hydra token introspection",
+      "url": "https://www.ory.com/docs/hydra/guides/oauth2-token-introspection",
+      "revision": "official documentation",
+      "reviewed": "2026-12-31",
+      "depth": "endpoint documentation and actual local API probe",
+      "locator": "OAuth2 token introspection guide",
+      "claim": "Token introspection checks current token activity; resource server must determine whether scope and audience suffice.",
+      "impact": "Compare real live decisions with offline JWT integrity; authority outage remains explicit unknown.",
+      "boundary": "Local dev admin endpoint only; does not prove user delegation or atomic effects.",
+      "sha256": null
     }
   ],
   "hypotheses": [
@@ -1899,6 +1925,55 @@
         }
       ],
       "boundary": "One local administrator; actual TUF and resource database, no full OAuth token revocation, independent business, production or physical evidence. Application lifecycle separately audited."
+    },
+    {
+      "study": "EXP-047-v1",
+      "claim": "In each actual eight-case Hydra repeat, offline signed-token check allowed three including revoked and unavailable-authority grants; live current-state plus scope policy allowed one, denied six, held one. Two active but wrong-scope/audience tokens refused. No actual effects requested.",
+      "checks": [
+        {
+          "path": [
+            "live_authority",
+            "groups"
+          ],
+          "where": {
+            "repeat": 1
+          },
+          "count": 1,
+          "equals": {
+            "cases": 8,
+            "live_allows": 1,
+            "live_denies": 6,
+            "live_holds": 1,
+            "static_allows": 3,
+            "active_but_scope_denied": 2,
+            "revocation_same_token": 1,
+            "authority_process_outage": 1,
+            "real_effect_requests": 0
+          }
+        },
+        {
+          "path": [
+            "live_authority",
+            "groups"
+          ],
+          "where": {
+            "repeat": 2
+          },
+          "count": 1,
+          "equals": {
+            "cases": 8,
+            "live_allows": 1,
+            "live_denies": 6,
+            "live_holds": 1,
+            "static_allows": 3,
+            "active_but_scope_denied": 2,
+            "revocation_same_token": 1,
+            "authority_process_outage": 1,
+            "real_effect_requests": 0
+          }
+        }
+      ],
+      "boundary": "Synthetic machine client, local ephemeral Hydra, no independent authority, actual durable execution or OAuth end-user delegation. Static JWT values are redacted; fresh replay verifies them."
     }
   ]
 }

@@ -59,7 +59,8 @@
         "integrated-portable",
         "semantic-reservation",
         "independent-mapping",
-        "governed-profile"
+        "governed-profile",
+        "live-authority"
       ],
       "supplements": [
         "EXP-041-v1"
@@ -68,9 +69,10 @@
         "research-design/EXP-038-v1/run.py",
         "research-design/EXP-042-v1/run.py",
         "research-design/EXP-044-v1/run.py",
-        "research-design/EXP-046-v1/run.py"
+        "research-design/EXP-046-v1/run.py",
+        "research-design/EXP-047-v1/run.py"
       ],
-      "next": "Actual OAuth token identity and introspection/revocation distinct from local signed mapping policy control; authority revocation during effect, key rotation across organizations, consent and trust federation."
+      "next": "Actual Hydra upstream live check and revocation work in synthetic machine-client test. Integrate into exact signed buyer/merchant/receiver authority, test revocation after commitment before effect, lock wait, authority outage, actual end-user delegation and independent issuer."
     },
     {
       "id": "commitment-integrity",
@@ -81,7 +83,8 @@
         "integrated-portable",
         "semantic-reservation",
         "independent-mapping",
-        "governed-profile"
+        "governed-profile",
+        "live-authority"
       ],
       "supplements": [
         "EXP-040-v1"
@@ -90,7 +93,8 @@
         "research-design/EXP-038-v1/run.py",
         "research-design/EXP-043-v1/run.py",
         "research-design/EXP-044-v1/run.py",
-        "research-design/EXP-046-v1/run.py"
+        "research-design/EXP-046-v1/run.py",
+        "research-design/EXP-047-v1/run.py"
       ],
       "next": "Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version."
     },
@@ -104,7 +108,8 @@
         "closed-kernel",
         "semantic-reservation",
         "independent-mapping",
-        "governed-profile"
+        "governed-profile",
+        "live-authority"
       ],
       "supplements": [
         "EXP-040-v1"
@@ -115,7 +120,8 @@
         "research-design/EXP-044-v1/run.py",
         "tools/reservation_contention_regression.py",
         "research-design/EXP-046-v1/run.py",
-        "tools/cancellation_expiry_regression.py"
+        "tools/cancellation_expiry_regression.py",
+        "research-design/EXP-047-v1/run.py"
       ],
       "next": "Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load."
     },

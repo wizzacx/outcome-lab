@@ -1,0 +1,17 @@
+{
+  "cases": [
+    "valid",
+    "unknown",
+    "tampered",
+    "wrong-scope",
+    "wrong-audience",
+    "revoked",
+    "expired",
+    "outage"
+  ],
+  "effects": "none",
+  "repeat_ids": [
+    1,
+    2
+  ]
+}

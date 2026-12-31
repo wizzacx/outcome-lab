@@ -4,15 +4,15 @@ One opt-in business button, any compatible client, independently accountable tra
 
 Never replace evidence from an earlier experiment. Fixture studies remain historical; controls tested in later studies supersede their evidentiary strength, not their archived bytes. Formal reports link immutable manifests; preliminary designs remain labeled separately.
 
-**Inventory:** 30 frozen historical reports; 14 versioned evidence bundles; 3 supplemental design directories. These counts are not a progress score.
+**Inventory:** 30 frozen historical reports; 15 versioned evidence bundles; 3 supplemental design directories. These counts are not a progress score.
 
 | Scope | Status | Evidence groups | Next acceptance test |
 |---|---|---|---|
 | Can any compatible software find a participating merchant and discover versioned offers? | bounded-local | EXP-001, EXP-002, EXP-003, EXP-004, EXP-033-v1, EXP-035-v1, EXP-036-v1, EXP-046-v1 | Real independently governed HTTPS origins; standard discovery relation, capability negotiation changes, unsupported versions and malicious endpoint metadata. |
 | Can different internal vocabularies agree on exact transaction meaning? | bounded-local | EXP-001, EXP-002, EXP-003, EXP-004, EXP-031-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1, EXP-046-v1 | Independent operators author vocabularies and approve mappings; nonlinear unit/currency conversions, changing policy and multi-domain contract compatibility. |
-| Does authority bind user, business, action, price, expiration and terms? | bounded-local | EXP-005, EXP-037-v1, EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-041-v1 | Actual OAuth token identity and introspection/revocation distinct from local signed mapping policy control; authority revocation during effect, key rotation across organizations, consent and trust federation. |
-| Can either side bypass or change signed merchant acceptance or mapping? | bounded-local | EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-040-v1 | Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version. |
-| Can conflicting, repeated and interrupted effects remain safe? | bounded-local | EXP-029, EXP-030, EXP-032-v1, EXP-038-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-040-v1 | Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load. |
+| Does authority bind user, business, action, price, expiration and terms? | bounded-local | EXP-005, EXP-037-v1, EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-041-v1 | Actual Hydra upstream live check and revocation work in synthetic machine-client test. Integrate into exact signed buyer/merchant/receiver authority, test revocation after commitment before effect, lock wait, authority outage, actual end-user delegation and independent issuer. |
+| Can either side bypass or change signed merchant acceptance or mapping? | bounded-local | EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-040-v1 | Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version. |
+| Can conflicting, repeated and interrupted effects remain safe? | bounded-local | EXP-029, EXP-030, EXP-032-v1, EXP-038-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-040-v1 | Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load. |
 | Is the promised work actually verified rather than merely completed? | bounded-local | EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-039-v1, EXP-042-v1, EXP-043-v1, EXP-041-v1 | Independent external observer controlled by different organization; counterparty dispute, missing/late evidence, contract-specific physical delivery. |
 | Can ordinary software and different AI providers use the same transaction controls? | bounded-local | EXP-034-v1, EXP-035-v1, EXP-036-v1, EXP-037-v1, EXP-042-v1, agency-pilot | Independent non-AI implementations and different models/providers, no model-specific privilege or hidden prewritten answer key. |
 | Does this architecture reduce integration and maintenance work beyond current standards? | not-demonstrated | EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1, EXP-041-v1 | Blinded independent operators randomize order of direct vs standards profile setup, measure real time, errors, changes and regressions, compare strong existing tooling. |
@@ -42,6 +42,7 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [research-design/EXP-042-v1/run.py](research-design/EXP-042-v1/run.py)
 - [research-design/EXP-044-v1/run.py](research-design/EXP-044-v1/run.py)
 - [research-design/EXP-046-v1/run.py](research-design/EXP-046-v1/run.py)
+- [research-design/EXP-047-v1/run.py](research-design/EXP-047-v1/run.py)
 
 ### Can either side bypass or change signed merchant acceptance or mapping?
 
@@ -49,6 +50,7 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [research-design/EXP-043-v1/run.py](research-design/EXP-043-v1/run.py)
 - [research-design/EXP-044-v1/run.py](research-design/EXP-044-v1/run.py)
 - [research-design/EXP-046-v1/run.py](research-design/EXP-046-v1/run.py)
+- [research-design/EXP-047-v1/run.py](research-design/EXP-047-v1/run.py)
 
 ### Can conflicting, repeated and interrupted effects remain safe?
 
@@ -58,6 +60,7 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [tools/reservation_contention_regression.py](tools/reservation_contention_regression.py)
 - [research-design/EXP-046-v1/run.py](research-design/EXP-046-v1/run.py)
 - [tools/cancellation_expiry_regression.py](tools/cancellation_expiry_regression.py)
+- [research-design/EXP-047-v1/run.py](research-design/EXP-047-v1/run.py)
 
 ### Is the promised work actually verified rather than merely completed?
 

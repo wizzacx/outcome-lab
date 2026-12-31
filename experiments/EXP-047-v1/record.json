@@ -1,0 +1,38 @@
+{
+  "assumptions": "Loopback authorization server and client are trusted fixture roles. Scope and audience are checked by resource-side policy, not inferred from active status. No real credentials retained. Issuer outage means no definitive permission to create a new effect.",
+  "date": "2026-12-31",
+  "design_commit": "cbeb7fee45a41172a189e12de38a495a4a9baff0",
+  "hypothesis": "Offline signature and exact scope can validate captured integrity but not live revocation. Upstream live introspection plus resource scope policy should refuse revoked grants and defer when the issuer cannot be reached.",
+  "id": "EXP-047",
+  "input_file": "fixtures.json",
+  "limitations": "Same test administration, synthetic machine client credentials, ephemeral store, local unprotected admin introspection and dev-only transport. No actual end-user consent, RAR integration, resource effects, cross-service race between introspection and commitment, independently administered firms, real-world fulfillment, or novel mechanism. The static comparator is an offline check, not a capable online revocation service. First frozen source hash recorded locally before scoring; subsequent Git object records source and precedes the independently rerun repeat, not the original scored timing. Saved JWTs and secrets redacted; static decisions are observed and fresh replayed, not verified cryptographically from archived digests.",
+  "method": "Use official pinned Ory Hydra binary in loopback dev mode with ephemeral synthetic client credentials. Obtain real signed access tokens and public issuer keys, check the static signature and issuer, audience, scope and lifetime, then make actual live token introspection requests. Revoke the correct token and introspect the same digest; expire a token and actually stop the issuer process while a fresh token remains unexpired. Scope and audience remain separate from active status. Repeat the frozen local source in a fresh process. Independently recompute live decisions from sanitized actual HTTP bodies and verify token digest continuity. Redacted token bytes mean static signature verification is reproduced in the fresh program, not asserted verifiable from archived digests.",
+  "next_hypothesis": "Integrate the established live authority endpoint with exact signed merchant and resource commitments; test publication of revocation between check and durable effect, time spent waiting on a resource lock, explicit hold and retry, durable cross-service interruption and actual separately administered authorities.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Does an actual existing OAuth authority distinguish current usability from a purely offline signed token check?",
+  "references": [
+    {
+      "title": "Ory Hydra v2.3.0 release",
+      "url": "https://github.com/ory/hydra/releases/tag/v2.3.0"
+    },
+    {
+      "title": "Ory Hydra token introspection",
+      "url": "https://www.ory.com/docs/hydra/guides/oauth2-token-introspection"
+    },
+    {
+      "title": "OAuth token introspection",
+      "url": "https://www.rfc-editor.org/rfc/rfc7662"
+    },
+    {
+      "title": "OAuth token revocation",
+      "url": "https://www.rfc-editor.org/rfc/rfc7009"
+    }
+  ],
+  "related_work": "OAuth token revocation and introspection are established standards, and Hydra implements actual endpoints. Locally signed scope is complementary integrity evidence, not a substitute for current token activity. Existing online authority addresses this narrow gap; integrating current state into an atomic trusted business effect is separate.",
+  "revision": 1,
+  "run_command": "With the official Hydra binary verified against the release SHA, python research-design/EXP-047-v1/run.py --hydra PATH --out NEW_RESULTS; python tools/authority_introspection_evidence.py NEW_RESULTS",
+  "source_commit": "cbeb7fee45a41172a189e12de38a495a4a9baff0",
+  "source_file": "run.py",
+  "source_license": "Project Apache-2.0 and Ory Hydra Apache-2.0; official release checksum verified; no binary or secret redistributed.",
+  "title": "Live OAuth authority, revocation and issuer outage"
+}

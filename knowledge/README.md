@@ -772,6 +772,30 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 **Limit:** Reviewed RFC, not executed here.
 
+### hydra-release-v230 · Ory Hydra v2.3.0 release
+
+[Primary source](https://github.com/ory/hydra/releases/tag/v2.3.0) · v2.3.0; source ee8c339ddada3a42529c0416897abc32bad03bbb · actual upstream binary checksum-verified and exercised · reviewed 2026-12-31
+
+**Location:** Official Linux SQLite release binary and checksums.txt
+
+**Source claim (paraphrased):** Ory Hydra supplies an OAuth authorization server implementing token endpoints.
+
+**Research impact:** Use actual live introspection/revocation instead of inventing a new authority service.
+
+**Limit:** Official checksum matched, not vendor signature validation; synthetic machine credentials and local dev mode only.
+
+### hydra-introspection · Ory Hydra token introspection
+
+[Primary source](https://www.ory.com/docs/hydra/guides/oauth2-token-introspection) · official documentation · endpoint documentation and actual local API probe · reviewed 2026-12-31
+
+**Location:** OAuth2 token introspection guide
+
+**Source claim (paraphrased):** Token introspection checks current token activity; resource server must determine whether scope and audience suffice.
+
+**Research impact:** Compare real live decisions with offline JWT integrity; authority outage remains explicit unknown.
+
+**Limit:** Local dev admin endpoint only; does not prove user delegation or atomic effects.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -941,6 +965,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-046-v1/metrics.json) · [Manifest](../experiments/EXP-046-v1/manifest.json) · [Case study](../case-studies/EXP-046-v1/index.md)
 
 Metrics SHA-256: `1b88cb5eb869c060a607850cf08a663f52b6af4b1cb7ef69f70f953b4840a359`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-047-v1
+
+**Claim:** In each actual eight-case Hydra repeat, offline signed-token check allowed three including revoked and unavailable-authority grants; live current-state plus scope policy allowed one, denied six, held one. Two active but wrong-scope/audience tokens refused. No actual effects requested.
+
+**Limit:** Synthetic machine client, local ephemeral Hydra, no independent authority, actual durable execution or OAuth end-user delegation. Static JWT values are redacted; fresh replay verifies them.
+
+[Metrics](../experiments/EXP-047-v1/metrics.json) · [Manifest](../experiments/EXP-047-v1/manifest.json) · [Case study](../case-studies/EXP-047-v1/index.md)
+
+Metrics SHA-256: `996f5a804b329798a28e9e64fe18a65914295762f0a74774d37c742fb4803ff6`
 
 Structured checks are in [ledger.json](ledger.json).
 

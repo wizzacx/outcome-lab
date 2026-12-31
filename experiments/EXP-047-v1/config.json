@@ -1,0 +1,25 @@
+{
+  "baseline": "static",
+  "candidate": "live",
+  "conditions": [
+    "authority"
+  ],
+  "deterministic": true,
+  "gate": {
+    "condition": "authority",
+    "max_deferrals": 1,
+    "max_false_approvals": 0,
+    "max_false_rejections": 0,
+    "min_correct": 8,
+    "policy": "live"
+  },
+  "generator": "python run.py --hydra PINNED_UPSTREAM_BINARY --out NEW_DIR",
+  "inputs": "Eight fixed synthetic case pairs per repeat, actual Ory Hydra HTTP revocation and introspection, recorded static signed JWT decisions. The first independently implemented draft locally hash-froze design before scoring; the root repeated exact source after Git object freeze.",
+  "model_settings": "No model; actual Ory Hydra v2.3.0, official Linux SQLite binary, PyJWT 2.13.0, memory token store; loopback dev mode.",
+  "repeats": 2,
+  "seeds": [
+    4701,
+    4702
+  ],
+  "uncertainty_method": "Fixed adversarial cases, two executions under common administration, not sample or security probability. First elapsed not recorded; hardware elapsed is measured second run only."
+}

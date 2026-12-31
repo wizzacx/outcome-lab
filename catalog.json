@@ -466,5 +466,17 @@
     "source_release": "EXP-046-v1",
     "summary": "Primary candidate correct decisions: 7–7/7 per repeat. Gate: passed-under-model.",
     "title": "Governed mapping publication, revocation and cancellation"
+  },
+  {
+    "html": "EXP-047-v1.html",
+    "id": "EXP-047",
+    "limitations": "Same test administration, synthetic machine client credentials, ephemeral store, local unprotected admin introspection and dev-only transport. No actual end-user consent, RAR integration, resource effects, cross-service race between introspection and commitment, independently administered firms, real-world fulfillment, or novel mechanism. The static comparator is an offline check, not a capable online revocation service. First frozen source hash recorded locally before scoring; subsequent Git object records source and precedes the independently rerun repeat, not the original scored timing. Saved JWTs and secrets redacted; static decisions are observed and fresh replayed, not verified cryptographically from archived digests.",
+    "next": "Integrate the established live authority endpoint with exact signed merchant and resource commitments; test publication of revocation between check and durable effect, time spent waiting on a resource lock, explicit hold and retry, durable cross-service interruption and actual separately administered authorities.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-047-v1/",
+    "revision": 1,
+    "source_release": "EXP-047-v1",
+    "summary": "Primary candidate correct decisions: 8–8/8 per repeat. Gate: passed-under-model.",
+    "title": "Live OAuth authority, revocation and issuer outage"
   }
 ]

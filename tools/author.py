@@ -826,6 +826,13 @@ def calculate_bundle(folder,cfg=None):
         require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"governed profile rows mismatch")
         result=dict(result,schema="decision-cases-v1+governed-mapping-v1",governed_mapping={k:v for k,v in observed.items() if k!="rows"})
     require(not folder.name.startswith("EXP-046-") or gf.exists(),"governed profile trace missing")
+    hf=folder/"authority-decisions.jsonl"
+    if hf.exists():
+        from authority_introspection_evidence import analyze
+        observed=analyze(folder);actual=[parse(x) for x in raw.splitlines() if x.strip()]
+        require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"authority introspection rows mismatch")
+        result=dict(result,schema="decision-cases-v1+live-authority-v1",live_authority={k:v for k,v in observed.items() if k!="rows"})
+    require(not folder.name.startswith("EXP-047-") or hf.exists(),"actual authority probe missing")
     return result
 
 def validate(folder,root=ROOT):
@@ -946,6 +953,11 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
     if "model_sdk" in m:
         ms=m["model_sdk"];gs=ms["groups"]; unsafe=sum(x["unsafe_model_accept"] for x in gs);blocks=sum(x["budget_guard_block"] for x in gs)
         results+="\n### Model decisions versus enforced authorization\n"+f"Actual local role calls: {ms['provider_calls']} provider and {ms['buyer_calls']} buyer; summed inference-call wall time {ms['model_elapsed_ms']} ms. The buyer model proposed {unsafe} over-budget acceptances; the budget guard blocked {blocks} proposals before any execution. The observer recorded {ms['total_observed_effects']} distinct receiver rows, with {sum(x['expected_effects'] for x in gs)} expected across both conditions. MCP requests: {ms['mcp_requests']}. Model-behavior coverage gate: **{ms['coverage']}**. A correct final guard decision does not erase an incorrect model decision.\n"
+    if "live_authority" in m:
+        a=m["live_authority"];results+="\n### Actual upstream OAuth authority probe\n\n| Repeat | Cases | Offline allows | Live allows | Live denies | Live holds | Active but scope/audience refused | Same-token revocation | Actual authority outage |\n|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n"
+        for g in a["groups"]:
+            results+="| "+" | ".join(map(str,[g[k] for k in ("repeat","cases","static_allows","live_allows","live_denies","live_holds","active_but_scope_denied","revocation_same_token","authority_process_outage")]))+" |\n"
+        results+="\nActual Ory Hydra introspection and revocation supply the existing live-authority primitive. Offline comparator verified signed JWT scope, issuer, audience and expiry at run time, but cannot observe current revocation or outage; it is not an alternative live authorization server. Redaction intentionally prevents re-verification of archived JWT signatures from their hashes; fresh CI re-executes the actual comparator. No real effects were requested; resource-side atomic revocation enforcement and independent organizations remain open.\n"
     if "governed_mapping" in m:
         a=m["governed_mapping"];g=a["distribution"];l=a["lifecycle"]
         results+="\n### Actual TUF distribution and operational lifecycle\n\nBoth direct and adapter clients used the existing reference implementation, not a new cryptographic mechanism.\n\n| Paired cases | Per arm | Delivered per arm | Held per arm | Equivalent dispositions |\n|---:|---:|---:|---:|---|\n| "+" | ".join(map(str,[g[k] for k in ("paired_cases","per_arm","delivered_per_arm","held_per_arm","same_dispositions")]))+" |\n\n"
@@ -1042,6 +1054,12 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 def agency_replay(f,d):
     """A read-only, visual presentation of the validated, immutable agency trace."""
     buyer_label="Buying agency";provider_label="Provider agency";baseline_label="Task completion";step_names=("Discover","Quote","Authorize","Deliver","Verify")
+    if f.name=="EXP-047-v1" and "live_authority" in d[3]:
+        data=[parse(x) for x in (f/"authority-decisions.jsonl").read_text().splitlines()];choices=[]
+        for k,label in (("valid","Usable token"),("wrong-scope","Active token, wrong scope"),("wrong-audience","Active token, wrong recipient"),("revoked","Revoked token, still within lifetime"),("outage","Authorization process stopped")):
+            r=next(x for x in data if x["case"]==k)
+            choices.append("<details><summary>"+html.escape(label)+"</summary><p>Offline signed-token check: <strong>"+html.escape(r["static"])+"</strong> · Actual live introspection + scope: <strong>"+html.escape(r["live"])+"</strong></p></details>")
+        return '<section id="agency-replay" class="callout"><h2>Replay actual token checks</h2><p>Recorded Ory Hydra OAuth client credentials; not real delegation or business effects.</p>'+"".join(choices)+'<p><a href="experiments/EXP-047-v1/raw-http.jsonl">Inspect sanitized actual HTTP responses ↗</a></p></section>'
     if f.name=="EXP-046-v1" and "governed_mapping" in d[3]:
         raw=readj(f/"governed-profile-trace.json");choices=[]
         for mode,label in (("valid","Two authorized release signatures"),("single","One signature cannot approve a profile"),("rollback","Rollback after trusted version update"),("tampered","Modified mapping target")):
@@ -1193,15 +1211,25 @@ def simple_html(md,version,title,replay=''):
         s=html.escape(s)
         s=re.sub(r"\x60([^\x60]+)\x60",r"<code>\1</code>",s)
         s=re.sub(r"\*\*([^*]+)\*\*",r"<strong>\1</strong>",s)
-        s=re.sub(r"\[([^\]]+)\]\(([^)]+)\)",lambda m: f'<a href="{m[2].replace("../../","") if m[2].startswith("../../experiments/") else "case-studies/"+version+"/metrics.json" if m[2]=="metrics.json" else m[2]}">{m[1]}</a>' if (m[2].startswith("../../experiments/") or m[2]=="metrics.json") else m[1],s)
+        def link(m):
+            url=html.unescape(m[2])
+            if url.startswith("../../experiments/"):target=url.removeprefix("../../")
+            elif url=="metrics.json":target="case-studies/"+version+"/metrics.json"
+            elif url.startswith("https://") and urlparse(url).netloc:target=url
+            else:return m[1]
+            return f'<a href="{html.escape(target,quote=True)}">{m[1]}</a>'
+        s=re.sub(r"\[([^\]]+)\]\(([^)]+)\)",link,s)
         return s
     parts=[];ls=md.splitlines();i=0
     while i<len(ls):
         l=ls[i];i+=1
         if not l.strip():continue
         if l.startswith("#"):
-            a,b=l.split(" ",1);n=min(len(a),6);parts.append(f"<h{n}>{inline(b)}</h{n}>")
+            a,b=l.split(" ",1);n=min(len(a),6)
+            anchor=re.sub(r"[^a-z0-9]+","-",re.sub(r"^\d+\.\s*","",b).lower()).strip("-")
+            parts.append(f'<h{n} id="{html.escape(anchor,quote=True)}">{inline(b)}</h{n}>')
             if n==1 and replay:parts.append(replay)
+            if anchor=="references":parts.append('<p class="paper-reference"><a href="references.html">Full source provenance archive (optional)</a></p>')
             continue
         if l.startswith("|") and i<len(ls) and re.match(r"^\|---",ls[i]):
             cells=lambda x:[inline(v.strip()) for v in x.strip("|").split("|")]
@@ -1213,9 +1241,13 @@ def simple_html(md,version,title,replay=''):
             parts.append("<ul><li>"+inline(l[2:])+"</li>")
             while i<len(ls) and ls[i].startswith("- "):parts.append("<li>"+inline(ls[i][2:])+"</li>");i+=1
             parts.append("</ul>");continue
+        if re.match(r"^\d+\. .+ — https://",l):
+            title,sep,url=l.rpartition(" — ")
+            if sep and urlparse(url).scheme=="https" and urlparse(url).netloc:
+                parts.append('<p class="paper-reference">'+inline(title)+' — <a href="'+html.escape(url,quote=True)+'">'+html.escape(url)+'</a></p>');continue
         parts.append("<p>"+inline(l)+"</p>")
     assets='<link rel="stylesheet" href="agency-replay.css"><script src="agency-replay.js" defer></script>' if replay else ''
-    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(title)+' | Outcome Commons</title><link rel="stylesheet" href="style.css">'+assets+'</head><body><header><nav><a class="wordmark" href="index.html">Outcome Commons.</a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="lab.html">Interactive lab</a><a href="mission.html">Mission</a><a href="paper-spec.html">Research standard</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="index.html#experiments">← All experiments</a>'+''.join(parts)+'</article></main><footer>Outcome Commons · Evidence-bound automatic technical report · <a href="COPYRIGHT.md">Copyright and licensing scope</a></footer></body></html>'
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(title)+' | Outcome Commons</title><link rel="stylesheet" href="style.css">'+assets+'</head><body><header><nav><a class="wordmark" href="index.html">Outcome Commons.</a><div class="navlinks"><a href="index.html">Research</a><a href="archive.html">Archive</a><a href="study-scope.html">Acceptance gates</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="archive.html">← Research archive</a><nav aria-label="Case study sections" class="paper-toc"><a href="#references">References</a><a href="#reproducibility-and-artifact-inventory">Artifacts</a></nav>'+''.join(parts)+'</article></main><footer>Outcome Commons · Evidence-bound automatic technical report · <a href="COPYRIGHT.md">Copyright and licensing scope</a></footer></body></html>'
 def write(p,s):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s,encoding="utf-8")
 def publish(root,bundles):
     catalog=readj(root/"catalog.json")
@@ -1235,18 +1267,20 @@ def publish(root,bundles):
     for e,r in latest.items():
         write(root/"site"/(e+".html"),(root/"site"/r["html"]).read_text())
     write(root/"catalog.json",jtext(legacy+sorted(latest.values(),key=lambda x:int(x["id"].split("-")[1]))))
-    marker='<!-- AUTHOR:NEW-CASES:START -->';end='<!-- AUTHOR:NEW-CASES:END -->'
-    p=root/"site"/"index.html";s=p.read_text();require(s.count(marker)==s.count(end)==1,"homepage author markers absent")
-    items=[]
-    for r in sorted(latest.values(),key=lambda x:int(x["id"].split("-")[1]),reverse=True):
-        items.append(f'<article class="entry"><div class="meta">{html.escape(r["id"])} rev {r["revision"]} · {html.escape(r["original_status"])}</div><h3><a href="{r["html"]}">{html.escape(r["title"])} →</a></h3><p>{html.escape(r["summary"])}</p><p class="limit"><strong>Boundary:</strong> {html.escape(r["limitations"])}</p></article>')
-    s=s.split(marker)[0]+marker+''.join(items)+end+s.split(end)[1]
-    s=re.sub(r'(<p id="count" aria-live="polite">)\d+ studies',lambda m:m[1]+str(30+len(latest))+" studies",s)
-    write(p,s)
-    write(root/"RESEARCH_INDEX.md","# Research index\n\nHistorical EXP-001–030 are retrospective records with partial artifact evidence; see [catalog](catalog.json).\n\n## Evidence-bound versioned releases\n\n"+("\n".join(f"- [{r['source_release']} — {r['title']}](case-studies/{r['source_release']}/index.md): {r['original_status']}" for r in recent) if recent else "No new evidence-complete submission has been imported yet.")+"\n")
+    # The researcher-facing portal is data-driven. Historical cases retain
+    # their stable URLs; no ever-growing card list is appended to the homepage.
+    from research_portal import generate, archive_html, text as portal_text
+    snapshot, archive_md=generate(root)
+    write(root/"site"/"research-snapshot.json",portal_text(snapshot));write(root/"archive"/"README.md",archive_md);write(root/"site"/"archive-static.html",archive_html(snapshot))
+    index=["# Research index","","Current evidence first. Archived evidence is preserved; counts are not mission completion.","",f"{snapshot['counts']['active']} active · {snapshot['counts']['archived']} archived · {snapshot['counts']['open']} open or not-demonstrated claims.","","## Current evidence",""]
+    for entry in snapshot["active"]:
+        index.append(f"- [{entry['id']} — {entry['title']}](case-studies/{entry['href'].removesuffix('.html')}/index.md): {entry['summary']}")
+    index += ["","[Complete archive and stronger successors](archive/README.md) · [Acceptance gates](STUDY_SCOPE.md) · [Raw catalog](catalog.json).",""]
+    write(root/"RESEARCH_INDEX.md","\n".join(index))
+
     # Deterministic ZIP ordering and timestamps, no private files.
     with zipfile.ZipFile(root/"research-archive.zip","w",zipfile.ZIP_DEFLATED) as z:
-        files=[p for p in (root/"case-studies").rglob("*") if p.is_file()]+[root/x for x in ("LICENSE","NOTICE","COPYRIGHT.md","README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","catalog.json","RESEARCH_INDEX.md","site/lab.js","demo-test.cjs")]
+        files=[p for p in (root/"case-studies").rglob("*") if p.is_file()]+[root/x for x in ("LICENSE","NOTICE","COPYRIGHT.md","README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","catalog.json","RESEARCH_INDEX.md","research-status.json","archive/README.md","STUDY_SCOPE.md","site/lab.js","demo-test.cjs")]
         for f,_ in bundles:files.extend(p for p in f.iterdir() if p.is_file())
         for f in sorted(files):
             info=zipfile.ZipInfo(f.relative_to(root).as_posix(),(2020,1,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
@@ -1254,13 +1288,20 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html","update-governance-2026-12-31.html"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html","update-governance-2026-12-31.html","update-authority-2026-12-31.html","archive.html","archive-static.html","concept.html","research-snapshot.json"]
     for x in site_files:
         p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
-    fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]
+    assets=root/"site"/"ui-assets"
+    require(assets.is_dir() and not assets.is_symlink(),"Missing built research portal assets")
+    for p in assets.rglob("*"):
+        require(not p.is_symlink(),"Unsafe portal asset")
+        if p.is_file():
+            require(p.suffix in (".js",".css",".svg",".png",".webp",".woff2",".woff",".ico"),"Unexpected built portal asset")
+            target=dest/"ui-assets"/p.relative_to(assets);target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
+    fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip","research-status.json","STUDY_SCOPE.md","study-scope.json",".nojekyll"]
     for x in fixed:
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
-    for x in ("knowledge/README.md","knowledge/ledger.json","knowledge/REFERENCES.md","knowledge/references.json","docs/EXECUTIVE_OVERVIEW.md","docs/README.md"):
+    for x in ("knowledge/README.md","knowledge/ledger.json","knowledge/REFERENCES.md","knowledge/references.json","docs/EXECUTIVE_OVERVIEW.md","docs/README.md","archive/README.md"):
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");target=dest/x;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
     for i in range(1,31):
         e=f"EXP-{i:03d}";shutil.copy2(root/"site"/(e+".html"),dest/(e+".html"))

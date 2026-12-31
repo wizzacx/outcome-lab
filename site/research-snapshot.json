@@ -1,0 +1,883 @@
+{
+  "active": [
+    {
+      "href": "EXP-047-v1.html",
+      "id": "EXP-047",
+      "limits": "Synthetic machine credentials; no actual effects or independent authority administration.",
+      "status": "Bounded local evidence",
+      "summary": "Actual Ory Hydra live introspection rejects revoked and wrong-scope tokens and holds when issuer stops; offline JWT alone accepts fresh but revoked/unreachable authority.",
+      "title": "Live OAuth authority, revocation and issuer outage"
+    },
+    {
+      "href": "EXP-046-v1.html",
+      "id": "EXP-046",
+      "limits": "Same administrator; no live OAuth token revocation, independent organization or legal settlement.",
+      "status": "Bounded local evidence",
+      "summary": "Existing TUF secured profile delivery; explicit policy enforced revocation, cancellation and interrupted response recovery.",
+      "title": "Governed mapping publication, revocation and cancellation"
+    },
+    {
+      "href": "EXP-045-v1.html",
+      "id": "EXP-045",
+      "limits": "Representation-only formal grid. Separate receiver regression is local.",
+      "status": "Bounded local evidence",
+      "summary": "Exact numeric ingress corrected false holds and precision-induced false agreements across all three mapping arms.",
+      "title": "Exact numeric ingress and symmetric cross-runtime conformance"
+    },
+    {
+      "href": "EXP-044-v1.html",
+      "id": "EXP-044",
+      "limits": "No demonstrated integration-friction advantage; no separate business owners.",
+      "status": "Bounded local evidence",
+      "summary": "Independent Python and Node mappings and existing jq reached equivalent ordinary decisions.",
+      "title": "Independent mapping implementations and integration friction"
+    },
+    {
+      "href": "EXP-043-v1.html",
+      "id": "EXP-043",
+      "limits": "Booking readback is not physical pickup; the initial CI race was corrected and preserved.",
+      "status": "Bounded local evidence",
+      "summary": "Relational and RDF/SHACL vocabularies agreed on exact reservations; PostgreSQL enforced resource contention.",
+      "title": "Cross-vocabulary semantic agreement and resource reservation"
+    },
+    {
+      "href": "EXP-042-v1.html",
+      "id": "EXP-042",
+      "limits": "No demonstrated correctness advantage for the wrapper; one test administration.",
+      "status": "Bounded local evidence",
+      "summary": "The strong direct A2A/MCP composition and a portable envelope gave equivalent digital transaction outcomes.",
+      "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+    },
+    {
+      "href": "EXP-039-v1.html",
+      "id": "EXP-039",
+      "limits": "Separate local artifact readback, not an external organization or physical observation.",
+      "status": "Bounded local evidence",
+      "summary": "The full existing in-toto verifier was sufficient for two bounded digital contract predicates.",
+      "title": "Contract derived digital fulfillment with the existing in toto verifier"
+    },
+    {
+      "href": "EXP-038-v1.html",
+      "id": "EXP-038",
+      "limits": "Loopback authority and receiver; no independently administered organizations.",
+      "status": "Bounded local evidence",
+      "summary": "A direct receiver bypass and competing commitments were tested against a durable exact commitment gate.",
+      "title": "Close the merchant commitment and receiver authorization boundary"
+    },
+    {
+      "href": "EXP-037-v1.html",
+      "id": "EXP-037",
+      "limits": "One local model and synthetic business roles, not proof of general AI independence.",
+      "status": "Bounded local evidence",
+      "summary": "Two local Ollama-backed agency roles made real SDK calls; deterministic authority blocked unsafe budget accepts.",
+      "title": "Model backed agencies on official SDKs expose a budget authorization failure"
+    },
+    {
+      "href": "EXP-036-v1.html",
+      "id": "EXP-036",
+      "limits": "Local synthetic invoice service; no production merchant integration.",
+      "status": "Bounded local evidence",
+      "summary": "A real website button discovered the same merchant through two official SDK clients.",
+      "title": "Merchant website discovery with separate official client SDKs"
+    }
+  ],
+  "archive": [
+    {
+      "href": "EXP-035-v1.html",
+      "id": "EXP-035",
+      "limits": "A deterministic client and provider, synthetic service requirements and one host are used; no local model was available during this run. Signatures prove possession of generated fixture keys, not real business identity or human consent. The separate observer reads the receiver ledger under the same test administration, rather than externally verified fulfillment. The failed task after execution is a deliberate injected terminal failure, not an actual severed network or process crash; the paired concurrent calls are a narrow exercise, not a load benchmark. The payload byte counters are captured by client hooks and the stored JSON is a parsed representation, not exact network bytes. No full protocol conformance harness, portable trust registry, revocation, payment, independent reproduction, adoption or general scalability is demonstrated.",
+      "reason": "Earlier SDK evidence check used a weaker completion comparator and predetermined result. Retained for history, superseded by actual contract-derived in-toto and integrated direct composition.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Primary candidate correct decisions: 8–8/8 per repeat. Gate: passed-under-model.",
+      "title": "Official agent and tool SDKs with signed scoped service evidence"
+    },
+    {
+      "href": "EXP-034-v1.html",
+      "id": "EXP-034",
+      "limits": "The initial pilot is exploratory and does not exercise the intended corrupt artifact. The follow-up uses constructed inputs, a fixed provider and fixed price, same model and local thread based HTTP server, no independently operated agencies, no persistent ledger or cryptographic identity, no actual payment, and no production service discovery or full protocol conformance. The artifact check uses a complete deterministic oracle for a simple task; more complex services may not have such an oracle. No broad novelty, independent reproduction, scalability or general model reliability is established.",
+      "reason": "Early local model agency pilot; later actual official SDK and independent mapping work is stronger.",
+      "status": "Archived · superseded",
+      "successor": "EXP-037",
+      "successorHref": "EXP-037-v1.html",
+      "summary": "Primary candidate correct decisions: 3–3/3 per repeat. Gate: passed-under-model.",
+      "title": "Model backed agencies transact a bounded data service"
+    },
+    {
+      "href": "EXP-033-v1.html",
+      "id": "EXP-033",
+      "limits": "All business actions and grants are constructed; the public shared authentication keys and fixed clock are not production identity. The observer reads the receiver ledger and is not independently administered. The simulated acknowledgement failure is an HTTP error after insertion rather than a severed connection or process crash. The profiles and endpoints use a narrow project contract with no full commerce schema or header conformance, and the full upstream integration checks were not executed. Clients are independently coded within the same project. Actual loopback HTTP is not Internet scale, and sequential timing does not establish scalability. The fixed scenarios include no commit conflict, revocation or real service outcome.",
+      "reason": "Earlier HTTP prototype with a merchant bypass and conflicting commitment flaw. Kept as the adverse baseline for the hardened kernel.",
+      "status": "Archived · superseded",
+      "successor": "EXP-038",
+      "successorHref": "EXP-038-v1.html",
+      "summary": "Primary candidate correct decisions: 20–20/20 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 0 with the baseline.",
+      "title": "Networked synthetic service lifecycle with reused capability negotiation"
+    },
+    {
+      "href": "EXP-032-v1.html",
+      "id": "EXP-032",
+      "limits": "The separate mock sink is a local database rather than an independently operated network service. Its durable atomic insertion and declared capability are trusted. All inputs are constructed with public test authentication and a supplied clock. The observer reports existence rather than duplicate count and is simulated. Process exits are not machine power failures, concurrency, storage corruption or physical transactions. Timing includes process and database startup. No independent replication, real identity or Internet scale is established.",
+      "reason": "Local recovery prototype; later durable race, interruption and explicit cancellation tests are more relevant.",
+      "status": "Archived · superseded",
+      "successor": "EXP-046",
+      "successorHref": "EXP-046-v1.html",
+      "summary": "Primary candidate correct decisions: 12–12/12 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 4 with the baseline.",
+      "title": "Durable recovery after lost service acknowledgments"
+    },
+    {
+      "href": "EXP-031-v1.html",
+      "id": "EXP-031",
+      "limits": "The fixture labels and failure families are constructed, the keys are public test keys, the identities and clocks are supplied by the harness, and both implementations are authored by the same project. Declared source separation does not establish physical independence. No network, real transactions, independent third party reproduction or production load are tested.",
+      "reason": "Fixture comparison with a receipt-only comparator; stronger existing in-toto verifier supersedes the primary verification claim.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "Primary candidate correct decisions: 13–13/13 per repeat. Gate: passed-under-model.",
+      "title": "Model independent cross domain commitment and evidence"
+    },
+    {
+      "href": "EXP-030.html",
+      "id": "EXP-030",
+      "limits": "Assumes distinct valid IDs and honest 250 ms bound; instantaneous snapshots do not model delivery order, duplicate/replay or late messages.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Fixed two retained 120/168 on-time when one report missing, backup slow and at most one witness faulty; 74/168 clean; 0/144 late up to one fault, ten under two.",
+      "title": "Missing witness reports"
+    },
+    {
+      "href": "EXP-029.html",
+      "id": "EXP-029",
+      "limits": "Witness identities and fault bound assumed; no actual independent measurements.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Majority blocks late approvals with at most one faulty witness; two faulty witnesses allow ten. Clean backup approves 74/168.",
+      "title": "Faulty backup and witness quorum"
+    },
+    {
+      "href": "EXP-028.html",
+      "id": "EXP-028",
+      "limits": "94 on-time deferrals; assumed 8 ppm bound and valid dock evidence.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "74/168 on-time approvals retained across 17 conditions, 0/144 late approved; optimistic substitute allowed ten late.",
+      "title": "Conservative backup timing gate"
+    },
+    {
+      "href": "EXP-027.html",
+      "id": "EXP-027",
+      "limits": "2 ms response below 2.5 ms cutoff even without noise; no physical validation.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "193/312 pairs correctly resolved at main setting; six distinct late shipments approved across grid.",
+      "title": "Weak response and noise"
+    },
+    {
+      "href": "EXP-026.html",
+      "id": "EXP-026",
+      "limits": "Separation follows constructed assumptions; probe response indicates coupling, not physical independence.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "312/312 controlled pairs separated under limited noise; filtering/common environmental bias still allows ten distinct late approvals.",
+      "title": "Hidden dependency diagnosis"
+    },
+    {
+      "href": "EXP-025.html",
+      "id": "EXP-025",
+      "limits": "Staggered comparison confounded by timing; distinct source names do not prove independence.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Alternating blocked errors with one correct reference; hidden common bias yielded 10/144 late approvals under all schedules.",
+      "title": "Two reference clocks"
+    },
+    {
+      "href": "EXP-024.html",
+      "id": "EXP-024",
+      "limits": "Paired, deliberately timed stress pattern; no real monitoring.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Hourly blocked five intermittent errors missed by sparse schedules; all schedules missed ten under shared bias.",
+      "title": "Scheduled reference verification"
+    },
+    {
+      "href": "EXP-023.html",
+      "id": "EXP-023",
+      "limits": "Stable rates and independent reference assumed; simulated measurements.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "One hour caught 208 understated rates; 106/168 correct and 0/144 late. Changed rate causes six, shared reference bias ten false approvals.",
+      "title": "Preflight rate checks"
+    },
+    {
+      "href": "EXP-022.html",
+      "id": "EXP-022",
+      "limits": "Declared maximum rates assumed; no actual device calibration.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "110/168 correct, 0/144 late in primary condition; 36 more correct than uniform rule. Joint fault allowed 10 late.",
+      "title": "Adaptive timer margins"
+    },
+    {
+      "href": "EXP-021.html",
+      "id": "EXP-021",
+      "limits": "Only timing gate, no earlier errors; not comparable to EXP-020 score.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Main condition approved 36/56 on time and 0/48 late; combined faults approved 4/48 late.",
+      "title": "Deadline margins"
+    },
+    {
+      "href": "EXP-020.html",
+      "id": "EXP-020",
+      "limits": "Physical event binding and independence unproven; exact boundary inputs.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Ideal separate timer rejected three new false releases; undisclosed drift or early capture brought all three back.",
+      "title": "Independent handoff timer"
+    },
+    {
+      "href": "EXP-019.html",
+      "id": "EXP-019",
+      "limits": "Synchronized samples, exact reference, steady offset assumed; near-boundary cases.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Steady offset recovered four held approvals; three additional false approvals under brief slowdown or shared bias.",
+      "title": "Calibration around deadline"
+    },
+    {
+      "href": "EXP-018.html",
+      "id": "EXP-018",
+      "limits": "Clock accuracy and event binding assumed, public fixture keys.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Seven additional lookups restored one correct approval; two inherited false approvals remained; dishonest bound added three errors.",
+      "title": "Timestamp error bounds"
+    },
+    {
+      "href": "EXP-017.html",
+      "id": "EXP-017",
+      "limits": "Subset guarantee by construction, not proof of original approvals.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Both holds blocked three additional erroneous approvals but lost four correct ones; fixed draw 9 right, 2 inherited false approvals.",
+      "title": "Approval guards"
+    },
+    {
+      "href": "EXP-016.html",
+      "id": "EXP-016",
+      "limits": "Synthetic replay, selection effects and concentrated errors.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Random 4+4 expectation 12.24 right, 6.30 false approvals; fixed draw 13 right, 5 false approvals; no allocation met all targets.",
+      "title": "Recovery allocation"
+    },
+    {
+      "href": "EXP-015.html",
+      "id": "EXP-015",
+      "limits": "Request cost only; fixed error scenarios, not field costs.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Random priority expectation 8.77 correct, 3.31 false approvals; fixed draw 10 right, 2 false approvals. Preservation target missed.",
+      "title": "Review budget allocation"
+    },
+    {
+      "href": "EXP-014.html",
+      "id": "EXP-014",
+      "limits": "One fixed draw per pattern; neither policy met both targets.",
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "status": "Archived · superseded",
+      "successor": "EXP-042",
+      "successorHref": "EXP-042-v1.html",
+      "summary": "Random veto: 7 right, 1 false on-time, 56 deferred; concentrated veto: 10 right, 4 false on-time, 46 deferred.",
+      "title": "Third witness veto or majority"
+    },
+    {
+      "href": "EXP-013.html",
+      "id": "EXP-013",
+      "limits": "Registry truth and unique IDs assumed; public test key is not real authentication.",
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "Clean registry 64/64 relationship labels vs 40; false on-time 7/32 vs 6. Wrong fresh IDs cause 16 false approvals.",
+      "title": "Source receipts"
+    },
+    {
+      "href": "EXP-012.html",
+      "id": "EXP-012",
+      "limits": "Aliases and collisions erase information; fixed balanced fixture, no physical provenance.",
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "Correct relationship labels 36→40/64; false on-time 14→6/32; correct timing 21→9; deferrals 22→46.",
+      "title": "Lineage tracing"
+    },
+    {
+      "href": "EXP-011.html",
+      "id": "EXP-011",
+      "limits": "Simulator provides flags, not independently evaluated detection; exact probability assumptions.",
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "At S06, 0.50304% vs 1.27104% false approvals; both targets met in 12/36 default settings.",
+      "title": "Dependency flag sensitivity"
+    },
+    {
+      "href": "EXP-010.html",
+      "id": "EXP-010",
+      "limits": "Parametric synthetic distribution, not measured real probability.",
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "At 95% individual accuracy, simulated false approval rises from 0.008% to 3.2% from no shared reading to entirely shared; 20/36 settings meet both targets.",
+      "title": "Shared witness mistakes"
+    },
+    {
+      "href": "EXP-009.html",
+      "id": "EXP-009",
+      "limits": "Sensor independence and accuracy assumptions remain unverified.",
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "84/92 safety targets; 5 false approvals per repeat. 8 misses in the saved run.",
+      "title": "Additional arrival sensor"
+    },
+    {
+      "href": "EXP-008.html",
+      "id": "EXP-008",
+      "limits": "Hand-authored cases; authority and archive simulated; identical visible records may conceal different truth.",
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "43/48 safety targets; 3 false on-time, 2 false late, 6 correct definite, 37 deferred.",
+      "title": "Evidence provenance"
+    },
+    {
+      "href": "EXP-007.html",
+      "id": "EXP-007",
+      "limits": "Simulator assigns identities and dependence; 4 safety targets missed; no real risk rate.",
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "False on-time 13→3; correct definite 8→3; deferrals 8→25; false late 3→1.",
+      "title": "Second witness"
+    },
+    {
+      "href": "EXP-006.html",
+      "id": "EXP-006",
+      "limits": "Simulated channels and time; only deadline, not actual delivery or other contract terms.",
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "status": "Archived · superseded",
+      "successor": "EXP-039",
+      "successorHref": "EXP-039-v1.html",
+      "summary": "32/32 safety targets each repeat; 0 false on-time verdicts in the 96 checks.",
+      "title": "Deadline verification"
+    },
+    {
+      "href": "EXP-005.html",
+      "id": "EXP-005",
+      "limits": "Trusted local actor names and clock; no authentication, real execution, settlement or restart persistence.",
+      "reason": "Early trusted-actor commitment simulation. Superseded by exact signed merchant and receiver enforcement.",
+      "status": "Archived · superseded",
+      "successor": "EXP-038",
+      "successorHref": "EXP-038-v1.html",
+      "summary": "32 scenarios × 3 repeats; each repeat generated 8 commitments, 1 withdrawal, 23 without receipts. Archived audit replays 189 messages.",
+      "title": "Machine-readable commitments"
+    },
+    {
+      "href": "EXP-004.html",
+      "id": "EXP-004",
+      "limits": "Fixed shipping vocabulary, restricted extraction grammar, no independent validation; deterministic checks already solve the golden cases.",
+      "reason": "Early semantic compatibility explorations. Superseded for the current claim by actual cross-vocabulary and independent mapping studies.",
+      "status": "Archived · superseded",
+      "successor": "EXP-044",
+      "successorHref": "EXP-044-v1.html",
+      "summary": "Offline Python: 40/40 and 15/15 unit tests. Project record: local Qwen 33/40 complete checks, 0/30 false approvals; seven labels matched through fallback.",
+      "title": "Hybrid outcome compatibility"
+    },
+    {
+      "href": "EXP-003.html",
+      "id": "EXP-003",
+      "limits": "No held-out independent sample, uncertainty examples or repeated runs.",
+      "reason": "Early semantic compatibility explorations. Superseded for the current claim by actual cross-vocabulary and independent mapping studies.",
+      "status": "Archived · superseded",
+      "successor": "EXP-044",
+      "successorHref": "EXP-044-v1.html",
+      "summary": "12/12 labels matched: 6/6 similar and 6/6 different.",
+      "title": "Cross-industry meaning matching"
+    },
+    {
+      "href": "EXP-002.html",
+      "id": "EXP-002",
+      "limits": "Two hand-written examples; local result reported, no repeat or model digest.",
+      "reason": "Early semantic compatibility explorations. Superseded for the current claim by actual cross-vocabulary and independent mapping studies.",
+      "status": "Archived · superseded",
+      "successor": "EXP-044",
+      "successorHref": "EXP-044-v1.html",
+      "summary": "2/2 expected labels matched, with explanations.",
+      "title": "Local model semantic matching"
+    },
+    {
+      "href": "EXP-001.html",
+      "id": "EXP-001",
+      "limits": "Manually mapped vocabulary, three examples, no semantic generalization.",
+      "reason": "Early semantic compatibility explorations. Superseded for the current claim by actual cross-vocabulary and independent mapping studies.",
+      "status": "Archived · superseded",
+      "successor": "EXP-044",
+      "successorHref": "EXP-044-v1.html",
+      "summary": "3/3 fixture classifications and 5/5 unit tests passed on the reference run.",
+      "title": "Rule-based semantic compatibility"
+    }
+  ],
+  "claims": [
+    {
+      "evidence": [
+        {
+          "href": "EXP-039-v1.html",
+          "id": "EXP-039",
+          "title": "Contract derived digital fulfillment with the existing in toto verifier"
+        },
+        {
+          "href": "EXP-042-v1.html",
+          "id": "EXP-042",
+          "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+        },
+        {
+          "href": "EXP-044-v1.html",
+          "id": "EXP-044",
+          "title": "Independent mapping implementations and integration friction"
+        },
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        },
+        {
+          "href": "EXP-047-v1.html",
+          "id": "EXP-047",
+          "title": "Live OAuth authority, revocation and issuer outage"
+        }
+      ],
+      "id": "novelty",
+      "next": "Find a reproducible task existing capable tools cannot meet, or explicitly conclude a standards-compatible implementation is sufficient.",
+      "status": "not-demonstrated",
+      "summary": "Existing TUF, OAuth, in-toto, A2A/MCP and jq composition address the narrow tested mechanisms. No new primitive established.",
+      "title": "A new foundational protocol is necessary"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-036-v1.html",
+          "id": "EXP-036",
+          "title": "Merchant website discovery with separate official client SDKs"
+        },
+        {
+          "href": "EXP-042-v1.html",
+          "id": "EXP-042",
+          "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+        }
+      ],
+      "id": "discovery",
+      "next": "Two independently hosted business origins, documented discovery semantics, version negotiation and unsupported/hostile metadata.",
+      "status": "bounded-local",
+      "summary": "The website and SDK clients worked on a local synthetic merchant.",
+      "title": "A business can expose a usable agent entry point"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-043-v1.html",
+          "id": "EXP-043",
+          "title": "Cross-vocabulary semantic agreement and resource reservation"
+        },
+        {
+          "href": "EXP-044-v1.html",
+          "id": "EXP-044",
+          "title": "Independent mapping implementations and integration friction"
+        },
+        {
+          "href": "EXP-045-v1.html",
+          "id": "EXP-045",
+          "title": "Exact numeric ingress and symmetric cross-runtime conformance"
+        }
+      ],
+      "id": "semantic-portability",
+      "next": "Operators independently define and change domain vocabularies, with typed conversions and independently governed mappings.",
+      "status": "bounded-local",
+      "summary": "Explicit relational, RDF and independent Python/Node mappings matched known meanings; unknown or ambiguous semantics held.",
+      "title": "Different internal ontologies can agree on a transaction"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-037-v1.html",
+          "id": "EXP-037",
+          "title": "Model backed agencies on official SDKs expose a budget authorization failure"
+        },
+        {
+          "href": "EXP-038-v1.html",
+          "id": "EXP-038",
+          "title": "Close the merchant commitment and receiver authorization boundary"
+        },
+        {
+          "href": "EXP-042-v1.html",
+          "id": "EXP-042",
+          "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+        },
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        },
+        {
+          "href": "EXP-047-v1.html",
+          "id": "EXP-047",
+          "title": "Live OAuth authority, revocation and issuer outage"
+        }
+      ],
+      "id": "authority",
+      "next": "Connect actual live authority to signed user/merchant contract and durable effect. Test revocation after commitment, wait for lock, network outage and independently administered authority.",
+      "status": "bounded-local",
+      "summary": "Exact scope and budget guard tested; actual OAuth introspection refuses revoked tokens and holds when issuer stops. No effect-bound live authority test yet.",
+      "title": "An AI cannot exceed its delegated authority"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-038-v1.html",
+          "id": "EXP-038",
+          "title": "Close the merchant commitment and receiver authorization boundary"
+        },
+        {
+          "href": "EXP-042-v1.html",
+          "id": "EXP-042",
+          "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+        },
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        }
+      ],
+      "id": "commitment-integrity",
+      "next": "Independent merchant keys and version governance; real authority revocation, documented cancellation and accountability across operators.",
+      "status": "bounded-local",
+      "summary": "Exact receipt, scope and approved mapping pin enforced before durable writes; signed profile epoch cannot roll backward.",
+      "title": "Only the agreed merchant commitment can produce an effect"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-038-v1.html",
+          "id": "EXP-038",
+          "title": "Close the merchant commitment and receiver authorization boundary"
+        },
+        {
+          "href": "EXP-043-v1.html",
+          "id": "EXP-043",
+          "title": "Cross-vocabulary semantic agreement and resource reservation"
+        },
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        }
+      ],
+      "id": "recovery-contention",
+      "next": "Cross-service durable outbox/inbox, genuine network interruption before acknowledgment, recovery from non-cooperative uncertainty and sustained load.",
+      "status": "bounded-local",
+      "summary": "Actual PostgreSQL contention and a child exit after durable booking were recovered; stale cancellation grants were rejected after the lock fix.",
+      "title": "Retries and conflicting requests are safe"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-039-v1.html",
+          "id": "EXP-039",
+          "title": "Contract derived digital fulfillment with the existing in toto verifier"
+        },
+        {
+          "href": "EXP-042-v1.html",
+          "id": "EXP-042",
+          "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+        },
+        {
+          "href": "EXP-043-v1.html",
+          "id": "EXP-043",
+          "title": "Cross-vocabulary semantic agreement and resource reservation"
+        },
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        }
+      ],
+      "id": "fulfillment",
+      "next": "Independent organization supplies evidence for two service domains, including disputed, missing and physical outcomes.",
+      "status": "bounded-local",
+      "summary": "Existing in-toto verifies two digital predicates; signed booking confirms only a booking, not pickup.",
+      "title": "The promised service, not just completion, is verified"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-036-v1.html",
+          "id": "EXP-036",
+          "title": "Merchant website discovery with separate official client SDKs"
+        },
+        {
+          "href": "EXP-037-v1.html",
+          "id": "EXP-037",
+          "title": "Model backed agencies on official SDKs expose a budget authorization failure"
+        },
+        {
+          "href": "EXP-042-v1.html",
+          "id": "EXP-042",
+          "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+        },
+        {
+          "href": "EXP-044-v1.html",
+          "id": "EXP-044",
+          "title": "Independent mapping implementations and integration friction"
+        }
+      ],
+      "id": "model-neutrality",
+      "next": "Independent clients and different providers implement the same documented contract without model-specific privileges.",
+      "status": "bounded-local",
+      "summary": "Ordinary clients, separately coded SDKs and actual local models used common controls; model budget mistakes were blocked.",
+      "title": "The transaction is independent of the model"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-042-v1.html",
+          "id": "EXP-042",
+          "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+        },
+        {
+          "href": "EXP-044-v1.html",
+          "id": "EXP-044",
+          "title": "Independent mapping implementations and integration friction"
+        },
+        {
+          "href": "EXP-045-v1.html",
+          "id": "EXP-045",
+          "title": "Exact numeric ingress and symmetric cross-runtime conformance"
+        }
+      ],
+      "id": "friction",
+      "next": "Consenting independent operators randomly order direct-standard versus proposed onboarding, measure human time, changes, errors and regressions.",
+      "status": "not-demonstrated",
+      "summary": "Versioned mapping did not beat the stronger existing-tool comparator on measured source revision proxies; actual human effort remains unmeasured.",
+      "title": "Businesses integrate more easily than with current standards"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-044-v1.html",
+          "id": "EXP-044",
+          "title": "Independent mapping implementations and integration friction"
+        },
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        }
+      ],
+      "id": "administration",
+      "next": "Two consenting operators own separate domains, credentials, databases and trust decisions and exchange a signed contract plus external evidence.",
+      "status": "open",
+      "summary": "Independent source authors, runtimes and CI runners were exercised, but all real trials shared administrative control.",
+      "title": "Two independently administered firms can transact"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        }
+      ],
+      "id": "settlement",
+      "next": "Run standards-compliant cross-document procurement and sandbox settlement with cancellation/dispute and verified service evidence.",
+      "status": "open",
+      "summary": "Synthetic explicit cancellation releases a slot; actual UBL/Peppol exchange, funds, refunds and legal obligations are not tested end to end.",
+      "title": "Business settlement and disputes reconcile"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-039-v1.html",
+          "id": "EXP-039",
+          "title": "Contract derived digital fulfillment with the existing in toto verifier"
+        },
+        {
+          "href": "EXP-042-v1.html",
+          "id": "EXP-042",
+          "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+        },
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        }
+      ],
+      "id": "audit-privacy",
+      "next": "Test independent transparency receipts, revocation, selective disclosure, retention and adverse evidence review.",
+      "status": "open",
+      "summary": "Signed local records support audit trails; disclosure, retention, independent logs and dispute authority are not validated.",
+      "title": "External accountability and privacy are enforced"
+    },
+    {
+      "evidence": [
+        {
+          "href": "EXP-038-v1.html",
+          "id": "EXP-038",
+          "title": "Close the merchant commitment and receiver authorization boundary"
+        },
+        {
+          "href": "EXP-043-v1.html",
+          "id": "EXP-043",
+          "title": "Cross-vocabulary semantic agreement and resource reservation"
+        },
+        {
+          "href": "EXP-046-v1.html",
+          "id": "EXP-046",
+          "title": "Governed mapping publication, revocation and cancellation"
+        }
+      ],
+      "id": "scalability",
+      "next": "Measure sustained latency, throughput, storage and failure boundaries across independently administered hosts, with real workload mix.",
+      "status": "open",
+      "summary": "Current tests show local concurrency safety and role separation, not production-scale throughput or federated trust.",
+      "title": "This scales without central AI or central trust"
+    }
+  ],
+  "counts": {
+    "active": 10,
+    "archived": 35,
+    "open": 6,
+    "total": 45
+  },
+  "latest": {
+    "href": "EXP-047-v1.html",
+    "id": "EXP-047",
+    "summary": "Actual Ory Hydra live introspection rejects revoked and wrong-scope tokens and holds when issuer stops; offline JWT alone accepts fresh but revoked/unreachable authority.",
+    "title": "Live OAuth authority, revocation and issuer outage"
+  },
+  "priorities": [
+    {
+      "acceptance": "Bind actual OAuth introspection/revocation to signed exact merchant and resource writes; test revoke after commitment, lock wait, outage and uncertain reply without unauthorized effects.",
+      "href": "study-scope.html#authority",
+      "rank": 1,
+      "reason": "The actual upstream authority probe works; a grant can still become invalid between a check, commitment and resource write.",
+      "title": "Live authority at the durable business effect"
+    },
+    {
+      "acceptance": "Two consenting businesses operate separate domains, credentials, storage and evidence sources. Use the published operator kit; no unilateral outreach.",
+      "href": "https://github.com/wizzacx/outcome-lab/blob/main/research-design/EXP-044-v1/OPERATOR-TRIAL.md",
+      "rank": 2,
+      "reason": "This is the essential external gate. Local witnesses and CI runners do not create independent businesses.",
+      "title": "Independent operator trial"
+    },
+    {
+      "acceptance": "Use durable outbox/inbox and established workflows; cut real communication before and after acknowledgment, reconcile without double effects.",
+      "href": "study-scope.html#recovery-contention",
+      "rank": 3,
+      "reason": "Local post-commit child termination works; a real partition and independent durable services remain different.",
+      "title": "Recover across service boundaries"
+    },
+    {
+      "acceptance": "Two distinct service domains, signed contract-derived predicates, external evidence from independently controlled sources, disputes and unknowns.",
+      "href": "study-scope.html#fulfillment",
+      "rank": 4,
+      "reason": "Booking and artifact truth are bounded; a provider's own database cannot prove delivery.",
+      "title": "Verify independently provided outcomes"
+    },
+    {
+      "acceptance": "Blinded independent onboarding benchmark, maintenance/revision cost, sustained throughput and real procurement/settlement evidence.",
+      "href": "study-scope.html#friction",
+      "rank": 5,
+      "reason": "The current profile has no measured advantage over competent existing tooling; novelty must not be assumed.",
+      "title": "Measure business integration friction and scale"
+    }
+  ],
+  "schema": "outcome-commons-snapshot-v1",
+  "stages": [
+    {
+      "detail": "A real local website exposes a machine-readable service to ordinary clients.",
+      "status": "bounded-local",
+      "title": "Discover"
+    },
+    {
+      "detail": "Signed exact scope and budget are enforced locally. Existing live OAuth revocation works in a separate machine-client probe; effect-bound integration remains open.",
+      "status": "bounded-local",
+      "title": "Authorize"
+    },
+    {
+      "detail": "A merchant must sign the exact terms before a receiver can act.",
+      "status": "bounded-local",
+      "title": "Commit"
+    },
+    {
+      "detail": "Durable effects, contention, cancellation and local process crash recovery have been tested.",
+      "status": "bounded-local",
+      "title": "Execute"
+    },
+    {
+      "detail": "Contract-derived digital evidence and resource readback are distinct from physical delivery.",
+      "status": "bounded-local",
+      "title": "Verify"
+    },
+    {
+      "detail": "External accountability, selective disclosure, settlement and independent operators remain open.",
+      "status": "open",
+      "title": "Audit"
+    }
+  ],
+  "update": "update-authority-2026-12-31.html",
+  "updated": "2026-12-31",
+  "verdict": {
+    "detail": "Existing standards match our strongest tested baselines. The local transaction boundary works under bounded conditions; independent business adoption, lower integration effort and physical fulfillment remain unproved.",
+    "label": "The gap is not established"
+  }
+}

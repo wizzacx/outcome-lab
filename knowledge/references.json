@@ -1,14 +1,14 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 128,
+    "exact_url_spellings": 143,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 61,
-    "studies": 46,
-    "unique_references": 128,
-    "versioned_experiment_records": 14
+    "reviewed_ledger_entries": 63,
+    "studies": 47,
+    "unique_references": 143,
+    "versioned_experiment_records": 15
   },
   "historical_source_records": [
     {
@@ -3538,6 +3538,36 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-bf102fe8a697",
+      "key": "https://ui.shadcn.com/docs",
+      "kind": "documentation / guidance",
+      "labels": [
+        "official component documentation"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ui.shadcn.com/docs",
+          "context": "The shadcn/ui [official component documentation](https://ui.shadcn.com/docs)",
+          "experiment": null,
+          "label": "official component documentation",
+          "location": "line 59",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "official component documentation",
+      "urls": [
+        "https://ui.shadcn.com/docs"
+      ]
+    },
+    {
       "experiments": [
         "EXP-034-v1",
         "EXP-037-v1"
@@ -3717,6 +3747,72 @@
       "title": "order REST",
       "urls": [
         "https://ucp.dev/specification/order-rest/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-047-v1"
+      ],
+      "id": "REF-fd497e48fca7",
+      "key": "https://www.ory.com/docs/hydra/guides/oauth2-token-introspection",
+      "kind": "documentation / guidance",
+      "labels": [
+        "Hydra introspection",
+        "Ory Hydra token introspection"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Local dev admin endpoint only; does not prove user delegation or atomic effects.",
+          "bytes": null,
+          "claim": "Token introspection checks current token activity; resource server must determine whether scope and audience suffice.",
+          "depth": "endpoint documentation and actual local API probe",
+          "id": "hydra-introspection",
+          "impact": "Compare real live decisions with offline JWT integrity; authority outage remains explicit unknown.",
+          "locator": "OAuth2 token introspection guide",
+          "reviewed": "2026-12-31",
+          "revision": "official documentation",
+          "sha256": null,
+          "title": "Ory Hydra token introspection"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.ory.com/docs/hydra/guides/oauth2-token-introspection",
+          "experiment": "EXP-047-v1",
+          "generated_report": "case-studies/EXP-047-v1/index.md",
+          "label": "Ory Hydra token introspection",
+          "location": "/references/1",
+          "path": "experiments/EXP-047-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.ory.com/docs/hydra/guides/oauth2-token-introspection",
+          "experiment": null,
+          "label": "Ory Hydra token introspection",
+          "location": "/sources/62",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.ory.com/docs/hydra/guides/oauth2-token-introspection",
+          "context": "[Hydra introspection](https://www.ory.com/docs/hydra/guides/oauth2-token-introspection);",
+          "experiment": "EXP-047-v1",
+          "label": "Hydra introspection",
+          "location": "line 27",
+          "path": "research-design/EXP-047-v1/PLAN.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "Ory Hydra token introspection",
+      "urls": [
+        "https://www.ory.com/docs/hydra/guides/oauth2-token-introspection"
       ]
     },
     {
@@ -4456,6 +4552,216 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-3a0dcac1c04d",
+      "key": "https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md",
+      "kind": "repository / source",
+      "labels": [
+        "033b4aa…/skills/taste-skill/SKILL.md"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md",
+          "context": "| Taste design-taste-frontend | [033b4aa…/skills/taste-skill/SKILL.md](https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md) | MIT | Brief-specific visual plan and responsive browser review. Requested named skill now resides in taste-skill folder; old path 404. Contains executable Stop hook; not activated. |",
+          "experiment": null,
+          "label": "033b4aa…/skills/taste-skill/SKILL.md",
+          "location": "line 52",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "033b4aa…/skills/taste-skill/SKILL.md",
+      "urls": [
+        "https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-dbf7fde73986",
+      "key": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md",
+      "kind": "repository / source",
+      "labels": [
+        "18e8440…/skills/web-design-guidelines/SKILL.md"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md",
+          "context": "| Vercel web-design-guidelines | [18e8440…/skills/web-design-guidelines/SKILL.md](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) | README declares MIT; root LICENSE returned 404 at inspected pin | Accessibility review and terse diagnostics. No redistribution of missing-license upstream material. Source guideline pin in upstream: [434b7f9…](https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md). |",
+          "experiment": null,
+          "label": "18e8440…/skills/web-design-guidelines/SKILL.md",
+          "location": "line 55",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "18e8440…/skills/web-design-guidelines/SKILL.md",
+      "urls": [
+        "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-915391d99f7d",
+      "key": "https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/emil-design-eng/SKILL.md",
+      "kind": "repository / source",
+      "labels": [
+        "3ee2f06…/skills/emil-design-eng/SKILL.md"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/emil-design-eng/SKILL.md",
+          "context": "| Emil design engineering | [3ee2f06…/skills/emil-design-eng/SKILL.md](https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/emil-design-eng/SKILL.md) | MIT | Consider whether motion improves comprehension; review details, avoid generic animation. |",
+          "experiment": null,
+          "label": "3ee2f06…/skills/emil-design-eng/SKILL.md",
+          "location": "line 53",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "3ee2f06…/skills/emil-design-eng/SKILL.md",
+      "urls": [
+        "https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/emil-design-eng/SKILL.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-3097f5f9cde8",
+      "key": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+      "kind": "repository / source",
+      "labels": [
+        "434b7f9…"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
+          "context": "| Vercel web-design-guidelines | [18e8440…/skills/web-design-guidelines/SKILL.md](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) | README declares MIT; root LICENSE returned 404 at inspected pin | Accessibility review and terse diagnostics. No redistribution of missing-license upstream material. Source guideline pin in upstream: [434b7f9…](https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md). |",
+          "experiment": null,
+          "label": "434b7f9…",
+          "location": "line 55",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "434b7f9…",
+      "urls": [
+        "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-3271ca4cc62e",
+      "key": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md",
+      "kind": "repository / source",
+      "labels": [
+        "719bc4d…/skills/frontend-design/SKILL.md"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md",
+          "context": "| Anthropic frontend-design | [719bc4d…/skills/frontend-design/SKILL.md](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md) | Associated LICENSE.txt Apache-2.0 | Subject-specific editorial typography and critique before building. |",
+          "experiment": null,
+          "label": "719bc4d…/skills/frontend-design/SKILL.md",
+          "location": "line 51",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "719bc4d…/skills/frontend-design/SKILL.md",
+      "urls": [
+        "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-e3aab5a758cf",
+      "key": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md",
+      "kind": "repository / source",
+      "labels": [
+        "719bc4d…/skills/skill-creator/SKILL.md"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md",
+          "context": "| Anthropic skill-creator | [719bc4d…/skills/skill-creator/SKILL.md](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md) | Associated LICENSE.txt Apache-2.0 | Focused trigger, executable validation and testable behavior. |",
+          "experiment": null,
+          "label": "719bc4d…/skills/skill-creator/SKILL.md",
+          "location": "line 56",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "719bc4d…/skills/skill-creator/SKILL.md",
+      "urls": [
+        "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-0eb940efee85",
+      "key": "https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md",
+      "kind": "repository / source",
+      "labels": [
+        "98b3a9d…/plugin/skills/impeccable/SKILL.md"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md",
+          "context": "| Impeccable | [98b3a9d…/plugin/skills/impeccable/SKILL.md](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md) | Apache-2.0 | Critique, distill, clarify, audit. Installer can create hooks or install globally; no installer execution. |",
+          "experiment": null,
+          "label": "98b3a9d…/plugin/skills/impeccable/SKILL.md",
+          "location": "line 54",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "98b3a9d…/plugin/skills/impeccable/SKILL.md",
+      "urls": [
+        "https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md"
+      ]
+    },
+    {
       "experiments": [
         "EXP-042-v1"
       ],
@@ -4474,8 +4780,8 @@
           "context": "- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.",
           "experiment": null,
           "label": "A2A protocol and SDK",
-          "location": "line 153",
-          "path": "README.md",
+          "location": "line 157",
+          "path": "docs/HISTORICAL_OVERVIEW_2026-12-31.md",
           "role": "documentation reference"
         },
         {
@@ -4628,8 +4934,8 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "ACP",
-          "location": "line 152",
-          "path": "README.md",
+          "location": "line 156",
+          "path": "docs/HISTORICAL_OVERVIEW_2026-12-31.md",
           "role": "documentation reference"
         }
       ],
@@ -4883,6 +5189,94 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-c2aae576c745",
+      "key": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md",
+      "kind": "repository / source",
+      "labels": [
+        "c018488…/AGENTS.md"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md",
+          "context": "| Ponytail | [c018488…/AGENTS.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md) | MIT | Reuse existing code, stdlib, smallest complete change. Marketplace/plugin can add hooks and affect GitHub workflows; not installed. |",
+          "experiment": null,
+          "label": "c018488…/AGENTS.md",
+          "location": "line 57",
+          "path": "docs/DESIGN_AGENT.md",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "c018488…/AGENTS.md",
+      "urls": [
+        "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-047-v1"
+      ],
+      "id": "REF-354cb89ae948",
+      "key": "https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt",
+      "kind": "repository / source",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt",
+          "context": "curl -fLO https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt",
+          "experiment": "EXP-047-v1",
+          "location": "line 15",
+          "path": "research-design/EXP-047-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt",
+      "urls": [
+        "https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-047-v1"
+      ],
+      "id": "REF-02b7af2abcf8",
+      "key": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
+      "kind": "repository / source",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
+          "context": "curl -fLO https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
+          "experiment": "EXP-047-v1",
+          "location": "line 14",
+          "path": "research-design/EXP-047-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
+      "urls": [
+        "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz"
+      ]
+    },
+    {
       "experiments": [
         "EXP-039-v1"
       ],
@@ -4965,8 +5359,8 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "in-toto attestation",
-          "location": "line 154",
-          "path": "README.md",
+          "location": "line 158",
+          "path": "docs/HISTORICAL_OVERVIEW_2026-12-31.md",
           "role": "documentation reference"
         }
       ],
@@ -5681,6 +6075,72 @@
     },
     {
       "experiments": [
+        "EXP-047-v1"
+      ],
+      "id": "REF-9d19d9107426",
+      "key": "https://github.com/ory/hydra/releases/tag/v2.3.0",
+      "kind": "repository / source",
+      "labels": [
+        "Hydra v2.3.0",
+        "Ory Hydra v2.3.0 release"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Official checksum matched, not vendor signature validation; synthetic machine credentials and local dev mode only.",
+          "bytes": null,
+          "claim": "Ory Hydra supplies an OAuth authorization server implementing token endpoints.",
+          "depth": "actual upstream binary checksum-verified and exercised",
+          "id": "hydra-release-v230",
+          "impact": "Use actual live introspection/revocation instead of inventing a new authority service.",
+          "locator": "Official Linux SQLite release binary and checksums.txt",
+          "reviewed": "2026-12-31",
+          "revision": "v2.3.0; source ee8c339ddada3a42529c0416897abc32bad03bbb",
+          "sha256": null,
+          "title": "Ory Hydra v2.3.0 release"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/ory/hydra/releases/tag/v2.3.0",
+          "experiment": "EXP-047-v1",
+          "generated_report": "case-studies/EXP-047-v1/index.md",
+          "label": "Ory Hydra v2.3.0 release",
+          "location": "/references/0",
+          "path": "experiments/EXP-047-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://github.com/ory/hydra/releases/tag/v2.3.0",
+          "experiment": null,
+          "label": "Ory Hydra v2.3.0 release",
+          "location": "/sources/61",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/ory/hydra/releases/tag/v2.3.0",
+          "context": "References: [Hydra v2.3.0](https://github.com/ory/hydra/releases/tag/v2.3.0);",
+          "experiment": "EXP-047-v1",
+          "label": "Hydra v2.3.0",
+          "location": "line 26",
+          "path": "research-design/EXP-047-v1/PLAN.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "Ory Hydra v2.3.0 release",
+      "urls": [
+        "https://github.com/ory/hydra/releases/tag/v2.3.0"
+      ]
+    },
+    {
+      "experiments": [
         "EXP-040-v1"
       ],
       "id": "REF-fa9e58c882be",
@@ -6328,8 +6788,8 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "UCP reference implementation",
-          "location": "line 152",
-          "path": "README.md",
+          "location": "line 156",
+          "path": "docs/HISTORICAL_OVERVIEW_2026-12-31.md",
           "role": "documentation reference"
         }
       ],
@@ -6734,20 +7194,20 @@
       "occurrences": [
         {
           "cited_url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf",
-          "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
-          "experiment": null,
-          "label": "RIFL",
-          "location": "line 154",
-          "path": "README.md",
-          "role": "documentation reference"
-        },
-        {
-          "cited_url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf",
           "experiment": null,
           "label": "Implementing Linearizability at Large Scale and Low Latency (SOSP 2015)",
           "location": "line 40",
           "path": "RESEARCH_DECISIONS.md",
           "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf",
+          "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
+          "experiment": null,
+          "label": "RIFL",
+          "location": "line 158",
+          "path": "docs/HISTORICAL_OVERVIEW_2026-12-31.md",
+          "role": "documentation reference"
         },
         {
           "cited_url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf",
@@ -6895,8 +7355,8 @@
           "context": "- [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.",
           "experiment": null,
           "label": "Xing et al. (2001)",
-          "location": "line 151",
-          "path": "README.md",
+          "location": "line 155",
+          "path": "docs/HISTORICAL_OVERVIEW_2026-12-31.md",
           "role": "documentation reference"
         },
         {
@@ -7460,6 +7920,49 @@
     },
     {
       "experiments": [
+        "EXP-047-v1"
+      ],
+      "id": "REF-8b0a8d60bcb3",
+      "key": "https://www.rfc-editor.org/rfc/rfc7662",
+      "kind": "standard / recommendation",
+      "labels": [
+        "OAuth token introspection",
+        "RFC 7662"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7662",
+          "experiment": "EXP-047-v1",
+          "generated_report": "case-studies/EXP-047-v1/index.md",
+          "label": "OAuth token introspection",
+          "location": "/references/2",
+          "path": "experiments/EXP-047-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7662",
+          "context": "[RFC 7662](https://www.rfc-editor.org/rfc/rfc7662);",
+          "experiment": "EXP-047-v1",
+          "label": "RFC 7662",
+          "location": "line 28",
+          "path": "research-design/EXP-047-v1/PLAN.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference",
+        "versioned experiment citation"
+      ],
+      "title": "OAuth token introspection",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc7662"
+      ]
+    },
+    {
+      "experiments": [
         "EXP-046-v1"
       ],
       "id": "REF-80790969b697",
@@ -7511,6 +8014,49 @@
       "title": "OAuth token introspection",
       "urls": [
         "https://www.rfc-editor.org/rfc/rfc7662.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-047-v1"
+      ],
+      "id": "REF-fb809888a902",
+      "key": "https://www.rfc-editor.org/rfc/rfc7009",
+      "kind": "standard / recommendation",
+      "labels": [
+        "OAuth token revocation",
+        "RFC 7009"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7009",
+          "experiment": "EXP-047-v1",
+          "generated_report": "case-studies/EXP-047-v1/index.md",
+          "label": "OAuth token revocation",
+          "location": "/references/3",
+          "path": "experiments/EXP-047-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7009",
+          "context": "[RFC 7009](https://www.rfc-editor.org/rfc/rfc7009).",
+          "experiment": "EXP-047-v1",
+          "label": "RFC 7009",
+          "location": "line 29",
+          "path": "research-design/EXP-047-v1/PLAN.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference",
+        "versioned experiment citation"
+      ],
+      "title": "OAuth token revocation",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc7009"
       ]
     },
     {
@@ -8913,6 +9459,18 @@
         "REF-6de02dfd2c80",
         "REF-80790969b697",
         "REF-82b4ab26ab6d"
+      ],
+      "status": "recorded versioned study sources; check per-source review depth"
+    },
+    {
+      "experiment": "EXP-047-v1",
+      "references": [
+        "REF-02b7af2abcf8",
+        "REF-354cb89ae948",
+        "REF-8b0a8d60bcb3",
+        "REF-9d19d9107426",
+        "REF-fb809888a902",
+        "REF-fd497e48fca7"
       ],
       "status": "recorded versioned study sources; check per-source review depth"
     }

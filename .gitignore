@@ -9,3 +9,11 @@ __pycache__/
 *.db-shm
 *.db-wal
 research-design/*/output/
+
+# Free research portal build (generated public assets are staged under site/)
+web/node_modules/
+web/dist/
+web/test-results/
+web/playwright-report/
+web/*.tsbuildinfo
+web/public/research-snapshot.json

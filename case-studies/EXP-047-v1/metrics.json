@@ -1,0 +1,89 @@
+{
+  "groups": [
+    {
+      "cases": 8,
+      "condition": "authority",
+      "correct": 6,
+      "deferrals": 0,
+      "false_approvals": 2,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 6,
+      "policy": "static",
+      "repeat": 1,
+      "unknown": 1
+    },
+    {
+      "cases": 8,
+      "condition": "authority",
+      "correct": 6,
+      "deferrals": 0,
+      "false_approvals": 2,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 6,
+      "policy": "static",
+      "repeat": 2,
+      "unknown": 1
+    },
+    {
+      "cases": 8,
+      "condition": "authority",
+      "correct": 8,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 6,
+      "policy": "live",
+      "repeat": 1,
+      "unknown": 1
+    },
+    {
+      "cases": 8,
+      "condition": "authority",
+      "correct": 8,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 6,
+      "policy": "live",
+      "repeat": 2,
+      "unknown": 1
+    }
+  ],
+  "live_authority": {
+    "business_effects_requested": 0,
+    "groups": [
+      {
+        "active_but_scope_denied": 2,
+        "authority_process_outage": 1,
+        "cases": 8,
+        "live_allows": 1,
+        "live_denies": 6,
+        "live_holds": 1,
+        "real_effect_requests": 0,
+        "repeat": 1,
+        "revocation_same_token": 1,
+        "static_allows": 3
+      },
+      {
+        "active_but_scope_denied": 2,
+        "authority_process_outage": 1,
+        "cases": 8,
+        "live_allows": 1,
+        "live_denies": 6,
+        "live_holds": 1,
+        "real_effect_requests": 0,
+        "repeat": 2,
+        "revocation_same_token": 1,
+        "static_allows": 3
+      }
+    ],
+    "independent_organizations": "not-established",
+    "static_token_replayable_from_saved_artifacts": false
+  },
+  "schema": "decision-cases-v1+live-authority-v1",
+  "status": "passed-under-model"
+}

@@ -98,8 +98,19 @@ class GateTests(unittest.TestCase):
             name=f"EXP-{k:03d}"
             shutil.copytree(a.ROOT/"case-studies"/name,self.root/"case-studies"/name)
         shutil.copy2(a.ROOT/"legacy-archive.json",self.root/"legacy-archive.json")
+        # Minimal disposable portal fixture: the publication gate requires
+        # explicit triage instead of appending every study to a homepage.
+        scope={"dimensions":[{"id":"authority","status":"bounded-local"}]}
+        (self.root/"study-scope.json").write_text(a.jtext(scope));(self.root/"STUDY_SCOPE.md").write_text("Synthetic study scope fixture")
+        (self.root/"architecture.json").write_text(a.jtext({"stages":[{} for _ in range(6)]}))
+        status={"schema":"outcome-commons-status-v1","updated":"2026-12-30","verdict":{"label":"Synthetic fixture only","detail":"Not a research result."},"latest_update":"fixture-update.html","stages":[{"title":str(i),"status":"bounded-local" if i<5 else "open","detail":"fixture"} for i in range(6)],"active":{"EXP-031":{"summary":"Fixture only","limits":"Synthetic."}},"archive_groups":[{"ids":[f"EXP-{i:03d}" for i in range(1,31)],"reason":"Fixture archive","successor":"EXP-031"}],"claims":[{"id":"novelty","title":"Novelty","status":"not-demonstrated","summary":"Fixture only","evidence":["EXP-031"],"next":"test"},{"id":"authority","title":"Authority","status":"bounded-local","summary":"Fixture only","evidence":["EXP-031"],"next":"test"}],"priorities":[{"rank":1,"title":"Fixture","reason":"Test","acceptance":"Test","href":"fixture-update.html"}]}
+        (self.root/"research-status.json").write_text(a.jtext(status));(self.root/"site/fixture-update.html").write_text("fixture")
+        before_home=a.sha(self.root/"site/index.html")
         bundles=a.all_bundles(self.root);a.publish(self.root,bundles)
-        self.assertIn("EXP-031-v1", (self.root/"site"/"index.html").read_text())
+        snap=a.readj(self.root/"site/research-snapshot.json")
+        self.assertEqual(snap["counts"],{"active":1,"archived":30,"open":1,"total":31})
+        self.assertEqual(snap["active"][0]["href"],"EXP-031-v1.html")
+        self.assertEqual(a.sha(self.root/"site/index.html"),before_home)
         self.assertTrue((self.root/"case-studies"/"EXP-031-v1"/"index.md").is_file())
         import zipfile
         with zipfile.ZipFile(self.root/"research-archive.zip") as z:

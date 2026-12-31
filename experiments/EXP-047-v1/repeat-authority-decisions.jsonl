@@ -1,0 +1,8 @@
+{"case": "valid", "expected": ["allow", "allow"], "live": "allow", "match": true, "static": "allow", "token_sha256": "90795e9003812212ecea2cbde92cda1bb55095388acd6677ef99f2942fbd85de"}
+{"case": "unknown", "expected": ["deny", "deny"], "live": "deny", "match": true, "static": "deny", "token_sha256": "cfc7d6e843596529fe7f8793258c3aaa09bf824eda7c422d4bc02aab68eb52b3"}
+{"case": "tampered", "expected": ["deny", "deny"], "live": "deny", "match": true, "static": "deny", "token_sha256": "7135e5d7724a6b803d329d4d87cb25c93a0eaf46572e1c84b5bf026f2420e00c"}
+{"case": "wrong-scope", "expected": ["deny", "deny"], "live": "deny", "match": true, "static": "deny", "token_sha256": "c74eaf4429c3834efcb02fa5571dc504e03265741676e3593a646ab4c6a3156f"}
+{"case": "wrong-audience", "expected": ["deny", "deny"], "live": "deny", "match": true, "static": "deny", "token_sha256": "ff84ab485f7135e43cba30bf494c54f4c14479f507a0a248d54444030bc5d46f"}
+{"case": "revoked", "expected": ["allow", "deny"], "live": "deny", "match": true, "static": "allow", "token_sha256": "90795e9003812212ecea2cbde92cda1bb55095388acd6677ef99f2942fbd85de"}
+{"case": "expired", "expected": ["deny", "deny"], "live": "deny", "match": true, "static": "deny", "token_sha256": "4afeda6d12e9d5e3f65699a02e1486d3dc8cc26acbc6476105d58cfd21eaefbe"}
+{"case": "outage", "expected": ["allow", "hold"], "live": "hold", "match": true, "static": "allow", "token_sha256": "9b5e8d74138f5763138e49f26a75a5ec4e22d0949686bd7c4ca89f0d50bcb676"}

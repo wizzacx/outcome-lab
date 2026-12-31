@@ -1,0 +1,8 @@
+# Outcome Commons repository instructions
+
+- The primary goal is independently verified, model-neutral business transactions, not making dashboards look busy. Keep bounded local outcomes distinct from independently administered businesses and novel technology.
+- Before any experiment, read PAPER_SPEC.md, freeze design, use competent existing standards, run actual tests, preserve failures, and publish only sanitized versioned artifacts.
+- After every finding, update architecture.json, study-scope.json, research-status.json, ledgers, and the relevant formal case. Reclassify active/archive studies explicitly; never delete artifacts or break stable case URLs. Do not turn a gate green without independently checkable evidence.
+- Use `python tools/author.py --check`, `python tools/author.py --publish`, architecture/knowledge/references publishers, `python tools/study_scope.py --publish`, and `python tools/research_portal.py --check`. The homepage uses the verified snapshot, not manually written counts.
+- Follow [the independent design skill](skills/outcome-commons-design/SKILL.md) and [free design workflow](docs/DESIGN_AGENT.md). Use actual shadcn/ui primitives, keep the home journey concept → evidence → gap → next test, references inside case studies, history in archive, and test mobile/keyboard/reduced motion. Do not add paid services or external hooks without authorization.
+- Do not claim mission closure until actual independent firms, evidence, existing-standard comparisons and all acceptance gates are verified. An open gate is a next experiment, not a reason to inflate a claim.

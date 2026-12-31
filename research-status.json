@@ -1,0 +1,371 @@
+{
+  "schema": "outcome-commons-status-v1",
+  "updated": "2026-12-31",
+  "verdict": {
+    "label": "The gap is not established",
+    "detail": "Existing standards match our strongest tested baselines. The local transaction boundary works under bounded conditions; independent business adoption, lower integration effort and physical fulfillment remain unproved."
+  },
+  "latest_update": "update-authority-2026-12-31.html",
+  "stages": [
+    {
+      "title": "Discover",
+      "status": "bounded-local",
+      "detail": "A real local website exposes a machine-readable service to ordinary clients."
+    },
+    {
+      "title": "Authorize",
+      "status": "bounded-local",
+      "detail": "Signed exact scope and budget are enforced locally. Existing live OAuth revocation works in a separate machine-client probe; effect-bound integration remains open."
+    },
+    {
+      "title": "Commit",
+      "status": "bounded-local",
+      "detail": "A merchant must sign the exact terms before a receiver can act."
+    },
+    {
+      "title": "Execute",
+      "status": "bounded-local",
+      "detail": "Durable effects, contention, cancellation and local process crash recovery have been tested."
+    },
+    {
+      "title": "Verify",
+      "status": "bounded-local",
+      "detail": "Contract-derived digital evidence and resource readback are distinct from physical delivery."
+    },
+    {
+      "title": "Audit",
+      "status": "open",
+      "detail": "External accountability, selective disclosure, settlement and independent operators remain open."
+    }
+  ],
+  "active": {
+    "EXP-036": {
+      "summary": "A real website button discovered the same merchant through two official SDK clients.",
+      "limits": "Local synthetic invoice service; no production merchant integration."
+    },
+    "EXP-037": {
+      "summary": "Two local Ollama-backed agency roles made real SDK calls; deterministic authority blocked unsafe budget accepts.",
+      "limits": "One local model and synthetic business roles, not proof of general AI independence."
+    },
+    "EXP-038": {
+      "summary": "A direct receiver bypass and competing commitments were tested against a durable exact commitment gate.",
+      "limits": "Loopback authority and receiver; no independently administered organizations."
+    },
+    "EXP-039": {
+      "summary": "The full existing in-toto verifier was sufficient for two bounded digital contract predicates.",
+      "limits": "Separate local artifact readback, not an external organization or physical observation."
+    },
+    "EXP-042": {
+      "summary": "The strong direct A2A/MCP composition and a portable envelope gave equivalent digital transaction outcomes.",
+      "limits": "No demonstrated correctness advantage for the wrapper; one test administration."
+    },
+    "EXP-043": {
+      "summary": "Relational and RDF/SHACL vocabularies agreed on exact reservations; PostgreSQL enforced resource contention.",
+      "limits": "Booking readback is not physical pickup; the initial CI race was corrected and preserved."
+    },
+    "EXP-044": {
+      "summary": "Independent Python and Node mappings and existing jq reached equivalent ordinary decisions.",
+      "limits": "No demonstrated integration-friction advantage; no separate business owners."
+    },
+    "EXP-045": {
+      "summary": "Exact numeric ingress corrected false holds and precision-induced false agreements across all three mapping arms.",
+      "limits": "Representation-only formal grid. Separate receiver regression is local."
+    },
+    "EXP-046": {
+      "summary": "Existing TUF secured profile delivery; explicit policy enforced revocation, cancellation and interrupted response recovery.",
+      "limits": "Same administrator; no live OAuth token revocation, independent organization or legal settlement."
+    },
+    "EXP-047": {
+      "summary": "Actual Ory Hydra live introspection rejects revoked and wrong-scope tokens and holds when issuer stops; offline JWT alone accepts fresh but revoked/unreachable authority.",
+      "limits": "Synthetic machine credentials; no actual effects or independent authority administration."
+    }
+  },
+  "archive_groups": [
+    {
+      "ids": [
+        "EXP-001",
+        "EXP-002",
+        "EXP-003",
+        "EXP-004"
+      ],
+      "reason": "Early semantic compatibility explorations. Superseded for the current claim by actual cross-vocabulary and independent mapping studies.",
+      "successor": "EXP-044"
+    },
+    {
+      "ids": [
+        "EXP-005"
+      ],
+      "reason": "Early trusted-actor commitment simulation. Superseded by exact signed merchant and receiver enforcement.",
+      "successor": "EXP-038"
+    },
+    {
+      "ids": [
+        "EXP-006",
+        "EXP-007",
+        "EXP-008",
+        "EXP-009",
+        "EXP-010",
+        "EXP-011",
+        "EXP-012",
+        "EXP-013"
+      ],
+      "reason": "Synthetic witness and dependence studies. Historical limitations preserved; current digital evidence assessment uses signed contract-derived inspection.",
+      "successor": "EXP-039"
+    },
+    {
+      "ids": [
+        "EXP-014",
+        "EXP-015",
+        "EXP-016",
+        "EXP-017",
+        "EXP-018",
+        "EXP-019",
+        "EXP-020",
+        "EXP-021",
+        "EXP-022",
+        "EXP-023",
+        "EXP-024",
+        "EXP-025",
+        "EXP-026",
+        "EXP-027",
+        "EXP-028",
+        "EXP-029",
+        "EXP-030"
+      ],
+      "reason": "Historical simulation and arrival/fault grids; retained for provenance, not the primary evidence of real transaction effects or independent verification.",
+      "successor": "EXP-042"
+    },
+    {
+      "ids": [
+        "EXP-031"
+      ],
+      "reason": "Fixture comparison with a receipt-only comparator; stronger existing in-toto verifier supersedes the primary verification claim.",
+      "successor": "EXP-039"
+    },
+    {
+      "ids": [
+        "EXP-032"
+      ],
+      "reason": "Local recovery prototype; later durable race, interruption and explicit cancellation tests are more relevant.",
+      "successor": "EXP-046"
+    },
+    {
+      "ids": [
+        "EXP-033"
+      ],
+      "reason": "Earlier HTTP prototype with a merchant bypass and conflicting commitment flaw. Kept as the adverse baseline for the hardened kernel.",
+      "successor": "EXP-038"
+    },
+    {
+      "ids": [
+        "EXP-034"
+      ],
+      "reason": "Early local model agency pilot; later actual official SDK and independent mapping work is stronger.",
+      "successor": "EXP-037"
+    },
+    {
+      "ids": [
+        "EXP-035"
+      ],
+      "reason": "Earlier SDK evidence check used a weaker completion comparator and predetermined result. Retained for history, superseded by actual contract-derived in-toto and integrated direct composition.",
+      "successor": "EXP-042"
+    }
+  ],
+  "claims": [
+    {
+      "id": "novelty",
+      "title": "A new foundational protocol is necessary",
+      "status": "not-demonstrated",
+      "summary": "Existing TUF, OAuth, in-toto, A2A/MCP and jq composition address the narrow tested mechanisms. No new primitive established.",
+      "evidence": [
+        "EXP-039",
+        "EXP-042",
+        "EXP-044",
+        "EXP-046",
+        "EXP-047"
+      ],
+      "next": "Find a reproducible task existing capable tools cannot meet, or explicitly conclude a standards-compatible implementation is sufficient."
+    },
+    {
+      "id": "discovery",
+      "title": "A business can expose a usable agent entry point",
+      "status": "bounded-local",
+      "summary": "The website and SDK clients worked on a local synthetic merchant.",
+      "evidence": [
+        "EXP-036",
+        "EXP-042"
+      ],
+      "next": "Two independently hosted business origins, documented discovery semantics, version negotiation and unsupported/hostile metadata."
+    },
+    {
+      "id": "semantic-portability",
+      "title": "Different internal ontologies can agree on a transaction",
+      "status": "bounded-local",
+      "summary": "Explicit relational, RDF and independent Python/Node mappings matched known meanings; unknown or ambiguous semantics held.",
+      "evidence": [
+        "EXP-043",
+        "EXP-044",
+        "EXP-045"
+      ],
+      "next": "Operators independently define and change domain vocabularies, with typed conversions and independently governed mappings."
+    },
+    {
+      "id": "authority",
+      "title": "An AI cannot exceed its delegated authority",
+      "status": "bounded-local",
+      "summary": "Exact scope and budget guard tested; actual OAuth introspection refuses revoked tokens and holds when issuer stops. No effect-bound live authority test yet.",
+      "evidence": [
+        "EXP-037",
+        "EXP-038",
+        "EXP-042",
+        "EXP-046",
+        "EXP-047"
+      ],
+      "next": "Connect actual live authority to signed user/merchant contract and durable effect. Test revocation after commitment, wait for lock, network outage and independently administered authority."
+    },
+    {
+      "id": "commitment-integrity",
+      "title": "Only the agreed merchant commitment can produce an effect",
+      "status": "bounded-local",
+      "summary": "Exact receipt, scope and approved mapping pin enforced before durable writes; signed profile epoch cannot roll backward.",
+      "evidence": [
+        "EXP-038",
+        "EXP-042",
+        "EXP-046"
+      ],
+      "next": "Independent merchant keys and version governance; real authority revocation, documented cancellation and accountability across operators."
+    },
+    {
+      "id": "recovery-contention",
+      "title": "Retries and conflicting requests are safe",
+      "status": "bounded-local",
+      "summary": "Actual PostgreSQL contention and a child exit after durable booking were recovered; stale cancellation grants were rejected after the lock fix.",
+      "evidence": [
+        "EXP-038",
+        "EXP-043",
+        "EXP-046"
+      ],
+      "next": "Cross-service durable outbox/inbox, genuine network interruption before acknowledgment, recovery from non-cooperative uncertainty and sustained load."
+    },
+    {
+      "id": "fulfillment",
+      "title": "The promised service, not just completion, is verified",
+      "status": "bounded-local",
+      "summary": "Existing in-toto verifies two digital predicates; signed booking confirms only a booking, not pickup.",
+      "evidence": [
+        "EXP-039",
+        "EXP-042",
+        "EXP-043",
+        "EXP-046"
+      ],
+      "next": "Independent organization supplies evidence for two service domains, including disputed, missing and physical outcomes."
+    },
+    {
+      "id": "model-neutrality",
+      "title": "The transaction is independent of the model",
+      "status": "bounded-local",
+      "summary": "Ordinary clients, separately coded SDKs and actual local models used common controls; model budget mistakes were blocked.",
+      "evidence": [
+        "EXP-036",
+        "EXP-037",
+        "EXP-042",
+        "EXP-044"
+      ],
+      "next": "Independent clients and different providers implement the same documented contract without model-specific privileges."
+    },
+    {
+      "id": "friction",
+      "title": "Businesses integrate more easily than with current standards",
+      "status": "not-demonstrated",
+      "summary": "Versioned mapping did not beat the stronger existing-tool comparator on measured source revision proxies; actual human effort remains unmeasured.",
+      "evidence": [
+        "EXP-042",
+        "EXP-044",
+        "EXP-045"
+      ],
+      "next": "Consenting independent operators randomly order direct-standard versus proposed onboarding, measure human time, changes, errors and regressions."
+    },
+    {
+      "id": "administration",
+      "title": "Two independently administered firms can transact",
+      "status": "open",
+      "summary": "Independent source authors, runtimes and CI runners were exercised, but all real trials shared administrative control.",
+      "evidence": [
+        "EXP-044",
+        "EXP-046"
+      ],
+      "next": "Two consenting operators own separate domains, credentials, databases and trust decisions and exchange a signed contract plus external evidence."
+    },
+    {
+      "id": "settlement",
+      "title": "Business settlement and disputes reconcile",
+      "status": "open",
+      "summary": "Synthetic explicit cancellation releases a slot; actual UBL/Peppol exchange, funds, refunds and legal obligations are not tested end to end.",
+      "evidence": [
+        "EXP-046"
+      ],
+      "next": "Run standards-compliant cross-document procurement and sandbox settlement with cancellation/dispute and verified service evidence."
+    },
+    {
+      "id": "audit-privacy",
+      "title": "External accountability and privacy are enforced",
+      "status": "open",
+      "summary": "Signed local records support audit trails; disclosure, retention, independent logs and dispute authority are not validated.",
+      "evidence": [
+        "EXP-039",
+        "EXP-042",
+        "EXP-046"
+      ],
+      "next": "Test independent transparency receipts, revocation, selective disclosure, retention and adverse evidence review."
+    },
+    {
+      "id": "scalability",
+      "title": "This scales without central AI or central trust",
+      "status": "open",
+      "summary": "Current tests show local concurrency safety and role separation, not production-scale throughput or federated trust.",
+      "evidence": [
+        "EXP-038",
+        "EXP-043",
+        "EXP-046"
+      ],
+      "next": "Measure sustained latency, throughput, storage and failure boundaries across independently administered hosts, with real workload mix."
+    }
+  ],
+  "priorities": [
+    {
+      "rank": 1,
+      "title": "Live authority at the durable business effect",
+      "reason": "The actual upstream authority probe works; a grant can still become invalid between a check, commitment and resource write.",
+      "acceptance": "Bind actual OAuth introspection/revocation to signed exact merchant and resource writes; test revoke after commitment, lock wait, outage and uncertain reply without unauthorized effects.",
+      "href": "study-scope.html#authority"
+    },
+    {
+      "rank": 2,
+      "title": "Independent operator trial",
+      "reason": "This is the essential external gate. Local witnesses and CI runners do not create independent businesses.",
+      "acceptance": "Two consenting businesses operate separate domains, credentials, storage and evidence sources. Use the published operator kit; no unilateral outreach.",
+      "href": "https://github.com/wizzacx/outcome-lab/blob/main/research-design/EXP-044-v1/OPERATOR-TRIAL.md"
+    },
+    {
+      "rank": 3,
+      "title": "Recover across service boundaries",
+      "reason": "Local post-commit child termination works; a real partition and independent durable services remain different.",
+      "acceptance": "Use durable outbox/inbox and established workflows; cut real communication before and after acknowledgment, reconcile without double effects.",
+      "href": "study-scope.html#recovery-contention"
+    },
+    {
+      "rank": 4,
+      "title": "Verify independently provided outcomes",
+      "reason": "Booking and artifact truth are bounded; a provider's own database cannot prove delivery.",
+      "acceptance": "Two distinct service domains, signed contract-derived predicates, external evidence from independently controlled sources, disputes and unknowns.",
+      "href": "study-scope.html#fulfillment"
+    },
+    {
+      "rank": 5,
+      "title": "Measure business integration friction and scale",
+      "reason": "The current profile has no measured advantage over competent existing tooling; novelty must not be assumed.",
+      "acceptance": "Blinded independent onboarding benchmark, maintenance/revision cost, sustained throughput and real procurement/settlement evidence.",
+      "href": "study-scope.html#friction"
+    }
+  ]
+}

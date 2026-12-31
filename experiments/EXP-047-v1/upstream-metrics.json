@@ -1,0 +1,9 @@
+{
+  "cases": 8,
+  "expected_pairs": 8,
+  "static_allows": 3,
+  "live_allows": 1,
+  "live_holds": 1,
+  "live_denies": 6,
+  "raw_responses": 16
+}
