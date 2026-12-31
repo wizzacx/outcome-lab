@@ -1,7 +1,7 @@
 # Outcome Commons
 ### Research toward an Internet of Verifiable Outcomes
 
-[**Explore the research lab**](https://wizzacx.github.io/outcome-lab/) · [Try an interactive experiment](https://wizzacx.github.io/outcome-lab/lab.html) · [Read the technical case studies](https://wizzacx.github.io/outcome-lab/#experiments) · [Research standard](PAPER_SPEC.md) · [Download the research record](research-archive.zip)
+[**Architecture and progress**](ARCHITECTURE.md) · [Visual architecture map](https://wizzacx.github.io/outcome-lab/architecture.html) · [Explore the research lab](https://wizzacx.github.io/outcome-lab/) · [Try an interactive experiment](https://wizzacx.github.io/outcome-lab/lab.html) · [Read the technical case studies](https://wizzacx.github.io/outcome-lab/#experiments) · [Research standard](PAPER_SPEC.md) · [Download the research record](research-archive.zip)
 
 > **Mission:** Investigate whether independent AI agents and software can understand each other's intentions, make clear commitments, complete work together, and provide trustworthy evidence that the promised outcome actually happened.
 
@@ -17,6 +17,10 @@ A business website could opt in by showing a recognizable **Connect an agent** b
 The protocol must work with ordinary software **without an AI model**. AI assistants, including local Ollama, are optional clients and research collaborators. Scalability, merchant-local control, security, interoperability and explicit user consent are requirements, not afterthoughts.
 
 WebMCP, UCP, ACP and AP2 already cover substantial pieces of this vision. Our candidate research gap concerns verifiable fulfillment across independent services and domains; we will compare existing standards before proposing a new one. [Read the full protocol research agenda and scalability plan](PROTOCOL_RESEARCH.md).
+
+## Where are we toward the goal?
+
+**Component validation, not deployed infrastructure.** The living [architecture and evidence map](ARCHITECTURE.md) connects every published experiment to an engineering decision, the proposed component it informs, what is missing, and the acceptance test needed to move forward. [Open the visual map](https://wizzacx.github.io/outcome-lab/architecture.html). Progress is assessed by demonstrated capabilities, not experiment count.
 
 ## 1. The big idea, explained simply
 
