@@ -7,3 +7,4 @@ Historical EXP-001–030 are retrospective records with partial artifact evidenc
 - [EXP-031-v1 — Model independent cross domain commitment and evidence](case-studies/EXP-031-v1/index.md): passed-under-model
 - [EXP-032-v1 — Durable recovery after lost service acknowledgments](case-studies/EXP-032-v1/index.md): passed-under-model
 - [EXP-033-v1 — Networked synthetic service lifecycle with reused capability negotiation](case-studies/EXP-033-v1/index.md): passed-under-model
+- [EXP-034-v1 — Model backed agencies transact a bounded data service](case-studies/EXP-034-v1/index.md): passed-under-model

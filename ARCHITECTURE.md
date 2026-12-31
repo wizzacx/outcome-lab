@@ -2,9 +2,9 @@
 
 Updated 2026-12-30 — **Working loopback prototype**.
 
-The first reusable infrastructure now exchanges service profiles, authorized commitments, effects and evidence over local HTTP using two ordinary clients. It reuses actual UCP negotiation code. Production identity, independently operated services, transport conformance and load remain unproved.
+Reusable loopback merchant/receiver infrastructure now works with two ordinary clients and a separate local model-backed agency pilot. The agencies discovered a provider and negotiated a quote through an A2A-style exchange, executed a real data service, and verified the artifact against accepted terms. Production identity, SDK conformance, independently operated services and load remain unproved.
 
-**Next:** Compare against a complete compatible upstream transport and attestation implementation; add authenticated delegation and real interruption/concurrent retry tests before widening integration.
+**Next:** Integrate official A2A SDK and MCP tool gateway with the existing durable service lifecycle; add authenticated delegation, independent observer trust, interruption and concurrent retry tests.
 
 [Interactive architecture map](https://wizzacx.github.io/outcome-lab/architecture.html) · [Research decisions](RESEARCH_DECISIONS.md)
 
@@ -22,13 +22,13 @@ Discovery → Authorization → Commitment → Execution and recovery → Verifi
 **Input:** Opt-in service description; capability and version  
 **Output:** Machine-readable offer
 
-**Evidence:** Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid.
+**Evidence:** Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid. A local model-backed client also requested a known provider's A2A-style agent card and inspected the advertised normalization skill.
 
 **Missing:** No real participating websites or complete UCP profile/header conformance; the prototype uses a request body and reserved example capabilities.
 
 **Acceptance test:** Two separate mock business origins expose a documented service profile. Both clients discover the same capabilities and reject unsupported versions.
 
-Evidence groups: [Understanding requirements](#evidence-meaning), [A working cross-client service lifecycle](#evidence-transport)
+Evidence groups: [Understanding requirements](#evidence-meaning), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency)
 
 ### 2. Authorize — Loopback tested
 
@@ -36,13 +36,13 @@ Evidence groups: [Understanding requirements](#evidence-meaning), [A working cro
 **Input:** Bounded permission, identity, terms, expiry  
 **Output:** Scoped authorization or refusal
 
-**Evidence:** Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy.
+**Evidence:** Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution.
 
 **Missing:** Public fixture HMAC and fixed clock are not real identity, revocation, delegation or trusted user consent.
 
 **Acceptance test:** Verify a scoped authorization from a separate client; stale, revoked, replayed and altered authorizations must not trigger effects.
 
-Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport)
+Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency)
 
 ### 3. Commit — Loopback tested
 
@@ -50,13 +50,13 @@ Evidence groups: [Recording what was promised](#evidence-commitment), [Same rule
 **Input:** Offer + approved exact terms  
 **Output:** Stable commitment ID and accepted conditions
 
-**Evidence:** Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases.
+**Evidence:** Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact.
 
 **Missing:** No production canonical form, independent organization, general contract language, or negotiated third-party profile.
 
 **Acceptance test:** Clients and merchants using only a versioned contract agree on identical canonical terms, refuse changes and bind authorized effects to the commitment.
 
-Evidence groups: [Understanding requirements](#evidence-meaning), [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport)
+Evidence groups: [Understanding requirements](#evidence-meaning), [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency)
 
 ### 4. Execute & recover — Loopback tested
 
@@ -64,13 +64,13 @@ Evidence groups: [Understanding requirements](#evidence-meaning), [Recording wha
 **Input:** Authorized commitment + stable effect identity  
 **Output:** Durable effect or explicit unresolved state
 
-**Evidence:** Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies.
+**Evidence:** Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated.
 
 **Missing:** Injected HTTP error not real dropped connection; no concurrent or machine failure test and no noncooperative service guarantee.
 
 **Acceptance test:** Separate services recover after lost acknowledgments and reject conflicting or duplicate effects; noncooperative uncertainty must remain unresolved, not silently repeat work.
 
-Evidence groups: [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport)
+Evidence groups: [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency)
 
 ### 5. Verify — Loopback tested
 
@@ -78,13 +78,13 @@ Evidence groups: [Execution can fail even when a receipt is correct](#evidence-r
 **Input:** Commitment-bound claims, observations and provenance  
 **Output:** Met, not met, or unknown
 
-**Evidence:** Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline.
+**Evidence:** Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline. A deterministic artifact oracle correctly rejected each of three incomplete completed tasks, which the completion-only policy accepted.
 
 **Missing:** Observer is on receiver process; fixture keys and supplied clock do not demonstrate organizational or physical independence. No full attestation conformance.
 
 **Acceptance test:** Separate observer and verifier validate bound evidence under missing, delayed, duplicate and adversarial conditions; independently reproduced tests must report false approvals and deferrals.
 
-Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Apparent independence can be misleading](#evidence-dependency), [Review budgets and decision safeguards](#evidence-triage), [Reliable time and calibration](#evidence-timing), [Missing and faulty evidence](#evidence-faults), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport)
+Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Apparent independence can be misleading](#evidence-dependency), [Review budgets and decision safeguards](#evidence-triage), [Reliable time and calibration](#evidence-timing), [Missing and faulty evidence](#evidence-faults), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency)
 
 ### 6. Audit & account — Fixture-tested
 
@@ -92,13 +92,13 @@ Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Appa
 **Input:** Commitment, effect records, evidence and decision  
 **Output:** Traceable outcome, dispute or next review step
 
-**Evidence:** Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab.
+**Evidence:** Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab. Captured role prompts, structured model responses, quoted terms and artifact RPC exchanges allow independent recomputation of the decision counts.
 
 **Missing:** No portable production receipt, external auditor, private retention rules or dispute/liability procedure.
 
 **Acceptance test:** A distinct verifier reconstructs the lifecycle from a portable evidence record without trusting the client summary; incomplete history is explicitly flagged.
 
-Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport)
+Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency)
 
 ## Evidence to engineering decisions
 
@@ -237,6 +237,17 @@ Each study has a primary evidence group; multiple architectural components may r
 
 - [EXP-033-v1: Networked synthetic service lifecycle with reused capability negotiation](case-studies/EXP-033-v1/index.md): Primary candidate correct decisions: 20–20/20 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 0 with the baseline. Boundary: All business actions and grants are constructed; the public shared authentication keys and fixed clock are not production identity. The observer reads the receiver ledger and is not independently administered. The simulated acknowledgement failure is an HTTP error after insertion rather than a severed connection or process crash. The profiles and endpoints use a narrow project contract with no full commerce schema or header conformance, and the full upstream integration checks were not executed. Clients are independently coded within the same project. Actual loopback HTTP is not Internet scale, and sequential timing does not establish scalability. The fixed scenarios include no commit conflict, revocation or real service outcome.
 
+<a id="evidence-agency"></a>
+### Agent agencies need verifiable service fulfillment
+
+**Finding:** On the Mac, 18 genuine local model decisions drove nine agency exchanges. Six service executions produced completed tasks; three valid results and three deliberately truncated results. Three over-budget quotes were declined without execution. Artifact verification was correct in 9/9 versus 6/9 for task-completion alone, which accepted all three bad outputs. A prior pilot failed to activate the fault and was retained.
+
+**Design decision:** Keep agency messaging and model decisions as adapters to deterministic authorization, exact commitments and artifact evidence. Integrate a real SDK and our reusable service layer rather than reinvent orchestration or trust task completion.
+
+**Boundary:** One fixed service and example provider; same model, role prompts and one local HTTP server thread; manually implemented A2A v0.3 subset, no full SDK, actual money, independent organizations or general oracle.
+
+- [EXP-034-v1: Model backed agencies transact a bounded data service](case-studies/EXP-034-v1/index.md): Primary candidate correct decisions: 3–3/3 per repeat. Gate: passed-under-model. Boundary: The initial pilot is exploratory and does not exercise the intended corrupt artifact. The follow-up uses constructed inputs, a fixed provider and fixed price, same model and local thread based HTTP server, no independently operated agencies, no persistent ledger or cryptographic identity, no actual payment, and no production service discovery or full protocol conformance. The artifact check uses a complete deterministic oracle for a simple task; more complex services may not have such an oracle. No broad novelty, independent reproduction, scalability or general model reliability is established.
+
 ## Road to the mission
 
 No percentage is assigned. Gates close on evidence, not on study count.
@@ -281,7 +292,7 @@ Working documented local reference sandbox; no merchant SDK installation or real
 
 See [primary references and comparison](RESEARCH_DECISIONS.md).
 
-- **Discovery and tools** (WebMCP, MCP, UCP business profiles): Reuse the discovery and typed tool contract where applicable.
+- **Discovery and tools** (WebMCP, MCP, UCP business profiles, A2A Agent Card/message/task/artifact): Reuse discovery, typed tool and agency messaging contracts; use official SDK where feasible and do not conflate a completed task with a fulfilled commitment.
 - **Authorization, commerce, settlement** (AP2, Visa TAP, UCP, ACP, x402, MPP): Use compatible delegation, settlement and order operations; payments are not fulfillment evidence.
 - **Signing and provenance** (HTTP message signatures, W3C PROV, in-toto): Reuse standard authentication and attestations; test the linkage of claims to accepted promises.
 - **Execution recovery** (Durable completion records (RIFL), outbox and idempotent consumers): Known mechanisms, not claimed inventions. Test cross-service application and overhead.

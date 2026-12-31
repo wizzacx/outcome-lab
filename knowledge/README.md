@@ -166,6 +166,34 @@ SHA-256 of inspected file: `e2c48bab34312c5e049a3130d5b5e491130d6bc0e2f1697305de
 
 SHA-256 of inspected file: `9300533a38d2833666a8638014c82e627f07c701e8265d5afcddbecb730d4ec5`
 
+### a2a-v03 · Agent2Agent v0.3 protocol specification
+
+[Primary source](https://github.com/a2aproject/A2A/blob/8d57eba286de756176892518a8fc39b0ac2ccefb/docs/specification.md) · 8d57eba286de756176892518a8fc39b0ac2ccefb · versioned specification inspected; narrow handwritten subset exercised · reviewed 2026-12-30
+
+**Location:** §5 agent discovery and well-known Agent Card; §6 message, parts and artifact; §7 message/send; authentication requirements
+
+**Source claim (paraphrased):** Agent Cards describe capabilities, skills, endpoints and authentication; messages carry data parts and artifacts represent generated task outputs. The specification also addresses authentication.
+
+**Research impact:** Use existing agent messaging structures for buyer/provider interaction; add exact terms and deterministic artifact checking as application semantics, not new transport.
+
+**Limit:** Our stdlib loopback pilot uses a narrow synchronous subset without complete authentication, error handling or conformance. No claim the specification prevents verified artifacts.
+
+SHA-256 of inspected file: `ce35a9f331ef3e679bc7834c98149d42129ab0b87d552bcb7446faa941d81329`
+
+### a2a-sdk · Official Python SDK for A2A
+
+[Primary source](https://github.com/a2aproject/a2a-python/blob/b2d1b4b0353fc82be091435103a163f8a95f5344/README.md) · b2d1b4b0353fc82be091435103a163f8a95f5344 · pinned README inspected · reviewed 2026-12-30
+
+**Location:** Compatibility matrix lines 43–51; install options lines 65–77; license line 123
+
+**Source claim (paraphrased):** The Apache-licensed SDK documents v1.0 transports with v0.3 compatibility mode and installable core/server extras.
+
+**Research impact:** Next compare actual SDK-backed independently runnable agents rather than maintain a handwritten transport. The current sample is a boundary test only.
+
+**Limit:** README only; SDK not installed or executed in EXP-034.
+
+SHA-256 of inspected file: `f3c8bde1f66c70d1f0cd0e9d95b1bee1515dbfd6e3b537b983d5b7ccb496298c`
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -203,6 +231,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-033-v1/metrics.json) · [Manifest](../experiments/EXP-033-v1/manifest.json) · [Case study](../case-studies/EXP-033-v1/index.md)
 
 Metrics SHA-256: `05fc8ba100f77b9f3e4037ab2aff5e6fa35a00e4f029055185ee2f59780208b1`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-034-v1
+
+**Claim:** In each of three seeded repeats the candidate correctly classified three of three agency cases versus two of three completed-task baseline cases. All three corrupt artifacts completed but did not satisfy the commitment; all three over-budget cases executed zero services. Each of nine exchanges recorded two model calls.
+
+**Limit:** Local synthetic model roles share one Ollama model; paired comparison of task-state vs artifact check on a fixed service, not comparison against official A2A SDK, no generalization or real financial transaction.
+
+[Metrics](../experiments/EXP-034-v1/metrics.json) · [Manifest](../experiments/EXP-034-v1/manifest.json) · [Case study](../case-studies/EXP-034-v1/index.md)
+
+Metrics SHA-256: `892e62bb7d33d2ed7a50d670d8d2307a5cf208264544325009b37b37f2279be0`
 
 Structured checks are in [ledger.json](ledger.json).
 

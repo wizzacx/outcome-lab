@@ -334,5 +334,17 @@
     "source_release": "EXP-033-v1",
     "summary": "Primary candidate correct decisions: 20–20/20 per repeat. Gate: passed-under-model. Extra committed mock effects per domain and repeat: 0 with the candidate versus 0 with the baseline.",
     "title": "Networked synthetic service lifecycle with reused capability negotiation"
+  },
+  {
+    "html": "EXP-034-v1.html",
+    "id": "EXP-034",
+    "limitations": "The initial pilot is exploratory and does not exercise the intended corrupt artifact. The follow-up uses constructed inputs, a fixed provider and fixed price, same model and local thread based HTTP server, no independently operated agencies, no persistent ledger or cryptographic identity, no actual payment, and no production service discovery or full protocol conformance. The artifact check uses a complete deterministic oracle for a simple task; more complex services may not have such an oracle. No broad novelty, independent reproduction, scalability or general model reliability is established.",
+    "next": "Use the official free agent messaging SDK and a public tool protocol in separate independently runnable agency processes, compose them with the existing durable merchant and receiver layer, add authenticated delegated spending scope and observer evidence, and test a second service with less trivial verification. Compare integration friction and concurrency against a competent existing baseline.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-034-v1/",
+    "revision": 1,
+    "source_release": "EXP-034-v1",
+    "summary": "Primary candidate correct decisions: 3–3/3 per repeat. Gate: passed-under-model.",
+    "title": "Model backed agencies transact a bounded data service"
   }
 ]
