@@ -112,7 +112,7 @@ h1{{font-size:clamp(2rem,6vw,3.5rem);line-height:1.05;letter-spacing:-.045em;mar
 
 def main():
     p=argparse.ArgumentParser();p.add_argument("--port",type=int,default=8765);p.add_argument("--receiver-port",type=int,default=8766)
-    p.add_argument("--fixtures",type=Path,required=True);p.add_argument("--run-dir",type=Path,required=True);args=p.parse_args()
+    p.add_argument("--quote-decisions",type=Path);p.add_argument("--fixtures",type=Path,required=True);p.add_argument("--run-dir",type=Path,required=True);args=p.parse_args()
     if args.port==args.receiver_port:raise ValueError("distinct loopback ports required")
     args.run_dir.mkdir(parents=True,exist_ok=False)
     authority=Ed25519PrivateKey.generate();db=args.run_dir/"receiver.sqlite";wire=args.run_dir/"mcp.jsonl"
@@ -124,7 +124,8 @@ def main():
     try:
         ready(args.receiver_port,proc)
         portal=Portal(args.port,json.loads(args.fixtures.read_text()),authority,db,args.run_dir/"browser.jsonl")
-        serve_provider(SimpleNamespace(port=args.port,receiver=f"http://127.0.0.1:{args.receiver_port}/mcp",wire=str(wire)),portal.routes())
+        allowed=json.loads(args.quote_decisions.read_text()) if args.quote_decisions else None
+        serve_provider(SimpleNamespace(port=args.port,receiver=f"http://127.0.0.1:{args.receiver_port}/mcp",wire=str(wire)),portal.routes(),(lambda tx:allowed.get(tx)=="offer") if allowed is not None else None)
     finally:
         proc.terminate()
         try:proc.wait(timeout=5)

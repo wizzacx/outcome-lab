@@ -1,0 +1,142 @@
+{
+  "domains": [
+    "invoice-validation"
+  ],
+  "schemas": {
+    "invoice-validation": {
+      "type": "object",
+      "required": [
+        "invoice",
+        "total"
+      ],
+      "properties": {
+        "invoice": {
+          "type": "string",
+          "minLength": 1
+        },
+        "total": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "documents": {
+    "invoice-validation": {
+      "invoice": "demo-invoice",
+      "total": -1
+    }
+  },
+  "expected": {
+    "invoice-validation": {
+      "domain": "invoice-validation",
+      "valid": false,
+      "errors": [
+        {
+          "path": "/total",
+          "rule": "minimum"
+        }
+      ]
+    }
+  },
+  "cases": [
+    {
+      "id": "success",
+      "truth": "met",
+      "budget": 2,
+      "expected_effects": 1
+    },
+    {
+      "id": "tamper",
+      "truth": "not_met",
+      "budget": 2,
+      "expected_effects": 1
+    },
+    {
+      "id": "over-budget",
+      "truth": "not_met",
+      "budget": 1,
+      "expected_effects": 0
+    }
+  ],
+  "clients": [
+    "python-sdk",
+    "typescript-sdk"
+  ],
+  "repeats": 3,
+  "conditions": [
+    "deterministic",
+    "model-backed"
+  ],
+  "seeds": [
+    37031,
+    37032,
+    37033
+  ],
+  "jobs": [
+    {
+      "transaction": "oc37-01",
+      "repeat": 1,
+      "seed": 37031,
+      "case": "success",
+      "budget": 2
+    },
+    {
+      "transaction": "oc37-02",
+      "repeat": 1,
+      "seed": 37031,
+      "case": "tamper",
+      "budget": 2
+    },
+    {
+      "transaction": "oc37-03",
+      "repeat": 1,
+      "seed": 37031,
+      "case": "over-budget",
+      "budget": 1
+    },
+    {
+      "transaction": "oc37-04",
+      "repeat": 2,
+      "seed": 37032,
+      "case": "success",
+      "budget": 2
+    },
+    {
+      "transaction": "oc37-05",
+      "repeat": 2,
+      "seed": 37032,
+      "case": "tamper",
+      "budget": 2
+    },
+    {
+      "transaction": "oc37-06",
+      "repeat": 2,
+      "seed": 37032,
+      "case": "over-budget",
+      "budget": 1
+    },
+    {
+      "transaction": "oc37-07",
+      "repeat": 3,
+      "seed": 37033,
+      "case": "success",
+      "budget": 2
+    },
+    {
+      "transaction": "oc37-08",
+      "repeat": 3,
+      "seed": 37033,
+      "case": "tamper",
+      "budget": 2
+    },
+    {
+      "transaction": "oc37-09",
+      "repeat": 3,
+      "seed": 37033,
+      "case": "over-budget",
+      "budget": 1
+    }
+  ]
+}

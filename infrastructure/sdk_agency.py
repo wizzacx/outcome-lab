@@ -55,7 +55,7 @@ def serve_receiver(args):
         """Validate a synthetic document against the scoped schema and persist one idempotent result."""
         return receiver(args.db,args.authority,fixture["schemas"],terms,document,grant)
     uvicorn.run(sdk.streamable_http_app(json_response=True,stateless_http=True),host="127.0.0.1",port=args.port,log_level="warning")
-def serve_provider(args, extra_routes=()):
+def serve_provider(args, extra_routes=(), quote_policy=None):
     import uvicorn
     from mcp import Client
     from mcp.client.streamable_http import streamable_http_client
@@ -79,6 +79,8 @@ def serve_provider(args, extra_routes=()):
             await u.start_work()
             data=dictpart(context.message.parts[0])
             if data["op"]=="quote":
+                if quote_policy is not None and not quote_policy(data["transaction"]):
+                    await u.reject();return
                 doc=data["document"]
                 offer={"transaction":data["transaction"],"service":"schema-check","domain":data["domain"],"cost":2,"input_sha256":sha(doc)}
                 await u.add_artifact([part({"offer":offer})],name="quote")
