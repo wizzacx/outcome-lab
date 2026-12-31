@@ -382,5 +382,17 @@
     "source_release": "EXP-037-v1",
     "summary": "Primary candidate correct decisions: 3–3/3 per repeat. Gate: review.",
     "title": "Model backed agencies on official SDKs expose a budget authorization failure"
+  },
+  {
+    "html": "EXP-039-v1.html",
+    "id": "EXP-039",
+    "limitations": "Only bounded digital predicates on synthetic inputs are tested. Multiple acceptable results exist but properties must be specified in the agreed contract; no general semantic or physical truth is inferred. The witness and provider have distinct processes and signing keys and the witness retrieves artifacts outside the provider, but all run on one host under one administration. The witness can deliberately lie; an independently executed local predicate catches the tested lie because the customer has access to the required digital artifacts. Neither independent organizations, remote physical evidence, key revocation, legal enforcement, actual merchant settlement, general transport conformance nor scale is established. Both policies intentionally use the same upstream verification engine and inspection, so this is not independent implementation verification. The previous merchant commitment bypass and race experiment is not closed by this study.",
+    "next": "Retain the established in toto verifier and add a versioned contract evidence profile. Test the service side authorization boundary separately, then operate a witness and buyer verifier with independent trust administration and distinct merchant services. For noncomputable promises, evaluate attestation sources and explicit unknown outcomes rather than manufacturing truth.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-039-v1/",
+    "revision": 1,
+    "source_release": "EXP-039-v1",
+    "summary": "Primary candidate correct decisions: 8–8/8 per repeat. Gate: passed-under-model.",
+    "title": "Contract derived digital fulfillment with the existing in toto verifier"
   }
 ]

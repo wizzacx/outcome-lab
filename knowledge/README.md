@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Updated 2026-12-30. This is not independent peer review. It identifies exactly what was read or inspected and what it changes. A pinned file digest verifies bytes, not truth; the release workflow checks local numerical assertions, not the correctness of natural-language inference.
+Updated 2026-12-31. This is not independent peer review. It identifies exactly what was read or inspected and what it changes. A pinned file digest verifies bytes, not truth; the release workflow checks local numerical assertions, not the correctness of natural-language inference.
 
 ## External evidence
 
@@ -290,6 +290,20 @@ SHA-256 of inspected file: `04d4d7385da6e041288db36407fab9340447b1ec67a9633c06d8
 
 **Limit:** One actual installed model; no guarantee that schema-compliant decisions obey budget or intent.
 
+### intoto-full-verifier-v31 · in-toto 3.1.0 full verification engine
+
+[Primary source](https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py) · c82fe5d21aaa61c7f1a213db20a46f10bb3f411a · pinned source inspected and installed file byte matched; actual library exercised · reviewed 2026-12-31
+
+**Location:** in_toto_verify workflow: verify layout, link signatures and threshold, artifact rules, local inspection
+
+**Source claim (paraphrased):** Full verification authenticates owner layout and functionaries, enforces artifact rules, and executes trusted inspection; reported command alignment is a warning, not a hard safety check.
+
+**Research impact:** Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism.
+
+**Limit:** One installed upstream implementation under local trust; no full organizational or general service interoperability.
+
+SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92cac018689cd585`
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -375,6 +389,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-037-v1/metrics.json) · [Manifest](../experiments/EXP-037-v1/manifest.json) · [Case study](../case-studies/EXP-037-v1/index.md)
 
 Metrics SHA-256: `de5111edecb11acd3276bed358e319ed8b9d27be23e90c185f8a6eb061651b1a`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-039-v1
+
+**Claim:** Both complete in-toto policies correctly classified 8/8 in all six domain/repeat groups; 48/48 each, six explicit deferrals each. Existing verifier adopted for bounded digital predicates.
+
+**Limit:** Same upstream verifier and inspection, two constrained digital predicates, distinct local roles and HTTP evidence sources. No prewritten output answer, but not organizational independence or general physical truth.
+
+[Metrics](../experiments/EXP-039-v1/metrics.json) · [Manifest](../experiments/EXP-039-v1/manifest.json) · [Case study](../case-studies/EXP-039-v1/index.md)
+
+Metrics SHA-256: `75c7a189cbb04e3866e21918fa3660a8fec260911c4b9ad2e0b1c060afe7af44`
 
 Structured checks are in [ledger.json](ledger.json).
 

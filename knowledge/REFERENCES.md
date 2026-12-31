@@ -1,0 +1,1438 @@
+# Research reference index
+
+**75 distinct external references** (75 URL spellings), 22 reviewed ledger entries, 3 additional bibliographic checks, 38 study records.
+
+All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
+
+The [source and claim ledger](README.md) records what was actually reviewed, what code was exercised, and the limits of each claim. This index records all citations and reference links in the defined public corpus; **a citation is not proof it was read, implemented, tested, or used to derive a historical experiment**. No paywalled works have been copied. A current URL may change or be unavailable; only entries with recorded review metadata have an indicated level of checked evidence.
+
+[Machine-readable index](references.json) · [Public interactive index](https://wizzacx.github.io/outcome-lab/references.html)
+
+## Bibliography
+
+### REF-132af441593f — Architecture for Agentic Overlay Networks
+
+**Type:** Internet-Draft · **Review:** bibliographic metadata checked
+
+**URL:** [https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/)
+
+**Correct attribution:** Jinliang Xu, Bingqi Li, Runkai Zhu; draft-xu-agentic-overlay-network-architecture-01 (as retrieved). Checked 2026-12-30. Primary IETF Datatracker record; document type and revision checked. Active individual Internet-Draft at time checked, not an approved IETF standard. The unversioned citation may resolve to a later revision.
+
+**Role(s):** candidate / design reference, documentation reference, retrospective citation
+**Study references:** EXP-001, EXP-002, EXP-003, EXP-004, EXP-005, EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-029, EXP-030
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 27)
+- [case-studies/EXP-001/index.md](../case-studies/EXP-001/index.md) (retrospective citation; line 58, reference 5)
+- [case-studies/EXP-002/index.md](../case-studies/EXP-002/index.md) (retrospective citation; line 56, reference 5)
+- [case-studies/EXP-003/index.md](../case-studies/EXP-003/index.md) (retrospective citation; line 56, reference 5)
+- [case-studies/EXP-004/index.md](../case-studies/EXP-004/index.md) (retrospective citation; line 62, reference 5)
+- [case-studies/EXP-005/index.md](../case-studies/EXP-005/index.md) (retrospective citation; line 73, reference 5)
+- [case-studies/EXP-006/index.md](../case-studies/EXP-006/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-007/index.md](../case-studies/EXP-007/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-008/index.md](../case-studies/EXP-008/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-009/index.md](../case-studies/EXP-009/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-010/index.md](../case-studies/EXP-010/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-011/index.md](../case-studies/EXP-011/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-012/index.md](../case-studies/EXP-012/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-013/index.md](../case-studies/EXP-013/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-014/index.md](../case-studies/EXP-014/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-015/index.md](../case-studies/EXP-015/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-016/index.md](../case-studies/EXP-016/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-017/index.md](../case-studies/EXP-017/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-018/index.md](../case-studies/EXP-018/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-019/index.md](../case-studies/EXP-019/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-020/index.md](../case-studies/EXP-020/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-021/index.md](../case-studies/EXP-021/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-022/index.md](../case-studies/EXP-022/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-023/index.md](../case-studies/EXP-023/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-024/index.md](../case-studies/EXP-024/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-025/index.md](../case-studies/EXP-025/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-026/index.md](../case-studies/EXP-026/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-027/index.md](../case-studies/EXP-027/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 71, reference 5)
+- [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 70, reference 5)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 78)
+
+### REF-09598b97ef72 — IETF Internet-Draft — Idempotency-Key HTTP header field revision 09
+
+**Type:** Internet-Draft · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09](https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-032-v1
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 13)
+- [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/4)
+
+### REF-176c6f4489db — 2025 Author Instructions
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://icml.cc/Conferences/2025/AuthorInstructions](https://icml.cc/Conferences/2025/AuthorInstructions)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 54)
+
+### REF-6437e4533156 — ACM template instructions
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://authors.acm.org/binaries/content/assets/publications/taps/acm_master_article_template_instructions.pdf](https://authors.acm.org/binaries/content/assets/publications/taps/acm_master_article_template_instructions.pdf)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 51)
+
+### REF-67a5de72c56b — ACP
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.agenticcommerce.dev/docs](https://www.agenticcommerce.dev/docs)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 21)
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 10)
+
+### REF-05ddedff7ea9 — Agent Payments Protocol — specification
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ap2-protocol.org/ap2/specification/](https://ap2-protocol.org/ap2/specification/)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-031-v1
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 22)
+- [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/2)
+
+### REF-fd0584e42bd2 — Agent2Agent (A2A)
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://a2a-protocol.org/](https://a2a-protocol.org/)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 76)
+
+### REF-e63c7e4f8890 — AP2 agent authorization
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ap2-protocol.org/ap2/agent_authorization/](https://ap2-protocol.org/ap2/agent_authorization/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 11)
+
+### REF-7bac69a1289d — Artifact Review and Badging
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.acm.org/publications/policies/artifact-review-and-badging-current](https://www.acm.org/publications/policies/artifact-review-and-badging-current)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 55)
+
+### REF-0354ec25d583 — Authoring Tools and Templates
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/](https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 52)
+
+### REF-9299941ca0b0 — AWS Prescriptive Guidance — transactional outbox pattern
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-032-v1
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 13)
+- [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/3)
+
+### REF-2a8a81c979f7 — Chrome for Developers — WebMCP modern web guidance
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-031-v1
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 19)
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 9)
+- [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/0)
+
+### REF-61cf2a5aecde — draft UCP order spec
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ucp.dev/draft/specification/shopping/order/](https://ucp.dev/draft/specification/shopping/order/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 10)
+
+### REF-bb10c99c5a08 — Empirical Evaluation Guidelines
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.sigplan.org/Resources/EmpiricalEvaluation/](https://www.sigplan.org/Resources/EmpiricalEvaluation/)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 56)
+
+### REF-f8741ebe455c — GitHub custom agents
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [TECHNICAL_AUTHOR.md](../TECHNICAL_AUTHOR.md) (technical writing guidance; line 40)
+
+### REF-f6834ed1f594 — How to Write a Great Research Paper
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 58)
+
+### REF-f4001b9ac1f1 — http://www.apache.org/licenses/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.apache.org/licenses/](http://www.apache.org/licenses/)
+
+**Role(s):** license reference
+**Study references:** EXP-033-v1
+
+**Recorded at:**
+- [experiments/EXP-033-v1/UCP-LICENSE.txt](../experiments/EXP-033-v1/UCP-LICENSE.txt) (license reference; line 4)
+- [infrastructure/UCP-LICENSE.txt](../infrastructure/UCP-LICENSE.txt) (license reference; line 4)
+
+### REF-652ab88cd07a — http://www.apache.org/licenses/LICENSE-2.0
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)
+
+**Role(s):** implementation source mention, license reference
+**Study references:** EXP-033-v1
+
+**Recorded at:**
+- [experiments/EXP-033-v1/UCP-LICENSE.txt](../experiments/EXP-033-v1/UCP-LICENSE.txt) (license reference; line 196)
+- [experiments/EXP-033-v1/ucp_negotiation.py](../experiments/EXP-033-v1/ucp_negotiation.py) (implementation source mention; line 7)
+- [infrastructure/UCP-LICENSE.txt](../infrastructure/UCP-LICENSE.txt) (license reference; line 196)
+- [infrastructure/ucp_negotiation.py](../infrastructure/ucp_negotiation.py) (implementation source mention; line 7)
+
+### REF-7a13b1e90a92 — https://a2a-protocol.org/v0.3.0/specification/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://a2a-protocol.org/v0.3.0/specification/](https://a2a-protocol.org/v0.3.0/specification/)
+
+**Role(s):** implementation source mention
+**Study references:** EXP-034-v1
+
+**Recorded at:**
+- [experiments/EXP-034-v1/pilot.py](../experiments/EXP-034-v1/pilot.py) (implementation source mention; line 6)
+- [experiments/EXP-034-v1/run.py](../experiments/EXP-034-v1/run.py) (implementation source mention; line 6)
+- [infrastructure/agency_blind.py](../infrastructure/agency_blind.py) (implementation source mention; line 6)
+- [infrastructure/agency_pilot.py](../infrastructure/agency_pilot.py) (implementation source mention; line 6)
+
+### REF-350625862430 — in-toto layout creation example
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://in-toto.readthedocs.io/en/stable/layout-creation-example.html](https://in-toto.readthedocs.io/en/stable/layout-creation-example.html)
+
+**Role(s):** versioned experiment citation
+**Study references:** EXP-039-v1
+
+**Recorded at:**
+- [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/3)
+
+### REF-7679305a1d66 — in-toto specifications
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://in-toto.io/docs/specs/](https://in-toto.io/docs/specs/)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-031-v1
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 26)
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 14)
+- [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/5)
+
+### REF-3d4143b24f94 — in-toto verification documentation
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://in-toto.readthedocs.io/en/stable/command-line-tools/in-toto-verify.html](https://in-toto.readthedocs.io/en/stable/command-line-tools/in-toto-verify.html)
+
+**Role(s):** versioned experiment citation
+**Study references:** EXP-039-v1
+
+**Recorded at:**
+- [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/2)
+
+### REF-72fed915dfe3 — Machine Learning Reproducibility Checklist v2.0 (2020)
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.cs.mcgill.ca/~jpineau/ReproducibilityChecklist.pdf](https://www.cs.mcgill.ca/~jpineau/ReproducibilityChecklist.pdf)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 57)
+
+### REF-50a58b4f6558 — Model Context Protocol (MCP)
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://modelcontextprotocol.io/](https://modelcontextprotocol.io/)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 75)
+
+### REF-920caecd56af — Model Context Protocol — tools specification
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://modelcontextprotocol.io/specification/2026-07-28/server/tools](https://modelcontextprotocol.io/specification/2026-07-28/server/tools)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-032-v1
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 9)
+- [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/0)
+
+### REF-15f44c9debbd — native Copilot Automations
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations](https://docs.github.com/en/copilot/concepts/agent-capabilities/agent-powered-workflows-and-operations/about-automations)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [TECHNICAL_AUTHOR.md](../TECHNICAL_AUTHOR.md) (technical writing guidance; line 5)
+
+### REF-db2c6275bde1 — Ollama structured responses
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://docs.ollama.com/capabilities/structured-outputs](https://docs.ollama.com/capabilities/structured-outputs)
+
+**Ledger [ollama-structured-outputs](README.md#ollama-structured-outputs):** documentation inspected and local API exercised · live documentation reviewed 2026-12-30. One actual installed model; no guarantee that schema-compliant decisions obey budget or intent.
+
+**Role(s):** implementation source mention, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-034-v1, EXP-037-v1
+
+**Recorded at:**
+- [experiments/EXP-034-v1/pilot.py](../experiments/EXP-034-v1/pilot.py) (implementation source mention; line 7)
+- [experiments/EXP-034-v1/record.json](../experiments/EXP-034-v1/record.json) (versioned experiment citation; /references/2)
+- [experiments/EXP-034-v1/run.py](../experiments/EXP-034-v1/run.py) (implementation source mention; line 7)
+- [experiments/EXP-037-v1/record.json](../experiments/EXP-037-v1/record.json) (versioned experiment citation; /references/2)
+- [infrastructure/agency_blind.py](../infrastructure/agency_blind.py) (implementation source mention; line 7)
+- [infrastructure/agency_pilot.py](../infrastructure/agency_pilot.py) (implementation source mention; line 7)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/20)
+
+### REF-947b52a88c6b — order REST
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ucp.dev/specification/order-rest/](https://ucp.dev/specification/order-rest/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 10)
+
+### REF-0a9e98b69bab — Paper Checklist
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://neurips.cc/public/guides/PaperChecklist](https://neurips.cc/public/guides/PaperChecklist)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 53)
+
+### REF-d7850e5472a5 — Primary Article Template
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.acm.org/publications/proceedings-template](https://www.acm.org/publications/proceedings-template)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 51)
+
+### REF-35a9c75a93ef — Tips for Writing Technical Papers
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://cs.stanford.edu/people/widom/paper-writing.html](https://cs.stanford.edu/people/widom/paper-writing.html)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 59)
+
+### REF-a917cb13fb8d — UCP order overview
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ucp.dev/specification/order/](https://ucp.dev/specification/order/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 10)
+
+### REF-d699bd0d6ac2 — Universal Commerce Protocol — signatures and idempotency
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ucp.dev/specification/signatures/](https://ucp.dev/specification/signatures/)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-032-v1
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 10)
+- [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/1)
+
+### REF-b71403162c5c — Universal Commerce Protocol — specification overview
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ucp.dev/latest/specification/overview/](https://ucp.dev/latest/specification/overview/)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-031-v1
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 20)
+- [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/1)
+
+### REF-7579ef846215 — Visa Trusted Agent Protocol
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://developer.visa.com/docs/trusted-agent-protocol/trusted-agent-protocol-specifications](https://developer.visa.com/docs/trusted-agent-protocol/trusted-agent-protocol-specifications)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 11)
+
+### REF-9e2d5d0361c1 — x402
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.x402.org/introduction](https://docs.x402.org/introduction)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 12)
+
+### REF-26414a8aacbb — https://in-toto.io/Statement/v1
+
+**Type:** protocol identifier (not bibliography landing page) · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://in-toto.io/Statement/v1](https://in-toto.io/Statement/v1)
+
+**Role(s):** protocol identifier in implementation
+**Study references:** EXP-033-v1
+
+**Recorded at:**
+- [experiments/EXP-033-v1/client.js](../experiments/EXP-033-v1/client.js) (protocol identifier in implementation; line 14)
+- [experiments/EXP-033-v1/client.py](../experiments/EXP-033-v1/client.py) (protocol identifier in implementation; line 11)
+- [experiments/EXP-033-v1/service.py](../experiments/EXP-033-v1/service.py) (protocol identifier in implementation; line 31)
+- [infrastructure/client.js](../infrastructure/client.js) (protocol identifier in implementation; line 14)
+- [infrastructure/client.py](../infrastructure/client.py) (protocol identifier in implementation; line 11)
+- [infrastructure/service.py](../infrastructure/service.py) (protocol identifier in implementation; line 31)
+
+### REF-07c3361977f8 — A2A protocol and SDK
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/a2aproject/a2a-python](https://github.com/a2aproject/a2a-python)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [README.md](../README.md) (documentation reference; line 123)
+
+### REF-3b7b3ffa0ed2 — A2A Python SDK 1.4.1
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/a2aproject/a2a-python/tree/30c76b0d25a1f49bdc548466ebcc42ab9f740c11](https://github.com/a2aproject/a2a-python/tree/30c76b0d25a1f49bdc548466ebcc42ab9f740c11)
+
+**Role(s):** implementation attribution
+
+**Recorded at:**
+- [infrastructure/THIRD_PARTY.md](../infrastructure/THIRD_PARTY.md) (implementation attribution; line 5)
+
+### REF-a428c2662131 — A2A SDK JSON-RPC route implementation
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/src/a2a/server/routes/jsonrpc_routes.py](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/src/a2a/server/routes/jsonrpc_routes.py)
+
+**Ledger [a2a-sdk-route](README.md#a2a-sdk-route):** source inspected and installed route factory executed · 30c76b0d25a1f49bdc548466ebcc42ab9f740c11. Pinned released package and source inspected. The experiment uses a narrow application service, not the complete SDK contract or transport conformance benchmark.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-035-v1
+
+**Recorded at:**
+- [experiments/EXP-035-v1/record.json](../experiments/EXP-035-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/15)
+
+### REF-8da10d96171d — A2A TypeScript SDK 1.3.0
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/a2aproject/a2a-js/tree/29417a5bb4038f804f310ce4fffd267a9375aa90](https://github.com/a2aproject/a2a-js/tree/29417a5bb4038f804f310ce4fffd267a9375aa90)
+
+**Role(s):** implementation attribution
+
+**Recorded at:**
+- [infrastructure/THIRD_PARTY.md](../infrastructure/THIRD_PARTY.md) (implementation attribution; line 7)
+
+### REF-7fcec019f489 — ACP
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/agentic-commerce-protocol/agentic-commerce-protocol](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [README.md](../README.md) (documentation reference; line 122)
+
+### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/a2aproject/A2A/blob/8d57eba286de756176892518a8fc39b0ac2ccefb/docs/specification.md](https://github.com/a2aproject/A2A/blob/8d57eba286de756176892518a8fc39b0ac2ccefb/docs/specification.md)
+
+**Ledger [a2a-v03](README.md#a2a-v03):** versioned specification inspected; narrow handwritten subset exercised · 8d57eba286de756176892518a8fc39b0ac2ccefb. Our stdlib loopback pilot uses a narrow synchronous subset without complete authentication, error handling or conformance. No claim the specification prevents verified artifacts.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-034-v1
+
+**Recorded at:**
+- [experiments/EXP-034-v1/record.json](../experiments/EXP-034-v1/record.json) (versioned experiment citation; /references/0)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/12)
+
+### REF-f21c1f543c8f — Agentic Commerce Protocol — checkout schema
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout.yaml](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout.yaml)
+
+**Ledger [acp](README.md#acp):** schema inspected · 7fdd78df677a94dce04c770644b0fbbb1401272b. Schema inspection only, not a merchant conformance result.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/3)
+
+### REF-e4b2def5fe4f — Agentic Commerce Protocol — order webhook schema
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout_webhook.yaml](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout_webhook.yaml)
+
+**Ledger [acp-webhook](README.md#acp-webhook):** schema inspected · 7fdd78df677a94dce04c770644b0fbbb1401272b. Not a claim that ACP cannot express additional evidence; no live webhook or signature test.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/4)
+
+### REF-9b79c3ac7044 — Apache Kudu retry and failover design
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/apache/kudu/blob/ccdb6dab8887d19c4e5402ecff61a925f0e4153c/docs/design-docs/rpc-retry-and-failover.md](https://github.com/apache/kudu/blob/ccdb6dab8887d19c4e5402ecff61a925f0e4153c/docs/design-docs/rpc-retry-and-failover.md)
+
+**Ledger [kudu](README.md#kudu):** design inspected · ccdb6dab8887d19c4e5402ecff61a925f0e4153c. Design document review, not proof of current Kudu runtime guarantees; Kudu has not been executed.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/6)
+
+### REF-4c8ff8d2450a — in-toto 3.1.0 full verification engine
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py](https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py)
+
+**Ledger [intoto-full-verifier-v31](README.md#intoto-full-verifier-v31):** pinned source inspected and installed file byte matched; actual library exercised · c82fe5d21aaa61c7f1a213db20a46f10bb3f411a. One installed upstream implementation under local trust; no full organizational or general service interoperability.
+
+**Role(s):** implementation attribution, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-039-v1
+
+**Recorded at:**
+- [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/1)
+- [infrastructure/THIRD_PARTY.md](../infrastructure/THIRD_PARTY.md) (implementation attribution; line 9)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/21)
+
+### REF-f058dfb82995 — in-toto attestation
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/in-toto/attestation](https://github.com/in-toto/attestation)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [README.md](../README.md) (documentation reference; line 124)
+
+### REF-89013046099c — in-toto Attestation Framework — Statement v1
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/in-toto/attestation/blob/e3812a5945cb419e3829a416ea7fbed3e725bae2/spec/v1/statement.md](https://github.com/in-toto/attestation/blob/e3812a5945cb419e3829a416ea7fbed3e725bae2/spec/v1/statement.md)
+
+**Ledger [attestation](README.md#attestation):** schema inspected · e3812a5945cb419e3829a416ea7fbed3e725bae2. Specification inspection only; no claim of standard-conformant implementation or physical truth.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-033-v1
+
+**Recorded at:**
+- [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/2)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/5)
+
+### REF-68954da34932 — in-toto specification
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/in-toto/specification/blob/master/in-toto-spec.md](https://github.com/in-toto/specification/blob/master/in-toto-spec.md)
+
+**Role(s):** versioned experiment citation
+**Study references:** EXP-039-v1
+
+**Recorded at:**
+- [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/0)
+
+### REF-f02dfe6701f6 — Machine Payments Protocol
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/tempoxyz/mpp-specs/blob/main/README.md](https://github.com/tempoxyz/mpp-specs/blob/main/README.md)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 12)
+
+### REF-23dbe5cd4460 — MCP Python SDK 2.4.1
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/modelcontextprotocol/python-sdk/tree/8472c8a24364fe3015cae5948de5f58904edd708](https://github.com/modelcontextprotocol/python-sdk/tree/8472c8a24364fe3015cae5948de5f58904edd708)
+
+**Role(s):** implementation attribution
+
+**Recorded at:**
+- [infrastructure/THIRD_PARTY.md](../infrastructure/THIRD_PARTY.md) (implementation attribution; line 5)
+
+### REF-c655591029c1 — MCP v2 protocol changes
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/docs/whats-new.md](https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/docs/whats-new.md)
+
+**Ledger [mcp-sdk-v2-protocol](README.md#mcp-sdk-v2-protocol):** primary SDK documentation read and specified exchange observed · 8472c8a24364fe3015cae5948de5f58904edd708. Observed actual 2026-07-28 interactions in EXP-035; did not test old client fallback.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-035-v1
+
+**Recorded at:**
+- [experiments/EXP-035-v1/record.json](../experiments/EXP-035-v1/record.json) (versioned experiment citation; /references/3)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/17)
+
+### REF-6a90bb9bf203 — Official A2A SDK v1.4.1
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md)
+
+**Ledger [a2a-sdk-v141](README.md#a2a-sdk-v141):** pinned documentation, installed release and actual HTTP client/server executed · 30c76b0d25a1f49bdc548466ebcc42ab9f740c11. Installed a2a-sdk 1.4.1 and exercised A2A 1.0 JSON-RPC over local HTTP; no full upstream conformance suite or independent third-party client.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-035-v1, EXP-036-v1, EXP-037-v1
+
+**Recorded at:**
+- [experiments/EXP-035-v1/record.json](../experiments/EXP-035-v1/record.json) (versioned experiment citation; /references/0)
+- [experiments/EXP-036-v1/record.json](../experiments/EXP-036-v1/record.json) (versioned experiment citation; /references/0)
+- [experiments/EXP-037-v1/record.json](../experiments/EXP-037-v1/record.json) (versioned experiment citation; /references/0)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/14)
+
+### REF-2b133e1d7eed — Official A2A TypeScript SDK
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/README.md](https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/README.md)
+
+**Ledger [a2a-typescript-sdk](README.md#a2a-typescript-sdk):** pinned release installed and exercised · 29417a5bb4038f804f310ce4fffd267a9375aa90. Actual SDK package version 1.3.0 with npm integrity locked, one local invoice application and native JSON-RPC; not full conformance or separately operated business.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-036-v1
+
+**Recorded at:**
+- [experiments/EXP-036-v1/record.json](../experiments/EXP-036-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/18)
+
+### REF-3c48ed4e5177 — Official MCP Python SDK v2.4.1
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md](https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md)
+
+**Ledger [mcp-sdk-v241](README.md#mcp-sdk-v241):** pinned docs and installed SDK server/client executed · 8472c8a24364fe3015cae5948de5f58904edd708. Installed 2.4.1, actual HTTP SDK version negotiated 2026-07-28. No extension/authorization conformance claim; application grant verified by receiver.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-035-v1, EXP-036-v1, EXP-037-v1
+
+**Recorded at:**
+- [experiments/EXP-035-v1/record.json](../experiments/EXP-035-v1/record.json) (versioned experiment citation; /references/2)
+- [experiments/EXP-036-v1/record.json](../experiments/EXP-036-v1/record.json) (versioned experiment citation; /references/3)
+- [experiments/EXP-037-v1/record.json](../experiments/EXP-037-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/16)
+
+### REF-0da4026d9240 — Official Python SDK for A2A
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/a2aproject/a2a-python/blob/b2d1b4b0353fc82be091435103a163f8a95f5344/README.md](https://github.com/a2aproject/a2a-python/blob/b2d1b4b0353fc82be091435103a163f8a95f5344/README.md)
+
+**Ledger [a2a-sdk](README.md#a2a-sdk):** pinned README inspected · b2d1b4b0353fc82be091435103a163f8a95f5344. README only; SDK not installed or executed in EXP-034.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-034-v1
+
+**Recorded at:**
+- [experiments/EXP-034-v1/record.json](../experiments/EXP-034-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/13)
+
+### REF-8466663a197a — Official TypeScript SDK ClientFactory
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/src/client/factory.ts](https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/src/client/factory.ts)
+
+**Ledger [a2a-typescript-factory](README.md#a2a-typescript-factory):** pinned release installed and exercised · 29417a5bb4038f804f310ce4fffd267a9375aa90. Actual SDK package version 1.3.0 with npm integrity locked, one local invoice application and native JSON-RPC; not full conformance or separately operated business.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-036-v1
+
+**Recorded at:**
+- [experiments/EXP-036-v1/record.json](../experiments/EXP-036-v1/record.json) (versioned experiment citation; /references/2)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/19)
+
+### REF-6973455e91cf — okfctl — Chris West
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/cwest/okfctl/blob/c7471ce8be2bfefcb067413a179b56456d5f9c5d/README.md](https://github.com/cwest/okfctl/blob/c7471ce8be2bfefcb067413a179b56456d5f9c5d/README.md)
+
+**Ledger [okfctl](README.md#okfctl):** documentation inspected · c7471ce8be2bfefcb067413a179b56456d5f9c5d. README inspection only; we have not installed or run okfctl or claimed OKF conformance.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/0)
+
+### REF-cabb258f998a — UCP Authors — reference implementation and checks
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/Universal-Commerce-Protocol/ucp/tree/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference](https://github.com/Universal-Commerce-Protocol/ucp/tree/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference)
+
+**Role(s):** versioned experiment citation
+**Study references:** EXP-033-v1
+
+**Recorded at:**
+- [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/1)
+
+### REF-113ab740b80d — UCP merchant sample
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/Universal-Commerce-Protocol/samples/blob/34c6ca8cbb03f42aeb1af40a5ca536580958c04b/README.md](https://github.com/Universal-Commerce-Protocol/samples/blob/34c6ca8cbb03f42aeb1af40a5ca536580958c04b/README.md)
+
+**Ledger [ucp-samples](README.md#ucp-samples):** documentation inspected · 34c6ca8cbb03f42aeb1af40a5ca536580958c04b. Transitional sample targets 2026-04-08; no third-party checkout executed and no upstream tests run here.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/2)
+
+### REF-02a0a10dd096 — UCP reference capability negotiation implementation
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/business/negotiation.py](https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/business/negotiation.py)
+
+**Ledger [ucp-negotiation-code](README.md#ucp-negotiation-code):** source inspected and actual subset executed · 803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e. Only these functions executed in our own local transport; upstream generated schemas, full reference server, transport and conformance tests not executed.
+
+**Role(s):** implementation attribution, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-033-v1
+
+**Recorded at:**
+- [experiments/EXP-033-v1/THIRD_PARTY.md](../experiments/EXP-033-v1/THIRD_PARTY.md) (implementation attribution; line 3)
+- [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/0)
+- [infrastructure/THIRD_PARTY.md](../infrastructure/THIRD_PARTY.md) (implementation attribution; line 3)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/10)
+
+### REF-03bc2243c902 — UCP reference implementation
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/README.md](https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/README.md)
+
+**Ledger [ucp-reference](README.md#ucp-reference):** documentation inspected · 803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e. Read source documentation at exact revision; upstream make check has not been run by us. Draft-coupled, in-memory example.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/1)
+
+### REF-52aa3ed57c1f — UCP reference implementation
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference)
+
+**Role(s):** documentation reference
+
+**Recorded at:**
+- [README.md](../README.md) (documentation reference; line 122)
+
+### REF-4fd048848f57 — UCP reference negotiation checks and regression examples
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/check/negotiation.py](https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/check/negotiation.py)
+
+**Ledger [ucp-negotiation-checks](README.md#ucp-negotiation-checks):** source test cases inspected · 803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e. Upstream tests inspected, not executed: complete harness depends on generated schema artifacts and unavailable ucp-schema toolchain.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/11)
+
+### REF-4e70e9c74109 — Data Fusion: Resolving Conflicts from Multiple Sources
+
+**Type:** research paper · **Review:** bibliographic metadata checked
+
+**URL:** [https://arxiv.org/abs/1503.00310](https://arxiv.org/abs/1503.00310)
+
+**Correct attribution:** Xin Luna Dong, Laure Berti-Equille, Divesh Srivastava; arXiv:1503.00310v1 (2015); DOI 10.48550/arXiv.1503.00310. Checked 2026-12-30. Primary arXiv landing page; title, authors and abstract checked, not full-paper review or reproduction. The frozen retrospective reports abbreviate this citation as Dong and Srivastava; the primary record credits Berti-Equille as well. This index records the complete attribution without rewriting historical reports.
+
+**Role(s):** documentation reference, retrospective citation
+**Study references:** EXP-001, EXP-002, EXP-003, EXP-004, EXP-005, EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-029, EXP-030
+
+**Recorded at:**
+- [case-studies/EXP-001/index.md](../case-studies/EXP-001/index.md) (retrospective citation; line 57, reference 4)
+- [case-studies/EXP-002/index.md](../case-studies/EXP-002/index.md) (retrospective citation; line 55, reference 4)
+- [case-studies/EXP-003/index.md](../case-studies/EXP-003/index.md) (retrospective citation; line 55, reference 4)
+- [case-studies/EXP-004/index.md](../case-studies/EXP-004/index.md) (retrospective citation; line 61, reference 4)
+- [case-studies/EXP-005/index.md](../case-studies/EXP-005/index.md) (retrospective citation; line 72, reference 4)
+- [case-studies/EXP-006/index.md](../case-studies/EXP-006/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-007/index.md](../case-studies/EXP-007/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-008/index.md](../case-studies/EXP-008/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-009/index.md](../case-studies/EXP-009/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-010/index.md](../case-studies/EXP-010/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-011/index.md](../case-studies/EXP-011/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-012/index.md](../case-studies/EXP-012/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-013/index.md](../case-studies/EXP-013/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-014/index.md](../case-studies/EXP-014/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-015/index.md](../case-studies/EXP-015/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-016/index.md](../case-studies/EXP-016/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-017/index.md](../case-studies/EXP-017/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-018/index.md](../case-studies/EXP-018/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-019/index.md](../case-studies/EXP-019/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-020/index.md](../case-studies/EXP-020/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-021/index.md](../case-studies/EXP-021/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-022/index.md](../case-studies/EXP-022/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-023/index.md](../case-studies/EXP-023/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-024/index.md](../case-studies/EXP-024/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-025/index.md](../case-studies/EXP-025/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-026/index.md](../case-studies/EXP-026/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-027/index.md](../case-studies/EXP-027/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 70, reference 4)
+- [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 69, reference 4)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 79)
+
+### REF-44b49dad0115 — Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency
+
+**Type:** research paper / publication · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf)
+
+**Ledger [rifl2015](README.md#rifl2015):** paper sections read · SOSP 2015. Paper review, not reproduced performance; distributed data operations have different assumptions from physical service fulfillment.
+
+**Role(s):** candidate / design reference, documentation reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-032-v1, EXP-033-v1
+
+**Recorded at:**
+- [README.md](../README.md) (documentation reference; line 124)
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 40)
+- [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/2)
+- [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/4)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/9)
+
+### REF-de43d25c8fa5 — Telang & Singh — Specifying and Verifying Cross-Organizational Business Models: An Agent-Oriented Approach
+
+**Type:** research paper / publication · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/TSC-12-business.pdf](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/TSC-12-business.pdf)
+
+**Ledger [telang-singh](README.md#telang-singh):** paper sections read · Author-hosted manuscript, accepted 2010 per manuscript. Reviewed abstract and introductory claims, not all formal proofs or evaluation data; no replica run.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/8)
+
+### REF-68520e2b2769 — Writing for Computer Science, third edition (2014)
+
+**Type:** research paper / publication · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://doi.org/10.1007/978-1-4471-6639-9](https://doi.org/10.1007/978-1-4471-6639-9)
+
+**Role(s):** technical writing guidance
+
+**Recorded at:**
+- [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 60)
+
+### REF-bc2aeb6cb0b5 — Xing, Wan, Rustogi & Singh — A Commitment-Based Approach for Business Process Interoperation
+
+**Type:** research paper / publication · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf)
+
+**Ledger [xing2001](README.md#xing2001):** paper sections read · IEICE E84-D(10), October 2001. Read abstract and introductory contribution description; did not reproduce its implementation or establish whether contemporary systems use it.
+
+**Role(s):** documentation reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-033-v1
+
+**Recorded at:**
+- [README.md](../README.md) (documentation reference; line 121)
+- [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/3)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/7)
+
+### REF-9238a1b3f33e — PROV-DM: The PROV Data Model
+
+**Type:** standard / recommendation · **Review:** bibliographic metadata checked
+
+**URL:** [https://www.w3.org/TR/prov-dm/](https://www.w3.org/TR/prov-dm/)
+
+**Correct attribution:** W3C; editors Luc Moreau and Paolo Missier; W3C Recommendation, 30 April 2013. Checked 2026-12-30. Primary W3C document; publication status, editors and abstract checked. Provenance data modelling is prior art. A citation does not establish independent outcome observation.
+
+**Role(s):** candidate / design reference, documentation reference, retrospective citation, versioned experiment citation
+**Study references:** EXP-001, EXP-002, EXP-003, EXP-004, EXP-005, EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-029, EXP-030, EXP-031-v1
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 25)
+- [case-studies/EXP-001/index.md](../case-studies/EXP-001/index.md) (retrospective citation; line 56, reference 3)
+- [case-studies/EXP-002/index.md](../case-studies/EXP-002/index.md) (retrospective citation; line 54, reference 3)
+- [case-studies/EXP-003/index.md](../case-studies/EXP-003/index.md) (retrospective citation; line 54, reference 3)
+- [case-studies/EXP-004/index.md](../case-studies/EXP-004/index.md) (retrospective citation; line 60, reference 3)
+- [case-studies/EXP-005/index.md](../case-studies/EXP-005/index.md) (retrospective citation; line 71, reference 3)
+- [case-studies/EXP-006/index.md](../case-studies/EXP-006/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-007/index.md](../case-studies/EXP-007/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-008/index.md](../case-studies/EXP-008/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-009/index.md](../case-studies/EXP-009/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-010/index.md](../case-studies/EXP-010/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-011/index.md](../case-studies/EXP-011/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-012/index.md](../case-studies/EXP-012/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-013/index.md](../case-studies/EXP-013/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-014/index.md](../case-studies/EXP-014/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-015/index.md](../case-studies/EXP-015/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-016/index.md](../case-studies/EXP-016/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-017/index.md](../case-studies/EXP-017/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-018/index.md](../case-studies/EXP-018/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-019/index.md](../case-studies/EXP-019/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-020/index.md](../case-studies/EXP-020/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-021/index.md](../case-studies/EXP-021/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-022/index.md](../case-studies/EXP-022/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-023/index.md](../case-studies/EXP-023/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-024/index.md](../case-studies/EXP-024/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-025/index.md](../case-studies/EXP-025/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-026/index.md](../case-studies/EXP-026/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-027/index.md](../case-studies/EXP-027/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 69, reference 3)
+- [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 68, reference 3)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 77)
+- [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/4)
+
+### REF-ca2d814d7466 — RFC 8032 Edwards-Curve Digital Signature Algorithm
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc8032.html](https://www.rfc-editor.org/rfc/rfc8032.html)
+
+**Role(s):** versioned experiment citation
+**Study references:** EXP-035-v1
+
+**Recorded at:**
+- [experiments/EXP-035-v1/record.json](../experiments/EXP-035-v1/record.json) (versioned experiment citation; /references/4)
+
+### REF-3cdc6d354d17 — RFC 8615
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc8615.html](https://www.rfc-editor.org/rfc/rfc8615.html)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 23)
+
+### REF-a721bf524687 — RFC 9421 — HTTP Message Signatures
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc9421.html](https://www.rfc-editor.org/rfc/rfc9421.html)
+
+**Role(s):** candidate / design reference, versioned experiment citation
+**Study references:** EXP-031-v1
+
+**Recorded at:**
+- [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 24)
+- [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/3)
+
+### REF-f1ff16175db2 — W3C PROV constraints
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.w3.org/TR/prov-constraints/](https://www.w3.org/TR/prov-constraints/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 14)
+
+## References by experiment
+
+Versioned studies point to their structured record citations plus other authored source mentions. Legacy references were assembled retrospectively; the original study's contemporaneous literature is not established.
+
+### EXP-001
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-002
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-003
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-004
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-005
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-006
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-007
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-008
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-009
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-010
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-011
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-012
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-013
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-014
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-015
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-016
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-017
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-018
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-019
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-020
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-021
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-022
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-023
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-024
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-025
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-026
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-027
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-028
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-029
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-030
+
+- [Architecture for Agentic Overlay Networks](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) · REF-132af441593f
+- [Data Fusion: Resolving Conflicts from Multiple Sources](https://arxiv.org/abs/1503.00310) · REF-4e70e9c74109
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+
+### EXP-031-v1
+
+- [Agent Payments Protocol — specification](https://ap2-protocol.org/ap2/specification/) · REF-05ddedff7ea9
+- [Chrome for Developers — WebMCP modern web guidance](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp) · REF-2a8a81c979f7
+- [in-toto specifications](https://in-toto.io/docs/specs/) · REF-7679305a1d66
+- [PROV-DM: The PROV Data Model](https://www.w3.org/TR/prov-dm/) · REF-9238a1b3f33e
+- [RFC 9421 — HTTP Message Signatures](https://www.rfc-editor.org/rfc/rfc9421.html) · REF-a721bf524687
+- [Universal Commerce Protocol — specification overview](https://ucp.dev/latest/specification/overview/) · REF-b71403162c5c
+
+### EXP-032-v1
+
+- [IETF Internet-Draft — Idempotency-Key HTTP header field revision 09](https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09) · REF-09598b97ef72
+- [Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf) · REF-44b49dad0115
+- [Model Context Protocol — tools specification](https://modelcontextprotocol.io/specification/2026-07-28/server/tools) · REF-920caecd56af
+- [AWS Prescriptive Guidance — transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) · REF-9299941ca0b0
+- [Universal Commerce Protocol — signatures and idempotency](https://ucp.dev/specification/signatures/) · REF-d699bd0d6ac2
+
+### EXP-033-v1
+
+- [UCP reference capability negotiation implementation](https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/business/negotiation.py) · REF-02a0a10dd096
+- [https://in-toto.io/Statement/v1](https://in-toto.io/Statement/v1) · REF-26414a8aacbb
+- [Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf) · REF-44b49dad0115
+- [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0) · REF-652ab88cd07a
+- [in-toto Attestation Framework — Statement v1](https://github.com/in-toto/attestation/blob/e3812a5945cb419e3829a416ea7fbed3e725bae2/spec/v1/statement.md) · REF-89013046099c
+- [Xing, Wan, Rustogi & Singh — A Commitment-Based Approach for Business Process Interoperation](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf) · REF-bc2aeb6cb0b5
+- [UCP Authors — reference implementation and checks](https://github.com/Universal-Commerce-Protocol/ucp/tree/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference) · REF-cabb258f998a
+- [http://www.apache.org/licenses/](http://www.apache.org/licenses/) · REF-f4001b9ac1f1
+
+### EXP-034-v1
+
+- [Official Python SDK for A2A](https://github.com/a2aproject/a2a-python/blob/b2d1b4b0353fc82be091435103a163f8a95f5344/README.md) · REF-0da4026d9240
+- [Agent2Agent v0.3 protocol specification](https://github.com/a2aproject/A2A/blob/8d57eba286de756176892518a8fc39b0ac2ccefb/docs/specification.md) · REF-6acbb59d13f3
+- [https://a2a-protocol.org/v0.3.0/specification/](https://a2a-protocol.org/v0.3.0/specification/) · REF-7a13b1e90a92
+- [Ollama structured responses](https://docs.ollama.com/capabilities/structured-outputs) · REF-db2c6275bde1
+
+### EXP-035-v1
+
+- [Official MCP Python SDK v2.4.1](https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md) · REF-3c48ed4e5177
+- [Official A2A SDK v1.4.1](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md) · REF-6a90bb9bf203
+- [A2A SDK JSON-RPC route implementation](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/src/a2a/server/routes/jsonrpc_routes.py) · REF-a428c2662131
+- [MCP v2 protocol changes](https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/docs/whats-new.md) · REF-c655591029c1
+- [RFC 8032 Edwards-Curve Digital Signature Algorithm](https://www.rfc-editor.org/rfc/rfc8032.html) · REF-ca2d814d7466
+
+### EXP-036-v1
+
+- [Official A2A TypeScript SDK](https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/README.md) · REF-2b133e1d7eed
+- [Official MCP Python SDK v2.4.1](https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md) · REF-3c48ed4e5177
+- [Official A2A SDK v1.4.1](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md) · REF-6a90bb9bf203
+- [Official TypeScript SDK ClientFactory](https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/src/client/factory.ts) · REF-8466663a197a
+
+### EXP-037-v1
+
+- [Official MCP Python SDK v2.4.1](https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md) · REF-3c48ed4e5177
+- [Official A2A SDK v1.4.1](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md) · REF-6a90bb9bf203
+- [Ollama structured responses](https://docs.ollama.com/capabilities/structured-outputs) · REF-db2c6275bde1
+
+### EXP-039-v1
+
+- [in-toto layout creation example](https://in-toto.readthedocs.io/en/stable/layout-creation-example.html) · REF-350625862430
+- [in-toto verification documentation](https://in-toto.readthedocs.io/en/stable/command-line-tools/in-toto-verify.html) · REF-3d4143b24f94
+- [in-toto 3.1.0 full verification engine](https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py) · REF-4c8ff8d2450a
+- [in-toto specification](https://github.com/in-toto/specification/blob/master/in-toto-spec.md) · REF-68954da34932
+
+## Historical citations without public URLs
+60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.
+
+### [EXP-001](../case-studies/EXP-001/index.md)
+- Ref 1 (line 54): Outcome Lab, original experiment EXP-001, release early experiment; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 55): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-002](../case-studies/EXP-002/index.md)
+- Ref 1 (line 52): Outcome Lab, original experiment EXP-002, release early experiment; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 53): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-003](../case-studies/EXP-003/index.md)
+- Ref 1 (line 52): Outcome Lab, original experiment EXP-003, release early experiment; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 53): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-004](../case-studies/EXP-004/index.md)
+- Ref 1 (line 58): Outcome Lab, original experiment EXP-004, release early experiment; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 59): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-005](../case-studies/EXP-005/index.md)
+- Ref 1 (line 69): Outcome Lab, original experiment EXP-005, release 0.2.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 70): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-006](../case-studies/EXP-006/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-006, release 0.3.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-007](../case-studies/EXP-007/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-007, release 0.4.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-008](../case-studies/EXP-008/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-008, release 0.5.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-009](../case-studies/EXP-009/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-009, release 0.6.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-010](../case-studies/EXP-010/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-010, release 0.7.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-011](../case-studies/EXP-011/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-011, release 0.8.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-012](../case-studies/EXP-012/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-012, release 0.9.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-013](../case-studies/EXP-013/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-013, release 0.10.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-014](../case-studies/EXP-014/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-014, release 0.11.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-015](../case-studies/EXP-015/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-015, release 0.12.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-016](../case-studies/EXP-016/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-016, release 0.13.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-017](../case-studies/EXP-017/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-017, release 0.14.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-018](../case-studies/EXP-018/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-018, release 0.15.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-019](../case-studies/EXP-019/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-019, release 0.16.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-020](../case-studies/EXP-020/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-020, release 0.17.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-021](../case-studies/EXP-021/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-021, release 0.18.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-022](../case-studies/EXP-022/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-022, release 0.19.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-023](../case-studies/EXP-023/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-023, release 0.20.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-024](../case-studies/EXP-024/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-024, release 0.21.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-025](../case-studies/EXP-025/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-025, release 0.22.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-026](../case-studies/EXP-026/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-026, release 0.23.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-027](../case-studies/EXP-027/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-027, release 0.24.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-028](../case-studies/EXP-028/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-028, release 0.25.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-029](../case-studies/EXP-029/index.md)
+- Ref 1 (line 67): Outcome Lab, original experiment EXP-029, release 0.26.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+
+### [EXP-030](../case-studies/EXP-030/index.md)
+- Ref 1 (line 66): Outcome Lab, original experiment EXP-030, release 0.27.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
+- Ref 2 (line 67): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
