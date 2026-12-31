@@ -34,3 +34,22 @@ No real merchant integration, separate trust administration, revocation, actual 
 ## Agency adapter (experimental)
 
 An agent messaging transport may carry the commitment lifecycle without owning outcome semantics. EXP-034 implements a narrow A2A v0.3-shaped synchronous exchange: discover a provider card, request a fixed-price offer, accept only within synthetic scope, execute against the offer digest, and return a task artifact containing the accepted terms digest and output digest. A completed task is a service claim, not proof that the accepted terms were fulfilled. An output hash detects a change to bytes, not whether the bytes satisfy a requirement. Inspect the actual artifact against a separately defined service predicate where possible. The agency pilot is not the full durable HTTP contract above, has no production identity or persistent authorization, and does not implement official A2A SDK conformance.
+
+## Official SDK agency adapter — implemented research profile
+
+EXP-035 executes the actual official A2A JSON-RPC SDK and MCP HTTP SDK. A known
+provider card advertises schema validation, the buyer obtains exact terms, and
+a sandbox authority signs the audience, transaction, quote digest, expiry and
+synthetic maximum cost with an ephemeral Ed25519 key. The MCP receiver validates
+the signature, scope and document digest before work, uses a SQLite primary key
+for the transaction and cannot repeat its persisted effect on a matching retry.
+A separate read-only observer process signs the actual stored report and bound
+terms digest. The buyer checks the observer public key supplied by the harness
+and the submitted artifact against an independently specified expected result.
+
+This is a local application profile, not a new transport, full A2A/MCP
+conformance, a production trust registry or externally independent observer.
+The restricted integral JSON encoding normalizes whole-valued protobuf numbers
+before hashing; do not claim general JSON canonicalization. Actual service and
+tool HTTP messages are captured in the evidence bundle. No production settlement,
+user identity, revocation, TLS or real connection loss is represented.

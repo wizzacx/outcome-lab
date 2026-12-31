@@ -24,3 +24,15 @@ class TestAgencyReplay(unittest.TestCase):
     def test_unrelated_case_has_no_replay(self):
         f=ROOT/"experiments"/"EXP-033-v1"
         self.assertEqual(author.agency_replay(f,author.validate(f)),"")
+    def test_sdk_replay_is_grounded(self):
+        f=ROOT/"experiments"/"EXP-035-v1"
+        rendered=author.agency_replay(f,author.validate(f))
+        payload=json.loads(re.search(r'<script type="application/json" id="agency-replay-data">(.*?)</script>',rendered).group(1))
+        trace=json.loads((f/"sdk-trace.json").read_text())
+        self.assertEqual(len(payload["cases"]),48)
+        for p,c in zip(payload["cases"],trace["cases"]):
+            self.assertEqual(p["artifact"],c["artifact"])
+            self.assertEqual(p["baseline"],c["baseline"]);self.assertEqual(p["candidate"],c["candidate"])
+            self.assertEqual(p["executed"],int(c["receiver_observation"] is not None))
+        self.assertIn("36/48",rendered);self.assertIn("48/48",rendered)
+        self.assertIn("data-domain",rendered)

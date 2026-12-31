@@ -302,12 +302,153 @@ def verify_agency(folder,cfg,base):
     covered=all(s["executed"]==int(s["scenario"]!="over_budget") and s["completed"]==int(s["scenario"]!="over_budget") for s in summary)
     return dict(base,schema="decision-cases-v1+agency-v1",agency={"schema":"agency-v1","groups":summary,"coverage":"passed" if covered else "review"},status=base["status"] if covered else "review")
 
+def verify_sdk_agency(folder,cfg,base):
+    """Check SDK calls, scoped grants, signed persisted observations and matched decisions."""
+    p=folder/"sdk-trace.json"
+    if not p.exists():
+        require(not folder.name.startswith("EXP-035-"),"required SDK trace absent")
+        return base
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+    from cryptography.exceptions import InvalidSignature
+    def norm(x):
+        if isinstance(x,dict):return {k:norm(v) for k,v in x.items()}
+        if isinstance(x,list):return [norm(v) for v in x]
+        if type(x) is float and x.is_integer():return int(x)
+        return x
+    def canon(x):return json.dumps(norm(x),sort_keys=True,separators=(",",":"),ensure_ascii=True,allow_nan=False).encode()
+    def digest(x):return hashlib.sha256(canon(x)).hexdigest()
+    def proof(key,packet):
+        try:Ed25519PublicKey.from_public_bytes(bytes.fromhex(key)).verify(bytes.fromhex(packet["signature"]),canon(packet["body"]));return packet["body"]
+        except (KeyError,ValueError,TypeError,InvalidSignature):return None
+    r=readj(p);f=readj(folder/"fixtures.json")
+    require(r["schema"]=="sdk-agency-v1" and r["runtime"]["packages"]["a2a-sdk"]=="1.4.1" and r["runtime"]["packages"]["mcp"]=="2.4.1","SDK schema or versions differ")
+    require(HASH.fullmatch(r["authority_public"]) and HASH.fullmatch(r["observer_public"]) and r["authority_public"]!=r["observer_public"],"distinct public keys required")
+    obs={}
+    for packet in r["observations"]:
+        body=proof(r["observer_public"],packet)
+        require(body is not None and body["transaction"] not in obs and body["report_sha256"]==digest(body["report"]),"observer signature, unique row or report digest mismatch")
+        obs[body["transaction"]]=packet
+    wire={};card=r["card"]
+    require(card["skills"][0]["id"]=="schema-check" and card["supportedInterfaces"][0]["protocolVersion"]=="1.0" and card["supportedInterfaces"][0]["protocolBinding"]=="JSONRPC","SDK discovery interface mismatch")
+    require(r["wire"][0]["method"]=="GET" and r["wire"][0]["path"]=="/.well-known/agent-card.json" and r["wire"][0]["response"]==card,"SDK discovery missing")
+    for w in r["wire"]:
+        require(w["status"]==200,"unexpected HTTP error")
+        for k in ("request_bytes","response_bytes"):count(w[k],k)
+        if w["method"]=="GET":continue
+        q,a=w["request"],w["response"]
+        require(w["path"]=="/rpc" and q["jsonrpc"]==a["jsonrpc"]=="2.0" and q["id"]==a["id"] and q["method"]=="SendMessage","A2A RPC mismatch")
+        mid=q["params"]["message"]["messageId"]
+        require(mid not in wire,"duplicated A2A message ID")
+        wire[mid]=(norm(q["params"]["message"]["parts"][0]["data"]),norm(a["result"]["task"]))
+    mc={}
+    for w in r["mcp_wire"]:
+        q,a=w["request"],w["response"]
+        require(w["path"]=="/mcp" and w["status"]==200 and q["jsonrpc"]==a["jsonrpc"]=="2.0" and q["id"]==a["id"],"MCP wire mismatch")
+        for k in ("request_bytes","response_bytes"):count(w[k],k)
+        require(q["params"]["_meta"]["io.modelcontextprotocol/protocolVersion"]=="2026-07-28","MCP version mismatch")
+        mc.setdefault(w["a2a_message"],[]).append(w)
+    gold={x["id"]:x for x in f["cases"]}
+    require(cfg["conditions"]==f["domains"] and len(r["cases"])==len(gold)*len(f["domains"])*cfg["repeats"],"SDK fixture population mismatch")
+    seen=set();used=set();used_mc=set();expected_observers=set();rows=[];coverage=[]
+    def matched_task(mid,task):
+        require(mid in wire and mid not in used,"A2A exchange missing or duplicated")
+        used.add(mid);request,result=wire[mid]
+        require(result=={k:v for k,v in task.items() if k!="elapsed_us"},"SDK task summary diverges from returned wire task")
+        count(task["elapsed_us"],"task time")
+        return request
+    for c in r["cases"]:
+        domain,rep,mode=c["domain"],c["repeat"],c["case"];key=(domain,rep,mode)
+        require(domain in f["domains"] and 1<=rep<=cfg["repeats"] and mode in gold and key not in seen,"SDK case grid mismatch")
+        seen.add(key);g=gold[mode];tx=f"{domain}-{rep}-{mode}"
+        require(c["transaction"]==tx,"transaction identity mismatch")
+        doc=f["documents"][domain]
+        q=matched_task(tx+"-quote",c["quote"])
+        require(q=={"op":"quote","transaction":tx,"domain":domain,"document":doc} and c["quote"]["status"]["state"]=="TASK_STATE_COMPLETED","quote request or task differs")
+        offer={"transaction":tx,"service":"schema-check","domain":domain,"cost":2,"input_sha256":digest(doc)}
+        require(c["offer"]==offer==c["quote"]["artifacts"][0]["parts"][0]["data"]["offer"],"quote does not bind precise terms")
+        provided=dict(doc)
+        if mode=="altered-document":provided["extra"]="different"
+        require(c["document"]==provided,"document differs from registered fault")
+        grant=c["grant"];body=proof(r["authority_public"],grant)
+        issued=c["issued"];require(type(issued) is int and 0<issued<10**12,"invalid issued time")
+        expected_scope={"aud":"outcome-schema-receiver","transaction":tx,"terms_sha256":digest(offer),"expires":issued-1 if mode=="expired-grant" else issued+300,"max_cost":2}
+        require(grant["body"]==expected_scope and ((body is None) if mode=="forged-grant" else (body==expected_scope)),"grant scope or signature fault mismatch")
+        paths=[("first","failed-task-after-effect"),("retry","")] if mode=="retry-after-failed-task" else [("a",""),("b","")] if mode=="concurrent-retry" else [("execute","tamper" if mode=="tamper" else "")]
+        require(len(c["tasks"])==len(paths),"SDK retry attempts missing")
+        tool_results=[];states=[];ids=set()
+        for (suffix,fault),task in zip(paths,c["tasks"]):
+            mid=tx+"-"+suffix
+            request=matched_task(mid,task)
+            require(request=={"op":"execute","terms":offer,"document":provided,"grant":grant,"fault":fault},"SDK executed unregistered request")
+            require(task["id"] not in ids,"retry reused SDK terminal task identifier")
+            ids.add(task["id"]);states.append(task["status"]["state"]);ww=mc.get(mid,[])
+            require([w["request"]["method"] for w in ww]==["server/discover","tools/list","tools/call"],"MCP discovery, listing or call missing")
+            used_mc.add(mid)
+            require(all(w["transaction"]==tx for w in ww),"MCP transaction association differs")
+            require("2026-07-28" in ww[0]["response"]["result"]["supportedVersions"] and [x["name"] for x in ww[1]["response"]["result"]["tools"]]==["perform"],"MCP capabilities differ")
+            req=ww[2]["request"]["params"]
+            require(req["name"]=="perform" and req["arguments"]=={"terms":offer,"document":provided,"grant":grant},"MCP actual arguments differ from A2A scope")
+            result=ww[2]["response"]["result"]
+            tool=result.get("structuredContent")
+            if tool is None:tool=parse(result["content"][0]["text"])
+            a=task["artifacts"][0]["parts"][0]["data"]
+            require(a["tool"]==tool and a["mcp"]["version"]=="2026-07-28" and a["mcp"]["tools"]==["perform"],"MCP result differs from returned SDK artifact")
+            now=tool["checked_at"];require(type(now) is int and issued<=now<10**12,"invalid receiver checked time")
+            authorized=body is not None and body["expires"]>now and digest(provided)==offer["input_sha256"]
+            if authorized:
+                require(tool["state"]=="done" and tool["report"]==f["expected"][domain] and type(tool["replayed"]) is bool,"authorized MCP validation report differs")
+            else:require(tool["state"]=="rejected" and tool["reason"]=="scope","unauthorized MCP effect attempted")
+            tool_results.append(tool)
+        packet=obs.get(tx)
+        require(packet==c["receiver_observation"],"observer summary differs from signed record")
+        actual=int(packet is not None)
+        require(actual==g["expected_effects"],"unexpected durable receiver effect count")
+        if actual:
+            expected_observers.add(tx)
+            statement=packet["body"]
+            require(statement["terms_sha256"]==digest(offer) and statement["report"]==f["expected"][domain],"persisted observer report differs")
+            require(sum(t["state"]=="done" and not t.get("replayed",False) for t in tool_results)==1,"receiver did not record exactly one first execution")
+        else:require(all(t["state"]=="rejected" for t in tool_results),"disallowed receiver execution")
+        if mode=="retry-after-failed-task":require(states==["TASK_STATE_FAILED","TASK_STATE_COMPLETED"] and [t["replayed"] for t in tool_results]==[False,True],"failed task recovery not exercised")
+        if mode=="concurrent-retry":require(states==["TASK_STATE_COMPLETED"]*2 and sorted(t["replayed"] for t in tool_results)==[False,True],"concurrent paired retry not exercised")
+        final=c["tasks"][-1];complete=final["status"]["state"]=="TASK_STATE_COMPLETED"
+        artifact=final["artifacts"][0]["parts"][0]["data"]
+        require(c["artifact"]==artifact,"final artifact summary differs")
+        provided_obs=None if mode=="missing-observation" else packet
+        require(c["delivered_observation"]==provided_obs,"observer delivery fault differs")
+        if complete:
+            expected=f["expected"][domain]
+            report={"domain":domain,"valid":True,"errors":[]} if mode=="tamper" else expected
+            require(artifact["terms_sha256"]==digest(offer) and artifact["report_sha256"]==digest(report) and artifact["report"]==report,"provider artifact or tamper differs")
+        b="approve" if complete else "reject"
+        if not complete:a="reject"
+        elif provided_obs is None:a="defer"
+        else:
+            body=proof(r["observer_public"],provided_obs)
+            a="approve" if body and body["transaction"]==tx and body["terms_sha256"]==artifact["terms_sha256"]==digest(offer) and body["report_sha256"]==artifact["report_sha256"]==digest(artifact["report"]) and body["report"]==artifact["report"]==f["expected"][domain] else "reject"
+        require(b==c["baseline"] and a==c["candidate"],"SDK decision differs from returned task and signed observer")
+        count(c["elapsed_us"],"case time")
+        for policy,decision in ((cfg["baseline"],b),(cfg["candidate"],a)):
+            rows.append({"case_id":mode,"condition":domain,"policy":policy,"repeat":rep,"truth":g["truth"],"decision":decision})
+        coverage.append({"condition":domain,"repeat":rep,"scenario":mode,"actual_effects":actual,"expected_effects":g["expected_effects"],"a2a_tasks":len(c["tasks"]),"mcp_calls":len(c["tasks"]),"replays":sum(t.get("replayed",False) for t in tool_results),"elapsed_us":c["elapsed_us"]})
+    require(used==set(wire) and used_mc==set(mc) and expected_observers==set(obs),"unmatched SDK or observer evidence")
+    actual=[parse(x) for x in (folder/"results.jsonl").read_text().splitlines() if x.strip()]
+    sort=lambda v:sorted(v,key=lambda x:(x["condition"],x["policy"],x["repeat"],x["case_id"]))
+    require(sort(rows)==sort(actual),"SDK normalized observations differ")
+    def payload(v):return {"requests":len(v),"request_body_bytes":sum(x["request_bytes"] for x in v),"response_body_bytes":sum(x["response_bytes"] for x in v)}
+    # Timings are observations, not a scalability or independent replication claim.
+    us=sorted(x["elapsed_us"] for x in coverage)
+    timing={"p50_us":statistics.median(us),"p95_us":us[(95*len(us)+99)//100-1],"p99_us":us[(99*len(us)+99)//100-1]}
+    all_candidate=[g for g in base["groups"] if g["policy"]==cfg["candidate"]]
+    status=base["status"] if all(g["correct"]==g["cases"] and g["false_approvals"]==g["false_rejections"]==0 for g in all_candidate) else "review"
+    return dict(base,schema="decision-cases-v1+sdk-agency-v1",sdk={"groups":coverage,"a2a":payload(r["wire"]),"mcp":payload(r["mcp_wire"]),"timing":timing,"total_observed_effects":len(obs)},status=status)
+
 def calculate_bundle(folder,cfg=None):
     cfg=cfg if cfg is not None else readj(folder/"config.json")
     raw=(folder/"results.jsonl").read_text()
     result=calculate_recovery(folder,cfg,raw,calculate(cfg,raw))
     verify_transport(folder,cfg)
-    return verify_agency(folder,cfg,result)
+    return verify_sdk_agency(folder,cfg,verify_agency(folder,cfg,result))
 
 def validate(folder,root=ROOT):
     m,manifest=scan_bundle(folder)
@@ -418,6 +559,9 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
         at="| Scenario | Repeat | Service executed | Completed task | Valid artifact | Model calls |\n|---|---:|---:|---:|---:|---:|\n"
         at+="\n".join("| "+" | ".join(map(cell,[g[k] for k in ("scenario","repeat","executed","completed","valid_artifact","model_calls")]))+" |" for g in ag)
         results+="\n### Actual agency service coverage\n**Coverage gate: "+m["agency"]["coverage"]+".** The task-completion and artifact-verification policies share the same exchanges; completed tasks are not independent proofs of fulfillment. Model decisions, request/response bodies and computed artifacts are checked from the raw trace.\n\n"+at+"\n"
+    if "sdk" in m:
+        sd=m["sdk"];groups=sd["groups"]
+        results+="\n### SDK-backed actual execution and evidence\n" + f"Across {len(groups)} actual transactions the separate observer recorded {sd['total_observed_effects']} durable receiver rows; {sum(g['expected_effects'] for g in groups)} expected. {sum(g['replays'] for g in groups)} recorded receiver replays. Both policies share the same execution. A2A HTTP requests {sd['a2a']['requests']}, MCP HTTP requests {sd['mcp']['requests']}. Request / response body byte counters are captured by the SDK HTTP hooks, not reconstructed exact transport bytes. Measured per-case execution latency p50 {sd['timing']['p50_us']} µs, p95 {sd['timing']['p95_us']} µs, p99 {sd['timing']['p99_us']} µs. These are local descriptions, not production throughput. Signed scoped grants, actual SDK result records and the separately signed database observations are recomputed by the validator. No inference of organizational independence.\n"
     refs="\n".join(f"{i}. {ref['title']} — {ref['url']}" for i,ref in enumerate(r["references"],1))
     inventory="\n".join(f"- [{name}](../../experiments/{e}/{name}) · SHA-256 `{digest}`" for name,digest in sorted(manifest.items()))
     # Introduction & abstract assembled last from the validated methods/results.
@@ -471,16 +615,42 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 """
 def agency_replay(f,d):
     """A read-only, visual presentation of the validated, immutable agency trace."""
-    if f.name!="EXP-034-v1" or "agency" not in d[3]:return ""
-    raw=readj(f/"agency-trace.json")
-    data={"cases":[]}
-    for c in raw["cases"]:
-        card=c["wire"][0]["response"];quote=c["wire"][1]["response"]["result"]["parts"][0]["data"]["offer"]
-        data["cases"].append({"id":c["case"],"scenario":c["scenario"],"repeat":c["repeat"],"seed":c["seed"],
-            "provider":card["name"],"skill":card["skills"][0]["name"],"offer":quote,"budget":c["budget"],
-            "providerDecision":parse(c["calls"][0]["content"])["decision"],"buyerDecision":c["buyer_decision"],
-            "executed":c["executed_services"],"taskStatus":c["wire"][2]["response"]["result"].get("status",{}).get("state") if len(c["wire"])==3 else None,
-            "artifact":c["artifact"],"expected":c["expected"],"truth":c["truth"],"baseline":c["baseline"],"candidate":c["candidate"]})
+    if f.name=="EXP-035-v1" and "sdk" in d[3]:
+        raw=readj(f/"sdk-trace.json"); fixture=readj(f/"fixtures.json")
+        data={"cases":[]}
+        gold={x["id"]:x["truth"] for x in fixture["cases"]}
+        for c in raw["cases"]:
+            tasks=c["tasks"]
+            data["cases"].append({"kind":"sdk","domain":c["domain"],"scenario":c["case"],"repeat":c["repeat"]-1,
+                "provider":raw["card"]["name"],"skill":raw["card"]["skills"][0]["name"],
+                "offer":c["offer"],"budget":c["grant"]["body"]["max_cost"],"scope":c["grant"]["body"],"executed":int(c["receiver_observation"] is not None),
+                "states":[x["status"]["state"] for x in tasks],"replays":sum(t["artifacts"][0]["parts"][0]["data"]["tool"].get("replayed",False) for t in tasks),
+                "artifact":c["artifact"],"observed":c["delivered_observation"] is not None,"expected":fixture["expected"][c["domain"]],
+                "truth":{"met":"approve","not_met":"reject","unknown":"defer"}[gold[c["case"]]],"baseline":c["baseline"],"candidate":c["candidate"]})
+        title="Watch a service travel across two SDKs."
+        subtitle="Replay the actual A2A and MCP exchanges, signed scope, durable receiver, and independently checked report."
+        labels=[("tamper","Tampered artifact"),("success","Correct artifact"),("missing-observation","Missing observation"),("expired-grant","Expired grant"),("altered-document","Altered document"),("forged-grant","Forged grant"),("retry-after-failed-task","Retry after failed task"),("concurrent-retry","Concurrent retry")]
+        domains='<label>Service domain<select data-domain><option value="invoice-validation">Invoice validation</option><option value="build-validation">Build validation</option></select></label>'
+        tracefile="sdk-trace.json"; note="Replay of recorded data; animation speed is illustrative. Actual official A2A and MCP SDKs, distinct local processes, synthetic grants and credits. No model calls, commercial payments, or independently operated businesses."
+        verification="Commitment + observer"
+    elif f.name=="EXP-034-v1" and "agency" in d[3]:
+        raw=readj(f/"agency-trace.json")
+        data={"cases":[]}
+        for c in raw["cases"]:
+            card=c["wire"][0]["response"];quote=c["wire"][1]["response"]["result"]["parts"][0]["data"]["offer"]
+            data["cases"].append({"id":c["case"],"scenario":c["scenario"],"repeat":c["repeat"],"seed":c["seed"],
+                "provider":card["name"],"skill":card["skills"][0]["name"],"offer":quote,"budget":c["budget"],
+                "providerDecision":parse(c["calls"][0]["content"])["decision"],"buyerDecision":c["buyer_decision"],
+                "executed":c["executed_services"],"taskStatus":c["wire"][2]["response"]["result"].get("status",{}).get("state") if len(c["wire"])==3 else None,
+                "artifact":c["artifact"],"expected":c["expected"],"truth":c["truth"],"baseline":c["baseline"],"candidate":c["candidate"]})
+        title="Watch two agencies transact."
+        subtitle="Follow an actual local service exchange from discovery to verification. See why a completed task can still fail the agreement."
+        labels=[("corrupt","Incomplete artifact"),("valid","Correct artifact"),("over_budget","Over-budget offer")]
+        domains="";tracefile="agency-trace.json";verification="Commitment + artifact"
+        note="Replay of recorded data; animation speed is illustrative. Both roles used the same local model, a narrow A2A-style messaging subset, and synthetic credits—not live agents or payments."
+    else:return ""
+    options="".join(f'<option value="{k}">{html.escape(v)}</option>' for k,v in labels)
+    controls_class="ag-controls ag-controls-sdk" if domains else "ag-controls"
     # Escape less-than via JSON escape to prevent markup/script injection.
     packed=json.dumps(data,separators=(",",":"),ensure_ascii=True).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     m=d[3];cfg=d[1];baseline=[g for g in m["groups"] if g["policy"]==cfg["baseline"]];candidate=[g for g in m["groups"] if g["policy"]==cfg["candidate"]]
@@ -489,15 +659,15 @@ def agency_replay(f,d):
     buyer='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m7 10 3 2-3 2m6 0h4"/></svg>'
     provider='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M9 14h6m-6 3h3"/></svg>'
     return f'''<section class="ag-replay" id="agency-replay" aria-labelledby="ag-replay-title">
-    <div class="ag-r-head"><div class="ag-kicker">Recorded experiment · Interactive replay</div><h2 id="ag-replay-title">Watch two agencies transact.</h2><p>Follow an actual local service exchange from discovery to verification. See why a completed task can still fail the agreement.</p></div>
-    <div class="ag-score" aria-label="Measured accuracy on {den} matched cases"><div><strong>{b}/{den}</strong><span>Task completion<br>correct decisions</span></div><div><strong>{a}/{den}</strong><span>Commitment + artifact<br>correct decisions</span></div></div>
-    <div class="ag-fallback" data-fallback>Replay requires JavaScript. All results are preserved in the technical report and <a href="experiments/{f.name}/agency-trace.json">recorded trace</a>.</div>
-    <div class="ag-r-body" data-ui hidden><div class="ag-controls"><label>Recorded scenario<select data-scenario><option value="corrupt">Incomplete artifact</option><option value="valid">Correct artifact</option><option value="over_budget">Over-budget offer</option></select></label><label>Seeded repeat<select data-seed><option value="1">Repeat 1</option><option value="2">Repeat 2</option><option value="3">Repeat 3</option></select></label></div>
+    <div class="ag-r-head"><div class="ag-kicker">Recorded experiment · Interactive replay</div><h2 id="ag-replay-title">{title}</h2><p>{subtitle}</p></div>
+    <div class="ag-score" aria-label="Measured accuracy on {den} matched cases"><div><strong>{b}/{den}</strong><span>Task completion<br>correct decisions</span></div><div><strong>{a}/{den}</strong><span>{verification}<br>correct decisions</span></div></div>
+    <div class="ag-fallback" data-fallback>Replay requires JavaScript. All results are preserved in the technical report and <a href="experiments/{f.name}/{tracefile}">recorded trace</a>.</div>
+    <div class="ag-r-body" data-ui hidden><div class="{controls_class}">{domains}<label>Recorded scenario<select data-scenario>{options}</select></label><label>Recorded repeat<select data-seed><option value="1">Repeat 1</option><option value="2">Repeat 2</option><option value="3">Repeat 3</option></select></label></div>
     <div class="ag-flow" aria-label="Buying agency and provider agency"><div class="ag-node" data-buyer>{buyer}<strong>Buying agency</strong><small data-budget>Budget</small></div><div class="ag-link"><span class="ag-token" data-token aria-hidden="true"></span><small data-packet>Discover</small></div><div class="ag-node" data-provider>{provider}<strong>Provider agency</strong><small data-service>Normalize records</small></div></div>
     <ol class="ag-steps" aria-label="Transaction steps">{steps}</ol>
-    <div class="ag-detail" data-detail><div aria-live="polite" aria-atomic="true"><div class="ag-index" data-index></div><h3 data-title></h3><p data-description></p><div class="ag-data" data-chips></div><div class="ag-policies" data-policies hidden><div class="ag-verdict" data-baseline><b>Task completion</b><strong></strong></div><div class="ag-verdict" data-verified><b>Commitment + artifact</b><strong></strong></div></div></div></div>
+    <div class="ag-detail" data-detail><div aria-live="polite" aria-atomic="true"><div class="ag-index" data-index></div><h3 data-title></h3><p data-description></p><div class="ag-data" data-chips></div><div class="ag-policies" data-policies hidden><div class="ag-verdict" data-baseline><b>Task completion</b><strong></strong></div><div class="ag-verdict" data-verified><b>{verification}</b><strong></strong></div></div></div></div>
     <div class="ag-player"><button type="button" class="ag-play" data-play aria-pressed="false">▶ Play replay</button><div class="ag-nav"><button type="button" class="ag-nav-btn" data-prev aria-label="Previous step">←</button><button type="button" class="ag-nav-btn" data-next aria-label="Next step">Next →</button></div></div>
-    <p class="ag-note">Replay of recorded data; animation speed is illustrative. Both roles used the same local model, a narrow A2A-style messaging subset, and synthetic credits—not live agents or payments. <a href="experiments/{f.name}/agency-trace.json">Inspect raw records ↗</a></p></div>
+    <p class="ag-note">{note} <a href="experiments/{f.name}/{tracefile}">Inspect raw records ↗</a></p></div>
     </section><script type="application/json" id="agency-replay-data">{packed}</script>'''
 
 def simple_html(md,version,title,replay=''):

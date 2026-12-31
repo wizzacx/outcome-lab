@@ -3,7 +3,21 @@
 (function(){
  const labels=['Discover','Quote','Authorize','Deliver','Verify'];
  const scenarios={'valid':'Correct artifact','corrupt':'Incomplete artifact','over_budget':'Over budget'};
+ function sdkFrame(c,i){
+   const permitted=c.executed===1,artifact=c.artifact, mode=c.scenario;
+   const state={index:i,actor:'buyer',motion:'local',packet:'',title:'',body:'',chips:[],policies:false};
+   const denial=mode==='expired-grant'?'Grant expired':mode==='forged-grant'?'Signature invalid':mode==='altered-document'?'Input digest changed':'Scope valid';
+   switch(i){
+    case 0:return {...state,motion:'send',packet:'A2A Card',title:'Discover the service through the official SDK',body:'The SDK client retrieves a published provider Agent Card. The provider advertises the schema-check capability. The receiver exposes its tool through the official MCP SDK.',chips:['A2A 1.0 JSON-RPC','MCP 2026-07-28',c.domain]};
+    case 1:return {...state,actor:'provider',motion:'return',packet:'Quote',title:'Agree on an exact validation quote',body:'The provider returns a task artifact with a fixed synthetic price, service, domain and document digest. The exact terms are bound to the next request.',chips:[c.offer.service,c.offer.cost+' test credits','Input '+c.offer.input_sha256.slice(0,12)+'…']};
+    case 2:return {...state,motion:'send',packet:'Signed grant',title:permitted?'Receiver verifies scoped authority':'Receiver blocks the request',body:permitted?'The authority signs the exact quote, transaction, audience, expiry and maximum synthetic price. The MCP receiver verifies the signature and document digest.':'A request reaches the receiver, but its signed scope is not valid for execution: '+denial+'.',chips:[denial,'Maximum '+c.budget+' credits','Durable effects: '+c.executed]};
+    case 3:return {...state,actor:permitted?'provider':'buyer',motion:permitted?'return':'local',packet:permitted?'MCP report':'Scope rejected',title:permitted?(c.replays?'Retry reuses the durable result':'Receiver produces a validation report'):'No receiver effect committed',body:permitted?(c.replays?'Two distinct SDK tasks called the tool; the persisted result was reused rather than creating a duplicate.':'The actual schema validation result was persisted. The provider returns the recorded task artifact.'):'The receiver rejected the invalid scope before recording any effect.',chips:['A2A tasks: '+c.states.length,'Committed rows: '+c.executed,'Replays: '+c.replays, ...c.states.map(x=>x.replace('TASK_STATE_','').toLowerCase())]};
+    case 4:return {...state,motion:'local',packet:'Observer',title:c.candidate==='approve'?'Signed observation matches the commitment':c.candidate==='defer'?'Missing observation: defer':permitted?'Tampered artifact rejected':'Execution blocked by scope',body:c.candidate==='approve'?'The read-only observer signs the persisted validation report. Its content and digest match the quote and returned artifact.':c.candidate==='defer'?'The SDK task completed, but the recorded observer evidence was withheld from the verifier. Completion is not enough to approve.':permitted?'The provider returned a completed task with a changed validation report. It does not match the separately signed receiver observation.':'Both policies reject the task; no persisted effect exists.',chips:permitted?['Expected: '+(c.expected.valid?'valid':'invalid: '+c.expected.errors.map(e=>e.path).join(', ')), 'Returned: '+(artifact.report.valid?'valid':'invalid: '+artifact.report.errors.map(e=>e.path).join(', ')),c.observed?'Observation delivered':'Observation withheld']:['Durable rows: 0'],policies:true};
+    default:throw Error('Unexpected replay step');
+   }
+ }
  function frame(c,i){
+   if(c.kind==='sdk')return sdkFrame(c,i);
    const quote=c.offer, permitted=c.executed===1, a=c.artifact;
    const state={index:i,actor:'buyer',motion:'local',packet:'',title:'',body:'',chips:[],policies:false};
    switch(i){
@@ -15,12 +29,12 @@
     default:throw new Error('Unexpected replay step');
    }
  }
- function outcome(c,decision){return {label:decision==='approve'?'Approved':'Rejected',tone:decision===c.truth?'good':'bad',correct:decision===c.truth}}
+ function outcome(c,decision){return {label:decision==='approve'?'Approved':decision==='defer'?'Deferred':'Rejected',tone:decision===c.truth?'good':'bad',correct:decision===c.truth}}
  function mount(root,data){
-   const $=s=>root.querySelector(s), select=$('[data-scenario]'),seed=$('[data-seed]'),play=$('[data-play]'),prev=$('[data-prev]'),next=$('[data-next]'),steps=[...root.querySelectorAll('[data-step]')],panel=$('[data-detail]'),token=$('[data-token]');
+   const $=s=>root.querySelector(s), select=$('[data-scenario]'),seed=$('[data-seed]'),domain=$('[data-domain]'),play=$('[data-play]'),prev=$('[data-prev]'),next=$('[data-next]'),steps=[...root.querySelectorAll('[data-step]')],panel=$('[data-detail]'),token=$('[data-token]');
    const reduced=typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
    let step=0,timer=null,running=false;
-   const find=()=>data.cases.find(c=>c.scenario===select.value&&String(c.repeat+1)===seed.value);
+   const find=()=>data.cases.find(c=>c.scenario===select.value&&String(c.repeat+1)===seed.value&&(!domain||c.domain===domain.value));
    function setText(s,value){$(s).textContent=value}
    function stop(){if(timer!==null){clearTimeout(timer);timer=null}running=false;play.textContent=step===4?'↻ Replay':'▶ Play replay';play.setAttribute('aria-pressed','false')}
    function paint(animate){
@@ -42,7 +56,7 @@
    function tick(){if(!running)return;if(step===4){stop();return}timer=setTimeout(()=>{step++;paint(true);tick()},1250)}
    play.addEventListener('click',()=>{if(running){stop();return}if(step===4){step=0;paint(true)}running=true;play.textContent='Ⅱ Pause';play.setAttribute('aria-pressed','true');tick()});
    prev.addEventListener('click',()=>goto(step-1));next.addEventListener('click',()=>goto(step+1));steps.forEach((b,i)=>b.addEventListener('click',()=>goto(i)));
-   select.addEventListener('change',()=>goto(0));seed.addEventListener('change',()=>goto(0));
+   select.addEventListener('change',()=>goto(0));seed.addEventListener('change',()=>goto(0));if(domain)domain.addEventListener('change',()=>goto(0));
    // Dataset is embedded by the evidence-bound publisher, so replay also works offline.
    root.querySelector('[data-fallback]').hidden=true;
    root.querySelector('[data-ui]').hidden=false;

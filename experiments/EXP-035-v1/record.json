@@ -1,0 +1,42 @@
+{
+  "assumptions": "The schemas, documents, expected outputs and fault modes are frozen synthetic requirements. The observer public key is pinned by the harness rather than resolved from the merchant. The receiver database is authoritative for the bounded mock effect; no private signing keys are released. Grant scope and exact terms use a restricted integral JSON canonicalization because the agent SDK protobuf data representation maps numbers to floating point; this is not a general canonical JSON standard.",
+  "date": "2026-12-30",
+  "design_commit": "68d12bfe1bd4f672322a008946c2b910026e0200",
+  "hypothesis": "Existing agent and tool messaging should transport a real validation service without inventing another transport. Signed grants and durable receiver effects should bound execution, while checking signed observed fulfillment should reject incomplete or changed results and defer missing evidence even when a task completes.",
+  "id": "EXP-035",
+  "input_file": "fixtures.json",
+  "limitations": "A deterministic client and provider, synthetic service requirements and one host are used; no local model was available during this run. Signatures prove possession of generated fixture keys, not real business identity or human consent. The separate observer reads the receiver ledger under the same test administration, rather than externally verified fulfillment. The failed task after execution is a deliberate injected terminal failure, not an actual severed network or process crash; the paired concurrent calls are a narrow exercise, not a load benchmark. The payload byte counters are captured by client hooks and the stored JSON is a parsed representation, not exact network bytes. No full protocol conformance harness, portable trust registry, revocation, payment, independent reproduction, adoption or general scalability is demonstrated.",
+  "method": "Run the official agent messaging client and server over local HTTP and the official tool SDK client and server over a separate HTTP endpoint. Provider quotes an actual schema validation service. The harness issues an ephemeral public key signed grant for the exact input and quote with a real clock expiry. The receiver verifies authorization before committing an atomic SQLite row for its actual schema validation result. Retry and concurrent requests share the stable transaction identifier. A separate observer subprocess uses a newly generated private key and a read only database connection to sign persisted reports. Compare the completed task policy with the commitment and observation bound policy on the same actual exchanges. Capture both SDK HTTP response bodies as parsed records, payload counters, distinct terminal tasks and signed public artifacts. Smoke trials were unscored and discovered SDK task initialization, protobuf number and text tool result integration requirements.",
+  "next_hypothesis": "Bind production style delegated consent and revocation to the existing signed evidence profile, implement a portable verifier and trust anchor discovery, and test process interruption and sustained concurrent load. Use actual independent agent clients and tool servers rather than adding a new orchestration protocol.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can known public agent and tool SDKs carry a model independent service transaction while a separate receiver enforces scoped authority, recovers matching retries and exposes evidence for a distinct verifier?",
+  "references": [
+    {
+      "title": "Official A2A SDK v1.4.1 pinned README",
+      "url": "https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md"
+    },
+    {
+      "title": "A2A SDK JSON-RPC route implementation",
+      "url": "https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/src/a2a/server/routes/jsonrpc_routes.py"
+    },
+    {
+      "title": "Official MCP SDK v2.4.1 pinned README",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md"
+    },
+    {
+      "title": "MCP SDK v2 changes and protocol transition",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/docs/whats-new.md"
+    },
+    {
+      "title": "RFC 8032 Edwards-Curve Digital Signature Algorithm",
+      "url": "https://www.rfc-editor.org/rfc/rfc8032.html"
+    }
+  ],
+  "related_work": "Agent messaging already defines agent cards, messages, task lifecycle and artifacts. The official agent SDK and tool SDK implement these protocols and provide maintained HTTP clients and servers. This experiment executes both pinned releases. Existing public key signatures and durable idempotent receivers are known techniques, not inventions of this project. Comparison isolates application evidence policy, not all features of either upstream standard.",
+  "revision": 1,
+  "run_command": "python -m pip install -r sdk-requirements.txt; python run.py --implementation . --output NEW_DIRECTORY",
+  "source_commit": "68d12bfe1bd4f672322a008946c2b910026e0200",
+  "source_file": "run.py",
+  "source_license": "Original project software is Apache-2.0 to the extent held by Mayank Badole, as in repository LICENSE and COPYRIGHT.md. Third-party SDKs used as separately installed packages under upstream terms; no SDK code bundled. Research narrative and non-code materials remain reserved where applicable.",
+  "title": "Official agent and tool SDKs with signed scoped service evidence"
+}

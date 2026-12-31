@@ -12,3 +12,14 @@ for(const c of cases){
 }
 assert.throws(()=>frame(cases[0],5));
 console.log('Agency replay: all nine recorded exchanges, five steps, outcomes and all negative paths verified.');
+const sdk=require('./experiments/EXP-035-v1/sdk-trace.json');
+const fixtures=require('./experiments/EXP-035-v1/fixtures.json');
+const gold=Object.fromEntries(fixtures.cases.map(c=>[c.id,{met:'approve',not_met:'reject',unknown:'defer'}[c.truth]]));
+for(const c of sdk.cases){
+ const x={kind:'sdk',domain:c.domain,scenario:c.case,repeat:c.repeat-1,provider:sdk.card.name,skill:sdk.card.skills[0].name,offer:c.offer,budget:c.grant.body.max_cost,scope:c.grant.body,executed:Number(!!c.receiver_observation),states:c.tasks.map(t=>t.status.state),replays:c.tasks.reduce((n,t)=>n+Number(!!t.artifacts[0].parts[0].data.tool.replayed),0),artifact:c.artifact,observed:!!c.delivered_observation,expected:fixtures.expected[c.domain],truth:gold[c.case],baseline:c.baseline,candidate:c.candidate};
+ for(let i=0;i<5;i++)assert.ok(frame(x,i).title);
+ assert.ok(outcome(x,x.candidate).correct);
+ if(x.scenario==='missing-observation'){assert.equal(outcome(x,x.candidate).label,'Deferred');assert.match(frame(x,4).title,/defer/);}
+ if(x.scenario==='concurrent-retry'){assert.ok(frame(x,3).chips.includes('Replays: 1'));}
+}
+console.log('SDK replay: all 48 captured transactions and actual retries checked.');

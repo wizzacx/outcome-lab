@@ -26,3 +26,27 @@ python3 infrastructure/agency_blind.py > agency-run.json
 ```
 
 The original pilot is `agency_pilot.py`; its fault label leaked into the buyer prompt and the corrupted service was not executed. The blinded follow-up fixes that flaw; inspect the frozen source, raw role messages, RPC exchanges, metrics and coverage gate. Next: SDK-backed agencies and the durable service receiver under an authenticated commitment contract.
+
+## Official SDK agency adapter
+
+The [EXP-035 implementation](sdk_agency.py) replaces the handwritten agency
+transport in the earlier pilot with the actual official A2A SDK (1.4.1,
+protocol 1.0 JSON-RPC) and MCP SDK (2.4.1, protocol 2026-07-28). The buyer is
+ordinary deterministic software. Separate provider and receiver services
+are launched on loopback; the receiver performs real JSON Schema validation
+and persists uniquely scoped results. A separate read-only observer subprocess
+signs observed results with its own ephemeral Ed25519 key. The test harness
+generates synthetic scoped grants, with no private key publication.
+
+```sh
+python3 -m venv /tmp/outcome-sdk
+/tmp/outcome-sdk/bin/python -m pip install -r infrastructure/sdk-requirements.txt
+/tmp/outcome-sdk/bin/python research-design/EXP-035-v1/run.py --implementation infrastructure --output /tmp/outcome-sdk-run
+/tmp/outcome-sdk/bin/python tools/sdk_regression.py /tmp/outcome-sdk-run
+```
+
+See the [frozen plan](../research-design/EXP-035-v1/PLAN.md), [evidence bundle](../experiments/EXP-035-v1/), and [case study](../case-studies/EXP-035-v1/index.md).
+The adapter is a research-only local application of existing protocols, not a
+full conformance implementation, a deployed trust service or an independently
+operated observer. Its tools enforce a synthetic authorization scope rather
+than using AI to decide whether a commitment was fulfilled.

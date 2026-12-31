@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "Hosted local sandbox process only; free libraries, no paid services, real payments or electricity estimate",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 6127,
+  "log_provenance": "Runner read runtime/package versions and Linux CPU/memory; A2A and MCP HTTP hooks recorded parsed payloads and byte counters. No user identifying paths or private credentials retained.",
+  "memory": "10206448 kB",
+  "model": "None; deterministic non-AI SDK client and provider",
+  "os": "Linux 6.18.64",
+  "runtime": "Python 3.12.16; a2a-sdk 1.4.1, cryptography 50.0.0, httpx 0.28.1, jsonschema 4.26.0, mcp 2.4.1, uvicorn 0.52.1"
+}

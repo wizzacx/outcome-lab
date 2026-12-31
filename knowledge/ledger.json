@@ -192,6 +192,62 @@
       "claim": "The Apache-licensed SDK documents v1.0 transports with v0.3 compatibility mode and installable core/server extras.",
       "impact": "Next compare actual SDK-backed independently runnable agents rather than maintain a handwritten transport. The current sample is a boundary test only.",
       "boundary": "README only; SDK not installed or executed in EXP-034."
+    },
+    {
+      "id": "a2a-sdk-v141",
+      "revision": "30c76b0d25a1f49bdc548466ebcc42ab9f740c11",
+      "url": "https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md",
+      "sha256": "4f504a88a4c169c26cfa6bc2a25acbff8799f1adb3d8847a6b6b66e3343b6dc8",
+      "bytes": 5941,
+      "title": "Official A2A SDK v1.4.1",
+      "reviewed": "2026-12-30",
+      "depth": "pinned documentation, installed release and actual HTTP client/server executed",
+      "locator": "Compatibility and HTTP server extras, lines 25–72",
+      "claim": "The SDK offers current Agent2Agent JSON-RPC, REST and other transports including compatibility for earlier protocol versions.",
+      "impact": "Replace the handwritten transport with actual SDK client, AgentCard and task lifecycles; preserve domain verification as application semantics.",
+      "boundary": "Installed a2a-sdk 1.4.1 and exercised A2A 1.0 JSON-RPC over local HTTP; no full upstream conformance suite or independent third-party client."
+    },
+    {
+      "id": "a2a-sdk-route",
+      "revision": "30c76b0d25a1f49bdc548466ebcc42ab9f740c11",
+      "url": "https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/src/a2a/server/routes/jsonrpc_routes.py",
+      "sha256": "6de8528c98b49e5ea81a2037c055491d9c040678e97405ad3f335823f0a6c00f",
+      "bytes": 2524,
+      "title": "A2A SDK JSON-RPC route implementation",
+      "reviewed": "2026-12-30",
+      "depth": "source inspected and installed route factory executed",
+      "locator": "create_jsonrpc_routes implementation, imports and dispatcher registration",
+      "claim": "The SDK route factory delegates requests to JsonRpcDispatcher and constructs a Starlette POST route.",
+      "impact": "Use the actual route factory with SDK executor and task store. Smoke work showed a submitted Task must be enqueued before update events and protobuf numeric values need explicitly scoped handling.",
+      "boundary": "Pinned released package and source inspected. The experiment uses a narrow application service, not the complete SDK contract or transport conformance benchmark."
+    },
+    {
+      "id": "mcp-sdk-v241",
+      "revision": "8472c8a24364fe3015cae5948de5f58904edd708",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md",
+      "sha256": "00a07234db37f4ddb51ae976a3d23e3b98c6509befcaca75f2aee327912edd09",
+      "bytes": 7097,
+      "title": "Official MCP Python SDK v2.4.1",
+      "reviewed": "2026-12-30",
+      "depth": "pinned docs and installed SDK server/client executed",
+      "locator": "Schemas from types lines 25–37; MCPServer and Client examples lines 58–117; MIT license",
+      "claim": "The tool SDK exposes type-derived tool schemas, transport support and public clients; HTTP client and server examples are provided.",
+      "impact": "Use the SDK for actual schema validation receiver, discovery, tool listing and invocation instead of homemade tool calls. The tested generic dict return was a text JSON result requiring explicit parsing.",
+      "boundary": "Installed 2.4.1, actual HTTP SDK version negotiated 2026-07-28. No extension/authorization conformance claim; application grant verified by receiver."
+    },
+    {
+      "id": "mcp-sdk-v2-protocol",
+      "revision": "8472c8a24364fe3015cae5948de5f58904edd708",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/docs/whats-new.md",
+      "sha256": "81e22d776d1c80dac66220eaa169ca8a435b66e1f65281d84cf8ff3b3b4d2a67",
+      "bytes": 26800,
+      "title": "MCP v2 protocol changes",
+      "reviewed": "2026-12-30",
+      "depth": "primary SDK documentation read and specified exchange observed",
+      "locator": "First-class client around line 44; protocol change lines 162–170",
+      "claim": "The new protocol version passes version and client capability metadata per request; server/discover replaces the older initialization handshake for current clients.",
+      "impact": "Archive actual server/discover, tools/list and tools/call records with per-request protocol metadata; avoid conflating the older handshake with the current one.",
+      "boundary": "Observed actual 2026-07-28 interactions in EXP-035; did not test old client fallback."
     }
   ],
   "hypotheses": [
@@ -446,6 +502,161 @@
         }
       ],
       "boundary": "Local synthetic model roles share one Ollama model; paired comparison of task-state vs artifact check on a fixed service, not comparison against official A2A SDK, no generalization or real financial transaction."
+    },
+    {
+      "study": "EXP-035-v1",
+      "claim": "All six candidate groups classified eight of eight; all six SDK-task groups classified six of eight with two false approvals. Five authorized scenarios per domain and repeat recorded one receiver row each; three invalid-scope scenarios recorded zero. The failed-task and concurrent retry cases each recorded one durable effect and one replay, across six repeats/domains each.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "sdk-bound-observer"
+          },
+          "count": 6,
+          "equals": {
+            "correct": 8,
+            "cases": 8,
+            "false_approvals": 0,
+            "deferrals": 1
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "sdk-task-completion"
+          },
+          "count": 6,
+          "equals": {
+            "correct": 6,
+            "cases": 8,
+            "false_approvals": 2
+          }
+        },
+        {
+          "path": [
+            "sdk",
+            "groups"
+          ],
+          "where": {
+            "scenario": "expired-grant"
+          },
+          "count": 6,
+          "equals": {
+            "actual_effects": 0,
+            "expected_effects": 0
+          }
+        },
+        {
+          "path": [
+            "sdk",
+            "groups"
+          ],
+          "where": {
+            "scenario": "altered-document"
+          },
+          "count": 6,
+          "equals": {
+            "actual_effects": 0,
+            "expected_effects": 0
+          }
+        },
+        {
+          "path": [
+            "sdk",
+            "groups"
+          ],
+          "where": {
+            "scenario": "forged-grant"
+          },
+          "count": 6,
+          "equals": {
+            "actual_effects": 0,
+            "expected_effects": 0
+          }
+        },
+        {
+          "path": [
+            "sdk",
+            "groups"
+          ],
+          "where": {
+            "scenario": "retry-after-failed-task"
+          },
+          "count": 6,
+          "equals": {
+            "actual_effects": 1,
+            "expected_effects": 1,
+            "replays": 1,
+            "a2a_tasks": 2
+          }
+        },
+        {
+          "path": [
+            "sdk",
+            "groups"
+          ],
+          "where": {
+            "scenario": "concurrent-retry"
+          },
+          "count": 6,
+          "equals": {
+            "actual_effects": 1,
+            "expected_effects": 1,
+            "replays": 1,
+            "a2a_tasks": 2
+          }
+        },
+        {
+          "path": [
+            "sdk",
+            "groups"
+          ],
+          "where": {
+            "scenario": "success"
+          },
+          "count": 6,
+          "equals": {
+            "actual_effects": 1,
+            "expected_effects": 1,
+            "replays": 0
+          }
+        },
+        {
+          "path": [
+            "sdk",
+            "groups"
+          ],
+          "where": {
+            "scenario": "tamper"
+          },
+          "count": 6,
+          "equals": {
+            "actual_effects": 1,
+            "expected_effects": 1,
+            "replays": 0
+          }
+        },
+        {
+          "path": [
+            "sdk",
+            "groups"
+          ],
+          "where": {
+            "scenario": "missing-observation"
+          },
+          "count": 6,
+          "equals": {
+            "actual_effects": 1,
+            "expected_effects": 1,
+            "replays": 0
+          }
+        }
+      ],
+      "boundary": "Actual SDKs and separate local processes with synthetic keys and fixed validation oracle. Both policies share receiver, grants and retry logic. No full upstream conformance, organizational independence, real transactions or sustained throughput."
     }
   ]
 }

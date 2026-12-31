@@ -38,6 +38,7 @@ flowchart LR
 
 | Measured result | What it tells us | Evidence |
 | --- | --- | --- |
+| 8/8 vs 6/8 | Actual official agency and tool SDKs, signed scoped grants, separately signed receiver observations and durable retry; each domain/repeat recorded five intended effects. | [EXP-035](case-studies/EXP-035-v1/index.md) |
 | 9/9 vs 6/9 | Two local model-backed agencies transacted a real synthetic data service; checking accepted terms and content rejected all three incomplete completed tasks. | [EXP-034](case-studies/EXP-034-v1/index.md) |
 | 20/20 vs 12/20 | Two client implementations verified the bound-observation policy across actual loopback HTTP; both recorded all twelve expected effects per domain and repeat. | [EXP-033](case-studies/EXP-033-v1/index.md) |
 | 13/13 vs 4/13 | Commitment-bound verification outperformed receipt-only classification in each matched synthetic domain and repeat. | [EXP-031](case-studies/EXP-031-v1/index.md) |
@@ -48,15 +49,16 @@ These results concern constructed cases, not capable industry baselines or produ
 
 ## Run the infrastructure
 
-The [implementation](infrastructure/) and [draft transport contract](protocol/CONTRACT.md) are separate from the research reports. The service reuses the actual pinned UCP negotiation function rather than implementing it again; it does not claim full UCP compliance. Use the instructions in [infrastructure/README.md](infrastructure/README.md) to reproduce the synthetic local run and the [two agency experiment](experiments/EXP-034-v1/). The agency sample uses locally installed Ollama and an A2A v0.3-shaped subset; it is not full A2A SDK conformance.
+The [implementation](infrastructure/) and [draft transport contract](protocol/CONTRACT.md) are separate from the research reports. The service reuses the actual pinned UCP negotiation function rather than implementing it again; it does not claim full UCP compliance. Use the instructions in [infrastructure/README.md](infrastructure/README.md) to reproduce the synthetic local run, [two agency experiment](experiments/EXP-034-v1/) and [official A2A/MCP SDK adapter](experiments/EXP-035-v1/). The agency sample uses locally installed Ollama and an A2A v0.3-shaped subset; it is not full A2A SDK conformance.
 
 ## Try it and check the evidence
 
-No AI account, paid API, deployment or package install is required for these local checks. Requires Git, Python 3 and Node.js. The website demo runs in the browser.
+No AI account, paid API or deployment is required. The signed-evidence validator requires the pinned free cryptography package. Requires Git, Python 3 and Node.js. The website demo runs in the browser.
 
 ```sh
 git clone https://github.com/wizzacx/outcome-lab.git
 cd outcome-lab
+python3 -m pip install cryptography==50.0.0
 
 # Check the existing public record.
 python3 tools/author.py --check

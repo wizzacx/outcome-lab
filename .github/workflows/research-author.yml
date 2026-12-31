@@ -20,9 +20,16 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned free SDK dependencies
+        run: |
+          python3 -m venv "$RUNNER_TEMP/outcome-sdk"
+          "$RUNNER_TEMP/outcome-sdk/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r infrastructure/sdk-requirements.txt
       - name: Test the hard evidence gate
         run: |
-          python3 -m unittest discover -s tests -v
+          "$RUNNER_TEMP/outcome-sdk/bin/python" -m unittest discover -s tests -v
           node demo-test.cjs
           node landing-test.cjs
           node agency-replay-test.cjs
@@ -32,9 +39,13 @@ jobs:
           "$RUNNER_TEMP/outcome-infra/bin/python" -m pip install --disable-pip-version-check -r infrastructure/requirements.txt
           "$RUNNER_TEMP/outcome-infra/bin/python" -B research-design/EXP-033-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/outcome-infra-results"
           cmp "$RUNNER_TEMP/outcome-infra-results/metrics.json" experiments/EXP-033-v1/metrics.json
+      - name: Re-run the official SDK agency integration
+        run: |
+          "$RUNNER_TEMP/outcome-sdk/bin/python" research-design/EXP-035-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/sdk-results"
+          "$RUNNER_TEMP/outcome-sdk/bin/python" tools/sdk_regression.py "$RUNNER_TEMP/sdk-results"
       - name: Validate historical and new research
         run: |
-          python3 tools/author.py --check
+          "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check
           python3 tools/architecture.py --check
           python3 tools/knowledge.py --check
   build:
@@ -46,9 +57,16 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned evidence verification dependency
+        run: |
+          python3 -m venv "$RUNNER_TEMP/outcome-author"
+          "$RUNNER_TEMP/outcome-author/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: cryptography==50.0.0
       - name: Generate only from validated artifacts
         run: |
-          python3 tools/author.py --publish
+          "$RUNNER_TEMP/outcome-author/bin/python" tools/author.py --publish
           python3 tools/architecture.py --publish
           python3 tools/knowledge.py --publish
       - name: Commit versioned generated case studies
@@ -59,7 +77,7 @@ jobs:
             git push origin HEAD:main
           fi
       - name: Stage public website only
-        run: python3 tools/author.py --stage _site
+        run: '"$RUNNER_TEMP/outcome-author/bin/python" tools/author.py --stage _site'
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
