@@ -76,7 +76,7 @@ That gap has not yet been established as novel. We will compare existing specifi
 
 ## 5. What have we learned so far?
 
-The research record currently includes EXP-001 through EXP-030. These are historical exploratory studies, mainly synthetic fixtures and deterministic Python simulations; early experiments also used a local model. Failed tests and deferred decisions remain visible.
+The historical archive covers EXP-001 through EXP-030. These are exploratory studies, mainly synthetic fixtures and deterministic Python simulations; early experiments also used a local model. Failed tests and deferred decisions remain visible.
 
 | Research phase | Experiments | What the evidence supports |
 |---|---|---|
@@ -98,6 +98,12 @@ In [EXP-010](https://wizzacx.github.io/outcome-lab/EXP-010.html), the strict app
 This is why agreement alone is not enough. We must know where the evidence came from, what assumptions a decision relies on and what happens when those assumptions fail.
 
 ### Where we are now
+
+[EXP-031](https://wizzacx.github.io/outcome-lab/EXP-031-v1.html) tested the same commitment-bound rules in two synthetic service domains. The candidate correctly classified all thirteen cases per domain and repeat, while the receipt-only baseline classified four. Python and JavaScript matched on all candidate decisions; this is same-project implementation agreement, not third-party replication.
+
+[EXP-032](https://wizzacx.github.io/outcome-lab/EXP-032-v1.html) tested a different problem: interrupted execution. Both policies matched all twelve expected dispositions per domain and repeat, but a merchant-local retry rule committed four more effects than the ten expected. The cooperative receiver-bound rule committed exactly the ten expected mock effects with no extras, and deferred the noncooperative uncertain case. These are local persistent database and subprocess tests, not independently operated services or a novel distributed-systems mechanism.
+
+See the living [research index](RESEARCH_INDEX.md) for later releases.
 
 EXP-030 used 312 synthetic shipment cases, 168 on-time and 144 late, across missing-report and fault conditions. The latest saved local run matched the Linux reference across three repeats. It remains marked **Review**: a fixed threshold of two votes prevented false on-time approvals with at most one faulty witness under the assumed model, but two faulty witnesses allowed ten distinct late cases through.
 
@@ -145,9 +151,9 @@ Read the [research director decision record](RESEARCH_DECISIONS.md) for the conc
 |---|---|---|
 | A. Establish the problem | Map existing standards, prior art and limitations; identify a precise unresolved problem. | In progress |
 | B. Build and test narrow components | Reproducible compatibility, commitment and outcome-verification experiments; publish negative results. | Early prototypes available; incomplete |
-| C. Evaluate a robust protocol | Authenticated reports, explicit assumptions, replay/duplicate handling, delayed reports, conflicting evidence, and adversarial failure boundaries. | Next research phase |
-| D. Test a second domain | Reuse the same protocol for an independent software-build verification task or another domain, not only shipment timelines. | Not demonstrated |
-| E. Demonstrate interoperability | At least two independently implemented clients exchange and verify commitments using the same public specification. | Not demonstrated |
+| C. Evaluate a robust protocol | Authenticated reports, explicit assumptions, replay/duplicate handling, delayed reports, conflicting evidence, and adversarial failure boundaries. | EXP-031–032 synthetic evidence and recovery checks passed; network concurrency and other boundaries untested. |
+| D. Test a second domain | Reuse the same protocol for an independent software-build verification task or another domain, not only shipment timelines. | Two synthetic service domains tested; separate real services untested. |
+| E. Demonstrate interoperability | At least two independently implemented clients exchange and verify commitments using the same public specification. | Python and JavaScript candidate decisions matched in EXP-031; networked exchange and independently authored specification implementation not demonstrated |
 | F. Independent evaluation | Reproduce results without relying on the original researcher or one AI provider; document scalability, privacy and misuse risks. | Not demonstrated |
 
 The immediate work is to establish a verifiable technical foundation, not to market a new standard. The research can succeed by proving a genuine gap, or by showing that existing standards already solve the problem and redirecting our effort.

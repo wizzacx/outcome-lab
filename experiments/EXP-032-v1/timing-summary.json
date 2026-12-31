@@ -1,0 +1,27 @@
+{
+  "groups": [
+    {
+      "cases": 72,
+      "injected_exits": 30,
+      "p50_ms": 256.61,
+      "p95_ms": 451.262,
+      "p99_ms": 613.261,
+      "policy": "bound-idempotent-sink",
+      "request_bytes": 57732,
+      "response_bytes": 23640,
+      "subprocess_calls": 270
+    },
+    {
+      "cases": 72,
+      "injected_exits": 30,
+      "p50_ms": 235.75,
+      "p95_ms": 365.099,
+      "p99_ms": 457.012,
+      "policy": "merchant-local-only",
+      "request_bytes": 57732,
+      "response_bytes": 25506,
+      "subprocess_calls": 270
+    }
+  ],
+  "scope": "Sequential local process startup and database operation timing, descriptive only, no throughput or network latency claim. p50 median; p95/p99 nearest-rank; pooled constructed cases/repeats not independent population samples."
+}

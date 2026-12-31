@@ -1,0 +1,17 @@
+{
+  "domains": ["digital-build", "equipment-reservation"],
+  "cases": [
+    {"id":"clean","mode":"normal","observation":"valid","truth":"met","expected_effects":1,"conflict_expected":false},
+    {"id":"client-retry","mode":"client-retry","observation":"valid","truth":"met","expected_effects":1,"conflict_expected":false},
+    {"id":"crash-before-effect","mode":"before","observation":"valid","truth":"met","expected_effects":1,"conflict_expected":false},
+    {"id":"crash-after-effect","mode":"after","observation":"valid","truth":"met","expected_effects":1,"conflict_expected":false},
+    {"id":"two-lost-responses","mode":"twice","observation":"valid","truth":"met","expected_effects":1,"conflict_expected":false},
+    {"id":"changed-payload","mode":"conflict","observation":"valid","truth":"met","expected_effects":1,"conflict_expected":true},
+    {"id":"expired","mode":"expired","observation":"valid","truth":"not_met","expected_effects":0,"conflict_expected":false},
+    {"id":"revoked","mode":"revoked","observation":"valid","truth":"not_met","expected_effects":0,"conflict_expected":false},
+    {"id":"missing-report","mode":"normal","observation":"missing","truth":"unknown","expected_effects":1,"conflict_expected":false},
+    {"id":"conflicting-report","mode":"normal","observation":"conflict","truth":"unknown","expected_effects":1,"conflict_expected":false},
+    {"id":"other-transaction-report","mode":"normal","observation":"other","truth":"unknown","expected_effects":1,"conflict_expected":false},
+    {"id":"noncooperative-sink","mode":"unsupported","observation":"missing","truth":"unknown","expected_effects":1,"conflict_expected":false}
+  ]
+}

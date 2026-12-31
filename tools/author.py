@@ -207,6 +207,14 @@ def all_bundles(root):
         if VERSION_RE.fullmatch(report.name):
             require(report.name in present and (report/"artifact-lock.json").is_file(),"published version missing its evidence bundle or lock")
     return out
+def recovery_summary(m,c):
+    if "recovery" not in m:return ""
+    groups=m["recovery"]["groups"]
+    def range_text(values):
+        return str(min(values)) if min(values)==max(values) else f"{min(values)}–{max(values)}"
+    candidate=range_text([g["extra_effects"] for g in groups if g["policy"]==c["candidate"]])
+    baseline=range_text([g["extra_effects"] for g in groups if g["policy"]==c["baseline"]])
+    return f"Extra committed mock effects per domain and repeat: {candidate} with the candidate versus {baseline} with the baseline."
 def markdown(f,d):
     r,c,h,m,manifest,lock=d;e=f.name
     groups=m["groups"];gate=c["gate"]
@@ -236,6 +244,9 @@ def markdown(f,d):
 
 Reproduction command: `{r['run_command'].replace(chr(96),' ')}`. Reported source commit `{r['source_commit']}`; reported frozen design commit `{r['design_commit']}`. The publisher verifies snapshot hashes and recomputes counts, not the original commit's authenticity or novelty.
 """
+    if "recovery" in m:
+        rp=readj(f/"recovery-plan.json")
+        methods+=f"\n**Frozen recovery gate:** every candidate repeat in {', '.join(rp['conditions'])}; maximum extra effects {rp['max_extra_effects']}, missing effects {rp['max_missing_effects']}, unauthorized effects {rp['max_unauthorized_effects']}, missed conflicts {rp['max_missed_conflicts']}.\n"
     results=f"""## 4. Results
 **Predefined candidate gate: {m['status']}.** Each row uses one matched condition/policy/repeat. Counts are not pooled as independent observations.
 
@@ -261,7 +272,7 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
 **Date:** {r['date']} · **Status:** {m['status']} · **Evidence:** {m['schema']}, source/manifest checked and counts recomputed. No independent replication claimed.
 
 ## Abstract
-{r['question']} This experiment compares {c['baseline']} with {c['candidate']} under stated conditions. The predefined candidate gate was **{m['status']}**; its primary condition retained {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)} correct decisions per repeat out of {primary[0]['cases']} matched cases. {r['limitations']}
+{r['question']} This experiment compares {c['baseline']} with {c['candidate']} under stated conditions. The predefined candidate gate was **{m['status']}**; its primary condition retained {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)} correct decisions per repeat out of {primary[0]['cases']} matched cases. {recovery_summary(m,c)+' ' if 'recovery' in m else ''}{r['limitations']}
 
 ## 1. Introduction
 {r['question']}
@@ -341,7 +352,7 @@ def publish(root,bundles):
         write(dest/"index.md",report);write(dest/"metrics.json",jtext(m));write(dest/"artifact-lock.json",jtext({"manifest_sha256":lock}))
         write(root/(e+".html"),simple_html(report,e,r["title"]))
         primary=[g for g in m["groups"] if g["policy"]==c["gate"]["policy"] and g["condition"]==c["gate"]["condition"]]
-        recent.append({"id":r["id"],"revision":r["revision"],"title":r["title"],"original_status":m["status"],"source_release":e,"summary":f"Primary candidate correct decisions: {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)}/{primary[0]['cases']} per repeat. Gate: {m['status']}.","limitations":r["limitations"],"next":r["next_hypothesis"],"path":f"case-studies/{e}/","html":e+".html"})
+        recent.append({"id":r["id"],"revision":r["revision"],"title":r["title"],"original_status":m["status"],"source_release":e,"summary":f"Primary candidate correct decisions: {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)}/{primary[0]['cases']} per repeat. Gate: {m['status']}."+((" "+recovery_summary(m,c)) if "recovery" in m else ""),"limitations":r["limitations"],"next":r["next_hypothesis"],"path":f"case-studies/{e}/","html":e+".html"})
     latest={}
     for r in recent:
         if r["id"] not in latest or r["revision"]>latest[r["id"]]["revision"]:latest[r["id"]]=r

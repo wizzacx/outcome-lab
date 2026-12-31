@@ -1,0 +1,42 @@
+{
+  "assumptions": "Acceptance and authorization are bound to an exact test fingerprint. A cooperative synthetic receiver atomically stores an effect under a stable key. A noncooperative receiver cannot supply that guarantee and the candidate abstains after an ambiguous execution. Expected dispositions are the fixed behavior of a conforming scripted run, not the measured number of effects. The latter is checked separately through the submitted sink ledger traces.",
+  "date": "2026-12-30",
+  "design_commit": "65e089027d1f1f23cc15bc8e17d2fdc1dcecdc1f",
+  "hypothesis": "Durable receiver deduplication and refusal to retry an unknown noncooperative service preserve the expected side effect count while retaining correct dispositions.",
+  "id": "EXP-032",
+  "input_file": "fixtures.json",
+  "limitations": "The separate mock sink is a local database rather than an independently operated network service. Its durable atomic insertion and declared capability are trusted. All inputs are constructed with public test authentication and a supplied clock. The observer reports existence rather than duplicate count and is simulated. Process exits are not machine power failures, concurrency, storage corruption or physical transactions. Timing includes process and database startup. No independent replication, real identity or Internet scale is established.",
+  "method": "Compare matched synthetic software build and equipment reservation scripts using the same durable merchant ledger and observation policy. Each local operation runs in a new subprocess and opens separate merchant and sink SQLite files. Inject process exits before or after the sink commit without storing the merchant response, then retry the original transaction. Directly count committed sink rows and compare dispositions and side effects independently. Record request and response byte counts and sequential wall time for context.",
+  "next_hypothesis": "Implement a narrow documented transport adapter with independently written clients and separate mock service processes, then test delayed and reordered observations, crash recovery and multiple concurrent merchants under controlled load. Compare with existing compatible protocols and do not infer a new standard from the known deduplication mechanism.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can binding a downstream execution identifier to an accepted commitment prevent duplicate mock service effects after an interrupted response compared with merchant local deduplication alone?",
+  "references": [
+    {
+      "title": "Model Context Protocol \u2014 tools specification",
+      "url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools"
+    },
+    {
+      "title": "Universal Commerce Protocol \u2014 signatures and idempotency",
+      "url": "https://ucp.dev/specification/signatures/"
+    },
+    {
+      "title": "Lee et al. \u2014 Implementing Linearizability at Large Scale and Low Latency, SOSP 2015",
+      "url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf"
+    },
+    {
+      "title": "AWS Prescriptive Guidance \u2014 transactional outbox pattern",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html"
+    },
+    {
+      "title": "IETF Internet-Draft \u2014 Idempotency-Key HTTP header field revision 09",
+      "url": "https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09"
+    }
+  ],
+  "related_work": "Established commerce protocols specify request idempotency and signed messages. Prior distributed systems work on durable completion records and transactional outboxes already addresses duplicate execution. This is a mechanism comparison using a simple merchant local baseline rather than a full standards implementation. The added study tests why an acknowledged service outcome and the actual effect count must be evaluated separately.",
+  "revision": 1,
+  "run_command": "python3 -B run_exp032.py --input fixtures.json --config config.json --output output",
+  "source_commit": "65e089027d1f1f23cc15bc8e17d2fdc1dcecdc1f",
+  "source_file": "run_exp032.py",
+  "source_license": "Project-generated research fixture and source; public disclosure authorized for this project; no separate open-source license assigned.",
+  "title": "Durable recovery after lost service acknowledgments"
+}

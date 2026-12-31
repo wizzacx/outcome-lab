@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "Local cloud workspace; no paid service or real transaction; energy not metered",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 36650,
+  "log_provenance": "Harness subprocess exits, independently read committed sink rows, direct runtime introspection and monotonic clock.",
+  "memory": "10451402752 bytes visible to OS",
+  "model": "None; deterministic fixture authentication and subprocesses",
+  "os": "Linux 6.18.64",
+  "runtime": "Python 3.12.16, SQLite 3.55.0"
+}
