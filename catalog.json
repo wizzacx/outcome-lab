@@ -370,5 +370,17 @@
     "source_release": "EXP-036-v1",
     "summary": "Primary candidate correct decisions: 3–3/3 per repeat. Gate: passed-under-model.",
     "title": "Merchant website discovery with separate official client SDKs"
+  },
+  {
+    "html": "EXP-037-v1.html",
+    "id": "EXP-037",
+    "limitations": "Both local roles used the same installed model and separate prompts, not independently administered agents or independent model families. Model decisions were bridged by a supervising harness between the Mac and the local cloud merchant, not direct model to model networking. The model buyer made unsafe over budget proposals; the fixed deterministic guard prevented execution and the model behavior gate remains under review. The grant is a synthetic fixture authorization, not actual user consent. The observer reads the same local receiver ledger under common test administration. Only one synthetic domain and narrow adversarial case grid are tested. There is no external identity, full conformance, actual payment, independent replication, production scale or proven real world safety.",
+    "next": "Move budget and entitlement constraints into a reusable machine checked delegation boundary at the service receiver, independent of the buyer process. Evaluate altered grants, revocation, portable evidence trust and actual interrupted network recovery, while retaining model mistakes as first class results.",
+    "original_status": "review",
+    "path": "case-studies/EXP-037-v1/",
+    "revision": 1,
+    "source_release": "EXP-037-v1",
+    "summary": "Primary candidate correct decisions: 3–3/3 per repeat. Gate: review.",
+    "title": "Model backed agencies on official SDKs expose a budget authorization failure"
   }
 ]

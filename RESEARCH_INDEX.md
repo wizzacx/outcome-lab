@@ -10,3 +10,4 @@ Historical EXP-001–030 are retrospective records with partial artifact evidenc
 - [EXP-034-v1 — Model backed agencies transact a bounded data service](case-studies/EXP-034-v1/index.md): passed-under-model
 - [EXP-035-v1 — Official agent and tool SDKs with signed scoped service evidence](case-studies/EXP-035-v1/index.md): passed-under-model
 - [EXP-036-v1 — Merchant website discovery with separate official client SDKs](case-studies/EXP-036-v1/index.md): passed-under-model
+- [EXP-037-v1 — Model backed agencies on official SDKs expose a budget authorization failure](case-studies/EXP-037-v1/index.md): review

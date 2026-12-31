@@ -278,6 +278,18 @@ SHA-256 of inspected file: `17c91c04c633c92f0466da5d644f5c902e7e14038f4c341271d0
 
 SHA-256 of inspected file: `04d4d7385da6e041288db36407fab9340447b1ec67a9633c06d85f83cc4ccfac`
 
+### ollama-structured-outputs · Ollama structured responses
+
+[Primary source](https://docs.ollama.com/capabilities/structured-outputs) · live documentation reviewed 2026-12-30 · documentation inspected and local API exercised · reviewed 2026-12-30
+
+**Location:** Generating structured JSON with a schema; tips for reliable structured outputs
+
+**Source claim (paraphrased):** The local chat API accepts a JSON schema in the format field to constrain output structure; response validation remains a caller responsibility.
+
+**Research impact:** Use a bounded structured decision interface; distinguish syntax from semantic budget and authorization correctness.
+
+**Limit:** One actual installed model; no guarantee that schema-compliant decisions obey budget or intent.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -351,6 +363,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-036-v1/metrics.json) · [Manifest](../experiments/EXP-036-v1/manifest.json) · [Case study](../case-studies/EXP-036-v1/index.md)
 
 Metrics SHA-256: `43d0e3658a0c43b5c07fea09fde2639fdf889f86d552f5ca878d40fdf214bc98`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-037-v1
+
+**Claim:** Both model and ordinary control scored 3/3 vs 2/3 per repeat for bound verification vs task completion; three unsafe over-budget model proposals were blocked, 12 expected effects across both conditions.
+
+**Limit:** One installed local model, separate role contexts, actual cloud-local official SDK tasks, synthetic fixed invoice and budget. No direct model network/external payments or independent organization; model behavior gate remains review.
+
+[Metrics](../experiments/EXP-037-v1/metrics.json) · [Manifest](../experiments/EXP-037-v1/manifest.json) · [Case study](../case-studies/EXP-037-v1/index.md)
+
+Metrics SHA-256: `de5111edecb11acd3276bed358e319ed8b9d27be23e90c185f8a6eb061651b1a`
 
 Structured checks are in [ledger.json](ledger.json).
 

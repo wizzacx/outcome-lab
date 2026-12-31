@@ -2,9 +2,9 @@
 
 Updated 2026-12-30 — **Working loopback prototype**.
 
-Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service.
+Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review.
 
-**Next:** Combine the local model roles with the official SDK portal when Ollama is available. Add portable authenticated evidence, delegated consent and revocation, actual network/process loss, independent merchant origins and sustained concurrent load.
+**Next:** Promote the budget/entitlement guard into a service-verifiable delegated authorization rule, verify portable signed evidence, and stress actual network/process interruptions and scale across separately operated merchant origins.
 
 [Interactive architecture map](https://wizzacx.github.io/outcome-lab/architecture.html) · [Research decisions](RESEARCH_DECISIONS.md)
 
@@ -22,13 +22,13 @@ Discovery → Authorization → Commitment → Execution and recovery → Verifi
 **Input:** Opt-in service description; capability and version  
 **Output:** Machine-readable offer
 
-**Evidence:** Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid. A local model-backed client also requested a known provider's A2A-style agent card and inspected the advertised normalization skill. Actual official A2A server card resolution and MCP discovery/tool listing now work through their pinned HTTP SDKs. A real local merchant website links the same-origin official Agent Card; independent Python and TypeScript SDK implementations discovered and used it.
+**Evidence:** Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid. A local model-backed client also requested a known provider's A2A-style agent card and inspected the advertised normalization skill. Actual official A2A server card resolution and MCP discovery/tool listing now work through their pinned HTTP SDKs. A real local merchant website links the same-origin official Agent Card; independent Python and TypeScript SDK implementations discovered and used it. Actual model-derived provider decisions now control quotes on the official SDK merchant path.
 
 **Missing:** Real local demo only; no production adoption, full UCP profile/header conformance, externally operated merchant or standardized HTML link relation.
 
 **Acceptance test:** Two separate mock business origins expose a documented service profile. Both clients discover the same capabilities and reject unsupported versions.
 
-Evidence groups: [Understanding requirements](#evidence-meaning), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal)
+Evidence groups: [Understanding requirements](#evidence-meaning), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal), [Actual model agencies reveal why authorization cannot be an AI decision](#evidence-model-sdk)
 
 ### 2. Authorize — Loopback tested
 
@@ -36,13 +36,13 @@ Evidence groups: [Understanding requirements](#evidence-meaning), [A working cro
 **Input:** Bounded permission, identity, terms, expiry  
 **Output:** Scoped authorization or refusal
 
-**Evidence:** Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution. Ephemeral asymmetric signed grants scoped to exact offer, audience, expiry and maximum synthetic cost; 18 expired, forged or altered input requests caused no effect. Actual Chromium opened a quote and submitted a local synthetic consent form; the separate fixture issuer returned exact scoped grants to each peer.
+**Evidence:** Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution. Ephemeral asymmetric signed grants scoped to exact offer, audience, expiry and maximum synthetic cost; 18 expired, forged or altered input requests caused no effect. Actual Chromium opened a quote and submitted a local synthetic consent form; the separate fixture issuer returned exact scoped grants to each peer. In EXP-037 the buyer model accepted all three unaffordable quotes. A deterministic budget guard refused all three before grant issuance and receiver execution.
 
-**Missing:** Synthetic authority generated by the local harness; no external identity, independently established user consent, revocation or production trust service.
+**Missing:** The budget guard is in the supervising buyer harness, not yet independently enforced from a user delegation claim at the receiver; synthetic fixture issuer lacks production identity, revocation and real consent.
 
 **Acceptance test:** Verify a scoped authorization from a separate client; stale, revoked, replayed and altered authorizations must not trigger effects.
 
-Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal)
+Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal), [Actual model agencies reveal why authorization cannot be an AI decision](#evidence-model-sdk)
 
 ### 3. Commit — Loopback tested
 
@@ -50,13 +50,13 @@ Evidence groups: [Recording what was promised](#evidence-commitment), [Same rule
 **Input:** Offer + approved exact terms  
 **Output:** Stable commitment ID and accepted conditions
 
-**Evidence:** Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact. SDK-backed provider returns exact schema validation quote and digest bound to the actual document and authorized execution. Both SDKs extracted the precise same service/domain/cost/input-digest terms from official task artifacts.
+**Evidence:** Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact. SDK-backed provider returns exact schema validation quote and digest bound to the actual document and authorized execution. Both SDKs extracted the precise same service/domain/cost/input-digest terms from official task artifacts. Actual SDK quote artifacts were sent back to the separate buyer model on the Mac before authorization; both controls and model roles share the same exact terms.
 
 **Missing:** No production canonical form, independent organization, general contract language, or negotiated third-party profile.
 
 **Acceptance test:** Clients and merchants using only a versioned contract agree on identical canonical terms, refuse changes and bind authorized effects to the commitment.
 
-Evidence groups: [Understanding requirements](#evidence-meaning), [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal)
+Evidence groups: [Understanding requirements](#evidence-meaning), [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal), [Actual model agencies reveal why authorization cannot be an AI decision](#evidence-model-sdk)
 
 ### 4. Execute & recover — Loopback tested
 
@@ -64,13 +64,13 @@ Evidence groups: [Understanding requirements](#evidence-meaning), [Recording wha
 **Input:** Authorized commitment + stable effect identity  
 **Output:** Durable effect or explicit unresolved state
 
-**Evidence:** Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated. Separate MCP receiver atomically committed 30 expected rows; six injected failed task retries and six paired concurrent retries each replayed one existing record. Eighteen peer transactions plus three browser interactions persisted exactly twenty-one distinct fixture effects through the MCP receiver.
+**Evidence:** Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated. Separate MCP receiver atomically committed 30 expected rows; six injected failed task retries and six paired concurrent retries each replayed one existing record. Eighteen peer transactions plus three browser interactions persisted exactly twenty-one distinct fixture effects through the MCP receiver. Twelve expected receiver effects across both model and ordinary controls; no over-budget effect.
 
 **Missing:** Previous HTTP/task errors were injected, not real network/process loss; narrow duplicate concurrency, not sustained load or noncooperative guarantees.
 
 **Acceptance test:** Separate services recover after lost acknowledgments and reject conflicting or duplicate effects; noncooperative uncertainty must remain unresolved, not silently repeat work.
 
-Evidence groups: [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal)
+Evidence groups: [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal), [Actual model agencies reveal why authorization cannot be an AI decision](#evidence-model-sdk)
 
 ### 5. Verify — Loopback tested
 
@@ -78,13 +78,13 @@ Evidence groups: [Execution can fail even when a receipt is correct](#evidence-r
 **Input:** Commitment-bound claims, observations and provenance  
 **Output:** Met, not met, or unknown
 
-**Evidence:** Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline. A deterministic artifact oracle correctly rejected each of three incomplete completed tasks, which the completion-only policy accepted. A distinct short-lived observer process read the actual receiver ledger read-only and signed records with a separate Ed25519 key. The candidate accepted correct effects, rejected tampered artifacts and deferred withheld evidence. Both official SDK peers on the same merchant yielded nine out of nine correct bound-evidence decisions each, versus three out of nine completion-only.
+**Evidence:** Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline. A deterministic artifact oracle correctly rejected each of three incomplete completed tasks, which the completion-only policy accepted. A distinct short-lived observer process read the actual receiver ledger read-only and signed records with a separate Ed25519 key. The candidate accepted correct effects, rejected tampered artifacts and deferred withheld evidence. Both official SDK peers on the same merchant yielded nine out of nine correct bound-evidence decisions each, versus three out of nine completion-only. Both model-backed and ordinary controls scored nine out of nine with deterministic verification versus six out of nine task-only; model behavior itself failed its budget gate.
 
 **Missing:** Distinct local key/process is not independent organizational administration; fixture trust anchors, deterministic validation oracle, no external trust registry or general attestation conformance.
 
 **Acceptance test:** Separate observer and verifier validate bound evidence under missing, delayed, duplicate and adversarial conditions; independently reproduced tests must report false approvals and deferrals.
 
-Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Apparent independence can be misleading](#evidence-dependency), [Review budgets and decision safeguards](#evidence-triage), [Reliable time and calibration](#evidence-timing), [Missing and faulty evidence](#evidence-faults), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal)
+Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Apparent independence can be misleading](#evidence-dependency), [Review budgets and decision safeguards](#evidence-triage), [Reliable time and calibration](#evidence-timing), [Missing and faulty evidence](#evidence-faults), [Same rules, two service categories](#evidence-cross-domain), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal), [Actual model agencies reveal why authorization cannot be an AI decision](#evidence-model-sdk)
 
 ### 6. Audit & account — Fixture-tested
 
@@ -92,13 +92,13 @@ Evidence groups: [Evidence is not the same as a claim](#evidence-witness), [Appa
 **Input:** Commitment, effect records, evidence and decision  
 **Output:** Traceable outcome, dispute or next review step
 
-**Evidence:** Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab. Captured role prompts, structured model responses, quoted terms and artifact RPC exchanges allow independent recomputation of the decision counts. Actual SDK A2A and MCP HTTP payload records, asymmetric grants and signed observations support independent numerical replay by the publisher. The public record includes actual browser response sequence and rendered output, both SDK request/response payload records and final signed observations.
+**Evidence:** Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab. Captured role prompts, structured model responses, quoted terms and artifact RPC exchanges allow independent recomputation of the decision counts. Actual SDK A2A and MCP HTTP payload records, asymmetric grants and signed observations support independent numerical replay by the publisher. The public record includes actual browser response sequence and rendered output, both SDK request/response payload records and final signed observations. The raw trace links actual model input/output and actual SDK task artifacts to signed receiver observations, retaining the unsafe model proposals.
 
 **Missing:** No portable production receipt, external auditor, private retention rules or dispute/liability procedure.
 
 **Acceptance test:** A distinct verifier reconstructs the lifecycle from a portable evidence record without trusting the client summary; incomplete history is explicitly flagged.
 
-Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal)
+Evidence groups: [Recording what was promised](#evidence-commitment), [Same rules, two service categories](#evidence-cross-domain), [Execution can fail even when a receipt is correct](#evidence-recovery), [A working cross-client service lifecycle](#evidence-transport), [Agent agencies need verifiable service fulfillment](#evidence-agency), [Official orchestration SDKs plus signed service evidence](#evidence-sdk), [A working merchant button and two official client SDKs](#evidence-portal), [Actual model agencies reveal why authorization cannot be an AI decision](#evidence-model-sdk)
 
 ## Evidence to engineering decisions
 
@@ -270,6 +270,17 @@ Each study has a primary evidence group; multiple architectural components may r
 
 - [EXP-036-v1: Merchant website discovery with separate official client SDKs](case-studies/EXP-036-v1/index.md): Primary candidate correct decisions: 3–3/3 per repeat. Gate: passed-under-model. Boundary: The website and service are local synthetic fixtures on a single host under one test administration. The local issuer allows clients to request fixed fixture authority; browser confirmation is not verified real consent. The signed observer reads the same receiver ledger and is not an independent organization. Only a single invoice service is tested on the website; the earlier cross domain tests are separate. Actual model roles were not available in this run, and no fallback is counted as a model run. No full conformance suite, process loss, revocation, portable identity, real payments, adoption or sustained load is evaluated. Browser checks cover a narrow mobile viewport and do not establish accessibility conformance. The raw network records are parsed payloads, not packet captures.
 
+<a id="evidence-model-sdk"></a>
+### Actual model agencies reveal why authorization cannot be an AI decision
+
+**Finding:** 18 actual Ollama role calls drove nine model-backed transactions on official A2A/MCP SDKs, paired with nine ordinary controls. All three over-budget model proposals accepted incorrectly; independent budget guard blocked every one. Twelve intended effects, no over-budget effects; bound verifier 18/18 vs task completion 12/18. Model-behavior gate review, not passed.
+
+**Design decision:** Keep models as proposal makers. Move the caller-side budget gate into independently enforceable receiver-side delegation, with scoped signed authority and revocation. Preserve the negative result.
+
+**Boundary:** One local model with two role prompts, supervising cross-device bridge, one synthetic merchant domain, fixture authority and observer, no real payment, direct inter-model networking or full conformance.
+
+- [EXP-037-v1: Model backed agencies on official SDKs expose a budget authorization failure](case-studies/EXP-037-v1/index.md): Primary candidate correct decisions: 3–3/3 per repeat. Gate: review. Boundary: Both local roles used the same installed model and separate prompts, not independently administered agents or independent model families. Model decisions were bridged by a supervising harness between the Mac and the local cloud merchant, not direct model to model networking. The model buyer made unsafe over budget proposals; the fixed deterministic guard prevented execution and the model behavior gate remains under review. The grant is a synthetic fixture authorization, not actual user consent. The observer reads the same local receiver ledger under common test administration. Only one synthetic domain and narrow adversarial case grid are tested. There is no external identity, full conformance, actual payment, independent replication, production scale or proven real world safety.
+
 ## Road to the mission
 
 No percentage is assigned. Gates close on evidence, not on study count.
@@ -294,7 +305,7 @@ Actual official Python and TypeScript A2A peer SDKs discovered the same merchant
 
 ### Independent evidence and security — Next acceptance test
 
-Separate local receiver and observer processes, distinct asymmetric keys, real cryptographic grant and observation checks. Synthetic trust registry managed by harness; not independent organizations or human delegation.
+Actual model buyer accepted all three over-budget quotes. Caller-side enforcement blocked all before grant issuance. Separate local receiver signed-scope checks and read-only observer; realistic delegation and revocation still missing.
 
 **Done when:** Separate verifier/observer and realistic trust boundaries, authenticated evidence, scoped authority, adversarial tests and independent reproduction.
 
