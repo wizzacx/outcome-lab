@@ -1,0 +1,15 @@
+{
+  "PLAN.md": "8c63cebcb97162a9456f4c8e9e7e77ff0db618baf427860951f97323a28d0fb5",
+  "audit.py": "4cf50fd9d5f37ce426b652fdc19ff73321b441f7a12e8207c9f772e66aa93f57",
+  "config.json": "c3e81e79bfaf24f736af82fa964612b46e32ad6a4f531f0a5a4461411e8a962e",
+  "design-sha256.txt": "d22bb068089ca2e6a3e6cbcfd2200f5c5a73c4f68f93723f916e8751459d2331",
+  "fixtures.json": "4b478fb55c4695edf717c90d0d4c67e38da7e58a4f9c2a69c20100c97a7fcd82",
+  "hardware.json": "f176112795096601d6ed3091b8a607b6896007000d9d7177369d3431b2e9fc18",
+  "metrics.json": "86dd2f5153976b731b2f2bf7771ea22efe076d21606be1be5065616c73b1110e",
+  "portable-lifecycle-trace.json": "22beec486d6ba77ef7c3980e7c918591d6ea7d767699e6e36b13ec6ead906ef2",
+  "portable_lifecycle.py": "9760c87c8099563edbfc99b4ff36eddf39279a2fbf63b78ce2e1931717049803",
+  "record.json": "b7ab7a104b3bb0e514c663e9e7caac8eaa2cefb751ac499a314262aa79e1e068",
+  "requirements.txt": "71228a0c4d1ea7be21b73bf8c24cdecba918b3bfa4602078b7ec47cba16bd4e9",
+  "results.jsonl": "e4c7dbded416dd8fb50e318eada615fb58ebfbad920cd3154c2cbe0e4d69f28a",
+  "run.py": "c2eccfc0260a8a52a77800f0e9405203cfb8ecaa547ca5f8e5a8a8663cff3a70"
+}

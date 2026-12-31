@@ -406,5 +406,17 @@
     "source_release": "EXP-039-v1",
     "summary": "Primary candidate correct decisions: 8–8/8 per repeat. Gate: passed-under-model.",
     "title": "Contract derived digital fulfillment with the existing in toto verifier"
+  },
+  {
+    "html": "EXP-042-v1.html",
+    "id": "EXP-042",
+    "limitations": "One host and one test administrator with distinct role keys and processes. Both profiles share the same implemented service and verifier; the separate Node client smoke is unscored. Only bounded digital service predicates, not physical reservation, pickup, paid transaction, actual OAuth deployment, full SDK conformance or independent business trust. No distributional or latency advantage inferred. Request bytes are body sizes only, not transport overhead or integration effort. Identical study-controlled answers and fixtures do not imply arbitrary policy semantics are solved. No public preregistration; the local source snapshot was hashed before execution.",
+    "next": "Test separate independently administered business implementations, actual time bound reservation with distinct evidence of uptake, revocation and real interruption, portable business document mapping and independently verified transparency service receipts. Compare integration effort and independent interpretations against existing compositions.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-042-v1/",
+    "revision": 1,
+    "source_release": "EXP-042-v1",
+    "summary": "Primary candidate correct decisions: 12–12/12 per repeat. Gate: passed-under-model.",
+    "title": "Integrated digital lifecycle using existing standards and a portable envelope"
   }
 ]

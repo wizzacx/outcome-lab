@@ -1,0 +1,546 @@
+{
+  "client": {
+    "commit": {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": "1e5f0ae7-806c-4cb3-99f2-5006cac238fd",
+        "method": "SendMessage",
+        "params": {
+          "message": {
+            "messageId": "peer-smoke-node-commit",
+            "role": "ROLE_USER",
+            "parts": [
+              {
+                "data": {
+                  "op": "commit",
+                  "payload": {
+                    "package": {
+                      "profile": "oc-portable-v1",
+                      "contract": {
+                        "version": "oc-portable-v1",
+                        "transaction": "peer-smoke",
+                        "service": "eligible-records",
+                        "price_minor": 200,
+                        "currency": "CAD",
+                        "buyer": "buyer-a",
+                        "accepted": {
+                          "contract": {
+                            "version": 1,
+                            "transaction": "peer-smoke",
+                            "kind": "eligible-records",
+                            "input_sha256": "4c6bb6235759d4983f1b450eb36e87adb01604d7add3c3213a8e0ca651e28398",
+                            "parameters": {
+                              "minimum": 7
+                            }
+                          },
+                          "keys": {
+                            "owner": {
+                              "keyid": "8b69b9e243beafce37852a6e7954d44f7a056db021fc1e32e4b9e0759e18755b",
+                              "keytype": "ed25519",
+                              "scheme": "ed25519",
+                              "keyval": {
+                                "public": "b3825940e60e596ec7a82cf4111b6b7b75a363edfb9504bd871c048acdd1da01"
+                              }
+                            },
+                            "provider": {
+                              "keyid": "bb140e8c5df5a6dbd5ce65b082d2afd99269500f3ec2d54554f6cc15e265dba1",
+                              "keytype": "ed25519",
+                              "scheme": "ed25519",
+                              "keyval": {
+                                "public": "e6a00b4d7317223c50f14613a444f36f28c18d91f23749f862666cfeb0058df1"
+                              }
+                            },
+                            "witness": {
+                              "keyid": "ff8a337208eb6d4afc4385b18dd402d14e2ece2d07ee98e23c73f29a5cd01540",
+                              "keytype": "ed25519",
+                              "scheme": "ed25519",
+                              "keyval": {
+                                "public": "d6c479c6825a13f26526e98c1a3687bed7ef7ecf27ba6c19c13266403be44d59"
+                              }
+                            }
+                          },
+                          "expiry": "2027-01-01T18:11:03Z"
+                        }
+                      },
+                      "grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImJ1eWVyLWEiLCJpYXQiOjE3OTg3NDA2NjMsIm5iZiI6MTc5ODc0MDY2MywiZXhwIjoxNzk4NzQwOTYzLCJqdGkiOiJvbmUiLCJhdXRob3JpemF0aW9uX2RldGFpbHMiOlt7InR5cGUiOiJodHRwczovL2V4YW1wbGUuaW52YWxpZC9vdXRjb21lL2NvbW1pdG1lbnQvdjEiLCJsb2NhdGlvbnMiOlsiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiXSwiYWN0aW9ucyI6WyJjb21taXQiLCJleGVjdXRlIl0sImlkZW50aWZpZXIiOiJwZWVyLXNtb2tlIiwidGVybXNfc2hhMjU2IjoiNWFhYzY3ZWFiYjg4OWY1NTRmMDk3YWZhYTkzOTFjMWRlOGQ5N2ExMmU3ZjNiYmFhNDg3NTA1Y2YyN2JiY2YyNiIsImN1cnJlbmN5IjoiQ0FEIiwibWF4X21pbm9yIjoyMDB9XX0.jjEIq2XA2_OAgNPC6RYsxyM6cvlLol3NHPabupsOZjCMhF1E0cbCc3nv9IPGrl8jQPMZZaJdH0iV6BNb3ey0Bg",
+                      "receipt": ""
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "configuration": {
+            "acceptedOutputModes": [
+              "application/json"
+            ]
+          }
+        }
+      },
+      "response": {
+        "result": {
+          "task": {
+            "id": "8137802e-a36c-4e6c-9f27-0c5c360faf26",
+            "contextId": "f552a653-be71-43f8-a7be-9d6805f32850",
+            "status": {
+              "state": "TASK_STATE_COMPLETED",
+              "timestamp": "2026-12-31T18:11:06.634855Z"
+            },
+            "artifacts": [
+              {
+                "artifactId": "d726660c-1ea6-49ae-8374-74425c0e38de",
+                "name": "record",
+                "parts": [
+                  {
+                    "data": {
+                      "receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJidXllci1hIiwidHJhbnNhY3Rpb24iOiJwZWVyLXNtb2tlIiwiY29udHJhY3Rfc2hhMjU2IjoiNWFhYzY3ZWFiYjg4OWY1NTRmMDk3YWZhYTkzOTFjMWRlOGQ5N2ExMmU3ZjNiYmFhNDg3NTA1Y2YyN2JiY2YyNiIsImdyYW50X3NoYTI1NiI6IjI3MDIwMjE4YjE4ZDA1YTA5MzgyNzYyNTlkNDFhOGQyMzMzY2I1MDYyODcyNjg3MmFkNGIyODVhZTliZjBlZjYiLCJpYXQiOjE3OTg3NDA2NjYsIm5iZiI6MTc5ODc0MDY2NiwiZXhwIjoxNzk4NzQwOTY2fQ.X404ewMbj4DyQU4bVyavUsgd_xgQo1qGMtTqVeJvsbaeuGyt3gkJHzgNW8yhMceqZaBMNV2wtqVgBefhW-_rCA",
+                      "replayed": false,
+                      "state": "committed"
+                    }
+                  }
+                ]
+              }
+            ],
+            "history": [
+              {
+                "messageId": "peer-smoke-node-commit",
+                "contextId": "f552a653-be71-43f8-a7be-9d6805f32850",
+                "taskId": "8137802e-a36c-4e6c-9f27-0c5c360faf26",
+                "role": "ROLE_USER",
+                "parts": [
+                  {
+                    "data": {
+                      "op": "commit",
+                      "payload": {
+                        "package": {
+                          "grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImJ1eWVyLWEiLCJpYXQiOjE3OTg3NDA2NjMsIm5iZiI6MTc5ODc0MDY2MywiZXhwIjoxNzk4NzQwOTYzLCJqdGkiOiJvbmUiLCJhdXRob3JpemF0aW9uX2RldGFpbHMiOlt7InR5cGUiOiJodHRwczovL2V4YW1wbGUuaW52YWxpZC9vdXRjb21lL2NvbW1pdG1lbnQvdjEiLCJsb2NhdGlvbnMiOlsiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiXSwiYWN0aW9ucyI6WyJjb21taXQiLCJleGVjdXRlIl0sImlkZW50aWZpZXIiOiJwZWVyLXNtb2tlIiwidGVybXNfc2hhMjU2IjoiNWFhYzY3ZWFiYjg4OWY1NTRmMDk3YWZhYTkzOTFjMWRlOGQ5N2ExMmU3ZjNiYmFhNDg3NTA1Y2YyN2JiY2YyNiIsImN1cnJlbmN5IjoiQ0FEIiwibWF4X21pbm9yIjoyMDB9XX0.jjEIq2XA2_OAgNPC6RYsxyM6cvlLol3NHPabupsOZjCMhF1E0cbCc3nv9IPGrl8jQPMZZaJdH0iV6BNb3ey0Bg",
+                          "receipt": "",
+                          "contract": {
+                            "price_minor": 200,
+                            "buyer": "buyer-a",
+                            "currency": "CAD",
+                            "service": "eligible-records",
+                            "accepted": {
+                              "keys": {
+                                "provider": {
+                                  "keyid": "bb140e8c5df5a6dbd5ce65b082d2afd99269500f3ec2d54554f6cc15e265dba1",
+                                  "scheme": "ed25519",
+                                  "keyval": {
+                                    "public": "e6a00b4d7317223c50f14613a444f36f28c18d91f23749f862666cfeb0058df1"
+                                  },
+                                  "keytype": "ed25519"
+                                },
+                                "owner": {
+                                  "keyid": "8b69b9e243beafce37852a6e7954d44f7a056db021fc1e32e4b9e0759e18755b",
+                                  "scheme": "ed25519",
+                                  "keyval": {
+                                    "public": "b3825940e60e596ec7a82cf4111b6b7b75a363edfb9504bd871c048acdd1da01"
+                                  },
+                                  "keytype": "ed25519"
+                                },
+                                "witness": {
+                                  "keyid": "ff8a337208eb6d4afc4385b18dd402d14e2ece2d07ee98e23c73f29a5cd01540",
+                                  "scheme": "ed25519",
+                                  "keyval": {
+                                    "public": "d6c479c6825a13f26526e98c1a3687bed7ef7ecf27ba6c19c13266403be44d59"
+                                  },
+                                  "keytype": "ed25519"
+                                }
+                              },
+                              "expiry": "2027-01-01T18:11:03Z",
+                              "contract": {
+                                "kind": "eligible-records",
+                                "input_sha256": "4c6bb6235759d4983f1b450eb36e87adb01604d7add3c3213a8e0ca651e28398",
+                                "parameters": {
+                                  "minimum": 7
+                                },
+                                "version": 1,
+                                "transaction": "peer-smoke"
+                              }
+                            },
+                            "version": "oc-portable-v1",
+                            "transaction": "peer-smoke"
+                          },
+                          "profile": "oc-portable-v1"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "id": "1e5f0ae7-806c-4cb3-99f2-5006cac238fd",
+        "jsonrpc": "2.0"
+      },
+      "result": {
+        "receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJidXllci1hIiwidHJhbnNhY3Rpb24iOiJwZWVyLXNtb2tlIiwiY29udHJhY3Rfc2hhMjU2IjoiNWFhYzY3ZWFiYjg4OWY1NTRmMDk3YWZhYTkzOTFjMWRlOGQ5N2ExMmU3ZjNiYmFhNDg3NTA1Y2YyN2JiY2YyNiIsImdyYW50X3NoYTI1NiI6IjI3MDIwMjE4YjE4ZDA1YTA5MzgyNzYyNTlkNDFhOGQyMzMzY2I1MDYyODcyNjg3MmFkNGIyODVhZTliZjBlZjYiLCJpYXQiOjE3OTg3NDA2NjYsIm5iZiI6MTc5ODc0MDY2NiwiZXhwIjoxNzk4NzQwOTY2fQ.X404ewMbj4DyQU4bVyavUsgd_xgQo1qGMtTqVeJvsbaeuGyt3gkJHzgNW8yhMceqZaBMNV2wtqVgBefhW-_rCA",
+        "replayed": false,
+        "state": "committed"
+      }
+    },
+    "exec": {
+      "request": {
+        "jsonrpc": "2.0",
+        "id": "7c4ebe4b-4f7e-477a-aa05-a14924a4b5f5",
+        "method": "SendMessage",
+        "params": {
+          "message": {
+            "messageId": "peer-smoke-node-execute",
+            "role": "ROLE_USER",
+            "parts": [
+              {
+                "data": {
+                  "op": "execute",
+                  "payload": {
+                    "package": {
+                      "profile": "oc-portable-v1",
+                      "contract": {
+                        "version": "oc-portable-v1",
+                        "transaction": "peer-smoke",
+                        "service": "eligible-records",
+                        "price_minor": 200,
+                        "currency": "CAD",
+                        "buyer": "buyer-a",
+                        "accepted": {
+                          "contract": {
+                            "version": 1,
+                            "transaction": "peer-smoke",
+                            "kind": "eligible-records",
+                            "input_sha256": "4c6bb6235759d4983f1b450eb36e87adb01604d7add3c3213a8e0ca651e28398",
+                            "parameters": {
+                              "minimum": 7
+                            }
+                          },
+                          "keys": {
+                            "owner": {
+                              "keyid": "8b69b9e243beafce37852a6e7954d44f7a056db021fc1e32e4b9e0759e18755b",
+                              "keytype": "ed25519",
+                              "scheme": "ed25519",
+                              "keyval": {
+                                "public": "b3825940e60e596ec7a82cf4111b6b7b75a363edfb9504bd871c048acdd1da01"
+                              }
+                            },
+                            "provider": {
+                              "keyid": "bb140e8c5df5a6dbd5ce65b082d2afd99269500f3ec2d54554f6cc15e265dba1",
+                              "keytype": "ed25519",
+                              "scheme": "ed25519",
+                              "keyval": {
+                                "public": "e6a00b4d7317223c50f14613a444f36f28c18d91f23749f862666cfeb0058df1"
+                              }
+                            },
+                            "witness": {
+                              "keyid": "ff8a337208eb6d4afc4385b18dd402d14e2ece2d07ee98e23c73f29a5cd01540",
+                              "keytype": "ed25519",
+                              "scheme": "ed25519",
+                              "keyval": {
+                                "public": "d6c479c6825a13f26526e98c1a3687bed7ef7ecf27ba6c19c13266403be44d59"
+                              }
+                            }
+                          },
+                          "expiry": "2027-01-01T18:11:03Z"
+                        }
+                      },
+                      "grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImJ1eWVyLWEiLCJpYXQiOjE3OTg3NDA2NjMsIm5iZiI6MTc5ODc0MDY2MywiZXhwIjoxNzk4NzQwOTYzLCJqdGkiOiJvbmUiLCJhdXRob3JpemF0aW9uX2RldGFpbHMiOlt7InR5cGUiOiJodHRwczovL2V4YW1wbGUuaW52YWxpZC9vdXRjb21lL2NvbW1pdG1lbnQvdjEiLCJsb2NhdGlvbnMiOlsiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiXSwiYWN0aW9ucyI6WyJjb21taXQiLCJleGVjdXRlIl0sImlkZW50aWZpZXIiOiJwZWVyLXNtb2tlIiwidGVybXNfc2hhMjU2IjoiNWFhYzY3ZWFiYjg4OWY1NTRmMDk3YWZhYTkzOTFjMWRlOGQ5N2ExMmU3ZjNiYmFhNDg3NTA1Y2YyN2JiY2YyNiIsImN1cnJlbmN5IjoiQ0FEIiwibWF4X21pbm9yIjoyMDB9XX0.jjEIq2XA2_OAgNPC6RYsxyM6cvlLol3NHPabupsOZjCMhF1E0cbCc3nv9IPGrl8jQPMZZaJdH0iV6BNb3ey0Bg",
+                      "receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJidXllci1hIiwidHJhbnNhY3Rpb24iOiJwZWVyLXNtb2tlIiwiY29udHJhY3Rfc2hhMjU2IjoiNWFhYzY3ZWFiYjg4OWY1NTRmMDk3YWZhYTkzOTFjMWRlOGQ5N2ExMmU3ZjNiYmFhNDg3NTA1Y2YyN2JiY2YyNiIsImdyYW50X3NoYTI1NiI6IjI3MDIwMjE4YjE4ZDA1YTA5MzgyNzYyNTlkNDFhOGQyMzMzY2I1MDYyODcyNjg3MmFkNGIyODVhZTliZjBlZjYiLCJpYXQiOjE3OTg3NDA2NjYsIm5iZiI6MTc5ODc0MDY2NiwiZXhwIjoxNzk4NzQwOTY2fQ.X404ewMbj4DyQU4bVyavUsgd_xgQo1qGMtTqVeJvsbaeuGyt3gkJHzgNW8yhMceqZaBMNV2wtqVgBefhW-_rCA"
+                    }
+                  },
+                  "document": {
+                    "records": [
+                      {
+                        "id": "a",
+                        "score": 9
+                      },
+                      {
+                        "id": "b",
+                        "score": 1
+                      }
+                    ]
+                  },
+                  "mode": "valid"
+                }
+              }
+            ]
+          },
+          "configuration": {
+            "acceptedOutputModes": [
+              "application/json"
+            ]
+          }
+        }
+      },
+      "response": {
+        "result": {
+          "task": {
+            "id": "01b6d689-9ff2-4c68-9ff8-c1f733369b4e",
+            "contextId": "82b315c9-e4d9-4b4f-b481-058578bb4d46",
+            "status": {
+              "state": "TASK_STATE_COMPLETED",
+              "timestamp": "2026-12-31T18:11:07.176650Z"
+            },
+            "artifacts": [
+              {
+                "artifactId": "e07e7d3f-efd8-4b03-a84d-dd1afb448439",
+                "name": "record",
+                "parts": [
+                  {
+                    "data": {
+                      "link": {
+                        "payloadType": "application/vnd.in-toto+json",
+                        "payload": "eyJfdHlwZSI6ICJsaW5rIiwgImJ5cHJvZHVjdHMiOiB7InJldHVybi12YWx1ZSI6IDAsICJzdGRlcnIiOiAiIiwgInN0ZG91dCI6ICIifSwgImNvbW1hbmQiOiBbInB5dGhvbjMiLCAiLUIiLCAicm9sZS5weSIsICJwcm92aWRlciIsICJ2YWxpZCJdLCAiZW52aXJvbm1lbnQiOiB7fSwgIm1hdGVyaWFscyI6IHsiY29udHJhY3QuanNvbiI6IHsic2hhMjU2IjogIjE4MmVkMmM2Njc3ZjU0NzE4ZDBmYTdmZmUzM2E4ZWM2YWE5MzhiNWQzNTZhZTUyMTFiMjY1YzM2MWU0ZDgwYzAifSwgImlucHV0Lmpzb24iOiB7InNoYTI1NiI6ICI0YzZiYjYyMzU3NTlkNDk4M2YxYjQ1MGViMzZlODdhZGIwMTYwNGQ3YWRkM2MzMjEzYThlMGNhNjUxZTI4Mzk4In19LCAibmFtZSI6ICJkZWxpdmVyIiwgInByb2R1Y3RzIjogeyJyZXN1bHQuanNvbiI6IHsic2hhMjU2IjogIjcyY2RkNzVhYjA5ZTVmMDZmZGM5OTE3NzY0ZGNiMzA5ZTdlMDdmNGExODBmNTVmNWZhNzJlNDYzYTM3MTI3OTIifX19",
+                        "signatures": [
+                          {
+                            "keyid": "bb140e8c5df5a6dbd5ce65b082d2afd99269500f3ec2d54554f6cc15e265dba1",
+                            "sig": "kZj5SF2Ds3OJeA8/U0mywt0tV9LpgUvGfaZ9OjfoKXYByyY/6m+FsHDeCMNEHX6WosJLtGpjWV4QBUo8TGuHAQ=="
+                          }
+                        ]
+                      },
+                      "result": {
+                        "ids": [
+                          "a"
+                        ]
+                      },
+                      "replayed": false,
+                      "state": "done"
+                    }
+                  }
+                ]
+              }
+            ],
+            "history": [
+              {
+                "messageId": "peer-smoke-node-execute",
+                "contextId": "82b315c9-e4d9-4b4f-b481-058578bb4d46",
+                "taskId": "01b6d689-9ff2-4c68-9ff8-c1f733369b4e",
+                "role": "ROLE_USER",
+                "parts": [
+                  {
+                    "data": {
+                      "op": "execute",
+                      "payload": {
+                        "package": {
+                          "grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImJ1eWVyLWEiLCJpYXQiOjE3OTg3NDA2NjMsIm5iZiI6MTc5ODc0MDY2MywiZXhwIjoxNzk4NzQwOTYzLCJqdGkiOiJvbmUiLCJhdXRob3JpemF0aW9uX2RldGFpbHMiOlt7InR5cGUiOiJodHRwczovL2V4YW1wbGUuaW52YWxpZC9vdXRjb21lL2NvbW1pdG1lbnQvdjEiLCJsb2NhdGlvbnMiOlsiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiXSwiYWN0aW9ucyI6WyJjb21taXQiLCJleGVjdXRlIl0sImlkZW50aWZpZXIiOiJwZWVyLXNtb2tlIiwidGVybXNfc2hhMjU2IjoiNWFhYzY3ZWFiYjg4OWY1NTRmMDk3YWZhYTkzOTFjMWRlOGQ5N2ExMmU3ZjNiYmFhNDg3NTA1Y2YyN2JiY2YyNiIsImN1cnJlbmN5IjoiQ0FEIiwibWF4X21pbm9yIjoyMDB9XX0.jjEIq2XA2_OAgNPC6RYsxyM6cvlLol3NHPabupsOZjCMhF1E0cbCc3nv9IPGrl8jQPMZZaJdH0iV6BNb3ey0Bg",
+                          "receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJidXllci1hIiwidHJhbnNhY3Rpb24iOiJwZWVyLXNtb2tlIiwiY29udHJhY3Rfc2hhMjU2IjoiNWFhYzY3ZWFiYjg4OWY1NTRmMDk3YWZhYTkzOTFjMWRlOGQ5N2ExMmU3ZjNiYmFhNDg3NTA1Y2YyN2JiY2YyNiIsImdyYW50X3NoYTI1NiI6IjI3MDIwMjE4YjE4ZDA1YTA5MzgyNzYyNTlkNDFhOGQyMzMzY2I1MDYyODcyNjg3MmFkNGIyODVhZTliZjBlZjYiLCJpYXQiOjE3OTg3NDA2NjYsIm5iZiI6MTc5ODc0MDY2NiwiZXhwIjoxNzk4NzQwOTY2fQ.X404ewMbj4DyQU4bVyavUsgd_xgQo1qGMtTqVeJvsbaeuGyt3gkJHzgNW8yhMceqZaBMNV2wtqVgBefhW-_rCA",
+                          "contract": {
+                            "price_minor": 200,
+                            "buyer": "buyer-a",
+                            "currency": "CAD",
+                            "service": "eligible-records",
+                            "accepted": {
+                              "keys": {
+                                "provider": {
+                                  "keyid": "bb140e8c5df5a6dbd5ce65b082d2afd99269500f3ec2d54554f6cc15e265dba1",
+                                  "scheme": "ed25519",
+                                  "keyval": {
+                                    "public": "e6a00b4d7317223c50f14613a444f36f28c18d91f23749f862666cfeb0058df1"
+                                  },
+                                  "keytype": "ed25519"
+                                },
+                                "owner": {
+                                  "keyid": "8b69b9e243beafce37852a6e7954d44f7a056db021fc1e32e4b9e0759e18755b",
+                                  "scheme": "ed25519",
+                                  "keyval": {
+                                    "public": "b3825940e60e596ec7a82cf4111b6b7b75a363edfb9504bd871c048acdd1da01"
+                                  },
+                                  "keytype": "ed25519"
+                                },
+                                "witness": {
+                                  "keyid": "ff8a337208eb6d4afc4385b18dd402d14e2ece2d07ee98e23c73f29a5cd01540",
+                                  "scheme": "ed25519",
+                                  "keyval": {
+                                    "public": "d6c479c6825a13f26526e98c1a3687bed7ef7ecf27ba6c19c13266403be44d59"
+                                  },
+                                  "keytype": "ed25519"
+                                }
+                              },
+                              "expiry": "2027-01-01T18:11:03Z",
+                              "contract": {
+                                "kind": "eligible-records",
+                                "input_sha256": "4c6bb6235759d4983f1b450eb36e87adb01604d7add3c3213a8e0ca651e28398",
+                                "parameters": {
+                                  "minimum": 7
+                                },
+                                "version": 1,
+                                "transaction": "peer-smoke"
+                              }
+                            },
+                            "version": "oc-portable-v1",
+                            "transaction": "peer-smoke"
+                          },
+                          "profile": "oc-portable-v1"
+                        }
+                      },
+                      "mode": "valid",
+                      "document": {
+                        "records": [
+                          {
+                            "score": 9,
+                            "id": "a"
+                          },
+                          {
+                            "score": 1,
+                            "id": "b"
+                          }
+                        ]
+                      }
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "id": "7c4ebe4b-4f7e-477a-aa05-a14924a4b5f5",
+        "jsonrpc": "2.0"
+      },
+      "result": {
+        "link": {
+          "payloadType": "application/vnd.in-toto+json",
+          "payload": "eyJfdHlwZSI6ICJsaW5rIiwgImJ5cHJvZHVjdHMiOiB7InJldHVybi12YWx1ZSI6IDAsICJzdGRlcnIiOiAiIiwgInN0ZG91dCI6ICIifSwgImNvbW1hbmQiOiBbInB5dGhvbjMiLCAiLUIiLCAicm9sZS5weSIsICJwcm92aWRlciIsICJ2YWxpZCJdLCAiZW52aXJvbm1lbnQiOiB7fSwgIm1hdGVyaWFscyI6IHsiY29udHJhY3QuanNvbiI6IHsic2hhMjU2IjogIjE4MmVkMmM2Njc3ZjU0NzE4ZDBmYTdmZmUzM2E4ZWM2YWE5MzhiNWQzNTZhZTUyMTFiMjY1YzM2MWU0ZDgwYzAifSwgImlucHV0Lmpzb24iOiB7InNoYTI1NiI6ICI0YzZiYjYyMzU3NTlkNDk4M2YxYjQ1MGViMzZlODdhZGIwMTYwNGQ3YWRkM2MzMjEzYThlMGNhNjUxZTI4Mzk4In19LCAibmFtZSI6ICJkZWxpdmVyIiwgInByb2R1Y3RzIjogeyJyZXN1bHQuanNvbiI6IHsic2hhMjU2IjogIjcyY2RkNzVhYjA5ZTVmMDZmZGM5OTE3NzY0ZGNiMzA5ZTdlMDdmNGExODBmNTVmNWZhNzJlNDYzYTM3MTI3OTIifX19",
+          "signatures": [
+            {
+              "keyid": "bb140e8c5df5a6dbd5ce65b082d2afd99269500f3ec2d54554f6cc15e265dba1",
+              "sig": "kZj5SF2Ds3OJeA8/U0mywt0tV9LpgUvGfaZ9OjfoKXYByyY/6m+FsHDeCMNEHX6WosJLtGpjWV4QBUo8TGuHAQ=="
+            }
+          ]
+        },
+        "result": {
+          "ids": [
+            "a"
+          ]
+        },
+        "replayed": false,
+        "state": "done"
+      }
+    },
+    "client": "Node independent JSON-RPC"
+  },
+  "assessment": {
+    "version": 1,
+    "enforcement": "approve",
+    "evidence_binding": "valid",
+    "fulfillment": "verified-met",
+    "witness_claim": "consistent",
+    "reason": "existing full in-toto verifier approved"
+  },
+  "evidence": {
+    "files": {
+      "verdict.json": {
+        "contract_sha256": "182ed2c6677f54718d0fa7ffe33a8ec6aa938b5d356ae5211b265c361e4d80c0",
+        "decision": "met",
+        "input_sha256": "4c6bb6235759d4983f1b450eb36e87adb01604d7add3c3213a8e0ca651e28398",
+        "result_sha256": "72cdd75ab09e5f06fdc9917764dcb309e7e07f4a180f55f5fa72e463a3712792"
+      },
+      "observe.ff8a3372.link": {
+        "payload": "eyJfdHlwZSI6ICJsaW5rIiwgImJ5cHJvZHVjdHMiOiB7InJldHVybi12YWx1ZSI6IDAsICJzdGRlcnIiOiAiIiwgInN0ZG91dCI6ICIifSwgImNvbW1hbmQiOiBbInB5dGhvbjMiLCAiLUIiLCAicm9sZS5weSIsICJ3aXRuZXNzIiwgInZhbGlkIl0sICJlbnZpcm9ubWVudCI6IHt9LCAibWF0ZXJpYWxzIjogeyJjb250cmFjdC5qc29uIjogeyJzaGEyNTYiOiAiMTgyZWQyYzY2NzdmNTQ3MThkMGZhN2ZmZTMzYThlYzZhYTkzOGI1ZDM1NmFlNTIxMWIyNjVjMzYxZTRkODBjMCJ9LCAiaW5wdXQuanNvbiI6IHsic2hhMjU2IjogIjRjNmJiNjIzNTc1OWQ0OTgzZjFiNDUwZWIzNmU4N2FkYjAxNjA0ZDdhZGQzYzMyMTNhOGUwY2E2NTFlMjgzOTgifSwgInJlc3VsdC5qc29uIjogeyJzaGEyNTYiOiAiNzJjZGQ3NWFiMDllNWYwNmZkYzk5MTc3NjRkY2IzMDllN2UwN2Y0YTE4MGY1NWY1ZmE3MmU0NjNhMzcxMjc5MiJ9fSwgIm5hbWUiOiAib2JzZXJ2ZSIsICJwcm9kdWN0cyI6IHsidmVyZGljdC5qc29uIjogeyJzaGEyNTYiOiAiZjQ3ODA2NzYxYmNkYzZmNzYxNmI5Mjc5NjgwMjQzYTJiMjAzMmI0ZWVhZGNjNDA4OWUzNDk2OTAwYWNiN2VhZSJ9fX0=",
+        "payloadType": "application/vnd.in-toto+json",
+        "signatures": [
+          {
+            "keyid": "ff8a337208eb6d4afc4385b18dd402d14e2ece2d07ee98e23c73f29a5cd01540",
+            "sig": "Vet4rHjiMfR0FEgqoBhRoQ7qHdmNOX8q3bdI2GbiRaZpKBgJXz82XcPF3RFCv6Sqs08OiVCQCzKAvdS8cF/EDQ=="
+          }
+        ]
+      },
+      "deliver.bb140e8c.link": {
+        "payloadType": "application/vnd.in-toto+json",
+        "payload": "eyJfdHlwZSI6ICJsaW5rIiwgImJ5cHJvZHVjdHMiOiB7InJldHVybi12YWx1ZSI6IDAsICJzdGRlcnIiOiAiIiwgInN0ZG91dCI6ICIifSwgImNvbW1hbmQiOiBbInB5dGhvbjMiLCAiLUIiLCAicm9sZS5weSIsICJwcm92aWRlciIsICJ2YWxpZCJdLCAiZW52aXJvbm1lbnQiOiB7fSwgIm1hdGVyaWFscyI6IHsiY29udHJhY3QuanNvbiI6IHsic2hhMjU2IjogIjE4MmVkMmM2Njc3ZjU0NzE4ZDBmYTdmZmUzM2E4ZWM2YWE5MzhiNWQzNTZhZTUyMTFiMjY1YzM2MWU0ZDgwYzAifSwgImlucHV0Lmpzb24iOiB7InNoYTI1NiI6ICI0YzZiYjYyMzU3NTlkNDk4M2YxYjQ1MGViMzZlODdhZGIwMTYwNGQ3YWRkM2MzMjEzYThlMGNhNjUxZTI4Mzk4In19LCAibmFtZSI6ICJkZWxpdmVyIiwgInByb2R1Y3RzIjogeyJyZXN1bHQuanNvbiI6IHsic2hhMjU2IjogIjcyY2RkNzVhYjA5ZTVmMDZmZGM5OTE3NzY0ZGNiMzA5ZTdlMDdmNGExODBmNTVmNWZhNzJlNDYzYTM3MTI3OTIifX19",
+        "signatures": [
+          {
+            "keyid": "bb140e8c5df5a6dbd5ce65b082d2afd99269500f3ec2d54554f6cc15e265dba1",
+            "sig": "kZj5SF2Ds3OJeA8/U0mywt0tV9LpgUvGfaZ9OjfoKXYByyY/6m+FsHDeCMNEHX6WosJLtGpjWV4QBUo8TGuHAQ=="
+          }
+        ]
+      },
+      "layout.json": {
+        "payload": "eyJfdHlwZSI6ICJsYXlvdXQiLCAiZXhwaXJlcyI6ICIyMDI3LTAxLTAxVDE4OjExOjAzWiIsICJpbnNwZWN0IjogW3siX3R5cGUiOiAiaW5zcGVjdGlvbiIsICJleHBlY3RlZF9tYXRlcmlhbHMiOiBbWyJSRVFVSVJFIiwgImNvbnRyYWN0Lmpzb24iXSwgWyJSRVFVSVJFIiwgImlucHV0Lmpzb24iXSwgWyJSRVFVSVJFIiwgInJlc3VsdC5qc29uIl0sIFsiUkVRVUlSRSIsICJ2ZXJkaWN0Lmpzb24iXSwgWyJNQVRDSCIsICJjb250cmFjdC5qc29uIiwgIldJVEgiLCAiTUFURVJJQUxTIiwgIkZST00iLCAib2JzZXJ2ZSJdLCBbIk1BVENIIiwgImlucHV0Lmpzb24iLCAiV0lUSCIsICJNQVRFUklBTFMiLCAiRlJPTSIsICJvYnNlcnZlIl0sIFsiTUFUQ0giLCAicmVzdWx0Lmpzb24iLCAiV0lUSCIsICJNQVRFUklBTFMiLCAiRlJPTSIsICJvYnNlcnZlIl0sIFsiTUFUQ0giLCAidmVyZGljdC5qc29uIiwgIldJVEgiLCAiUFJPRFVDVFMiLCAiRlJPTSIsICJvYnNlcnZlIl0sIFsiQUxMT1ciLCAiaW5zcGVjdGlvbi5weSJdLCBbIkRJU0FMTE9XIiwgIioiXV0sICJleHBlY3RlZF9wcm9kdWN0cyI6IFtdLCAibmFtZSI6ICJjb250cmFjdC1jaGVjayIsICJydW4iOiBbInB5dGhvbjMiLCAiLUIiLCAiaW5zcGVjdGlvbi5weSIsICIxODJlZDJjNjY3N2Y1NDcxOGQwZmE3ZmZlMzNhOGVjNmFhOTM4YjVkMzU2YWU1MjExYjI2NWMzNjFlNGQ4MGMwIl19XSwgImtleXMiOiB7ImJiMTQwZThjNWRmNWE2ZGJkNWNlNjViMDgyZDJhZmQ5OTI2OTUwMGYzZWMyZDU0NTU0ZjZjYzE1ZTI2NWRiYTEiOiB7ImtleWlkIjogImJiMTQwZThjNWRmNWE2ZGJkNWNlNjViMDgyZDJhZmQ5OTI2OTUwMGYzZWMyZDU0NTU0ZjZjYzE1ZTI2NWRiYTEiLCAia2V5dHlwZSI6ICJlZDI1NTE5IiwgImtleXZhbCI6IHsicHVibGljIjogImU2YTAwYjRkNzMxNzIyM2M1MGYxNDYxM2E0NDRmMzZmMjhjMThkOTFmMjM3NDlmODYyNjY2Y2ZlYjAwNThkZjEifSwgInNjaGVtZSI6ICJlZDI1NTE5In0sICJmZjhhMzM3MjA4ZWI2ZDRhZmM0Mzg1YjE4ZGQ0MDJkMTRlMmVjZTJkMDdlZTk4ZTIzYzczZjI5YTVjZDAxNTQwIjogeyJrZXlpZCI6ICJmZjhhMzM3MjA4ZWI2ZDRhZmM0Mzg1YjE4ZGQ0MDJkMTRlMmVjZTJkMDdlZTk4ZTIzYzczZjI5YTVjZDAxNTQwIiwgImtleXR5cGUiOiAiZWQyNTUxOSIsICJrZXl2YWwiOiB7InB1YmxpYyI6ICJkNmM0NzljNjgyNWExM2YyNjUyNmU5OGMxYTM2ODdiZWQ3ZWY3ZWNmMjdiYTZjMTljMTMyNjY0MDNiZTQ0ZDU5In0sICJzY2hlbWUiOiAiZWQyNTUxOSJ9fSwgInJlYWRtZSI6ICJPdXRjb21lIENvbW1vbnMgdHlwZWQgY29udHJhY3Q6IDE4MmVkMmM2Njc3ZjU0NzE4ZDBmYTdmZmUzM2E4ZWM2YWE5MzhiNWQzNTZhZTUyMTFiMjY1YzM2MWU0ZDgwYzAiLCAic3RlcHMiOiBbeyJfdHlwZSI6ICJzdGVwIiwgImV4cGVjdGVkX2NvbW1hbmQiOiBbXSwgImV4cGVjdGVkX21hdGVyaWFscyI6IFtbIlJFUVVJUkUiLCAiY29udHJhY3QuanNvbiJdLCBbIlJFUVVJUkUiLCAiaW5wdXQuanNvbiJdLCBbIkFMTE9XIiwgImNvbnRyYWN0Lmpzb24iXSwgWyJBTExPVyIsICJpbnB1dC5qc29uIl0sIFsiRElTQUxMT1ciLCAiKiJdXSwgImV4cGVjdGVkX3Byb2R1Y3RzIjogW1siUkVRVUlSRSIsICJyZXN1bHQuanNvbiJdLCBbIkFMTE9XIiwgInJlc3VsdC5qc29uIl0sIFsiRElTQUxMT1ciLCAiKiJdXSwgIm5hbWUiOiAiZGVsaXZlciIsICJwdWJrZXlzIjogWyJiYjE0MGU4YzVkZjVhNmRiZDVjZTY1YjA4MmQyYWZkOTkyNjk1MDBmM2VjMmQ1NDU1NGY2Y2MxNWUyNjVkYmExIl0sICJ0aHJlc2hvbGQiOiAxfSwgeyJfdHlwZSI6ICJzdGVwIiwgImV4cGVjdGVkX2NvbW1hbmQiOiBbXSwgImV4cGVjdGVkX21hdGVyaWFscyI6IFtbIlJFUVVJUkUiLCAiY29udHJhY3QuanNvbiJdLCBbIlJFUVVJUkUiLCAiaW5wdXQuanNvbiJdLCBbIlJFUVVJUkUiLCAicmVzdWx0Lmpzb24iXSwgWyJNQVRDSCIsICJjb250cmFjdC5qc29uIiwgIldJVEgiLCAiTUFURVJJQUxTIiwgIkZST00iLCAiZGVsaXZlciJdLCBbIk1BVENIIiwgImlucHV0Lmpzb24iLCAiV0lUSCIsICJNQVRFUklBTFMiLCAiRlJPTSIsICJkZWxpdmVyIl0sIFsiTUFUQ0giLCAicmVzdWx0Lmpzb24iLCAiV0lUSCIsICJQUk9EVUNUUyIsICJGUk9NIiwgImRlbGl2ZXIiXSwgWyJESVNBTExPVyIsICIqIl1dLCAiZXhwZWN0ZWRfcHJvZHVjdHMiOiBbWyJSRVFVSVJFIiwgInZlcmRpY3QuanNvbiJdLCBbIkFMTE9XIiwgInZlcmRpY3QuanNvbiJdLCBbIkRJU0FMTE9XIiwgIioiXV0sICJuYW1lIjogIm9ic2VydmUiLCAicHVia2V5cyI6IFsiZmY4YTMzNzIwOGViNmQ0YWZjNDM4NWIxOGRkNDAyZDE0ZTJlY2UyZDA3ZWU5OGUyM2M3M2YyOWE1Y2QwMTU0MCJdLCAidGhyZXNob2xkIjogMX1dfQ==",
+        "payloadType": "application/vnd.in-toto+json",
+        "signatures": [
+          {
+            "keyid": "8b69b9e243beafce37852a6e7954d44f7a056db021fc1e32e4b9e0759e18755b",
+            "sig": "tvCEY6TYriVK4i3iXtwsCxu8ieSWchmAEXypZJCgHVTraqoUhy98sIWzwzb+wDfwxEXmk/HGc7q3n1Q1qalBDw=="
+          }
+        ]
+      },
+      "result.json": {
+        "ids": [
+          "a"
+        ]
+      },
+      "input.json": {
+        "records": [
+          {
+            "id": "a",
+            "score": 9
+          },
+          {
+            "id": "b",
+            "score": 1
+          }
+        ]
+      },
+      "contract.json": {
+        "input_sha256": "4c6bb6235759d4983f1b450eb36e87adb01604d7add3c3213a8e0ca651e28398",
+        "kind": "eligible-records",
+        "parameters": {
+          "minimum": 7
+        },
+        "transaction": "peer-smoke",
+        "version": 1
+      }
+    },
+    "witness_http_paths": [
+      "GET /contract.json HTTP/1.1",
+      "GET /input.json HTTP/1.1",
+      "GET /result.json HTTP/1.1"
+    ]
+  },
+  "contract": {
+    "version": "oc-portable-v1",
+    "transaction": "peer-smoke",
+    "service": "eligible-records",
+    "price_minor": 200,
+    "currency": "CAD",
+    "buyer": "buyer-a",
+    "accepted": {
+      "contract": {
+        "version": 1,
+        "transaction": "peer-smoke",
+        "kind": "eligible-records",
+        "input_sha256": "4c6bb6235759d4983f1b450eb36e87adb01604d7add3c3213a8e0ca651e28398",
+        "parameters": {
+          "minimum": 7
+        }
+      },
+      "keys": {
+        "owner": {
+          "keyid": "8b69b9e243beafce37852a6e7954d44f7a056db021fc1e32e4b9e0759e18755b",
+          "keytype": "ed25519",
+          "scheme": "ed25519",
+          "keyval": {
+            "public": "b3825940e60e596ec7a82cf4111b6b7b75a363edfb9504bd871c048acdd1da01"
+          }
+        },
+        "provider": {
+          "keyid": "bb140e8c5df5a6dbd5ce65b082d2afd99269500f3ec2d54554f6cc15e265dba1",
+          "keytype": "ed25519",
+          "scheme": "ed25519",
+          "keyval": {
+            "public": "e6a00b4d7317223c50f14613a444f36f28c18d91f23749f862666cfeb0058df1"
+          }
+        },
+        "witness": {
+          "keyid": "ff8a337208eb6d4afc4385b18dd402d14e2ece2d07ee98e23c73f29a5cd01540",
+          "keytype": "ed25519",
+          "scheme": "ed25519",
+          "keyval": {
+            "public": "d6c479c6825a13f26526e98c1a3687bed7ef7ecf27ba6c19c13266403be44d59"
+          }
+        }
+      },
+      "expiry": "2027-01-01T18:11:03Z"
+    }
+  },
+  "authority_public": "402471882ad0b89252484f7c777e9d83a9148e3dd7c750215eb2081e004f71ea",
+  "merchant_public": "c01dc3875e886730e09730502b1d07c02be0478f79e7f139f4a22c54d4def741"
+}

@@ -1,0 +1,27 @@
+{
+  "baseline": "direct",
+  "candidate": "envelope",
+  "conditions": [
+    "eligible-records",
+    "bounded-allocation"
+  ],
+  "deterministic": true,
+  "gate": {
+    "condition": "eligible-records",
+    "max_deferrals": 1,
+    "max_false_approvals": 0,
+    "max_false_rejections": 0,
+    "min_correct": 12,
+    "policy": "envelope"
+  },
+  "generator": "python research-design/EXP-042-v1/run.py --output NEW_DIR",
+  "inputs": "Two bounded digital predicates, twelve fault/control modes, two packaging styles, three seeded inputs each. Actual local A2A and MCP processes, signed exact commitment and external witness bytes.",
+  "model_settings": "No AI model; actual A2A SDK 1.4.1, MCP 2.4.1, rfc8785 0.1.4, PyJWT 2.15.1, in-toto 3.1.0.",
+  "repeats": 3,
+  "seeds": [
+    4200,
+    4201,
+    4202
+  ],
+  "uncertainty_method": "Constructed matched grid; descriptive wire byte counts only, no inference to a population or deployment. Local pre-scoring source hash preserved, source commit created after full execution."
+}

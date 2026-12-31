@@ -20,6 +20,10 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 [**Prior-art fit-gap findings**](https://wizzacx.github.io/outcome-lab/update-standards-2026-12-31.html) · [Independent operator test kit](research-design/EXP-041-v1/README.md)
 
+## Integrated standards-backed lifecycle (EXP-042)
+
+The new bounded local study compares a strong direct composition using actual A2A/MCP, RAR-shaped authority, JCS, durable merchant/receiver commitment and full in-toto verification with a portable envelope over the same controls. Both reach equivalent outcomes. The wrapper adds bytes rather than a demonstrated capability. [Case study](case-studies/EXP-042-v1/index.md) · [Run it yourself](research-design/EXP-042-v1/README.md).
+
 ## Adversarial commitment test (EXP-038)
 
 A user grant is not merchant acceptance. The hardened local HTTP kernel checks both distinct signed tokens, binds their exact transaction, terms and delegation, and commits durable state before acknowledging. The regression test runs overlapping competing merchant and receiver requests alongside unauthorized direct calls. [Case study](case-studies/EXP-038-v1/index.md) · [Frozen test design](research-design/EXP-038-v1/PLAN.md) · [Reproduce](infrastructure/README.md#closed-commitment-kernel)

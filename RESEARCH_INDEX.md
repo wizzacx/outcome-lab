@@ -13,3 +13,4 @@ Historical EXP-001–030 are retrospective records with partial artifact evidenc
 - [EXP-037-v1 — Model backed agencies on official SDKs expose a budget authorization failure](case-studies/EXP-037-v1/index.md): review
 - [EXP-038-v1 — Close the merchant commitment and receiver authorization boundary](case-studies/EXP-038-v1/index.md): passed-under-model
 - [EXP-039-v1 — Contract derived digital fulfillment with the existing in toto verifier](case-studies/EXP-039-v1/index.md): passed-under-model
+- [EXP-042-v1 — Integrated digital lifecycle using existing standards and a portable envelope](case-studies/EXP-042-v1/index.md): passed-under-model

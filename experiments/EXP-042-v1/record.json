@@ -1,0 +1,46 @@
+{
+  "assumptions": "Test authority and merchant keys are separately generated and pinned to resource and buyer. The receiver role is trusted to run only the local supported predicates; the witness has separate signing material and retrieves evidence without querying the receiver database. All roles share a host administrator.",
+  "date": "2026-12-31",
+  "design_commit": "6b5dcb5df248baf7999daf242129150a03571446",
+  "hypothesis": "Both direct composition and portable packaging should enforce equivalent safe commitment and contract-derived fulfillment checks. A common wrapper alone should not be presumed foundational.",
+  "id": "EXP-042",
+  "input_file": "fixtures.json",
+  "limitations": "One host and one test administrator with distinct role keys and processes. Both profiles share the same implemented service and verifier; the separate Node client smoke is unscored. Only bounded digital service predicates, not physical reservation, pickup, paid transaction, actual OAuth deployment, full SDK conformance or independent business trust. No distributional or latency advantage inferred. Request bytes are body sizes only, not transport overhead or integration effort. Identical study-controlled answers and fixtures do not imply arbitrary policy semantics are solved. No public preregistration; the local source snapshot was hashed before execution.",
+  "method": "Run actual loopback merchant and receiver SDK processes under separately generated keys. Match two digital service predicates and fault cases across both packaging styles. Check canonical authority against the outer contract, persist the exact merchant choice before return, independently verify proof at the receiver, run the actual provider role and record signed delivery bytes. A separate witness obtains buyer input and delivered bytes across separate HTTP sources; full signed layout verification independently checks the predicate against the agreed contract. Reconcile recorded SDK request and response data, signature bindings, effect rows and witness observations. Record pre-scoring local source hashes; commit exact source after execution.",
+  "next_hypothesis": "Test separate independently administered business implementations, actual time bound reservation with distinct evidence of uptake, revocation and real interruption, portable business document mapping and independently verified transparency service receipts. Compare integration effort and independent interpretations against existing compositions.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Does a common envelope add a correctness advantage over a competent direct composition of established transaction and evidence controls?",
+  "references": [
+    {
+      "title": "OAuth Rich Authorization Requests",
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.html"
+    },
+    {
+      "title": "JSON Canonicalization Scheme",
+      "url": "https://www.rfc-editor.org/rfc/rfc8785.html"
+    },
+    {
+      "title": "JWT Best Current Practices",
+      "url": "https://www.rfc-editor.org/rfc/rfc8725.html"
+    },
+    {
+      "title": "A2A Python SDK",
+      "url": "https://github.com/a2aproject/a2a-python"
+    },
+    {
+      "title": "MCP Python SDK",
+      "url": "https://github.com/modelcontextprotocol/python-sdk"
+    },
+    {
+      "title": "in-toto specification",
+      "url": "https://in-toto.io/docs/specs/"
+    }
+  ],
+  "related_work": "Rich Authorization Requests provide structured permission context. JSON Canonicalization Scheme defines deterministic bytes. JWT best practices define explicit token types and scoped validation. Agent-to-Agent and MCP convey tasks and tools; in toto supports signed links and verified artifact policies. The baseline is a direct composition with the same safeguards, not task completion or an inferior security control. The candidate changes packaging rather than cryptography.",
+  "revision": 1,
+  "run_command": "python -m pip install -r research-design/EXP-042-v1/requirements.txt; python research-design/EXP-042-v1/run.py --output NEW_DIR; python research-design/EXP-042-v1/audit.py NEW_DIR/trace.json",
+  "source_commit": "6b5dcb5df248baf7999daf242129150a03571446",
+  "source_file": "run.py",
+  "source_license": "Original project code Apache-2.0; dependencies under upstream licenses. Sanitized synthetic public keys and short-lived synthetic tokens, no private keys.",
+  "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+}

@@ -1,0 +1,197 @@
+{
+  "groups": [
+    {
+      "cases": 12,
+      "condition": "eligible-records",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "direct",
+      "repeat": 1,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "eligible-records",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "direct",
+      "repeat": 2,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "eligible-records",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "direct",
+      "repeat": 3,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "eligible-records",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "envelope",
+      "repeat": 1,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "eligible-records",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "envelope",
+      "repeat": 2,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "eligible-records",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "envelope",
+      "repeat": 3,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "bounded-allocation",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "direct",
+      "repeat": 1,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "bounded-allocation",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "direct",
+      "repeat": 2,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "bounded-allocation",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "direct",
+      "repeat": 3,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "bounded-allocation",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "envelope",
+      "repeat": 1,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "bounded-allocation",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "envelope",
+      "repeat": 2,
+      "unknown": 1
+    },
+    {
+      "cases": 12,
+      "condition": "bounded-allocation",
+      "correct": 12,
+      "deferrals": 1,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 3,
+      "not_met": 8,
+      "policy": "envelope",
+      "repeat": 3,
+      "unknown": 1
+    }
+  ],
+  "portable_lifecycle": {
+    "groups": [
+      {
+        "A2A_messages": 96,
+        "A2A_send_bytes": 243279,
+        "MCP_execute_calls": 78,
+        "assessments": {
+          "approve": 18,
+          "block": 48,
+          "hold": 6
+        },
+        "cases": 72,
+        "merchant_commitments": 48,
+        "receiver_effects": 36,
+        "style": "direct",
+        "unauthorized_effects": 0
+      },
+      {
+        "A2A_messages": 96,
+        "A2A_send_bytes": 247023,
+        "MCP_execute_calls": 78,
+        "assessments": {
+          "approve": 18,
+          "block": 48,
+          "hold": 6
+        },
+        "cases": 72,
+        "merchant_commitments": 48,
+        "receiver_effects": 36,
+        "style": "envelope",
+        "unauthorized_effects": 0
+      }
+    ],
+    "same_dispositions": true
+  },
+  "schema": "decision-cases-v1+portable-lifecycle-v1",
+  "status": "passed-under-model"
+}

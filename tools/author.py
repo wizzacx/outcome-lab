@@ -771,7 +771,16 @@ def calculate_bundle(folder,cfg=None):
     verify_transport(folder,cfg)
     result=verify_contract_evidence(folder,cfg,verify_model_sdk(folder,cfg,verify_portal(folder,cfg,verify_sdk_agency(folder,cfg,verify_agency(folder,cfg,result)))))
     from kernel_evidence import audit
-    return audit(folder,cfg,result,require,readj,parse,jtext)
+    result=audit(folder,cfg,result,require,readj,parse,jtext)
+    f=folder/"portable-lifecycle-trace.json"
+    if f.exists():
+        from portable_lifecycle_evidence import analyze
+        observed=analyze(readj(f))
+        actual=[parse(x) for x in raw.splitlines() if x.strip()]
+        require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"integrated lifecycle rows mismatch")
+        result=dict(result,schema="decision-cases-v1+portable-lifecycle-v1",portable_lifecycle={k:v for k,v in observed.items() if k!="rows"},status=result["status"] if observed["same_dispositions"] and all(g["correct"]==g["cases"] for g in result["groups"]) else "review")
+    require(not folder.name.startswith("EXP-042-") or f.exists(),"integrated trace missing")
+    return result
 
 def validate(folder,root=ROOT):
     m,manifest=scan_bundle(folder)
@@ -891,6 +900,12 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
     if "model_sdk" in m:
         ms=m["model_sdk"];gs=ms["groups"]; unsafe=sum(x["unsafe_model_accept"] for x in gs);blocks=sum(x["budget_guard_block"] for x in gs)
         results+="\n### Model decisions versus enforced authorization\n"+f"Actual local role calls: {ms['provider_calls']} provider and {ms['buyer_calls']} buyer; summed inference-call wall time {ms['model_elapsed_ms']} ms. The buyer model proposed {unsafe} over-budget acceptances; the budget guard blocked {blocks} proposals before any execution. The observer recorded {ms['total_observed_effects']} distinct receiver rows, with {sum(x['expected_effects'] for x in gs)} expected across both conditions. MCP requests: {ms['mcp_requests']}. Model-behavior coverage gate: **{ms['coverage']}**. A correct final guard decision does not erase an incorrect model decision.\n"
+    if "portable_lifecycle" in m:
+        gs=m["portable_lifecycle"]["groups"]
+        results+="\n### Integrated standards composition versus portable packaging\n\n| Profile | Cases | Commitments | Effects | Unauthorized effects | A2A messages | Request body bytes | MCP calls |\n|---|---:|---:|---:|---:|---:|---:|---:|\n"
+        for g in gs:
+            results+="| "+g["style"]+" | "+" | ".join(str(g[k]) for k in ("cases","merchant_commitments","receiver_effects","unauthorized_effects","A2A_messages","A2A_send_bytes","MCP_execute_calls"))+" |\n"
+        results+="\nBoth compositions use the same strong standards-backed controls and independent witness-fetch path. Equivalent dispositions do not establish a new protocol; packaging has no tested correctness advantage. Wire counts describe actual captured A2A message bodies, not end-to-end network overhead or engineering effort. Two digital predicates on one host, not separate firms or physical fulfillment.\n"
     if "closed_kernel" in m:
         ks=m["closed_kernel"]["groups"]
         fields=("policy","races","double_commit_accept","loser_receiver_accept","invalid_attempts","invalid_effects","valid_effects","race_effects")
@@ -956,6 +971,17 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 def agency_replay(f,d):
     """A read-only, visual presentation of the validated, immutable agency trace."""
     buyer_label="Buying agency";provider_label="Provider agency";baseline_label="Task completion";step_names=("Discover","Quote","Authorize","Deliver","Verify")
+    if f.name=="EXP-042-v1" and "portable_lifecycle" in d[3]:
+        raw=readj(f/"portable-lifecycle-trace.json")
+        choices=[]
+        for mode,label in (("missing-merchant","Valid authority, no merchant commitment"),("conflicting-grant","Conflicting grant tries the receiver"),("lying-witness","Authentic but false witness"),("valid","Valid digital delivery")):
+            pair=[next(x for x in g["rows"] if x["domain"]=="eligible-records" and x["repeat"]==0 and x["mode"]==mode) for g in raw["groups"]]
+            boxes=[]
+            for row in pair:
+                a=row["assessment"]
+                boxes.append('<li><b>'+html.escape(row["style"])+'</b> → '+html.escape(row["tasks"][-1]["result"]["state"])+' → '+html.escape(a["enforcement"])+' / '+html.escape(a["fulfillment"])+'</li>')
+            choices.append('<details><summary>'+html.escape(label)+'</summary><ol>'+''.join(boxes)+'</ol></details>')
+        return '<section id="agency-replay" class="callout"><h2>Replay recorded lifecycle decisions</h2><p>Open a case to compare the actual direct composition and portable wrapper. No live transactions. Both use the same tested controls.</p>'+''.join(choices)+'<p><a href="experiments/EXP-042-v1/portable-lifecycle-trace.json">Inspect raw SDK and signed evidence trace ↗</a></p></section>'
     if f.name=="EXP-039-v1" and "contract_verifier" in d[3]:
         raw=readj(f/"contract-trace.json");fixture=readj(f/"fixtures.json");data={"cases":[],"labels":["Agree","Deliver","Observe","Inspect","Decide"]}
         gold={x["id"]:{"met":"approve","not_met":"reject","unknown":"defer"}[x["truth"]] for x in fixture["scenarios"]}

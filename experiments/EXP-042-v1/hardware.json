@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "No real payment or metered API",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 90662,
+  "log_provenance": "Actual elapsed time and package versions in runtime trace; CPU/memory read from same cloud host after run.",
+  "memory": "10206448 kB (host readout after run)",
+  "model": "Not applicable, deterministic local test clients",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "runtime": "Python 3.12.16; PyJWT 2.15.1, a2a-sdk 1.4.1, cryptography 50.0.0, in-toto 3.1.0, mcp 2.4.1, rfc8785 0.1.4"
+}

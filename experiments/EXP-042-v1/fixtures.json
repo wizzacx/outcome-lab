@@ -1,0 +1,26 @@
+{
+  "domains": [
+    "eligible-records",
+    "bounded-allocation"
+  ],
+  "modes": [
+    "valid",
+    "alternate-valid",
+    "missing-merchant",
+    "wrong-receipt",
+    "changed-contract",
+    "over-budget",
+    "expired",
+    "conflicting-grant",
+    "retry",
+    "signed-invalid",
+    "lying-witness",
+    "missing-witness"
+  ],
+  "repeats": 3,
+  "seeds": [
+    4200,
+    4201,
+    4202
+  ]
+}

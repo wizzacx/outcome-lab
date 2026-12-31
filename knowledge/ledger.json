@@ -1238,6 +1238,81 @@
         }
       ],
       "boundary": "Actual local HTTP role processes and durable synthetic effects. Old fixture is a regression comparison, not industry baseline. No independently administered witness or real fulfillment."
+    },
+    {
+      "study": "EXP-042-v1",
+      "claim": "Direct and envelope both classified all seventy-two actual matched cases correctly, each with thirty-six durable effects and no unauthorized effects. Both used the complete in-toto gate; no correctness advantage of packaging.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "direct"
+          },
+          "count": 6,
+          "equals": {
+            "cases": 12,
+            "correct": 12,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 1
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "envelope"
+          },
+          "count": 6,
+          "equals": {
+            "cases": 12,
+            "correct": 12,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 1
+          }
+        },
+        {
+          "path": [
+            "portable_lifecycle",
+            "groups"
+          ],
+          "where": {
+            "style": "direct"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 72,
+            "receiver_effects": 36,
+            "merchant_commitments": 48,
+            "unauthorized_effects": 0,
+            "A2A_messages": 96,
+            "MCP_execute_calls": 78
+          }
+        },
+        {
+          "path": [
+            "portable_lifecycle",
+            "groups"
+          ],
+          "where": {
+            "style": "envelope"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 72,
+            "receiver_effects": 36,
+            "merchant_commitments": 48,
+            "unauthorized_effects": 0,
+            "A2A_messages": 96,
+            "MCP_execute_calls": 78
+          }
+        }
+      ],
+      "boundary": "Same service/verification engines, matched actual local SDK exchanges and separate witness HTTP sources. Not independent organizations or physical fulfillment."
     }
   ]
 }
