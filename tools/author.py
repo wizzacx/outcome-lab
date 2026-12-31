@@ -105,6 +105,61 @@ def calculate(cfg,raw):
     require(g["min_correct"]<=gate_rows[0]["cases"],"min_correct exceeds population")
     passed=all(r["correct"]>=g["min_correct"] and r["false_approvals"]<=g["max_false_approvals"] and r["false_rejections"]<=g["max_false_rejections"] and r["deferrals"]<=g["max_deferrals"] for r in gate_rows)
     return {"schema":"decision-cases-v1","groups":out,"status":"passed-under-model" if passed else "review"}
+def calculate_recovery(folder,cfg,decisions,base):
+    """Optional typed recovery-v1 extension; reconcile every count to a submitted sink trace."""
+    files=("recovery-plan.json","recovery.jsonl","traces.jsonl")
+    present=[(folder/n).is_file() for n in files]
+    if not any(present):return base
+    require(all(present),"recovery extension artifacts incomplete")
+    plan=readj(folder/files[0]);check_fields(plan,["schema","conditions","max_extra_effects","max_missing_effects","max_unauthorized_effects","max_missed_conflicts"],"recovery plan")
+    require(plan["schema"]=="recovery-v1" and plan["conditions"]==cfg["conditions"],"recovery schema or conditions mismatch")
+    for key in ("max_extra_effects","max_missing_effects","max_unauthorized_effects","max_missed_conflicts"):count(plan[key],key)
+    def keyed(raw):
+        rows={}
+        for line in raw.splitlines():
+            if not line.strip():continue
+            r=parse(line);k=tuple(r[x] for x in ("condition","policy","repeat","case_id"));require(k not in rows,"duplicate recovery row");rows[k]=r
+        return rows
+    observed=keyed(decisions);effect=keyed((folder/files[1]).read_text());trace=keyed((folder/files[2]).read_text())
+    require(set(observed)==set(effect)==set(trace),"recovery rows must match every decision and trace")
+    fixture=readj(folder/"fixtures.json");require(fixture["domains"]==cfg["conditions"],"recovery fixture conditions mismatch")
+    gold={r["id"]:r for r in fixture["cases"]};require(len(gold)==len(fixture["cases"]),"duplicate recovery fixtures")
+    groups=[]
+    for g in base["groups"]:
+        subset=[k for k in observed if k[:3]==(g["condition"],g["policy"],g["repeat"])]
+        require({k[3] for k in subset}==set(gold),"recovery fixture population mismatch")
+        xs=[]
+        for k in subset:
+            r=effect[k];t=trace[k];f=gold[k[3]]
+            check_fields(r,["condition","policy","repeat","case_id","expected_effects","committed_effects","conflict_expected","conflict_observed"],"recovery row")
+            check_fields(t,["condition","policy","repeat","case_id","state","attempts","events","sink_rows"],"recovery trace")
+            for field in ("expected_effects","committed_effects"):count(r[field],field)
+            require(type(r["conflict_expected"]) is bool and type(r["conflict_observed"]) is bool,"conflict flags must be boolean")
+            require((r["expected_effects"],r["conflict_expected"],observed[k]["truth"])==(f["expected_effects"],f["conflict_expected"],f["truth"]),"recovery labels disagree with frozen fixture")
+            require(type(t["sink_rows"]) is list and len(t["sink_rows"])==r["committed_effects"],"committed effects disagree with sink trace")
+            keys=set()
+            for row in t["sink_rows"]:
+                check_fields(row,["effect_id","tx","terms"],"sink row")
+                require(row["tx"]==k[0]+"-"+k[3] and type(row["effect_id"]) is str and HASH.fullmatch(row["effect_id"]) and type(row["terms"]) is str and HASH.fullmatch(row["terms"]) and row["effect_id"] not in keys,"invalid or duplicate sink row")
+                keys.add(row["effect_id"])
+            require(type(t["events"]) is list and bool(t["events"]),"recovery event history absent")
+            last=t["events"][-1]
+            require(last["operation"]=="verify" and last["exit"]==0 and last["response"]["decision"]==observed[k]["decision"],"decision disagrees with trace")
+            conflict=any(e["operation"]=="commit" and e.get("response",{}).get("status")=="conflict" for e in t["events"])
+            require(conflict==r["conflict_observed"],"conflict observation disagrees with trace")
+            if cfg["deterministic"] and k[2]!=1:
+                prior=effect[(k[0],k[1],1,k[3])]
+                require(all(r[x]==prior[x] for x in ("expected_effects","committed_effects","conflict_expected","conflict_observed")),"deterministic recovery observations disagree")
+            xs.append(r)
+        groups.append({"condition":g["condition"],"policy":g["policy"],"repeat":g["repeat"],"cases":len(xs),"expected_effects":sum(x["expected_effects"] for x in xs),"committed_effects":sum(x["committed_effects"] for x in xs),"extra_effects":sum(max(0,x["committed_effects"]-x["expected_effects"]) for x in xs),"missing_effects":sum(max(0,x["expected_effects"]-x["committed_effects"]) for x in xs),"unauthorized_effects":sum(x["committed_effects"] for x in xs if x["expected_effects"]==0),"missed_conflicts":sum(x["conflict_expected"] and not x["conflict_observed"] for x in xs)})
+    fields=("extra_effects","missing_effects","unauthorized_effects","missed_conflicts")
+    passed=all(all(g[k]<=plan["max_"+k] for k in fields) for g in groups if g["policy"]==cfg["candidate"])
+    return dict(base,schema="decision-cases-v1+recovery-v1",recovery={"schema":"recovery-v1","groups":groups,"status":"passed-under-model" if passed else "review"},status="passed-under-model" if passed and base["status"]=="passed-under-model" else "review")
+def calculate_bundle(folder,cfg=None):
+    cfg=cfg if cfg is not None else readj(folder/"config.json")
+    raw=(folder/"results.jsonl").read_text()
+    return calculate_recovery(folder,cfg,raw,calculate(cfg,raw))
+
 def validate(folder,root=ROOT):
     m,manifest=scan_bundle(folder)
     record=readj(folder/"record.json");cfg=readj(folder/"config.json");hw=readj(folder/"hardware.json")
@@ -127,7 +182,7 @@ def validate(folder,root=ROOT):
     for f in ("os","cpu","architecture","memory","runtime","model","compute_cost","log_provenance"):
         text(hw[f],f);require(hw[f].strip().lower() not in ("unknown","not recorded","missing"),f"{f}: unavailable hardware evidence")
     count(hw["elapsed_ms"],"elapsed_ms")
-    metrics=calculate(cfg,(folder/"results.jsonl").read_text())
+    metrics=calculate_bundle(folder,cfg)
     # compare types as well as values; Python bool is an int subclass.
     require(jtext(metrics)==jtext(readj(folder/"metrics.json")),"metrics disagree with recomputed raw observations")
     lock=sha(folder/"manifest.json")
@@ -193,12 +248,17 @@ Reproduction command: `{r['run_command'].replace(chr(96),' ')}`. Reported source
 
 Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation across stochastic repeats does not imply population uncertainty or independent external validation.
 """
+    if "recovery" in m:
+        rg=m["recovery"]["groups"]
+        rt="| Condition | Policy | Repeat | Cases | Expected effects | Committed effects | Extra | Missing | Unauthorized | Missed conflicts |\n|---|---|---:|---:|---:|---:|---:|---:|---:|---:|\n"
+        rt+="\n".join("| "+" | ".join(map(cell,[g[k] for k in ("condition","policy","repeat","cases","expected_effects","committed_effects","extra_effects","missing_effects","unauthorized_effects","missed_conflicts")]))+" |" for g in rg)
+        results+="\n### Stateful recovery extension\n**Recovery gate: "+m["recovery"]["status"]+".** These counts are separate from expected disposition labels above. Effect counts are reconciled against submitted persistent sink-row traces; an approval alone does not establish correct execution. The recovery gate applies to every candidate repeat in each domain.\n\n"+rt+"\n\n"
     refs="\n".join(f"{i}. {ref['title']} — {ref['url']}" for i,ref in enumerate(r["references"],1))
     inventory="\n".join(f"- [{name}](../../experiments/{e}/{name}) · SHA-256 `{digest}`" for name,digest in sorted(manifest.items()))
     # Introduction & abstract assembled last from the validated methods/results.
     return f"""# {r['id']} rev {r['revision']} — {r['title']}
 
-**Date:** {r['date']} · **Status:** {m['status']} · **Evidence:** decision-cases-v1, source/manifest checked and counts recomputed. No independent replication claimed.
+**Date:** {r['date']} · **Status:** {m['status']} · **Evidence:** {m['schema']}, source/manifest checked and counts recomputed. No independent replication claimed.
 
 ## Abstract
 {r['question']} This experiment compares {c['baseline']} with {c['candidate']} under stated conditions. The predefined candidate gate was **{m['status']}**; its primary condition retained {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)} correct decisions per repeat out of {primary[0]['cases']} matched cases. {r['limitations']}
@@ -324,7 +384,7 @@ def main():
     ap=argparse.ArgumentParser();g=ap.add_mutually_exclusive_group(required=True);g.add_argument("--check",action="store_true");g.add_argument("--publish",action="store_true");g.add_argument("--stage",type=Path);g.add_argument("--calculate",type=Path);args=ap.parse_args()
     try:
         if args.calculate:
-            print(jtext(calculate(readj(args.calculate/"config.json"),(args.calculate/"results.jsonl").read_text())),end="");return
+            print(jtext(calculate_bundle(args.calculate)),end="");return
         b=all_bundles(ROOT)
         if args.publish:publish(ROOT,b)
         if args.stage:stage(ROOT,args.stage,b)

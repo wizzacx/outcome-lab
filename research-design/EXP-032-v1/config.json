@@ -1,0 +1,13 @@
+{
+  "baseline":"merchant-local-only",
+  "candidate":"bound-idempotent-sink",
+  "conditions":["digital-build","equipment-reservation"],
+  "deterministic":true,
+  "repeats":3,
+  "seeds":[32032,32032,32032],
+  "inputs":"Twelve fixed synthetic scenario families per service, with expected disposition and side effect counts frozen in fixtures.json. Labels are held in the scoring harness and not passed to the engine.",
+  "generator":"python3 -B run_exp032.py --input fixtures.json --config config.json --output output; no random generation.",
+  "model_settings":"None; deterministic local subprocesses. Prior Ollama critique motivated the crash window, not the results.",
+  "uncertainty_method":"Finite matched case grid and repeated identical scripts, not independently sampled cases or production performance.",
+  "gate":{"condition":"digital-build","policy":"bound-idempotent-sink","min_correct":12,"max_false_approvals":0,"max_false_rejections":0,"max_deferrals":4}
+}
