@@ -8,10 +8,10 @@
       "url": "https://github.com/cwest/okfctl/blob/c7471ce8be2bfefcb067413a179b56456d5f9c5d/README.md",
       "sha256": "8e1f44d8ff08a6e1cd2864309d385bbf957b6875aaf54a1e877dac87965358bb",
       "bytes": 14047,
-      "title": "okfctl — Chris West",
+      "title": "okfctl \u2014 Chris West",
       "reviewed": "2026-12-30",
       "depth": "documentation inspected",
-      "locator": "README lines 9–17, 28–48, 58–81, 95 onward",
+      "locator": "README lines 9\u201317, 28\u201348, 58\u201381, 95 onward",
       "claim": "The documented CLI validates Markdown knowledge bundles, detects missing cross-references in strict linting, and records source IDs for citations.",
       "impact": "Adopt source identifiers, cross-references and a failing CI check. Use its organization and runnable quickstart as the repository quality target.",
       "boundary": "README inspection only; we have not installed or run okfctl or claimed OKF conformance."
@@ -25,7 +25,7 @@
       "title": "UCP reference implementation",
       "reviewed": "2026-12-30",
       "depth": "documentation inspected",
-      "locator": "reference/README.md lines 1–26, 177–218, 270–302",
+      "locator": "reference/README.md lines 1\u201326, 177\u2013218, 270\u2013302",
       "claim": "The in-tree example derives operations from a business profile, negotiates capabilities, supports REST and MCP, validates payloads and replays matching idempotency keys.",
       "impact": "Use the pinned example and its conformance cases as a competent baseline for discovery, schema negotiation and transport. Do not introduce a competing discovery protocol without a measured need.",
       "boundary": "Read source documentation at exact revision; upstream make check has not been run by us. Draft-coupled, in-memory example."
@@ -39,7 +39,7 @@
       "title": "UCP merchant sample",
       "reviewed": "2026-12-30",
       "depth": "documentation inspected",
-      "locator": "README lines 19–64, Current Samples",
+      "locator": "README lines 19\u201364, Current Samples",
       "claim": "The repository documents an existing transitional Python Flower Shop with a FastAPI/SQLite server and client; the larger Sample Store is described as forthcoming.",
       "impact": "Inspect and exercise the existing local sample, not a nonexistent full-stack store. Compare integration code and error cases against relevant UCP schemas.",
       "boundary": "Transitional sample targets 2026-04-08; no third-party checkout executed and no upstream tests run here."
@@ -50,10 +50,10 @@
       "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout.yaml",
       "sha256": "2a0aa239b4aed50732461d9b7e443ad98d5c2d3431277899433ead07cbd4fc55",
       "bytes": 113758,
-      "title": "Agentic Commerce Protocol — checkout schema",
+      "title": "Agentic Commerce Protocol \u2014 checkout schema",
       "reviewed": "2026-12-30",
       "depth": "schema inspected",
-      "locator": "Checkout create responses lines 78–109; components.responses lines 464–496",
+      "locator": "Checkout create responses lines 78\u2013109; components.responses lines 464\u2013496",
       "claim": "The versioned checkout schema defines replayed success, in-flight collisions and conflicting idempotency payloads.",
       "impact": "Do not describe retry handling as absent from ACP. Compare a capable schema-matching baseline with receiver-side service completion.",
       "boundary": "Schema inspection only, not a merchant conformance result."
@@ -64,10 +64,10 @@
       "url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol/blob/7fdd78df677a94dce04c770644b0fbbb1401272b/spec/2026-04-17/openapi/openapi.agentic_checkout_webhook.yaml",
       "sha256": "10f84a9a20658d1990bd514017c8ad8494d8c65bd30568f476da1883b747c1c9",
       "bytes": 10991,
-      "title": "Agentic Commerce Protocol — order webhook schema",
+      "title": "Agentic Commerce Protocol \u2014 order webhook schema",
       "reviewed": "2026-12-30",
       "depth": "schema inspected",
-      "locator": "lines 8–43, 77–153; order_update examples",
+      "locator": "lines 8\u201343, 77\u2013153; order_update examples",
       "claim": "Signed merchant webhook events include order and fulfillment state; order progress is not absent from ACP.",
       "impact": "Compare signed merchant order snapshots with separately justified evidence; do not equate a merchant assertion with independent observation.",
       "boundary": "Not a claim that ACP cannot express additional evidence; no live webhook or signature test."
@@ -78,10 +78,10 @@
       "url": "https://github.com/in-toto/attestation/blob/e3812a5945cb419e3829a416ea7fbed3e725bae2/spec/v1/statement.md",
       "sha256": "cbe684a18b812b8b613d9202eb43b2ea24477f91a2ad6ca5be935185a455ebea",
       "bytes": 2492,
-      "title": "in-toto Attestation Framework — Statement v1",
+      "title": "in-toto Attestation Framework \u2014 Statement v1",
       "reviewed": "2026-12-30",
       "depth": "schema inspected",
-      "locator": "lines 1–24, 34–61",
+      "locator": "lines 1\u201324, 34\u201361",
       "claim": "An attestation statement relates a typed predicate to an identified subject; the subject is intended to remain immutable.",
       "impact": "Compare a commitment digest as the subject of an existing attestation shape and use a different domain predicate rather than inventing an evidence envelope.",
       "boundary": "Specification inspection only; no claim of standard-conformant implementation or physical truth."
@@ -95,40 +95,40 @@
       "title": "Apache Kudu retry and failover design",
       "reviewed": "2026-12-30",
       "depth": "design inspected",
-      "locator": "Motivation and problem breakdown, lines 23–35; Design options lines 37–65",
+      "locator": "Motivation and problem breakdown, lines 23\u201335; Design options lines 37\u201365",
       "claim": "The design explicitly derives four retry problems from RIFL: request identity, durable completion information, locating completion after retry, and cleanup.",
       "impact": "Extend recovery tests to include state relocation, record reclamation and bounded retry windows. EXP-032 is a known-mechanism local test, not a novel retry algorithm.",
       "boundary": "Design document review, not proof of current Kudu runtime guarantees; Kudu has not been executed."
     },
     {
       "id": "xing2001",
-      "title": "Xing, Wan, Rustogi & Singh — A Commitment-Based Approach for Business Process Interoperation",
+      "title": "Xing, Wan, Rustogi & Singh \u2014 A Commitment-Based Approach for Business Process Interoperation",
       "revision": "IEICE E84-D(10), October 2001",
       "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf",
       "sha256": null,
       "reviewed": "2026-12-30",
       "depth": "paper sections read",
-      "locator": "Abstract and Introduction, pp. 1324–1325",
+      "locator": "Abstract and Introduction, pp. 1324\u20131325",
       "claim": "The paper describes heterogeneous autonomous business partners, commitment manipulation and revision, a service-agreement metamodel and persistent dynamic re-execution.",
       "impact": "Withdraw any suggestion that decentralized business commitments and revisions are themselves novel. Compare explicit commitment lifecycle states and exception semantics before drafting ours.",
       "boundary": "Read abstract and introductory contribution description; did not reproduce its implementation or establish whether contemporary systems use it."
     },
     {
       "id": "telang-singh",
-      "title": "Telang & Singh — Specifying and Verifying Cross-Organizational Business Models: An Agent-Oriented Approach",
+      "title": "Telang & Singh \u2014 Specifying and Verifying Cross-Organizational Business Models: An Agent-Oriented Approach",
       "revision": "Author-hosted manuscript, accepted 2010 per manuscript",
       "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/papers/mas/TSC-12-business.pdf",
       "sha256": null,
       "reviewed": "2026-12-30",
       "depth": "paper sections read",
-      "locator": "Abstract and Introduction, pp. 1–2",
+      "locator": "Abstract and Introduction, pp. 1\u20132",
       "claim": "The authors describe declarative commitments, mapping to operational models, temporal model checking and a quote-to-cash evaluation.",
       "impact": "Separate promised business outcomes from particular message ordering; evaluate whether existing commitment patterns and model checking already supply the semantics we need.",
       "boundary": "Reviewed abstract and introductory claims, not all formal proofs or evaluation data; no replica run."
     },
     {
       "id": "rifl2015",
-      "title": "Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency",
+      "title": "Lee, Park, Kejriwal, Matsushita & Ousterhout \u2014 Implementing Linearizability at Large Scale and Low Latency",
       "revision": "SOSP 2015",
       "url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf",
       "sha256": null,
@@ -174,7 +174,7 @@
       "title": "Agent2Agent v0.3 protocol specification",
       "reviewed": "2026-12-30",
       "depth": "versioned specification inspected; narrow handwritten subset exercised",
-      "locator": "§5 agent discovery and well-known Agent Card; §6 message, parts and artifact; §7 message/send; authentication requirements",
+      "locator": "\u00a75 agent discovery and well-known Agent Card; \u00a76 message, parts and artifact; \u00a77 message/send; authentication requirements",
       "claim": "Agent Cards describe capabilities, skills, endpoints and authentication; messages carry data parts and artifacts represent generated task outputs. The specification also addresses authentication.",
       "impact": "Use existing agent messaging structures for buyer/provider interaction; add exact terms and deterministic artifact checking as application semantics, not new transport.",
       "boundary": "Our stdlib loopback pilot uses a narrow synchronous subset without complete authentication, error handling or conformance. No claim the specification prevents verified artifacts."
@@ -188,7 +188,7 @@
       "title": "Official Python SDK for A2A",
       "reviewed": "2026-12-30",
       "depth": "pinned README inspected",
-      "locator": "Compatibility matrix lines 43–51; install options lines 65–77; license line 123",
+      "locator": "Compatibility matrix lines 43\u201351; install options lines 65\u201377; license line 123",
       "claim": "The Apache-licensed SDK documents v1.0 transports with v0.3 compatibility mode and installable core/server extras.",
       "impact": "Next compare actual SDK-backed independently runnable agents rather than maintain a handwritten transport. The current sample is a boundary test only.",
       "boundary": "README only; SDK not installed or executed in EXP-034."
@@ -202,7 +202,7 @@
       "title": "Official A2A SDK v1.4.1",
       "reviewed": "2026-12-30",
       "depth": "pinned documentation, installed release and actual HTTP client/server executed",
-      "locator": "Compatibility and HTTP server extras, lines 25–72",
+      "locator": "Compatibility and HTTP server extras, lines 25\u201372",
       "claim": "The SDK offers current Agent2Agent JSON-RPC, REST and other transports including compatibility for earlier protocol versions.",
       "impact": "Replace the handwritten transport with actual SDK client, AgentCard and task lifecycles; preserve domain verification as application semantics.",
       "boundary": "Installed a2a-sdk 1.4.1 and exercised A2A 1.0 JSON-RPC over local HTTP; no full upstream conformance suite or independent third-party client."
@@ -230,7 +230,7 @@
       "title": "Official MCP Python SDK v2.4.1",
       "reviewed": "2026-12-30",
       "depth": "pinned docs and installed SDK server/client executed",
-      "locator": "Schemas from types lines 25–37; MCPServer and Client examples lines 58–117; MIT license",
+      "locator": "Schemas from types lines 25\u201337; MCPServer and Client examples lines 58\u2013117; MIT license",
       "claim": "The tool SDK exposes type-derived tool schemas, transport support and public clients; HTTP client and server examples are provided.",
       "impact": "Use the SDK for actual schema validation receiver, discovery, tool listing and invocation instead of homemade tool calls. The tested generic dict return was a text JSON result requiring explicit parsing.",
       "boundary": "Installed 2.4.1, actual HTTP SDK version negotiated 2026-07-28. No extension/authorization conformance claim; application grant verified by receiver."
@@ -244,7 +244,7 @@
       "title": "MCP v2 protocol changes",
       "reviewed": "2026-12-30",
       "depth": "primary SDK documentation read and specified exchange observed",
-      "locator": "First-class client around line 44; protocol change lines 162–170",
+      "locator": "First-class client around line 44; protocol change lines 162\u2013170",
       "claim": "The new protocol version passes version and client capability metadata per request; server/discover replaces the older initialization handshake for current clients.",
       "impact": "Archive actual server/discover, tools/list and tools/call records with per-request protocol metadata; avoid conflating the older handshake with the current one.",
       "boundary": "Observed actual 2026-07-28 interactions in EXP-035; did not test old client fallback."
@@ -304,6 +304,132 @@
       "claim": "Full verification authenticates owner layout and functionaries, enforces artifact rules, and executes trusted inspection; reported command alignment is a warning, not a hard safety check.",
       "impact": "Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism.",
       "boundary": "One installed upstream implementation under local trust; no full organizational or general service interoperability."
+    },
+    {
+      "id": "jwt-bcp",
+      "revision": "RFC 8725",
+      "url": "https://www.rfc-editor.org/rfc/rfc8725.html",
+      "sha256": null,
+      "bytes": null,
+      "title": "JWT Best Current Practices",
+      "reviewed": "2026-12-31",
+      "depth": "primary specification or documentation reviewed; bounded method exercised",
+      "locator": "Section 3 validation recommendations",
+      "claim": "Explicit token typing, algorithm and identity validation separate contexts.",
+      "impact": "Pin EdDSA, role-specific type, signing key, issuer and audience.",
+      "boundary": "No full conformance, production deployment or cross-organization trust claim."
+    },
+    {
+      "id": "rar",
+      "revision": "RFC 9396",
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.html",
+      "sha256": null,
+      "bytes": null,
+      "title": "OAuth Rich Authorization Requests",
+      "reviewed": "2026-12-31",
+      "depth": "primary specification or documentation reviewed; bounded method exercised",
+      "locator": "Sections 2 and 9",
+      "claim": "Structured authorization details carry fine-grained authority and resource servers enforce granted scope.",
+      "impact": "Compare the local grant with portable authorization details; the existing profile is not full OAuth.",
+      "boundary": "No full conformance, production deployment or cross-organization trust claim."
+    },
+    {
+      "id": "sqlite-transaction",
+      "revision": "online documentation",
+      "url": "https://www.sqlite.org/lang_transaction.html",
+      "sha256": null,
+      "bytes": null,
+      "title": "SQLite Transaction Control",
+      "reviewed": "2026-12-31",
+      "depth": "primary specification or documentation reviewed; bounded method exercised",
+      "locator": "Sections 2 and 2.2",
+      "claim": "One write transaction at a time; immediate transactions acquire write access.",
+      "impact": "Serialize commitment compare-and-insert before responding.",
+      "boundary": "No full conformance, production deployment or cross-organization trust claim."
+    },
+    {
+      "id": "porcupine",
+      "revision": "v1.3.1",
+      "url": "https://github.com/anishathalye/porcupine/tree/v1.3.1",
+      "sha256": null,
+      "bytes": null,
+      "title": "Porcupine linearizability checker",
+      "reviewed": "2026-12-31",
+      "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+      "locator": "Model and CheckOperationsVerbose API",
+      "claim": "Actual operation histories checked against pure sequential state model.",
+      "impact": "Adopt independent API history oracle for captured race histories.",
+      "boundary": "Retrospective on EXP-038, not an independently repeated workload."
+    },
+    {
+      "id": "tlc",
+      "revision": "downloaded artifact SHA-256 recorded in research-design/EXP-040-v1/README.md",
+      "url": "https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar",
+      "sha256": null,
+      "bytes": null,
+      "title": "TLA+ TLC model checker",
+      "reviewed": "2026-12-31",
+      "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+      "locator": "finite model checking",
+      "claim": "TLC checked bounded model invariants; separate counterexamples in legacy abstraction.",
+      "impact": "Track commitment and effect safety in a versioned formal model.",
+      "boundary": "Small finite model, not a proof of implementation, distributed agreement or liveness."
+    },
+    {
+      "id": "jcs",
+      "revision": "RFC 8785",
+      "url": "https://www.rfc-editor.org/rfc/rfc8785.html",
+      "sha256": null,
+      "bytes": null,
+      "title": "JSON Canonicalization Scheme",
+      "reviewed": "2026-12-31",
+      "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+      "locator": "Canonical serialization and sorting rules",
+      "claim": "Canonical representation allows consistent hash and signature across implementations.",
+      "impact": "Use JCS in explicit new profile only; keep historical digest algorithms frozen.",
+      "boundary": "Only generated inputs and strict local validation subset tested."
+    },
+    {
+      "id": "jcs-python",
+      "revision": "0.1.4 installed package",
+      "url": "https://github.com/trailofbits/rfc8785.py",
+      "sha256": null,
+      "bytes": null,
+      "title": "Trail of Bits Python RFC 8785 implementation",
+      "reviewed": "2026-12-31",
+      "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+      "locator": "rfc8785.dumps",
+      "claim": "Actual package produced canonical bytes used in cross-language comparison.",
+      "impact": "Reuse maintained implementation instead of building own cryptographic serializer.",
+      "boundary": "No universal implementation conformance claimed."
+    },
+    {
+      "id": "jcs-js",
+      "revision": "2.1.0 installed package",
+      "url": "https://github.com/erdtman/canonicalize",
+      "sha256": null,
+      "bytes": null,
+      "title": "JavaScript canonicalize",
+      "reviewed": "2026-12-31",
+      "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+      "locator": "npm canonicalize call",
+      "claim": "Independent JS package produced canonical bytes for the same inputs.",
+      "impact": "Cross-language oracle for accepted profile.",
+      "boundary": "Constructed and generated inputs only."
+    },
+    {
+      "id": "hypothesis",
+      "revision": "6.179.0 installed package",
+      "url": "https://hypothesis.readthedocs.io/en/latest/stateful.html",
+      "sha256": null,
+      "bytes": null,
+      "title": "Hypothesis stateful testing",
+      "reviewed": "2026-12-31",
+      "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+      "locator": "RuleBasedStateMachine and invariants",
+      "claim": "Generated operation sequences against actual kernel.",
+      "impact": "Add repeatable generated durability and authorization checks.",
+      "boundary": "One generated local workload; no statistical sampling guarantee."
     }
   ],
   "hypotheses": [
@@ -943,6 +1069,63 @@
         }
       ],
       "boundary": "Same upstream verifier and inspection, two constrained digital predicates, distinct local roles and HTTP evidence sources. No prewritten output answer, but not organizational independence or general physical truth."
+    },
+    {
+      "study": "EXP-038-v1",
+      "claim": "Hardened kernel: all six domain/repeat groups classified all forty-two cases correctly. Each group had thirty-four races, no double merchant acceptance, no losing receiver success and no invalid direct effects.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "closed-kernel"
+          },
+          "count": 6,
+          "equals": {
+            "cases": 42,
+            "correct": 42,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 0
+          }
+        },
+        {
+          "path": [
+            "closed_kernel",
+            "groups"
+          ],
+          "where": {
+            "policy": "closed-kernel"
+          },
+          "count": 6,
+          "equals": {
+            "races": 34,
+            "double_commit_accept": 0,
+            "loser_receiver_accept": 0,
+            "invalid_attempts": 7,
+            "invalid_effects": 0,
+            "race_effects": 34,
+            "valid_effects": 1
+          }
+        },
+        {
+          "path": [
+            "closed_kernel",
+            "groups"
+          ],
+          "where": {
+            "policy": "legacy-fixture"
+          },
+          "count": 6,
+          "equals": {
+            "races": 34,
+            "loser_receiver_accept": 34,
+            "invalid_effects": 5
+          }
+        }
+      ],
+      "boundary": "Actual local HTTP role processes and durable synthetic effects. Old fixture is a regression comparison, not industry baseline. No independently administered witness or real fulfillment."
     }
   ]
 }

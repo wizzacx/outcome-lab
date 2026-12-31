@@ -161,3 +161,20 @@ profile is not yet wired into all transport adapters. Independent operating
 organizations, real identity/revocation, general service predicates, the
 merchant-commitment bypass/race and production-scale tests remain separate
 acceptance gates.
+
+
+## Closed commitment kernel
+
+EXP-038 v1 replaces the reusable local HTTP merchant/receiver implementation with a separately signed authority delegation and merchant receipt, serialized SQLite commitment, and durable receiver effect bound to both token digests. The historical EXP-033 fixture remains immutable; the original fixture is intentionally insecure for the regression. The newer A2A/MCP adapter uses its own path and is not yet integrated with this kernel. The observer attests to local recorded effects only; use in-toto and an agreed predicate for digital fulfillment. Nothing here authorizes a real purchase.
+
+Re-run from repository root (Python 3.12):
+
+```sh
+python -m venv .venv-kernel
+. .venv-kernel/bin/activate
+python -m pip install -r research-design/EXP-038-v1/kernel-requirements.txt
+python -B research-design/EXP-038-v1/run.py --implementation infrastructure --legacy experiments/EXP-033-v1/service.py --output /tmp/outcome-kernel-new
+python tools/kernel_regression.py /tmp/outcome-kernel-new
+```
+
+Use a new output directory for every run. The historical results will vary with scheduling; the candidate invariant is mandatory in every domain and repeat. The runner binds local test-only role keys and starts actual HTTP processes; no credentials or external services are required. Inspect the signed raw request histories and observed rows and compare the results with the archived evidence. This is a local transaction safety test, not a claim of independent organizations or physical fulfillment.

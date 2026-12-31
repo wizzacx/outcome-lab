@@ -384,6 +384,18 @@
     "title": "Model backed agencies on official SDKs expose a budget authorization failure"
   },
   {
+    "html": "EXP-038-v1.html",
+    "id": "EXP-038",
+    "limitations": "All actors ran on one host under one administrator. The observer reads the local receiver store and is evidence of recorded effects only, not externally independent fulfillment. A legacy success reply is not proof that two physical effects occurred. There is no actual payment, cumulative wallet, revocation, remote organization, externally observed business service, carrier proof, or standards conformance. Real request overlap is recorded, but schedules are not random samples of business traffic. The separate official SDK merchant path has not yet adopted this kernel.",
+    "next": "Use a formal state model and an independent concurrent-history checker, standard canonicalization and richer portable authorization. Connect the hardened commitment to the existing contract-derived verifier and distinguish enforcement, evidence validity and fulfillment. Evaluate independently implemented services and actual procurement and transparency standards before asserting a gap.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-038-v1/",
+    "revision": 1,
+    "source_release": "EXP-038-v1",
+    "summary": "Primary candidate correct decisions: 42–42/42 per repeat. Gate: passed-under-model.",
+    "title": "Close the merchant commitment and receiver authorization boundary"
+  },
+  {
     "html": "EXP-039-v1.html",
     "id": "EXP-039",
     "limitations": "Only bounded digital predicates on synthetic inputs are tested. Multiple acceptable results exist but properties must be specified in the agreed contract; no general semantic or physical truth is inferred. The witness and provider have distinct processes and signing keys and the witness retrieves artifacts outside the provider, but all run on one host under one administration. The witness can deliberately lie; an independently executed local predicate catches the tested lie because the customer has access to the required digital artifacts. Neither independent organizations, remote physical evidence, key revocation, legal enforcement, actual merchant settlement, general transport conformance nor scale is established. Both policies intentionally use the same upstream verification engine and inspection, so this is not independent implementation verification. The previous merchant commitment bypass and race experiment is not closed by this study.",

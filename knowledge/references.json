@@ -1,14 +1,14 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 75,
+    "exact_url_spellings": 86,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
-    "planned_or_supplement_only": 0,
-    "reviewed_ledger_entries": 22,
-    "studies": 38,
-    "unique_references": 75,
-    "versioned_experiment_records": 8
+    "planned_or_supplement_only": 1,
+    "reviewed_ledger_entries": 31,
+    "studies": 40,
+    "unique_references": 86,
+    "versioned_experiment_records": 9
   },
   "historical_source_records": [
     {
@@ -2618,7 +2618,72 @@
     },
     {
       "experiments": [
-        "EXP-033-v1"
+        "EXP-038-v1"
+      ],
+      "id": "REF-c5374a78f27c",
+      "key": "http://127/",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://127",
+          "experiment": "EXP-038-v1",
+          "location": "line 16",
+          "path": "experiments/EXP-038-v1/client.py",
+          "role": "implementation source mention"
+        },
+        {
+          "cited_url": "http://127",
+          "experiment": "EXP-038-v1",
+          "location": "line 72",
+          "path": "experiments/EXP-038-v1/service.py",
+          "role": "implementation source mention"
+        },
+        {
+          "cited_url": "http://127",
+          "experiment": null,
+          "location": "line 16",
+          "path": "infrastructure/client.py",
+          "role": "implementation source mention"
+        },
+        {
+          "cited_url": "http://127",
+          "experiment": null,
+          "location": "line 72",
+          "path": "infrastructure/service.py",
+          "role": "implementation source mention"
+        },
+        {
+          "cited_url": "http://127",
+          "experiment": "EXP-038-v1",
+          "location": "line 16",
+          "path": "research-design/EXP-038-v1/candidate/client.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://127",
+          "experiment": "EXP-038-v1",
+          "location": "line 72",
+          "path": "research-design/EXP-038-v1/candidate/service.py",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference",
+        "implementation source mention"
+      ],
+      "title": "http://127",
+      "urls": [
+        "http://127"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-033-v1",
+        "EXP-038-v1"
       ],
       "id": "REF-f4001b9ac1f1",
       "key": "http://www.apache.org/licenses",
@@ -2636,9 +2701,23 @@
         },
         {
           "cited_url": "http://www.apache.org/licenses/",
+          "experiment": "EXP-038-v1",
+          "location": "line 4",
+          "path": "experiments/EXP-038-v1/UCP-LICENSE.txt",
+          "role": "license reference"
+        },
+        {
+          "cited_url": "http://www.apache.org/licenses/",
           "experiment": null,
           "location": "line 4",
           "path": "infrastructure/UCP-LICENSE.txt",
+          "role": "license reference"
+        },
+        {
+          "cited_url": "http://www.apache.org/licenses/",
+          "experiment": "EXP-038-v1",
+          "location": "line 4",
+          "path": "research-design/EXP-038-v1/candidate/UCP-LICENSE.txt",
           "role": "license reference"
         }
       ],
@@ -2653,7 +2732,8 @@
     },
     {
       "experiments": [
-        "EXP-033-v1"
+        "EXP-033-v1",
+        "EXP-038-v1"
       ],
       "id": "REF-652ab88cd07a",
       "key": "http://www.apache.org/licenses/LICENSE-2.0",
@@ -2678,6 +2758,20 @@
         },
         {
           "cited_url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "experiment": "EXP-038-v1",
+          "location": "line 196",
+          "path": "experiments/EXP-038-v1/UCP-LICENSE.txt",
+          "role": "license reference"
+        },
+        {
+          "cited_url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "experiment": "EXP-038-v1",
+          "location": "line 7",
+          "path": "experiments/EXP-038-v1/ucp_negotiation.py",
+          "role": "implementation source mention"
+        },
+        {
+          "cited_url": "http://www.apache.org/licenses/LICENSE-2.0",
           "experiment": null,
           "location": "line 196",
           "path": "infrastructure/UCP-LICENSE.txt",
@@ -2689,10 +2783,25 @@
           "location": "line 7",
           "path": "infrastructure/ucp_negotiation.py",
           "role": "implementation source mention"
+        },
+        {
+          "cited_url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "experiment": "EXP-038-v1",
+          "location": "line 196",
+          "path": "research-design/EXP-038-v1/candidate/UCP-LICENSE.txt",
+          "role": "license reference"
+        },
+        {
+          "cited_url": "http://www.apache.org/licenses/LICENSE-2.0",
+          "experiment": "EXP-038-v1",
+          "location": "line 7",
+          "path": "research-design/EXP-038-v1/candidate/ucp_negotiation.py",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
       "roles": [
+        "candidate / design reference",
         "implementation source mention",
         "license reference"
       ],
@@ -2748,6 +2857,49 @@
       "title": "https://a2a-protocol.org/v0.3.0/specification/",
       "urls": [
         "https://a2a-protocol.org/v0.3.0/specification/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-203e6943d913",
+      "key": "https://hypothesis.readthedocs.io/en/latest/stateful.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "Hypothesis stateful testing"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "One generated local workload; no statistical sampling guarantee.",
+          "bytes": null,
+          "claim": "Generated operation sequences against actual kernel.",
+          "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+          "id": "hypothesis",
+          "impact": "Add repeatable generated durability and authorization checks.",
+          "locator": "RuleBasedStateMachine and invariants",
+          "reviewed": "2026-12-31",
+          "revision": "6.179.0 installed package",
+          "sha256": null,
+          "title": "Hypothesis stateful testing"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://hypothesis.readthedocs.io/en/latest/stateful.html",
+          "experiment": null,
+          "label": "Hypothesis stateful testing",
+          "location": "/sources/30",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "Hypothesis stateful testing",
+      "urls": [
+        "https://hypothesis.readthedocs.io/en/latest/stateful.html"
       ]
     },
     {
@@ -3185,6 +3337,93 @@
       ]
     },
     {
+      "experiments": [
+        "EXP-038-v1"
+      ],
+      "id": "REF-0d01b33cd0b7",
+      "key": "https://pyjwt.readthedocs.io/en/stable/api.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "PyJWT API reference"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://pyjwt.readthedocs.io/en/stable/api.html",
+          "experiment": "EXP-038-v1",
+          "generated_report": "case-studies/EXP-038-v1/index.md",
+          "label": "PyJWT API reference",
+          "location": "/references/3",
+          "path": "experiments/EXP-038-v1/record.json",
+          "role": "versioned experiment citation"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "versioned experiment citation"
+      ],
+      "title": "PyJWT API reference",
+      "urls": [
+        "https://pyjwt.readthedocs.io/en/stable/api.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-038-v1"
+      ],
+      "id": "REF-0f32b54f0bcc",
+      "key": "https://www.sqlite.org/lang_transaction.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "SQLite Transaction Control"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No full conformance, production deployment or cross-organization trust claim.",
+          "bytes": null,
+          "claim": "One write transaction at a time; immediate transactions acquire write access.",
+          "depth": "primary specification or documentation reviewed; bounded method exercised",
+          "id": "sqlite-transaction",
+          "impact": "Serialize commitment compare-and-insert before responding.",
+          "locator": "Sections 2 and 2.2",
+          "reviewed": "2026-12-31",
+          "revision": "online documentation",
+          "sha256": null,
+          "title": "SQLite Transaction Control"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.sqlite.org/lang_transaction.html",
+          "experiment": "EXP-038-v1",
+          "generated_report": "case-studies/EXP-038-v1/index.md",
+          "label": "SQLite Transaction Control",
+          "location": "/references/2",
+          "path": "experiments/EXP-038-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.sqlite.org/lang_transaction.html",
+          "experiment": null,
+          "label": "SQLite Transaction Control",
+          "location": "/sources/24",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "SQLite Transaction Control",
+      "urls": [
+        "https://www.sqlite.org/lang_transaction.html"
+      ]
+    },
+    {
       "experiments": [],
       "id": "REF-35a9c75a93ef",
       "key": "https://cs.stanford.edu/people/widom/paper-writing.html",
@@ -3421,27 +3660,6 @@
           "location": "line 31",
           "path": "experiments/EXP-033-v1/service.py",
           "role": "protocol identifier in implementation"
-        },
-        {
-          "cited_url": "https://in-toto.io/Statement/v1",
-          "experiment": null,
-          "location": "line 14",
-          "path": "infrastructure/client.js",
-          "role": "protocol identifier in implementation"
-        },
-        {
-          "cited_url": "https://in-toto.io/Statement/v1",
-          "experiment": null,
-          "location": "line 11",
-          "path": "infrastructure/client.py",
-          "role": "protocol identifier in implementation"
-        },
-        {
-          "cited_url": "https://in-toto.io/Statement/v1",
-          "experiment": null,
-          "location": "line 31",
-          "path": "infrastructure/service.py",
-          "role": "protocol identifier in implementation"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
@@ -3469,7 +3687,7 @@
           "context": "- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.",
           "experiment": null,
           "label": "A2A protocol and SDK",
-          "location": "line 123",
+          "location": "line 129",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -3613,7 +3831,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "ACP",
-          "location": "line 122",
+          "location": "line 128",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -3895,7 +4113,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "in-toto attestation",
-          "location": "line 124",
+          "location": "line 130",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -3994,6 +4212,49 @@
       "title": "in-toto specification",
       "urls": [
         "https://github.com/in-toto/specification/blob/master/in-toto-spec.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-d27823a2e10c",
+      "key": "https://github.com/erdtman/canonicalize",
+      "kind": "repository / source",
+      "labels": [
+        "JavaScript canonicalize"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Constructed and generated inputs only.",
+          "bytes": null,
+          "claim": "Independent JS package produced canonical bytes for the same inputs.",
+          "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+          "id": "jcs-js",
+          "impact": "Cross-language oracle for accepted profile.",
+          "locator": "npm canonicalize call",
+          "reviewed": "2026-12-31",
+          "revision": "2.1.0 installed package",
+          "sha256": null,
+          "title": "JavaScript canonicalize"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/erdtman/canonicalize",
+          "experiment": null,
+          "label": "JavaScript canonicalize",
+          "location": "/sources/29",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "JavaScript canonicalize",
+      "urls": [
+        "https://github.com/erdtman/canonicalize"
       ]
     },
     {
@@ -4480,6 +4741,156 @@
     },
     {
       "experiments": [
+        "EXP-040-v1"
+      ],
+      "id": "REF-fa9e58c882be",
+      "key": "https://github.com/anishathalye/porcupine/tree/v1.3.1",
+      "kind": "repository / source",
+      "labels": [
+        "Porcupine linearizability checker"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Retrospective on EXP-038, not an independently repeated workload.",
+          "bytes": null,
+          "claim": "Actual operation histories checked against pure sequential state model.",
+          "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+          "id": "porcupine",
+          "impact": "Adopt independent API history oracle for captured race histories.",
+          "locator": "Model and CheckOperationsVerbose API",
+          "reviewed": "2026-12-31",
+          "revision": "v1.3.1",
+          "sha256": null,
+          "title": "Porcupine linearizability checker"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/anishathalye/porcupine/tree/v1.3.1",
+          "experiment": null,
+          "label": "Porcupine linearizability checker",
+          "location": "/sources/25",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/anishathalye/porcupine/tree/v1.3.1",
+          "context": "- Porcupine v1.3.1: 204/204 legacy histories violate the sequential contract model and 204/204 hardened histories satisfy it. Inspect [legacy visualization](results/legacy-fixture.html), [hardened visualization](results/closed-kernel.html), [all machine-readable results](results/history-results.json). The checker uses actual request/response timestamps and observed HTTP statuses with grant hashes; not a prewritten answer. Source: https://github.com/anishathalye/porcupine/tree/v1.3.1",
+          "experiment": "EXP-040-v1",
+          "location": "line 5",
+          "path": "research-design/EXP-040-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "Porcupine linearizability checker",
+      "urls": [
+        "https://github.com/anishathalye/porcupine/tree/v1.3.1"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-040-v1"
+      ],
+      "id": "REF-ae3b75775f8c",
+      "key": "https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar",
+      "kind": "repository / source",
+      "labels": [
+        "TLA+ TLC model checker"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Small finite model, not a proof of implementation, distributed agreement or liveness.",
+          "bytes": null,
+          "claim": "TLC checked bounded model invariants; separate counterexamples in legacy abstraction.",
+          "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+          "id": "tlc",
+          "impact": "Track commitment and effect safety in a versioned formal model.",
+          "locator": "finite model checking",
+          "reviewed": "2026-12-31",
+          "revision": "downloaded artifact SHA-256 recorded in research-design/EXP-040-v1/README.md",
+          "sha256": null,
+          "title": "TLA+ TLC model checker"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar",
+          "experiment": null,
+          "label": "TLA+ TLC model checker",
+          "location": "/sources/26",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar",
+          "experiment": "EXP-040-v1",
+          "location": "line 6",
+          "path": "research-design/EXP-040-v1/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "TLA+ TLC model checker",
+      "urls": [
+        "https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-75b50b9f1fd9",
+      "key": "https://github.com/trailofbits/rfc8785.py",
+      "kind": "repository / source",
+      "labels": [
+        "Trail of Bits Python RFC 8785 implementation"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No universal implementation conformance claimed.",
+          "bytes": null,
+          "claim": "Actual package produced canonical bytes used in cross-language comparison.",
+          "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+          "id": "jcs-python",
+          "impact": "Reuse maintained implementation instead of building own cryptographic serializer.",
+          "locator": "rfc8785.dumps",
+          "reviewed": "2026-12-31",
+          "revision": "0.1.4 installed package",
+          "sha256": null,
+          "title": "Trail of Bits Python RFC 8785 implementation"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/trailofbits/rfc8785.py",
+          "experiment": null,
+          "label": "Trail of Bits Python RFC 8785 implementation",
+          "location": "/sources/28",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "Trail of Bits Python RFC 8785 implementation",
+      "urls": [
+        "https://github.com/trailofbits/rfc8785.py"
+      ]
+    },
+    {
+      "experiments": [
         "EXP-033-v1"
       ],
       "id": "REF-cabb258f998a",
@@ -4686,7 +5097,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "UCP reference implementation",
-          "location": "line 122",
+          "location": "line 128",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -5095,7 +5506,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "RIFL",
-          "location": "line 124",
+          "location": "line 130",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -5253,7 +5664,7 @@
           "context": "- [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.",
           "experiment": null,
           "label": "Xing et al. (2001)",
-          "location": "line 121",
+          "location": "line 127",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -5284,6 +5695,159 @@
       "title": "Xing, Wan, Rustogi & Singh — A Commitment-Based Approach for Business Process Interoperation",
       "urls": [
         "https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-953dba0851e1",
+      "key": "https://www.rfc-editor.org/rfc/rfc8785.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "JSON Canonicalization Scheme"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Only generated inputs and strict local validation subset tested.",
+          "bytes": null,
+          "claim": "Canonical representation allows consistent hash and signature across implementations.",
+          "depth": "primary source or installed upstream implementation inspected and exercised in preliminary checks",
+          "id": "jcs",
+          "impact": "Use JCS in explicit new profile only; keep historical digest algorithms frozen.",
+          "locator": "Canonical serialization and sorting rules",
+          "reviewed": "2026-12-31",
+          "revision": "RFC 8785",
+          "sha256": null,
+          "title": "JSON Canonicalization Scheme"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8785.html",
+          "experiment": null,
+          "label": "JSON Canonicalization Scheme",
+          "location": "/sources/27",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "JSON Canonicalization Scheme",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc8785.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-038-v1"
+      ],
+      "id": "REF-1c6a1cf4e259",
+      "key": "https://www.rfc-editor.org/rfc/rfc8725.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "JWT Best Current Practices"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No full conformance, production deployment or cross-organization trust claim.",
+          "bytes": null,
+          "claim": "Explicit token typing, algorithm and identity validation separate contexts.",
+          "depth": "primary specification or documentation reviewed; bounded method exercised",
+          "id": "jwt-bcp",
+          "impact": "Pin EdDSA, role-specific type, signing key, issuer and audience.",
+          "locator": "Section 3 validation recommendations",
+          "reviewed": "2026-12-31",
+          "revision": "RFC 8725",
+          "sha256": null,
+          "title": "JWT Best Current Practices"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8725.html",
+          "experiment": "EXP-038-v1",
+          "generated_report": "case-studies/EXP-038-v1/index.md",
+          "label": "JWT Best Current Practices",
+          "location": "/references/0",
+          "path": "experiments/EXP-038-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8725.html",
+          "experiment": null,
+          "label": "JWT Best Current Practices",
+          "location": "/sources/22",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "JWT Best Current Practices",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc8725.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-038-v1"
+      ],
+      "id": "REF-91994435c327",
+      "key": "https://www.rfc-editor.org/rfc/rfc9396.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "OAuth Rich Authorization Requests"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No full conformance, production deployment or cross-organization trust claim.",
+          "bytes": null,
+          "claim": "Structured authorization details carry fine-grained authority and resource servers enforce granted scope.",
+          "depth": "primary specification or documentation reviewed; bounded method exercised",
+          "id": "rar",
+          "impact": "Compare the local grant with portable authorization details; the existing profile is not full OAuth.",
+          "locator": "Sections 2 and 9",
+          "reviewed": "2026-12-31",
+          "revision": "RFC 9396",
+          "sha256": null,
+          "title": "OAuth Rich Authorization Requests"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc9396.html",
+          "experiment": "EXP-038-v1",
+          "generated_report": "case-studies/EXP-038-v1/index.md",
+          "label": "OAuth Rich Authorization Requests",
+          "location": "/references/1",
+          "path": "experiments/EXP-038-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc9396.html",
+          "experiment": null,
+          "label": "OAuth Rich Authorization Requests",
+          "location": "/sources/23",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "OAuth Rich Authorization Requests",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc9396.html"
       ]
     },
     {
@@ -6109,6 +6673,19 @@
       "status": "recorded versioned study sources; check per-source review depth"
     },
     {
+      "experiment": "EXP-038-v1",
+      "references": [
+        "REF-0d01b33cd0b7",
+        "REF-0f32b54f0bcc",
+        "REF-1c6a1cf4e259",
+        "REF-652ab88cd07a",
+        "REF-91994435c327",
+        "REF-c5374a78f27c",
+        "REF-f4001b9ac1f1"
+      ],
+      "status": "recorded versioned study sources; check per-source review depth"
+    },
+    {
       "experiment": "EXP-039-v1",
       "references": [
         "REF-350625862430",
@@ -6117,6 +6694,14 @@
         "REF-68954da34932"
       ],
       "status": "recorded versioned study sources; check per-source review depth"
+    },
+    {
+      "experiment": "EXP-040-v1",
+      "references": [
+        "REF-ae3b75775f8c",
+        "REF-fa9e58c882be"
+      ],
+      "status": "research design / implementation mention only; no published experiment reference record"
     }
   ]
 }

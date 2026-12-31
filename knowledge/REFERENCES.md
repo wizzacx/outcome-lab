@@ -1,6 +1,6 @@
 # Research reference index
 
-**75 distinct external references** (75 URL spellings), 22 reviewed ledger entries, 3 additional bibliographic checks, 38 study records.
+**86 distinct external references** (86 URL spellings), 31 reviewed ledger entries, 3 additional bibliographic checks, 40 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -230,6 +230,23 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 58)
 
+### REF-c5374a78f27c — http://127
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://127](http://127)
+
+**Role(s):** candidate / design reference, implementation source mention
+**Study references:** EXP-038-v1
+
+**Recorded at:**
+- [experiments/EXP-038-v1/client.py](../experiments/EXP-038-v1/client.py) (implementation source mention; line 16)
+- [experiments/EXP-038-v1/service.py](../experiments/EXP-038-v1/service.py) (implementation source mention; line 72)
+- [infrastructure/client.py](../infrastructure/client.py) (implementation source mention; line 16)
+- [infrastructure/service.py](../infrastructure/service.py) (implementation source mention; line 72)
+- [research-design/EXP-038-v1/candidate/client.py](../research-design/EXP-038-v1/candidate/client.py) (candidate / design reference; line 16)
+- [research-design/EXP-038-v1/candidate/service.py](../research-design/EXP-038-v1/candidate/service.py) (candidate / design reference; line 72)
+
 ### REF-f4001b9ac1f1 — http://www.apache.org/licenses/
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -237,11 +254,13 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **URL:** [http://www.apache.org/licenses/](http://www.apache.org/licenses/)
 
 **Role(s):** license reference
-**Study references:** EXP-033-v1
+**Study references:** EXP-033-v1, EXP-038-v1
 
 **Recorded at:**
 - [experiments/EXP-033-v1/UCP-LICENSE.txt](../experiments/EXP-033-v1/UCP-LICENSE.txt) (license reference; line 4)
+- [experiments/EXP-038-v1/UCP-LICENSE.txt](../experiments/EXP-038-v1/UCP-LICENSE.txt) (license reference; line 4)
 - [infrastructure/UCP-LICENSE.txt](../infrastructure/UCP-LICENSE.txt) (license reference; line 4)
+- [research-design/EXP-038-v1/candidate/UCP-LICENSE.txt](../research-design/EXP-038-v1/candidate/UCP-LICENSE.txt) (license reference; line 4)
 
 ### REF-652ab88cd07a — http://www.apache.org/licenses/LICENSE-2.0
 
@@ -249,14 +268,18 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **URL:** [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0)
 
-**Role(s):** implementation source mention, license reference
-**Study references:** EXP-033-v1
+**Role(s):** candidate / design reference, implementation source mention, license reference
+**Study references:** EXP-033-v1, EXP-038-v1
 
 **Recorded at:**
 - [experiments/EXP-033-v1/UCP-LICENSE.txt](../experiments/EXP-033-v1/UCP-LICENSE.txt) (license reference; line 196)
 - [experiments/EXP-033-v1/ucp_negotiation.py](../experiments/EXP-033-v1/ucp_negotiation.py) (implementation source mention; line 7)
+- [experiments/EXP-038-v1/UCP-LICENSE.txt](../experiments/EXP-038-v1/UCP-LICENSE.txt) (license reference; line 196)
+- [experiments/EXP-038-v1/ucp_negotiation.py](../experiments/EXP-038-v1/ucp_negotiation.py) (implementation source mention; line 7)
 - [infrastructure/UCP-LICENSE.txt](../infrastructure/UCP-LICENSE.txt) (license reference; line 196)
 - [infrastructure/ucp_negotiation.py](../infrastructure/ucp_negotiation.py) (implementation source mention; line 7)
+- [research-design/EXP-038-v1/candidate/UCP-LICENSE.txt](../research-design/EXP-038-v1/candidate/UCP-LICENSE.txt) (license reference; line 196)
+- [research-design/EXP-038-v1/candidate/ucp_negotiation.py](../research-design/EXP-038-v1/candidate/ucp_negotiation.py) (candidate / design reference; line 7)
 
 ### REF-7a13b1e90a92 — https://a2a-protocol.org/v0.3.0/specification/
 
@@ -272,6 +295,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-034-v1/run.py](../experiments/EXP-034-v1/run.py) (implementation source mention; line 6)
 - [infrastructure/agency_blind.py](../infrastructure/agency_blind.py) (implementation source mention; line 6)
 - [infrastructure/agency_pilot.py](../infrastructure/agency_pilot.py) (implementation source mention; line 6)
+
+### REF-203e6943d913 — Hypothesis stateful testing
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://hypothesis.readthedocs.io/en/latest/stateful.html](https://hypothesis.readthedocs.io/en/latest/stateful.html)
+
+**Ledger [hypothesis](README.md#hypothesis):** primary source or installed upstream implementation inspected and exercised in preliminary checks · 6.179.0 installed package. One generated local workload; no statistical sampling guarantee.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/30)
 
 ### REF-350625862430 — in-toto layout creation example
 
@@ -410,6 +446,33 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 51)
 
+### REF-0d01b33cd0b7 — PyJWT API reference
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://pyjwt.readthedocs.io/en/stable/api.html](https://pyjwt.readthedocs.io/en/stable/api.html)
+
+**Role(s):** versioned experiment citation
+**Study references:** EXP-038-v1
+
+**Recorded at:**
+- [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/3)
+
+### REF-0f32b54f0bcc — SQLite Transaction Control
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.sqlite.org/lang_transaction.html](https://www.sqlite.org/lang_transaction.html)
+
+**Ledger [sqlite-transaction](README.md#sqlite-transaction):** primary specification or documentation reviewed; bounded method exercised · online documentation. No full conformance, production deployment or cross-organization trust claim.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-038-v1
+
+**Recorded at:**
+- [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/2)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/24)
+
 ### REF-35a9c75a93ef — Tips for Writing Technical Papers
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -493,9 +556,6 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-033-v1/client.js](../experiments/EXP-033-v1/client.js) (protocol identifier in implementation; line 14)
 - [experiments/EXP-033-v1/client.py](../experiments/EXP-033-v1/client.py) (protocol identifier in implementation; line 11)
 - [experiments/EXP-033-v1/service.py](../experiments/EXP-033-v1/service.py) (protocol identifier in implementation; line 31)
-- [infrastructure/client.js](../infrastructure/client.js) (protocol identifier in implementation; line 14)
-- [infrastructure/client.py](../infrastructure/client.py) (protocol identifier in implementation; line 11)
-- [infrastructure/service.py](../infrastructure/service.py) (protocol identifier in implementation; line 31)
 
 ### REF-07c3361977f8 — A2A protocol and SDK
 
@@ -506,7 +566,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 123)
+- [README.md](../README.md) (documentation reference; line 129)
 
 ### REF-3b7b3ffa0ed2 — A2A Python SDK 1.4.1
 
@@ -554,7 +614,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 122)
+- [README.md](../README.md) (documentation reference; line 128)
 
 ### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
 
@@ -635,7 +695,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 124)
+- [README.md](../README.md) (documentation reference; line 130)
 
 ### REF-89013046099c — in-toto Attestation Framework — Statement v1
 
@@ -663,6 +723,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/0)
+
+### REF-d27823a2e10c — JavaScript canonicalize
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/erdtman/canonicalize](https://github.com/erdtman/canonicalize)
+
+**Ledger [jcs-js](README.md#jcs-js):** primary source or installed upstream implementation inspected and exercised in preliminary checks · 2.1.0 installed package. Constructed and generated inputs only.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/29)
 
 ### REF-f02dfe6701f6 — Machine Payments Protocol
 
@@ -793,6 +866,49 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/0)
 
+### REF-fa9e58c882be — Porcupine linearizability checker
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/anishathalye/porcupine/tree/v1.3.1](https://github.com/anishathalye/porcupine/tree/v1.3.1)
+
+**Ledger [porcupine](README.md#porcupine):** primary source or installed upstream implementation inspected and exercised in preliminary checks · v1.3.1. Retrospective on EXP-038, not an independently repeated workload.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-040-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/25)
+- [research-design/EXP-040-v1/README.md](../research-design/EXP-040-v1/README.md) (candidate / design reference; line 5)
+
+### REF-ae3b75775f8c — TLA+ TLC model checker
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar](https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar)
+
+**Ledger [tlc](README.md#tlc):** primary source or installed upstream implementation inspected and exercised in preliminary checks · downloaded artifact SHA-256 recorded in research-design/EXP-040-v1/README.md. Small finite model, not a proof of implementation, distributed agreement or liveness.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-040-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/26)
+- [research-design/EXP-040-v1/README.md](../research-design/EXP-040-v1/README.md) (candidate / design reference; line 6)
+
+### REF-75b50b9f1fd9 — Trail of Bits Python RFC 8785 implementation
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/trailofbits/rfc8785.py](https://github.com/trailofbits/rfc8785.py)
+
+**Ledger [jcs-python](README.md#jcs-python):** primary source or installed upstream implementation inspected and exercised in preliminary checks · 0.1.4 installed package. No universal implementation conformance claimed.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/28)
+
 ### REF-cabb258f998a — UCP Authors — reference implementation and checks
 
 **Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
@@ -857,7 +973,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 122)
+- [README.md](../README.md) (documentation reference; line 128)
 
 ### REF-4fd048848f57 — UCP reference negotiation checks and regression examples
 
@@ -928,7 +1044,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-032-v1, EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 124)
+- [README.md](../README.md) (documentation reference; line 130)
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 40)
 - [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/2)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/4)
@@ -970,9 +1086,52 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 121)
+- [README.md](../README.md) (documentation reference; line 127)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/7)
+
+### REF-953dba0851e1 — JSON Canonicalization Scheme
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc8785.html](https://www.rfc-editor.org/rfc/rfc8785.html)
+
+**Ledger [jcs](README.md#jcs):** primary source or installed upstream implementation inspected and exercised in preliminary checks · RFC 8785. Only generated inputs and strict local validation subset tested.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/27)
+
+### REF-1c6a1cf4e259 — JWT Best Current Practices
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc8725.html](https://www.rfc-editor.org/rfc/rfc8725.html)
+
+**Ledger [jwt-bcp](README.md#jwt-bcp):** primary specification or documentation reviewed; bounded method exercised · RFC 8725. No full conformance, production deployment or cross-organization trust claim.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-038-v1
+
+**Recorded at:**
+- [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/0)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/22)
+
+### REF-91994435c327 — OAuth Rich Authorization Requests
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc9396.html](https://www.rfc-editor.org/rfc/rfc9396.html)
+
+**Ledger [rar](README.md#rar):** primary specification or documentation reviewed; bounded method exercised · RFC 9396. No full conformance, production deployment or cross-organization trust claim.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-038-v1
+
+**Recorded at:**
+- [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/23)
 
 ### REF-9238a1b3f33e — PROV-DM: The PROV Data Model
 
@@ -1307,12 +1466,27 @@ Versioned studies point to their structured record citations plus other authored
 - [Official A2A SDK v1.4.1](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md) · REF-6a90bb9bf203
 - [Ollama structured responses](https://docs.ollama.com/capabilities/structured-outputs) · REF-db2c6275bde1
 
+### EXP-038-v1
+
+- [PyJWT API reference](https://pyjwt.readthedocs.io/en/stable/api.html) · REF-0d01b33cd0b7
+- [SQLite Transaction Control](https://www.sqlite.org/lang_transaction.html) · REF-0f32b54f0bcc
+- [JWT Best Current Practices](https://www.rfc-editor.org/rfc/rfc8725.html) · REF-1c6a1cf4e259
+- [http://www.apache.org/licenses/LICENSE-2.0](http://www.apache.org/licenses/LICENSE-2.0) · REF-652ab88cd07a
+- [OAuth Rich Authorization Requests](https://www.rfc-editor.org/rfc/rfc9396.html) · REF-91994435c327
+- [http://127](http://127) · REF-c5374a78f27c
+- [http://www.apache.org/licenses/](http://www.apache.org/licenses/) · REF-f4001b9ac1f1
+
 ### EXP-039-v1
 
 - [in-toto layout creation example](https://in-toto.readthedocs.io/en/stable/layout-creation-example.html) · REF-350625862430
 - [in-toto verification documentation](https://in-toto.readthedocs.io/en/stable/command-line-tools/in-toto-verify.html) · REF-3d4143b24f94
 - [in-toto 3.1.0 full verification engine](https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py) · REF-4c8ff8d2450a
 - [in-toto specification](https://github.com/in-toto/specification/blob/master/in-toto-spec.md) · REF-68954da34932
+
+### EXP-040-v1
+
+- [TLA+ TLC model checker](https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar) · REF-ae3b75775f8c
+- [Porcupine linearizability checker](https://github.com/anishathalye/porcupine/tree/v1.3.1) · REF-fa9e58c882be
 
 ## Historical citations without public URLs
 60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.

@@ -1,0 +1,16 @@
+{
+  "os": "Linux 6.18.64",
+  "architecture": "x86_64",
+  "python": "3.12.16",
+  "go": "go1.25.0 linux/amd64",
+  "go_download_sha256": "2852af0cb20a13139b3448992e69b868e50ed0f8a1e5940ee1de9e19a123b613",
+  "porcupine": "v1.3.1",
+  "tlc_download_sha256": "31fe0a81bb10c68f42b1a3fbfb9b3134122e866bfe6191869291b4d41a55191c",
+  "java": "21.0.13.1",
+  "node": "v24.24.0",
+  "canonical_rfc8785": "0.1.4",
+  "canonicalize": "2.1.0",
+  "hypothesis": "6.179.0",
+  "input_kernel_trace_sha256": "42e09669d715e7e5cc90c5180d29586d752f256734adb609114afc39260b7a65",
+  "scope": "Retrospective history check and finite formal model plus generated local JCS and kernel tests; not a completed formal experiment."
+}

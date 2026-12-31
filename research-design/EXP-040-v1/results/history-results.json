@@ -1,0 +1,2858 @@
+[
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-01",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-02",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-03",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-04",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-05",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-06",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-07",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-08",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-09",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-10",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-11",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-12",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-13",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-14",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-15",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-16",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-17",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-18",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-19",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-20",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-21",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-22",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-23",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-24",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-25",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-26",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-27",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-28",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-29",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-30",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-31",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-32",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-33",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-34",
+    "result": "Illegal"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-01",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-02",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-03",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-04",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-05",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-06",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-07",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-08",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-09",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-10",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-11",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-12",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-13",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-14",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-15",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-16",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-17",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-18",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-19",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-20",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-21",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-22",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-23",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-24",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-25",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-26",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-27",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-28",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-29",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-30",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-31",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-32",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-33",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 1,
+    "tx": "digital-build-1-race-34",
+    "result": "Ok"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-01",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-02",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-03",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-04",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-05",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-06",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-07",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-08",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-09",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-10",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-11",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-12",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-13",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-14",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-15",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-16",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-17",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-18",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-19",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-20",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-21",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-22",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-23",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-24",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-25",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-26",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-27",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-28",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-29",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-30",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-31",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-32",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-33",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-34",
+    "result": "Illegal"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-01",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-02",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-03",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-04",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-05",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-06",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-07",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-08",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-09",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-10",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-11",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-12",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-13",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-14",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-15",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-16",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-17",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-18",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-19",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-20",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-21",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-22",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-23",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-24",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-25",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-26",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-27",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-28",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-29",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-30",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-31",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-32",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-33",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 2,
+    "tx": "digital-build-2-race-34",
+    "result": "Ok"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-01",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-02",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-03",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-04",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-05",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-06",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-07",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-08",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-09",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-10",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-11",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-12",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-13",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-14",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-15",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-16",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-17",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-18",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-19",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-20",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-21",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-22",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-23",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-24",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-25",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-26",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-27",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-28",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-29",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-30",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-31",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-32",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-33",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-34",
+    "result": "Illegal"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-01",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-02",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-03",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-04",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-05",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-06",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-07",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-08",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-09",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-10",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-11",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-12",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-13",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-14",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-15",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-16",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-17",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-18",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-19",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-20",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-21",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-22",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-23",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-24",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-25",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-26",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-27",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-28",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-29",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-30",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-31",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-32",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-33",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "digital-build",
+    "repeat": 3,
+    "tx": "digital-build-3-race-34",
+    "result": "Ok"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-01",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-02",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-03",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-04",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-05",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-06",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-07",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-08",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-09",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-10",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-11",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-12",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-13",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-14",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-15",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-16",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-17",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-18",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-19",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-20",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-21",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-22",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-23",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-24",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-25",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-26",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-27",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-28",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-29",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-30",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-31",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-32",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-33",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-34",
+    "result": "Illegal"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-01",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-02",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-03",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-04",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-05",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-06",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-07",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-08",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-09",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-10",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-11",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-12",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-13",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-14",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-15",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-16",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-17",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-18",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-19",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-20",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-21",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-22",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-23",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-24",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-25",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-26",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-27",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-28",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-29",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-30",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-31",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-32",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-33",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 1,
+    "tx": "equipment-reservation-1-race-34",
+    "result": "Ok"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-01",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-02",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-03",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-04",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-05",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-06",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-07",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-08",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-09",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-10",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-11",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-12",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-13",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-14",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-15",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-16",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-17",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-18",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-19",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-20",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-21",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-22",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-23",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-24",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-25",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-26",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-27",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-28",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-29",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-30",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-31",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-32",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-33",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-34",
+    "result": "Illegal"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-01",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-02",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-03",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-04",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-05",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-06",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-07",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-08",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-09",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-10",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-11",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-12",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-13",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-14",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-15",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-16",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-17",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-18",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-19",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-20",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-21",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-22",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-23",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-24",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-25",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-26",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-27",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-28",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-29",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-30",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-31",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-32",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-33",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 2,
+    "tx": "equipment-reservation-2-race-34",
+    "result": "Ok"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-01",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-02",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-03",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-04",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-05",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-06",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-07",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-08",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-09",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-10",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-11",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-12",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-13",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-14",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-15",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-16",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-17",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-18",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-19",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-20",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-21",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-22",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-23",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-24",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-25",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-26",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-27",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-28",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-29",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-30",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-31",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-32",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-33",
+    "result": "Illegal"
+  },
+  {
+    "policy": "legacy-fixture",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-34",
+    "result": "Illegal"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-01",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-02",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-03",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-04",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-05",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-06",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-07",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-08",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-09",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-10",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-11",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-12",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-13",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-14",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-15",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-16",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-17",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-18",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-19",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-20",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-21",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-22",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-23",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-24",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-25",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-26",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-27",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-28",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-29",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-30",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-31",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-32",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-33",
+    "result": "Ok"
+  },
+  {
+    "policy": "closed-kernel",
+    "domain": "equipment-reservation",
+    "repeat": 3,
+    "tx": "equipment-reservation-3-race-34",
+    "result": "Ok"
+  }
+]

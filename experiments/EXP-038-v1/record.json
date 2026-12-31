@@ -1,0 +1,38 @@
+{
+  "assumptions": "Synthetic role keys are separately generated but share a host administrator. The merchant signing capability is trusted to sign only the durable chosen commitment. The receiver accepts the corresponding signed proof and bound delegation only. Identity, time and trust anchors are pinned by the test harness.",
+  "date": "2026-12-31",
+  "design_commit": "263956d8eab49f17f52fd5a15c1455f965539bdb",
+  "hypothesis": "Role-bound signed commitments and an atomic check-and-write ledger should prevent uncommitted or conflicting receiver acceptance without changing AI clients.",
+  "id": "EXP-038",
+  "input_file": "fixtures.json",
+  "limitations": "All actors ran on one host under one administrator. The observer reads the local receiver store and is evidence of recorded effects only, not externally independent fulfillment. A legacy success reply is not proof that two physical effects occurred. There is no actual payment, cumulative wallet, revocation, remote organization, externally observed business service, carrier proof, or standards conformance. Real request overlap is recorded, but schedules are not random samples of business traffic. The separate official SDK merchant path has not yet adopted this kernel.",
+  "method": "Run the immutable historical fixture and a hardened candidate as separate actual HTTP merchant and receiver processes. Freeze matched invalid scenarios and overlapping competing grants. Determine the winning grant from the durable merchant row, then race both grants at the receiver with the winning receipt. Audit observed call and return times, signed grants and receipts, exact durable rows and independent local observer signatures. The positive control repeats the same authorized commitment and effect.",
+  "next_hypothesis": "Use a formal state model and an independent concurrent-history checker, standard canonicalization and richer portable authorization. Connect the hardened commitment to the existing contract-derived verifier and distinguish enforcement, evidence validity and fulfillment. Evaluate independently implemented services and actual procurement and transparency standards before asserting a gap.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can an authorized client bypass merchant acceptance, or can two conflicting grants both be accepted when the requests overlap?",
+  "references": [
+    {
+      "title": "JWT Best Current Practices",
+      "url": "https://www.rfc-editor.org/rfc/rfc8725.html"
+    },
+    {
+      "title": "OAuth Rich Authorization Requests",
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.html"
+    },
+    {
+      "title": "SQLite Transaction Control",
+      "url": "https://www.sqlite.org/lang_transaction.html"
+    },
+    {
+      "title": "PyJWT API reference",
+      "url": "https://pyjwt.readthedocs.io/en/stable/api.html"
+    }
+  ],
+  "related_work": "Established JWT guidance supports algorithm and recipient pinning, explicit token types and separate validity rules. Rich authorization requests inform narrow authority semantics, but this is a synthetic signed grant profile rather than an OAuth server. SQLite transactions provide serialized writes and a durable unique record, not global distributed settlement. The historical fixture is a reproducible regression comparator, not a capable industrial baseline.",
+  "revision": 1,
+  "run_command": "python -m pip install -r kernel-requirements.txt; python run.py --implementation . --legacy ../EXP-033-v1/service.py --output NEW_DIR",
+  "source_commit": "263956d8eab49f17f52fd5a15c1455f965539bdb",
+  "source_file": "run.py",
+  "source_license": "Original software Apache-2.0 to the extent held by Mayank Badole; upstream UCP source and license retained; separate dependencies under their own licenses. Synthetic test-only public keys and short-lived test tokens only.",
+  "title": "Close the merchant commitment and receiver authorization boundary"
+}

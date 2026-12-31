@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "No metered service or financial transaction",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 22241,
+  "log_provenance": "Captured from local synthetic loopback run and host readouts; raw timing in kernel-trace.json",
+  "memory": "10206448 kB",
+  "model": "Not applicable, deterministic code",
+  "os": "Linux 6.18.64",
+  "runtime": "Python 3.12.16; SQLite 3.55.0; PyJWT 2.13.0; cryptography 50.0.0"
+}

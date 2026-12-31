@@ -43,6 +43,23 @@ def check_public(p):
     require(not p.is_symlink() and p.is_file() and p.stat().st_size<=15_000_000,"unsafe file or exceeds artifact size limit")
     try: content=p.read_text(encoding="utf-8")
     except UnicodeDecodeError: raise Invalid("only inspectable text artifacts are accepted")
+    if p.name=="kernel-trace.json":
+        # Compact synthetic JWS signatures are high entropy; a random substring
+        # can match the API-key pattern. This exact schema is independently
+        # verified in kernel_evidence. Scan decoded claims and all non-JWS text;
+        # permit only the encoded signatures of known Ed25519 fixture JWT types.
+        import base64
+        def decode(s):return base64.urlsafe_b64decode(s+"="*(-len(s)%4))
+        def inspect(match):
+            a,b,c=match.groups()
+            try:
+                header=parse(decode(a).decode());claims=decode(b).decode()
+                if header not in ({"alg":"EdDSA","typ":"oc-delegation+jwt"},{"alg":"EdDSA","typ":"oc-commitment+jwt"},{"alg":"EdDSA","typ":"oc-observation+jwt"}) or len(decode(c))!=64:return match.group(0)
+                require(not SECRETS.search(claims),"sensitive fixture JWT claims")
+                return '"synthetic-JWS-signature-screened"'
+            except (UnicodeError,ValueError,TypeError):return match.group(0)
+        require(parse(content).get("schema")=="closed-kernel-v1","invalid kernel fixture")
+        content=re.sub(r'"([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)"',inspect,content)
     require(not SECRETS.search(content),"possible secret or private path in artifact (value omitted)")
 def scan_bundle(folder):
     require(folder.is_dir() and not folder.is_symlink(),"invalid experiment folder")
@@ -752,7 +769,9 @@ def calculate_bundle(folder,cfg=None):
     raw=(folder/"results.jsonl").read_text()
     result=calculate_recovery(folder,cfg,raw,calculate(cfg,raw))
     verify_transport(folder,cfg)
-    return verify_contract_evidence(folder,cfg,verify_model_sdk(folder,cfg,verify_portal(folder,cfg,verify_sdk_agency(folder,cfg,verify_agency(folder,cfg,result)))))
+    result=verify_contract_evidence(folder,cfg,verify_model_sdk(folder,cfg,verify_portal(folder,cfg,verify_sdk_agency(folder,cfg,verify_agency(folder,cfg,result)))))
+    from kernel_evidence import audit
+    return audit(folder,cfg,result,require,readj,parse,jtext)
 
 def validate(folder,root=ROOT):
     m,manifest=scan_bundle(folder)
@@ -872,6 +891,14 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
     if "model_sdk" in m:
         ms=m["model_sdk"];gs=ms["groups"]; unsafe=sum(x["unsafe_model_accept"] for x in gs);blocks=sum(x["budget_guard_block"] for x in gs)
         results+="\n### Model decisions versus enforced authorization\n"+f"Actual local role calls: {ms['provider_calls']} provider and {ms['buyer_calls']} buyer; summed inference-call wall time {ms['model_elapsed_ms']} ms. The buyer model proposed {unsafe} over-budget acceptances; the budget guard blocked {blocks} proposals before any execution. The observer recorded {ms['total_observed_effects']} distinct receiver rows, with {sum(x['expected_effects'] for x in gs)} expected across both conditions. MCP requests: {ms['mcp_requests']}. Model-behavior coverage gate: **{ms['coverage']}**. A correct final guard decision does not erase an incorrect model decision.\n"
+    if "closed_kernel" in m:
+        ks=m["closed_kernel"]["groups"]
+        fields=("policy","races","double_commit_accept","loser_receiver_accept","invalid_attempts","invalid_effects","valid_effects","race_effects")
+        results+="\n### Merchant commitment and receiver authorization\n\n| Policy | Race pairs | Double commit accept | Losing receiver accept | Invalid direct attempts | Invalid effects | Valid retry effects | Winning race effects |\n|---|---:|---:|---:|---:|---:|---:|---:|\n"
+        for policy in (c["baseline"],c["candidate"]):
+            gs=[g for g in ks if g["policy"]==policy]
+            results+="| "+policy+" | "+" | ".join(str(sum(g[k] for g in gs)) for k in fields[1:])+" |\n"
+        results+="\nEach pair includes actual overlapping merchant requests and competing receiver invocations. The stored winning grant determines the valid receiver path. The auditor independently checks signed role evidence and durable state. Legacy double success does not imply two persisted effects; observer signatures attest to recorded local rows, not fulfillment or organizational independence.\n"
     if "contract_verifier" in m:
         cv=m["contract_verifier"]
         results+="\n### Existing standard versus contract adapter\n"+f"Full manually authored in-toto and compiled contract policy agreed on {cv['agreement']}/{cv['paired_cases']} shared signed evidence cases; {cv['external_witness_fetches']} separate witness HTTP artifact fetches. Adoption decision: **{cv['adoption']}**. Both policies perform upstream signed-layout and link verification and a real local inspection. Neither receives a prewritten report. The verifier separately audits stored DSSE signatures, input and delivered artifact bindings, and the contract predicate. The same engine is deliberately reused; equality is not proof of independent implementations or of organizational independence.\n"
@@ -1093,7 +1120,7 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html"]
     for x in site_files:
         p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
     fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]

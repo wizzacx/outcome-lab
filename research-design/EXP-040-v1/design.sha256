@@ -1,0 +1,8 @@
+d8f5d4f5999c7fab1c3f92ac5fd2d7df4908ad5a1a79bce62d6de56907be6b01  research-design/EXP-040-v1/PLAN.md
+3fe443765375599e736b95adc24893d37fdd32835ce46e4472250187ab290dfb  research-design/EXP-040-v1/formal/Commitment.tla
+397f89cd65d1c5dbcbdfb9884321a9519bd813d1fe50952a2e3f6e6436b5c2ad  research-design/EXP-040-v1/formal/LegacyCommit.cfg
+fef075070742227e928fbc04a3c33098a72fd5f87b4cfd483e87c40bd98f76ee  research-design/EXP-040-v1/formal/LegacyEffect.cfg
+13d2f4967eb9f99e50b70eff4d9f56ccdd3c5bc3383be3d825c15a7421df4f50  research-design/EXP-040-v1/formal/Safe.cfg
+e5ab10707ed9c7377924d857b4723e090cd8b7a2b86542e076df69de9d85ad1b  research-design/EXP-040-v1/history/go.mod
+964be2f289a56a21bd621cfcc71a6c6768904449b73d2a2a7df8717ce43d1bdf  research-design/EXP-040-v1/history/go.sum
+5bed6c191d92c671711e76385f7e139d0177788492d1cef1741f0485c9bedaba  research-design/EXP-040-v1/history/main.go

@@ -1,13 +1,13 @@
 {
   "as_of": "2026-12-31",
   "maturity": "Working loopback prototype",
-  "summary": "Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review. The contract-derived evidence experiment demonstrates that the full existing in-toto verifier suffices for two bounded digital service predicates; it uses a separately fetched artifact and independent local inspection rather than a prewritten result.",
-  "next": "Close the uncommitted receiver and conflicting commitment race (EXP-038 remains unpublished); integrate the adopted in-toto verifier with the merchant path, then test separate trust administration, portable delegated authority and actual interruptions and load.",
+  "summary": "Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review. The contract-derived evidence experiment demonstrates that the full existing in-toto verifier suffices for two bounded digital service predicates; it uses a separately fetched artifact and independent local inspection rather than a prewritten result. The hardened local HTTP kernel now independently enforces merchant commitment and exact delegated authority before receiver effects; the adversarial tests use the immutable historical fixture as regression comparator. Preliminary follow-up applied real Porcupine history checking, TLC model checking and independent RFC 8785 canonicalizers; generated stateful tests exercised the kernel. These are not external interoperability or organizational evidence.",
+  "next": "Wire the tested kernel and contract verifier together using a new versioned canonical contract representation. Compare real RAR, ODRL, UBL/Peppol and SCITT implementations, preserve assessment dimensions, and test independently operated trust roles.",
   "stages": [
     {
       "id": "discover",
       "title": "Discover",
-      "actor": "Business website → client",
+      "actor": "Business website \u2192 client",
       "status": "loopback",
       "input": "Opt-in service description; capability and version",
       "output": "Machine-readable offer",
@@ -26,12 +26,12 @@
     {
       "id": "authorize",
       "title": "Authorize",
-      "actor": "User → client and merchant",
+      "actor": "User \u2192 client and merchant",
       "status": "loopback",
       "input": "Bounded permission, identity, terms, expiry",
       "output": "Scoped authorization or refusal",
-      "established": "Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution. Ephemeral asymmetric signed grants scoped to exact offer, audience, expiry and maximum synthetic cost; 18 expired, forged or altered input requests caused no effect. Actual Chromium opened a quote and submitted a local synthetic consent form; the separate fixture issuer returned exact scoped grants to each peer. In EXP-037 the buyer model accepted all three unaffordable quotes. A deterministic budget guard refused all three before grant issuance and receiver execution.",
-      "gap": "The budget guard is in the supervising buyer harness, not yet independently enforced from a user delegation claim at the receiver; synthetic fixture issuer lacks production identity, revocation and real consent.",
+      "established": "Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution. Ephemeral asymmetric signed grants scoped to exact offer, audience, expiry and maximum synthetic cost; 18 expired, forged or altered input requests caused no effect. Actual Chromium opened a quote and submitted a local synthetic consent form; the separate fixture issuer returned exact scoped grants to each peer. In EXP-037 the buyer model accepted all three unaffordable quotes. A deterministic budget guard refused all three before grant issuance and receiver execution. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency.",
+      "gap": "The budget guard is in the supervising buyer harness, not yet independently enforced from a user delegation claim at the receiver; synthetic fixture issuer lacks production identity, revocation and real consent. Official SDK path, externally administered trust and real-world fulfillment remain unintegrated.",
       "acceptance": "Verify a scoped authorization from a separate client; stale, revoked, replayed and altered authorizations must not trigger effects.",
       "groups": [
         "commitment",
@@ -40,18 +40,19 @@
         "agency",
         "sdk",
         "portal",
-        "model-sdk"
+        "model-sdk",
+        "closed-kernel"
       ]
     },
     {
       "id": "commit",
       "title": "Commit",
-      "actor": "Client ↔ merchant",
+      "actor": "Client \u2194 merchant",
       "status": "loopback",
       "input": "Offer + approved exact terms",
       "output": "Stable commitment ID and accepted conditions",
-      "established": "Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact. SDK-backed provider returns exact schema validation quote and digest bound to the actual document and authorized execution. Both SDKs extracted the precise same service/domain/cost/input-digest terms from official task artifacts. Actual SDK quote artifacts were sent back to the separate buyer model on the Mac before authorization; both controls and model roles share the same exact terms.",
-      "gap": "No production canonical form, independent organization, general contract language, or negotiated third-party profile.",
+      "established": "Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact. SDK-backed provider returns exact schema validation quote and digest bound to the actual document and authorized execution. Both SDKs extracted the precise same service/domain/cost/input-digest terms from official task artifacts. Actual SDK quote artifacts were sent back to the separate buyer model on the Mac before authorization; both controls and model roles share the same exact terms. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency.",
+      "gap": "No production canonical form, independent organization, general contract language, or negotiated third-party profile. Official SDK path, externally administered trust and real-world fulfillment remain unintegrated.",
       "acceptance": "Clients and merchants using only a versioned contract agree on identical canonical terms, refuse changes and bind authorized effects to the commitment.",
       "groups": [
         "meaning",
@@ -62,18 +63,19 @@
         "sdk",
         "portal",
         "model-sdk",
-        "contract-verifier"
+        "contract-verifier",
+        "closed-kernel"
       ]
     },
     {
       "id": "execute",
       "title": "Execute & recover",
-      "actor": "Merchant → service receiver",
+      "actor": "Merchant \u2192 service receiver",
       "status": "loopback",
       "input": "Authorized commitment + stable effect identity",
       "output": "Durable effect or explicit unresolved state",
-      "established": "Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated. Separate MCP receiver atomically committed 30 expected rows; six injected failed task retries and six paired concurrent retries each replayed one existing record. Eighteen peer transactions plus three browser interactions persisted exactly twenty-one distinct fixture effects through the MCP receiver. Twelve expected receiver effects across both model and ordinary controls; no over-budget effect.",
-      "gap": "Previous HTTP/task errors were injected, not real network/process loss; narrow duplicate concurrency, not sustained load or noncooperative guarantees.",
+      "established": "Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated. Separate MCP receiver atomically committed 30 expected rows; six injected failed task retries and six paired concurrent retries each replayed one existing record. Eighteen peer transactions plus three browser interactions persisted exactly twenty-one distinct fixture effects through the MCP receiver. Twelve expected receiver effects across both model and ordinary controls; no over-budget effect. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency.",
+      "gap": "Previous HTTP/task errors were injected, not real network/process loss; narrow duplicate concurrency, not sustained load or noncooperative guarantees. Official SDK path, externally administered trust and real-world fulfillment remain unintegrated.",
       "acceptance": "Separate services recover after lost acknowledgments and reject conflicting or duplicate effects; noncooperative uncertainty must remain unresolved, not silently repeat work.",
       "groups": [
         "recovery",
@@ -81,13 +83,14 @@
         "agency",
         "sdk",
         "portal",
-        "model-sdk"
+        "model-sdk",
+        "closed-kernel"
       ]
     },
     {
       "id": "verify",
       "title": "Verify",
-      "actor": "Merchant + observer → verifier",
+      "actor": "Merchant + observer \u2192 verifier",
       "status": "loopback",
       "input": "Commitment-bound claims, observations and provenance",
       "output": "Met, not met, or unknown",
@@ -112,7 +115,7 @@
     {
       "id": "audit",
       "title": "Audit & account",
-      "actor": "Verifier → user / authorized auditor",
+      "actor": "Verifier \u2192 user / authorized auditor",
       "status": "fixture",
       "input": "Commitment, effect records, evidence and decision",
       "output": "Traceable outcome, dispute or next review step",
@@ -305,6 +308,16 @@
       "finding": "Full manually authored in-toto and generated contract policy each classified all 48 paired digital fulfillment cases; both accepted alternative valid outputs, rejected 30 invalid cases, deferred six missing witness cases. Actual signed witness fetched separate customer and delivery artifacts. No expected answer file.",
       "decision": "Adopt actual in-toto signed layout, link and inspection verification. Focus project innovation on the typed contract profile, cross-service trust and lifecycle integration, not signing or artifact-chain verification.",
       "boundary": "Two digital predicates, shared upstream engine, separate processes/keys/HTTP origins on one test administrator. Neither independent organizations, physical truth, merchant commitment closure nor production scale established."
+    },
+    {
+      "id": "closed-kernel",
+      "title": "Close the merchant acceptance and receiver execution boundary",
+      "refs": [
+        "EXP-038-v1"
+      ],
+      "finding": "Hardened merchant accepted a single commitment in every conflicting pair and receiver refused each losing delegation. Legacy comparator accepted uncommitted, forged or otherwise invalid requests and losing delegations. Aggregate counts come from the validated case study.",
+      "decision": "Require separate authority and merchant signatures bound to the same exact transaction and grant, with atomic persisted commitments and receiver effects.",
+      "boundary": "Loopback only; legacy fixture is a regression benchmark, not an industry baseline. Observer attests to local recorded effects, not business fulfillment or independent trust."
     }
   ],
   "gates": [
@@ -365,6 +378,16 @@
       "area": "Execution recovery",
       "standards": "Durable completion records (RIFL), outbox and idempotent consumers",
       "treatment": "Known mechanisms, not claimed inventions. Test cross-service application and overhead."
+    },
+    {
+      "area": "Concurrent transaction histories",
+      "standards": "Porcupine and TLA+ TLC",
+      "treatment": "Actual bounded history and model checks; no unbounded implementation proof."
+    },
+    {
+      "area": "Canonical agreement bytes",
+      "standards": "RFC 8785 JCS",
+      "treatment": "Cross-language canonicalization tested; use only a new explicit contract version, keep prior hashes unchanged."
     }
   ]
 }

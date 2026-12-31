@@ -1,0 +1,3036 @@
+{
+  "invalid": [
+    {
+      "input": "{\"a\":1,\"a\":2}",
+      "rejected": true
+    },
+    {
+      "input": "{\"x\":NaN}",
+      "rejected": true
+    },
+    {
+      "input": "{\"x\":Infinity}",
+      "rejected": true
+    },
+    {
+      "input": "{\"x\":9007199254740992}",
+      "rejected": true
+    },
+    {
+      "input": "\"\\ud800\"",
+      "rejected": true
+    }
+  ],
+  "rows": [
+    {
+      "agreement": true,
+      "case": 0,
+      "class": "fixed",
+      "input": {
+        "emoji": "\ud83c\udf10",
+        "key": "\u00e9"
+      },
+      "legacy_hex": "7b22656d6f6a69223a225c75643833635c7564663130222c226b6579223a225c7530306539227d",
+      "legacy_matches": false,
+      "node_hex": "7b22656d6f6a69223a22f09f8c90222c226b6579223a22c3a9227d",
+      "python_hex": "7b22656d6f6a69223a22f09f8c90222c226b6579223a22c3a9227d"
+    },
+    {
+      "agreement": true,
+      "case": 1,
+      "class": "fixed",
+      "input": {
+        "a": "ASCII",
+        "\ue000": "BMP",
+        "\ud83d\ude00": "astral"
+      },
+      "legacy_hex": "7b2261223a224153434949222c225c7565303030223a22424d50222c225c75643833645c7564653030223a2261737472616c227d",
+      "legacy_matches": false,
+      "node_hex": "7b2261223a224153434949222c22f09f9880223a2261737472616c222c22ee8080223a22424d50227d",
+      "python_hex": "7b2261223a224153434949222c22f09f9880223a2261737472616c222c22ee8080223a22424d50227d"
+    },
+    {
+      "agreement": true,
+      "case": 2,
+      "class": "fixed",
+      "input": {
+        "large": 1e+20,
+        "offset": -0.0,
+        "positive": 1.0,
+        "threshold": 1e-06,
+        "tiny": 1e-07
+      },
+      "legacy_hex": "7b226c61726765223a31652b32302c226f6666736574223a2d302e302c22706f736974697665223a312e302c227468726573686f6c64223a31652d30362c2274696e79223a31652d30377d",
+      "legacy_matches": false,
+      "node_hex": "7b226c61726765223a3130303030303030303030303030303030303030302c226f6666736574223a302c22706f736974697665223a312c227468726573686f6c64223a302e3030303030312c2274696e79223a31652d377d",
+      "python_hex": "7b226c61726765223a3130303030303030303030303030303030303030302c226f6666736574223a302c22706f736974697665223a312c227468726573686f6c64223a302e3030303030312c2274696e79223a31652d377d"
+    },
+    {
+      "agreement": true,
+      "case": 3,
+      "class": "fixed",
+      "input": {
+        "\n": "line",
+        "\r": "carriage",
+        "a": "quote\"\\\t"
+      },
+      "legacy_hex": "7b225c6e223a226c696e65222c225c72223a226361727269616765222c2261223a2271756f74655c225c5c5c74227d",
+      "legacy_matches": true,
+      "node_hex": "7b225c6e223a226c696e65222c225c72223a226361727269616765222c2261223a2271756f74655c225c5c5c74227d",
+      "python_hex": "7b225c6e223a226c696e65222c225c72223a226361727269616765222c2261223a2271756f74655c225c5c5c74227d"
+    },
+    {
+      "agreement": true,
+      "case": 4,
+      "class": "fixed",
+      "input": {
+        "b": [
+          true,
+          null,
+          false
+        ],
+        "terms": {
+          "currency": "CAD",
+          "limit_minor": 200
+        }
+      },
+      "legacy_hex": "7b2262223a5b747275652c6e756c6c2c66616c73655d2c227465726d73223a7b2263757272656e6379223a22434144222c226c696d69745f6d696e6f72223a3230307d7d",
+      "legacy_matches": true,
+      "node_hex": "7b2262223a5b747275652c6e756c6c2c66616c73655d2c227465726d73223a7b2263757272656e6379223a22434144222c226c696d69745f6d696e6f72223a3230307d7d",
+      "python_hex": "7b2262223a5b747275652c6e756c6c2c66616c73655d2c227465726d73223a7b2263757272656e6379223a22434144222c226c696d69745f6d696e6f72223a3230307d7d"
+    },
+    {
+      "agreement": true,
+      "case": 5,
+      "class": "fixed",
+      "input": {
+        "A": 2,
+        "a": 1
+      },
+      "legacy_hex": "7b2241223a322c2261223a317d",
+      "legacy_matches": true,
+      "node_hex": "7b2241223a322c2261223a317d",
+      "python_hex": "7b2241223a322c2261223a317d"
+    },
+    {
+      "agreement": true,
+      "case": 6,
+      "class": "fixed",
+      "input": {
+        "number": 9007199254740991
+      },
+      "legacy_hex": "7b226e756d626572223a393030373139393235343734303939317d",
+      "legacy_matches": true,
+      "node_hex": "7b226e756d626572223a393030373139393235343734303939317d",
+      "python_hex": "7b226e756d626572223a393030373139393235343734303939317d"
+    },
+    {
+      "agreement": true,
+      "case": 7,
+      "class": "fixed",
+      "input": {
+        "e\u0301": "decomposed",
+        "\u00e9": "composed"
+      },
+      "legacy_hex": "7b22655c7530333031223a226465636f6d706f736564222c225c7530306539223a22636f6d706f736564227d",
+      "legacy_matches": false,
+      "node_hex": "7b2265cc81223a226465636f6d706f736564222c22c3a9223a22636f6d706f736564227d",
+      "python_hex": "7b2265cc81223a226465636f6d706f736564222c22c3a9223a22636f6d706f736564227d"
+    },
+    {
+      "agreement": true,
+      "case": 8,
+      "class": "generated",
+      "input": null,
+      "legacy_hex": "6e756c6c",
+      "legacy_matches": true,
+      "node_hex": "6e756c6c",
+      "python_hex": "6e756c6c"
+    },
+    {
+      "agreement": true,
+      "case": 9,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 10,
+      "class": "generated",
+      "input": {
+        "\u00d7\u0086\udb6c\udcff": null
+      },
+      "legacy_hex": "7b225c75303064375c75303038365c75646236635c7564636666223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b22c397c286f3ab83bf223a6e756c6c7d",
+      "python_hex": "7b22c397c286f3ab83bf223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 11,
+      "class": "generated",
+      "input": "",
+      "legacy_hex": "2222",
+      "legacy_matches": true,
+      "node_hex": "2222",
+      "python_hex": "2222"
+    },
+    {
+      "agreement": true,
+      "case": 12,
+      "class": "generated",
+      "input": "\ud8da\udd3d\ud9ad\udc41",
+      "legacy_hex": "225c75643864615c75646433645c75643961645c756463343122",
+      "legacy_matches": false,
+      "node_hex": "22f186a4bdf1bb918122",
+      "python_hex": "22f186a4bdf1bb918122"
+    },
+    {
+      "agreement": true,
+      "case": 13,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 14,
+      "class": "generated",
+      "input": {
+        "\ud9a9\ude02\udb59\udf83Q\u00bc\u00ed": null
+      },
+      "legacy_hex": "7b225c75643961395c75646530325c75646235395c7564663833515c75303062635c7530306564223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b22f1ba9882f3a69e8351c2bcc3ad223a6e756c6c7d",
+      "python_hex": "7b22f1ba9882f3a69e8351c2bcc3ad223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 15,
+      "class": "generated",
+      "input": {
+        "=!\u0010\ud89a\udf3c\u00d8": null,
+        "\u00e5\udbe0\udc32P\u00fc\u00c3\ud8ac\uddfa&\u00b0\u009b": 1e-07,
+        "\ud9a9\ude02\udb59\udf83Q\u00bc\u00ed": 9007199254740992.0
+      },
+      "legacy_hex": "7b223d215c75303031305c75643839615c75646633635c7530306438223a6e756c6c2c225c75303065355c75646265305c7564633332505c75303066635c75303063335c75643861635c7564646661265c75303062305c7530303962223a31652d30372c225c75643961395c75646530325c75646235395c7564663833515c75303062635c7530306564223a393030373139393235343734303939322e307d",
+      "legacy_matches": false,
+      "node_hex": "7b223d215c7530303130f0b6acbcc398223a6e756c6c2c22c3a5f48880b250c3bcc383f0bb87ba26c2b0c29b223a31652d372c22f1ba9882f3a69e8351c2bcc3ad223a393030373139393235343734303939327d",
+      "python_hex": "7b223d215c7530303130f0b6acbcc398223a6e756c6c2c22c3a5f48880b250c3bcc383f0bb87ba26c2b0c29b223a31652d372c22f1ba9882f3a69e8351c2bcc3ad223a393030373139393235343734303939327d"
+    },
+    {
+      "agreement": true,
+      "case": 16,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 17,
+      "class": "generated",
+      "input": 0.0,
+      "legacy_hex": "302e30",
+      "legacy_matches": false,
+      "node_hex": "30",
+      "python_hex": "30"
+    },
+    {
+      "agreement": true,
+      "case": 18,
+      "class": "generated",
+      "input": 1.2669375236689172e+16,
+      "legacy_hex": "312e32363639333735323336363839313732652b3136",
+      "legacy_matches": false,
+      "node_hex": "3132363639333735323336363839313732",
+      "python_hex": "3132363639333735323336363839313732"
+    },
+    {
+      "agreement": true,
+      "case": 19,
+      "class": "generated",
+      "input": {
+        "\u00b79~D\u008e\u00eb\u000b\udba1\udeaf\ud9f7\udd8b\udb3f\udde3\u00a9O": null
+      },
+      "legacy_hex": "7b225c7530306237397e445c75303038655c75303065625c75303030625c75646261315c75646561665c75643966375c75646438625c75646233665c75646465335c75303061394f223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b22c2b7397e44c28ec3ab5c7530303062f3b89aaff28db68bf39fb7a3c2a94f223a6e756c6c7d",
+      "python_hex": "7b22c2b7397e44c28ec3ab5c7530303062f3b89aaff28db68bf39fb7a3c2a94f223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 20,
+      "class": "generated",
+      "input": {
+        "\u00b79~D\u008e\u00eb\u000b\udba1\udeaf\ud9f7\udd8b\udb3f\udde3\u00a9O": false
+      },
+      "legacy_hex": "7b225c7530306237397e445c75303038655c75303065625c75303030625c75646261315c75646561665c75643966375c75646438625c75646233665c75646465335c75303061394f223a66616c73657d",
+      "legacy_matches": false,
+      "node_hex": "7b22c2b7397e44c28ec3ab5c7530303062f3b89aaff28db68bf39fb7a3c2a94f223a66616c73657d",
+      "python_hex": "7b22c2b7397e44c28ec3ab5c7530303062f3b89aaff28db68bf39fb7a3c2a94f223a66616c73657d"
+    },
+    {
+      "agreement": true,
+      "case": 21,
+      "class": "generated",
+      "input": {
+        "\u00f0": null
+      },
+      "legacy_hex": "7b225c7530306630223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b22c3b0223a6e756c6c7d",
+      "python_hex": "7b22c3b0223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 22,
+      "class": "generated",
+      "input": {
+        "\u00ccq\u00deu\u00e7\udab0\udddew": true,
+        "\u00f0": -194356257
+      },
+      "legacy_hex": "7b225c7530306363715c7530306465755c75303065375c75646162305c756464646577223a747275652c225c7530306630223a2d3139343335363235377d",
+      "legacy_matches": false,
+      "node_hex": "7b22c38c71c39e75c3a7f2bc879e77223a747275652c22c3b0223a2d3139343335363235377d",
+      "python_hex": "7b22c38c71c39e75c3a7f2bc879e77223a747275652c22c3b0223a2d3139343335363235377d"
+    },
+    {
+      "agreement": true,
+      "case": 23,
+      "class": "generated",
+      "input": {
+        "=\u00f8\b\u00ba\u00da\u00b9\u00ca": null
+      },
+      "legacy_hex": "7b223d5c75303066385c625c75303062615c75303064615c75303062395c7530306361223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b223dc3b85c62c2bac39ac2b9c38a223a6e756c6c7d",
+      "python_hex": "7b223dc3b85c62c2bac39ac2b9c38a223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 24,
+      "class": "generated",
+      "input": {
+        "=\u00f8\b\u00ba\u00da\u00b9\u00ca": "\udabc\udf46\u001e\u0083\u00cb\uda95\udccb"
+      },
+      "legacy_hex": "7b223d5c75303066385c625c75303062615c75303064615c75303062395c7530306361223a225c75646162635c75646634365c75303031655c75303038335c75303063625c75646139355c7564636362227d",
+      "legacy_matches": false,
+      "node_hex": "7b223dc3b85c62c2bac39ac2b9c38a223a22f2bf8d865c7530303165c283c38bf2b5938b227d",
+      "python_hex": "7b223dc3b85c62c2bac39ac2b9c38a223a22f2bf8d865c7530303165c283c38bf2b5938b227d"
+    },
+    {
+      "agreement": true,
+      "case": 25,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 26,
+      "class": "generated",
+      "input": {
+        "W": null
+      },
+      "legacy_hex": "7b2257223a6e756c6c7d",
+      "legacy_matches": true,
+      "node_hex": "7b2257223a6e756c6c7d",
+      "python_hex": "7b2257223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 27,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 28,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 29,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 30,
+      "class": "generated",
+      "input": [
+        {
+          "": null
+        }
+      ],
+      "legacy_hex": "5b7b22223a6e756c6c7d5d",
+      "legacy_matches": true,
+      "node_hex": "5b7b22223a6e756c6c7d5d",
+      "python_hex": "5b7b22223a6e756c6c7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 31,
+      "class": "generated",
+      "input": {
+        "": null
+      },
+      "legacy_hex": "7b22223a6e756c6c7d",
+      "legacy_matches": true,
+      "node_hex": "7b22223a6e756c6c7d",
+      "python_hex": "7b22223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 32,
+      "class": "generated",
+      "input": "\u00d0\u00a73\u00d8\u000b\u00d0\ud871\udf15\u00d1",
+      "legacy_hex": "225c75303064305c7530306137335c75303064385c75303030625c75303064305c75643837315c75646631355c753030643122",
+      "legacy_matches": false,
+      "node_hex": "22c390c2a733c3985c7530303062c390f0ac9c95c39122",
+      "python_hex": "22c390c2a733c3985c7530303062c390f0ac9c95c39122"
+    },
+    {
+      "agreement": true,
+      "case": 33,
+      "class": "generated",
+      "input": [
+        "\ud9f2\udeb1",
+        [],
+        [
+          {
+            "!\u00f3\udaac\ude24": -1250489,
+            "\u00c2\u0010\uda1a\udfc5i": 7.155992101733333e+156
+          },
+          null,
+          {}
+        ],
+        {
+          "\u00ed\ud843\udc8a\u00d8H\ud9bd\uddbb@": null
+        },
+        []
+      ],
+      "legacy_hex": "5b225c75643966325c7564656231222c5b5d2c5b7b22215c75303066335c75646161635c7564653234223a2d313235303438392c225c75303063325c75303031305c75646131615c756466633569223a372e313535393932313031373333333333652b3135367d2c6e756c6c2c7b7d5d2c7b225c75303065645c75643834335c75646338615c7530306438485c75643962645c756464626240223a6e756c6c7d2c5b5d5d",
+      "legacy_matches": false,
+      "node_hex": "5b22f28caab1222c5b5d2c5b7b2221c3b3f2bb88a4223a2d313235303438392c22c3825c7530303130f296af8569223a372e313535393932313031373333333333652b3135367d2c6e756c6c2c7b7d5d2c7b22c3adf0a0b28ac39848f1bf96bb40223a6e756c6c7d2c5b5d5d",
+      "python_hex": "5b22f28caab1222c5b5d2c5b7b2221c3b3f2bb88a4223a2d313235303438392c22c3825c7530303130f296af8569223a372e313535393932313031373333333333652b3135367d2c6e756c6c2c7b7d5d2c7b22c3adf0a0b28ac39848f1bf96bb40223a6e756c6c7d2c5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 34,
+      "class": "generated",
+      "input": [
+        "\ud9f2\udeb1",
+        [],
+        [
+          {
+            "\u00ed\ud843\udc8a\u00d8H\ud9bd\uddbb@": null
+          },
+          null,
+          {}
+        ],
+        {
+          "\u00ed\ud843\udc8a\u00d8H\ud9bd\uddbb@": null
+        },
+        []
+      ],
+      "legacy_hex": "5b225c75643966325c7564656231222c5b5d2c5b7b225c75303065645c75643834335c75646338615c7530306438485c75643962645c756464626240223a6e756c6c7d2c6e756c6c2c7b7d5d2c7b225c75303065645c75643834335c75646338615c7530306438485c75643962645c756464626240223a6e756c6c7d2c5b5d5d",
+      "legacy_matches": false,
+      "node_hex": "5b22f28caab1222c5b5d2c5b7b22c3adf0a0b28ac39848f1bf96bb40223a6e756c6c7d2c6e756c6c2c7b7d5d2c7b22c3adf0a0b28ac39848f1bf96bb40223a6e756c6c7d2c5b5d5d",
+      "python_hex": "5b22f28caab1222c5b5d2c5b7b22c3adf0a0b28ac39848f1bf96bb40223a6e756c6c7d2c6e756c6c2c7b7d5d2c7b22c3adf0a0b28ac39848f1bf96bb40223a6e756c6c7d2c5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 35,
+      "class": "generated",
+      "input": [
+        "\ud9f2\udeb1",
+        [],
+        [
+          {
+            "\u00ed\ud843\udc8a\u00d8H\ud9bd\uddbb@": null
+          },
+          null,
+          {}
+        ],
+        {},
+        []
+      ],
+      "legacy_hex": "5b225c75643966325c7564656231222c5b5d2c5b7b225c75303065645c75643834335c75646338615c7530306438485c75643962645c756464626240223a6e756c6c7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d",
+      "legacy_matches": false,
+      "node_hex": "5b22f28caab1222c5b5d2c5b7b22c3adf0a0b28ac39848f1bf96bb40223a6e756c6c7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d",
+      "python_hex": "5b22f28caab1222c5b5d2c5b7b22c3adf0a0b28ac39848f1bf96bb40223a6e756c6c7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 36,
+      "class": "generated",
+      "input": [
+        "\ud9f2\udeb1",
+        [],
+        [
+          {},
+          null,
+          {}
+        ],
+        {},
+        []
+      ],
+      "legacy_hex": "5b225c75643966325c7564656231222c5b5d2c5b7b7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d",
+      "legacy_matches": false,
+      "node_hex": "5b22f28caab1222c5b5d2c5b7b7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d",
+      "python_hex": "5b22f28caab1222c5b5d2c5b7b7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 37,
+      "class": "generated",
+      "input": [
+        "\ud9f2\udeb1",
+        [
+          {},
+          null,
+          {}
+        ],
+        [
+          {},
+          null,
+          {}
+        ],
+        {},
+        []
+      ],
+      "legacy_hex": "5b225c75643966325c7564656231222c5b7b7d2c6e756c6c2c7b7d5d2c5b7b7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d",
+      "legacy_matches": false,
+      "node_hex": "5b22f28caab1222c5b7b7d2c6e756c6c2c7b7d5d2c5b7b7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d",
+      "python_hex": "5b22f28caab1222c5b7b7d2c6e756c6c2c7b7d5d2c5b7b7d2c6e756c6c2c7b7d5d2c7b7d2c5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 38,
+      "class": "generated",
+      "input": [
+        null
+      ],
+      "legacy_hex": "5b6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c5d",
+      "python_hex": "5b6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 39,
+      "class": "generated",
+      "input": [
+        -45390
+      ],
+      "legacy_hex": "5b2d34353339305d",
+      "legacy_matches": true,
+      "node_hex": "5b2d34353339305d",
+      "python_hex": "5b2d34353339305d"
+    },
+    {
+      "agreement": true,
+      "case": 40,
+      "class": "generated",
+      "input": -229,
+      "legacy_hex": "2d323239",
+      "legacy_matches": true,
+      "node_hex": "2d323239",
+      "python_hex": "2d323239"
+    },
+    {
+      "agreement": true,
+      "case": 41,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 42,
+      "class": "generated",
+      "input": 5.9740786135019566e-207,
+      "legacy_hex": "352e39373430373836313335303139353636652d323037",
+      "legacy_matches": true,
+      "node_hex": "352e39373430373836313335303139353636652d323037",
+      "python_hex": "352e39373430373836313335303139353636652d323037"
+    },
+    {
+      "agreement": true,
+      "case": 43,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 44,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 45,
+      "class": "generated",
+      "input": [
+        [
+          0.0,
+          -1.7976931348623157e+308
+        ],
+        {
+          "": [
+            true,
+            2.9888910486758836e+16
+          ],
+          "W+ \u0092\u00c2f\uda5f\udddb": null,
+          "\u0081\ud850\udf12~i\u00fd": null,
+          "\u00e6": "\u0015\udb6f\udd25\u0099\uda2f\ude41\u00d7A\u00ee#\u0095[\u008f\u00b1",
+          "\u00f3\ud9c7\udd53\u00a0P": null
+        }
+      ],
+      "legacy_hex": "5b5b302e302c2d312e37393736393331333438363233313537652b3330385d2c7b22223a5b747275652c322e39383838393130343836373538383336652b31365d2c22572b205c75303039325c7530306332665c75646135665c7564646462223a6e756c6c2c225c75303038315c75643835305c75646631327e695c7530306664223a6e756c6c2c225c7530306536223a225c75303031355c75646236665c75646432355c75303039395c75646132665c75646534315c7530306437415c7530306565235c75303039355b5c75303038665c7530306231222c225c75303066335c75643963375c75646435335c753030613050223a6e756c6c7d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b302c2d312e37393736393331333438363233313537652b3330385d2c7b22223a5b747275652c32393838383931303438363735383833365d2c22572b20c292c38266f2a7b79b223a6e756c6c2c22c281f0a48c927e69c3bd223a6e756c6c2c22c3a6223a225c7530303135f3abb4a5c299f29bb981c39741c3ae23c2955bc28fc2b1222c22c3b3f281b593c2a050223a6e756c6c7d5d",
+      "python_hex": "5b5b302c2d312e37393736393331333438363233313537652b3330385d2c7b22223a5b747275652c32393838383931303438363735383833365d2c22572b20c292c38266f2a7b79b223a6e756c6c2c22c281f0a48c927e69c3bd223a6e756c6c2c22c3a6223a225c7530303135f3abb4a5c299f29bb981c39741c3ae23c2955bc28fc2b1222c22c3b3f281b593c2a050223a6e756c6c7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 46,
+      "class": "generated",
+      "input": [
+        [
+          -1.7976931348623157e+308,
+          -1.7976931348623157e+308
+        ],
+        {
+          "": [
+            true,
+            2.9888910486758836e+16
+          ],
+          "W+ \u0092\u00c2f\uda5f\udddb": null,
+          "\u0081\ud850\udf12~i\u00fd": null,
+          "\u00e6": "\u0015\udb6f\udd25\u0099\uda2f\ude41\u00d7A\u00ee#\u0095[\u008f\u00b1",
+          "\u00f3\ud9c7\udd53\u00a0P": null
+        }
+      ],
+      "legacy_hex": "5b5b2d312e37393736393331333438363233313537652b3330382c2d312e37393736393331333438363233313537652b3330385d2c7b22223a5b747275652c322e39383838393130343836373538383336652b31365d2c22572b205c75303039325c7530306332665c75646135665c7564646462223a6e756c6c2c225c75303038315c75643835305c75646631327e695c7530306664223a6e756c6c2c225c7530306536223a225c75303031355c75646236665c75646432355c75303039395c75646132665c75646534315c7530306437415c7530306565235c75303039355b5c75303038665c7530306231222c225c75303066335c75643963375c75646435335c753030613050223a6e756c6c7d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b2d312e37393736393331333438363233313537652b3330382c2d312e37393736393331333438363233313537652b3330385d2c7b22223a5b747275652c32393838383931303438363735383833365d2c22572b20c292c38266f2a7b79b223a6e756c6c2c22c281f0a48c927e69c3bd223a6e756c6c2c22c3a6223a225c7530303135f3abb4a5c299f29bb981c39741c3ae23c2955bc28fc2b1222c22c3b3f281b593c2a050223a6e756c6c7d5d",
+      "python_hex": "5b5b2d312e37393736393331333438363233313537652b3330382c2d312e37393736393331333438363233313537652b3330385d2c7b22223a5b747275652c32393838383931303438363735383833365d2c22572b20c292c38266f2a7b79b223a6e756c6c2c22c281f0a48c927e69c3bd223a6e756c6c2c22c3a6223a225c7530303135f3abb4a5c299f29bb981c39741c3ae23c2955bc28fc2b1222c22c3b3f281b593c2a050223a6e756c6c7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 47,
+      "class": "generated",
+      "input": [
+        {
+          "": null
+        }
+      ],
+      "legacy_hex": "5b7b22223a6e756c6c7d5d",
+      "legacy_matches": true,
+      "node_hex": "5b7b22223a6e756c6c7d5d",
+      "python_hex": "5b7b22223a6e756c6c7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 48,
+      "class": "generated",
+      "input": [
+        null
+      ],
+      "legacy_hex": "5b6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c5d",
+      "python_hex": "5b6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 49,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 50,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 51,
+      "class": "generated",
+      "input": [
+        {
+          "": 1.570505001930281e+194,
+          "\u009a\u00fel": 2517,
+          "\u00df": false
+        },
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "legacy_hex": "5b7b22223a312e353730353035303031393330323831652b3139342c225c75303039615c75303066656c223a323531372c225c7530306466223a66616c73657d2c5b6e756c6c2c6e756c6c2c6e756c6c5d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b22223a312e353730353035303031393330323831652b3139342c22c29ac3be6c223a323531372c22c39f223a66616c73657d2c5b6e756c6c2c6e756c6c2c6e756c6c5d5d",
+      "python_hex": "5b7b22223a312e353730353035303031393330323831652b3139342c22c29ac3be6c223a323531372c22c39f223a66616c73657d2c5b6e756c6c2c6e756c6c2c6e756c6c5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 52,
+      "class": "generated",
+      "input": [
+        {
+          "h\u00d9\u0019\u0092\udbcc\udd87\u00bc|\u00f5Z\u00ec": true
+        }
+      ],
+      "legacy_hex": "5b7b22685c75303064395c75303031395c75303039325c75646263635c75646438375c75303062637c5c75303066355a5c7530306563223a747275657d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b2268c3995c7530303139c292f4838687c2bc7cc3b55ac3ac223a747275657d5d",
+      "python_hex": "5b7b2268c3995c7530303139c292f4838687c2bc7cc3b55ac3ac223a747275657d5d"
+    },
+    {
+      "agreement": true,
+      "case": 53,
+      "class": "generated",
+      "input": {
+        "": null,
+        "h\u00d9\u0019\u0092\udbcc\udd87\u00bc|\u00f5Z\u00ec": [
+          null
+        ]
+      },
+      "legacy_hex": "7b22223a6e756c6c2c22685c75303064395c75303031395c75303039325c75646263635c75646438375c75303062637c5c75303066355a5c7530306563223a5b6e756c6c5d7d",
+      "legacy_matches": false,
+      "node_hex": "7b22223a6e756c6c2c2268c3995c7530303139c292f4838687c2bc7cc3b55ac3ac223a5b6e756c6c5d7d",
+      "python_hex": "7b22223a6e756c6c2c2268c3995c7530303139c292f4838687c2bc7cc3b55ac3ac223a5b6e756c6c5d7d"
+    },
+    {
+      "agreement": true,
+      "case": 54,
+      "class": "generated",
+      "input": false,
+      "legacy_hex": "66616c7365",
+      "legacy_matches": true,
+      "node_hex": "66616c7365",
+      "python_hex": "66616c7365"
+    },
+    {
+      "agreement": true,
+      "case": 55,
+      "class": "generated",
+      "input": false,
+      "legacy_hex": "66616c7365",
+      "legacy_matches": true,
+      "node_hex": "66616c7365",
+      "python_hex": "66616c7365"
+    },
+    {
+      "agreement": true,
+      "case": 56,
+      "class": "generated",
+      "input": false,
+      "legacy_hex": "66616c7365",
+      "legacy_matches": true,
+      "node_hex": "66616c7365",
+      "python_hex": "66616c7365"
+    },
+    {
+      "agreement": true,
+      "case": 57,
+      "class": "generated",
+      "input": false,
+      "legacy_hex": "66616c7365",
+      "legacy_matches": true,
+      "node_hex": "66616c7365",
+      "python_hex": "66616c7365"
+    },
+    {
+      "agreement": true,
+      "case": 58,
+      "class": "generated",
+      "input": false,
+      "legacy_hex": "66616c7365",
+      "legacy_matches": true,
+      "node_hex": "66616c7365",
+      "python_hex": "66616c7365"
+    },
+    {
+      "agreement": true,
+      "case": 59,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 60,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 61,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 62,
+      "class": "generated",
+      "input": 5.585884300803857e+16,
+      "legacy_hex": "352e353835383834333030383033383537652b3136",
+      "legacy_matches": false,
+      "node_hex": "3535383538383433303038303338353730",
+      "python_hex": "3535383538383433303038303338353730"
+    },
+    {
+      "agreement": true,
+      "case": 63,
+      "class": "generated",
+      "input": [
+        [
+          null,
+          2.0715139971423447e-238
+        ],
+        {
+          "yL=3\u00d5\u00a4\u00d1^\u009d\ud878\udc4d": "\u00a5\udbc5\udd41",
+          "\ud99b\udf26": false,
+          "\udbee\udfdf\u00da\u00d5\u00cfj": false
+        },
+        [
+          "\uda30\udd40\udad2\udd7a\u00fe&\uda25\udff2\u00d9+\u00f9\ud918\ude2c\u0098",
+          28361465
+        ]
+      ],
+      "legacy_hex": "5b5b6e756c6c2c322e30373135313339393731343233343437652d3233385d2c7b22794c3d335c75303064355c75303061345c75303064315e5c75303039645c75643837385c7564633464223a225c75303061355c75646263355c7564643431222c225c75643939625c7564663236223a66616c73652c225c75646265655c75646664665c75303064615c75303064355c75303063666a223a66616c73657d2c5b225c75646133305c75646434305c75646164325c75646437615c7530306665265c75646132355c75646666325c75303064392b5c75303066395c75643931385c75646532635c7530303938222c32383336313436355d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b6e756c6c2c322e30373135313339393731343233343437652d3233385d2c7b22794c3d33c395c2a4c3915ec29df0ae818d223a22c2a5f4819581222c22f1b6bca6223a66616c73652c22f48baf9fc39ac395c38f6a223a66616c73657d2c5b22f29c8580f384a5bac3be26f2999fb2c3992bc3b9f19688acc298222c32383336313436355d5d",
+      "python_hex": "5b5b6e756c6c2c322e30373135313339393731343233343437652d3233385d2c7b22794c3d33c395c2a4c3915ec29df0ae818d223a22c2a5f4819581222c22f1b6bca6223a66616c73652c22f48baf9fc39ac395c38f6a223a66616c73657d2c5b22f29c8580f384a5bac3be26f2999fb2c3992bc3b9f19688acc298222c32383336313436355d5d"
+    },
+    {
+      "agreement": true,
+      "case": 64,
+      "class": "generated",
+      "input": [
+        [
+          null,
+          2.0715139971423447e-238
+        ],
+        {
+          "yL=3\u00d5\u00a4\u00d1^\u009d\ud878\udc4d": "\u00a5\udbc5\udd41",
+          "\ud99b\udf26": false,
+          "\udbee\udfdf\u00da\u00d5\u00cfj": false
+        },
+        {
+          "yL=3\u00d5\u00a4\u00d1^\u009d\ud878\udc4d": "\u00a5\udbc5\udd41",
+          "\ud99b\udf26": false,
+          "\udbee\udfdf\u00da\u00d5\u00cfj": false
+        }
+      ],
+      "legacy_hex": "5b5b6e756c6c2c322e30373135313339393731343233343437652d3233385d2c7b22794c3d335c75303064355c75303061345c75303064315e5c75303039645c75643837385c7564633464223a225c75303061355c75646263355c7564643431222c225c75643939625c7564663236223a66616c73652c225c75646265655c75646664665c75303064615c75303064355c75303063666a223a66616c73657d2c7b22794c3d335c75303064355c75303061345c75303064315e5c75303039645c75643837385c7564633464223a225c75303061355c75646263355c7564643431222c225c75643939625c7564663236223a66616c73652c225c75646265655c75646664665c75303064615c75303064355c75303063666a223a66616c73657d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b6e756c6c2c322e30373135313339393731343233343437652d3233385d2c7b22794c3d33c395c2a4c3915ec29df0ae818d223a22c2a5f4819581222c22f1b6bca6223a66616c73652c22f48baf9fc39ac395c38f6a223a66616c73657d2c7b22794c3d33c395c2a4c3915ec29df0ae818d223a22c2a5f4819581222c22f1b6bca6223a66616c73652c22f48baf9fc39ac395c38f6a223a66616c73657d5d",
+      "python_hex": "5b5b6e756c6c2c322e30373135313339393731343233343437652d3233385d2c7b22794c3d33c395c2a4c3915ec29df0ae818d223a22c2a5f4819581222c22f1b6bca6223a66616c73652c22f48baf9fc39ac395c38f6a223a66616c73657d2c7b22794c3d33c395c2a4c3915ec29df0ae818d223a22c2a5f4819581222c22f1b6bca6223a66616c73652c22f48baf9fc39ac395c38f6a223a66616c73657d5d"
+    },
+    {
+      "agreement": true,
+      "case": 65,
+      "class": "generated",
+      "input": [
+        [
+          null,
+          null
+        ]
+      ],
+      "legacy_hex": "5b5b6e756c6c2c6e756c6c5d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b6e756c6c2c6e756c6c5d5d",
+      "python_hex": "5b5b6e756c6c2c6e756c6c5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 66,
+      "class": "generated",
+      "input": {
+        "\ud967\ude48J": "\u00b2\ud884\udced\u009d\u009f\f\n\udb28\ude7c\u00e7r\u00e9"
+      },
+      "legacy_hex": "7b225c75643936375c75646534384a223a225c75303062325c75643838345c75646365645c75303039645c75303039665c665c6e5c75646232385c75646537635c7530306537725c7530306539227d",
+      "legacy_matches": false,
+      "node_hex": "7b22f1a9b9884a223a22c2b2f0b183adc29dc29f5c665c6ef39a89bcc3a772c3a9227d",
+      "python_hex": "7b22f1a9b9884a223a22c2b2f0b183adc29dc29f5c665c6ef39a89bcc3a772c3a9227d"
+    },
+    {
+      "agreement": true,
+      "case": 67,
+      "class": "generated",
+      "input": 53269,
+      "legacy_hex": "3533323639",
+      "legacy_matches": true,
+      "node_hex": "3533323639",
+      "python_hex": "3533323639"
+    },
+    {
+      "agreement": true,
+      "case": 68,
+      "class": "generated",
+      "input": [
+        []
+      ],
+      "legacy_hex": "5b5b5d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b5d5d",
+      "python_hex": "5b5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 69,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 70,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 71,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 72,
+      "class": "generated",
+      "input": [
+        [
+          {
+            "&": -1.2038030924543002e+300,
+            "2~\u0089\u00f2": true,
+            "\u00ae\u0098\u00c7e": false
+          },
+          {
+            "&": -1.2038030924543002e+300,
+            "2~\u0089\u00f2": true,
+            "\u00ae\u0098\u00c7e": false
+          },
+          {
+            "&": -1.2038030924543002e+300,
+            "2~\u0089\u00f2": true,
+            "\u00ae\u0098\u00c7e": false
+          }
+        ]
+      ],
+      "legacy_hex": "5b5b7b2226223a2d312e32303338303330393234353433303032652b3330302c22327e5c75303038395c7530306632223a747275652c225c75303061655c75303039385c753030633765223a66616c73657d2c7b2226223a2d312e32303338303330393234353433303032652b3330302c22327e5c75303038395c7530306632223a747275652c225c75303061655c75303039385c753030633765223a66616c73657d2c7b2226223a2d312e32303338303330393234353433303032652b3330302c22327e5c75303038395c7530306632223a747275652c225c75303061655c75303039385c753030633765223a66616c73657d5d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b7b2226223a2d312e32303338303330393234353433303032652b3330302c22327ec289c3b2223a747275652c22c2aec298c38765223a66616c73657d2c7b2226223a2d312e32303338303330393234353433303032652b3330302c22327ec289c3b2223a747275652c22c2aec298c38765223a66616c73657d2c7b2226223a2d312e32303338303330393234353433303032652b3330302c22327ec289c3b2223a747275652c22c2aec298c38765223a66616c73657d5d5d",
+      "python_hex": "5b5b7b2226223a2d312e32303338303330393234353433303032652b3330302c22327ec289c3b2223a747275652c22c2aec298c38765223a66616c73657d2c7b2226223a2d312e32303338303330393234353433303032652b3330302c22327ec289c3b2223a747275652c22c2aec298c38765223a66616c73657d2c7b2226223a2d312e32303338303330393234353433303032652b3330302c22327ec289c3b2223a747275652c22c2aec298c38765223a66616c73657d5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 73,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 74,
+      "class": "generated",
+      "input": {
+        "W": true,
+        "\u009f": -6.627142137677319e+139,
+        "\ud884\udeb9N\udae1\udfe9\ud98c\udc01\u0081\f": true
+      },
+      "legacy_hex": "7b2257223a747275652c225c7530303966223a2d362e363237313432313337363737333139652b3133392c225c75643838345c75646562394e5c75646165315c75646665395c75643938635c75646330315c75303038315c66223a747275657d",
+      "legacy_matches": false,
+      "node_hex": "7b2257223a747275652c22c29f223a2d362e363237313432313337363737333139652b3133392c22f0b18ab94ef3889fa9f1b38081c2815c66223a747275657d",
+      "python_hex": "7b2257223a747275652c22c29f223a2d362e363237313432313337363737333139652b3133392c22f0b18ab94ef3889fa9f1b38081c2815c66223a747275657d"
+    },
+    {
+      "agreement": true,
+      "case": 75,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 76,
+      "class": "generated",
+      "input": [
+        0
+      ],
+      "legacy_hex": "5b305d",
+      "legacy_matches": true,
+      "node_hex": "5b305d",
+      "python_hex": "5b305d"
+    },
+    {
+      "agreement": true,
+      "case": 77,
+      "class": "generated",
+      "input": [
+        {},
+        {
+          "\u0094~\u008d\u0011qA\u009d\u001e\u00dc\u00c1\u0086\u00b1": 7.074414073661672e-224,
+          "\u00e9\\\u00b6\u00d6": -3490537876858
+        }
+      ],
+      "legacy_hex": "5b7b7d2c7b225c75303039347e5c75303038645c753030313171415c75303039645c75303031655c75303064635c75303063315c75303038365c7530306231223a372e303734343134303733363631363732652d3232342c225c75303065395c5c5c75303062365c7530306436223a2d333439303533373837363835387d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b7d2c7b22c2947ec28d5c75303031317141c29d5c7530303165c39cc381c286c2b1223a372e303734343134303733363631363732652d3232342c22c3a95c5cc2b6c396223a2d333439303533373837363835387d5d",
+      "python_hex": "5b7b7d2c7b22c2947ec28d5c75303031317141c29d5c7530303165c39cc381c286c2b1223a372e303734343134303733363631363732652d3232342c22c3a95c5cc2b6c396223a2d333439303533373837363835387d5d"
+    },
+    {
+      "agreement": true,
+      "case": 78,
+      "class": "generated",
+      "input": [
+        {
+          "\u0094~\u008d\u0011qA\u009d\u001e\u00dc\u00c1\u0086\u00b1": 7.074414073661672e-224,
+          "\u00e9\\\u00b6\u00d6": -3490537876858
+        },
+        {
+          "\u0094~\u008d\u0011qA\u009d\u001e\u00dc\u00c1\u0086\u00b1": 7.074414073661672e-224,
+          "\u00e9\\\u00b6\u00d6": -3490537876858
+        }
+      ],
+      "legacy_hex": "5b7b225c75303039347e5c75303038645c753030313171415c75303039645c75303031655c75303064635c75303063315c75303038365c7530306231223a372e303734343134303733363631363732652d3232342c225c75303065395c5c5c75303062365c7530306436223a2d333439303533373837363835387d2c7b225c75303039347e5c75303038645c753030313171415c75303039645c75303031655c75303064635c75303063315c75303038365c7530306231223a372e303734343134303733363631363732652d3232342c225c75303065395c5c5c75303062365c7530306436223a2d333439303533373837363835387d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b22c2947ec28d5c75303031317141c29d5c7530303165c39cc381c286c2b1223a372e303734343134303733363631363732652d3232342c22c3a95c5cc2b6c396223a2d333439303533373837363835387d2c7b22c2947ec28d5c75303031317141c29d5c7530303165c39cc381c286c2b1223a372e303734343134303733363631363732652d3232342c22c3a95c5cc2b6c396223a2d333439303533373837363835387d5d",
+      "python_hex": "5b7b22c2947ec28d5c75303031317141c29d5c7530303165c39cc381c286c2b1223a372e303734343134303733363631363732652d3232342c22c3a95c5cc2b6c396223a2d333439303533373837363835387d2c7b22c2947ec28d5c75303031317141c29d5c7530303165c39cc381c286c2b1223a372e303734343134303733363631363732652d3232342c22c3a95c5cc2b6c396223a2d333439303533373837363835387d5d"
+    },
+    {
+      "agreement": true,
+      "case": 79,
+      "class": "generated",
+      "input": [
+        {
+          "\u00a8 \u00d0\u0099\u00e9J\u0012\u00da": "#t\u0017",
+          "\udb99\udc93S\u00d0\u0096T@\ud89a\udc39\t\u0080+\uda23\udfeb": null,
+          "\udbc2\udfbd|\u009a\u00ee\u0006\u000b\u926dsm\u001c": null,
+          "\udbd7\udc87\u00ad\u00ce\u0084\u00d4": null
+        },
+        {
+          "r": "\u0086\u0091\u0092#\udacf\udef88\u00cdL\u00ca",
+          "\u008f\u001b\u00da": "ro-R\u00da"
+        }
+      ],
+      "legacy_hex": "5b7b225c7530306138205c75303064305c75303039395c75303065394a5c75303031325c7530306461223a2223745c7530303137222c225c75646239395c7564633933535c75303064305c753030393654405c75643839615c75646333395c745c75303038302b5c75646132335c7564666562223a6e756c6c2c225c75646263325c75646662647c5c75303039615c75303065655c75303030365c75303030625c7539323664736d5c7530303163223a6e756c6c2c225c75646264375c75646338375c75303061645c75303063655c75303038345c7530306434223a6e756c6c7d2c7b2272223a225c75303038365c75303039315c7530303932235c75646163665c7564656638385c75303063644c5c7530306361222c225c75303038665c75303031625c7530306461223a22726f2d525c7530306461227d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b22c2a820c390c299c3a94a5c7530303132c39a223a2223745c7530303137222c22f3b6929353c390c2965440f0b6a0b95c74c2802bf298bfab223a6e756c6c2c22f480aebd7cc29ac3ae5c75303030365c7530303062e989ad736d5c7530303163223a6e756c6c2c22f485b287c2adc38ec284c394223a6e756c6c7d2c7b2272223a22c286c291c29223f383bbb838c38d4cc38a222c22c28f5c7530303162c39a223a22726f2d52c39a227d5d",
+      "python_hex": "5b7b22c2a820c390c299c3a94a5c7530303132c39a223a2223745c7530303137222c22f3b6929353c390c2965440f0b6a0b95c74c2802bf298bfab223a6e756c6c2c22f480aebd7cc29ac3ae5c75303030365c7530303062e989ad736d5c7530303163223a6e756c6c2c22f485b287c2adc38ec284c394223a6e756c6c7d2c7b2272223a22c286c291c29223f383bbb838c38d4cc38a222c22c28f5c7530303162c39a223a22726f2d52c39a227d5d"
+    },
+    {
+      "agreement": true,
+      "case": 80,
+      "class": "generated",
+      "input": [
+        {
+          "\u00a8 \u00d0\u0099\u00e9J\u0012\u00da": "#t\u0017",
+          "\udb99\udc93S\u00d0\u0096T@\ud89a\udc39\t\u0080+\uda23\udfeb": null,
+          "\udbc2\udfbd|\u009a\u00ee\u0006\u000b\u926dsm\u001c": null,
+          "\udbd7\udc87\u00ad\u00ce\u0084\u00d4": null
+        },
+        {
+          "\u00a8 \u00d0\u0099\u00e9J\u0012\u00da": "#t\u0017",
+          "\udb99\udc93S\u00d0\u0096T@\ud89a\udc39\t\u0080+\uda23\udfeb": null,
+          "\udbc2\udfbd|\u009a\u00ee\u0006\u000b\u926dsm\u001c": null,
+          "\udbd7\udc87\u00ad\u00ce\u0084\u00d4": null
+        }
+      ],
+      "legacy_hex": "5b7b225c7530306138205c75303064305c75303039395c75303065394a5c75303031325c7530306461223a2223745c7530303137222c225c75646239395c7564633933535c75303064305c753030393654405c75643839615c75646333395c745c75303038302b5c75646132335c7564666562223a6e756c6c2c225c75646263325c75646662647c5c75303039615c75303065655c75303030365c75303030625c7539323664736d5c7530303163223a6e756c6c2c225c75646264375c75646338375c75303061645c75303063655c75303038345c7530306434223a6e756c6c7d2c7b225c7530306138205c75303064305c75303039395c75303065394a5c75303031325c7530306461223a2223745c7530303137222c225c75646239395c7564633933535c75303064305c753030393654405c75643839615c75646333395c745c75303038302b5c75646132335c7564666562223a6e756c6c2c225c75646263325c75646662647c5c75303039615c75303065655c75303030365c75303030625c7539323664736d5c7530303163223a6e756c6c2c225c75646264375c75646338375c75303061645c75303063655c75303038345c7530306434223a6e756c6c7d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b22c2a820c390c299c3a94a5c7530303132c39a223a2223745c7530303137222c22f3b6929353c390c2965440f0b6a0b95c74c2802bf298bfab223a6e756c6c2c22f480aebd7cc29ac3ae5c75303030365c7530303062e989ad736d5c7530303163223a6e756c6c2c22f485b287c2adc38ec284c394223a6e756c6c7d2c7b22c2a820c390c299c3a94a5c7530303132c39a223a2223745c7530303137222c22f3b6929353c390c2965440f0b6a0b95c74c2802bf298bfab223a6e756c6c2c22f480aebd7cc29ac3ae5c75303030365c7530303062e989ad736d5c7530303163223a6e756c6c2c22f485b287c2adc38ec284c394223a6e756c6c7d5d",
+      "python_hex": "5b7b22c2a820c390c299c3a94a5c7530303132c39a223a2223745c7530303137222c22f3b6929353c390c2965440f0b6a0b95c74c2802bf298bfab223a6e756c6c2c22f480aebd7cc29ac3ae5c75303030365c7530303062e989ad736d5c7530303163223a6e756c6c2c22f485b287c2adc38ec284c394223a6e756c6c7d2c7b22c2a820c390c299c3a94a5c7530303132c39a223a2223745c7530303137222c22f3b6929353c390c2965440f0b6a0b95c74c2802bf298bfab223a6e756c6c2c22f480aebd7cc29ac3ae5c75303030365c7530303062e989ad736d5c7530303163223a6e756c6c2c22f485b287c2adc38ec284c394223a6e756c6c7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 81,
+      "class": "generated",
+      "input": [
+        -3830,
+        "\u00e4\ud95c\udfa9\u00b6~\udafb\udcc9",
+        "\ud82d\udeb6\u0019\u00b7\u00b7h\u0005a\uda0c\udca1\u00c0"
+      ],
+      "legacy_hex": "5b2d333833302c225c75303065345c75643935635c75646661395c75303062367e5c75646166625c7564636339222c225c75643832645c75646562365c75303031395c75303062375c7530306237685c7530303035615c75646130635c75646361315c7530306330225d",
+      "legacy_matches": false,
+      "node_hex": "5b2d333833302c22c3a4f1a78ea9c2b67ef38eb389222c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380225d",
+      "python_hex": "5b2d333833302c22c3a4f1a78ea9c2b67ef38eb389222c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380225d"
+    },
+    {
+      "agreement": true,
+      "case": 82,
+      "class": "generated",
+      "input": [
+        -3830,
+        -3830,
+        "\ud82d\udeb6\u0019\u00b7\u00b7h\u0005a\uda0c\udca1\u00c0"
+      ],
+      "legacy_hex": "5b2d333833302c2d333833302c225c75643832645c75646562365c75303031395c75303062375c7530306237685c7530303035615c75646130635c75646361315c7530306330225d",
+      "legacy_matches": false,
+      "node_hex": "5b2d333833302c2d333833302c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380225d",
+      "python_hex": "5b2d333833302c2d333833302c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380225d"
+    },
+    {
+      "agreement": true,
+      "case": 83,
+      "class": "generated",
+      "input": [
+        -3830,
+        "\ud82d\udeb6\u0019\u00b7\u00b7h\u0005a\uda0c\udca1\u00c0",
+        "\ud82d\udeb6\u0019\u00b7\u00b7h\u0005a\uda0c\udca1\u00c0"
+      ],
+      "legacy_hex": "5b2d333833302c225c75643832645c75646562365c75303031395c75303062375c7530306237685c7530303035615c75646130635c75646361315c7530306330222c225c75643832645c75646562365c75303031395c75303062375c7530306237685c7530303035615c75646130635c75646361315c7530306330225d",
+      "legacy_matches": false,
+      "node_hex": "5b2d333833302c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380222c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380225d",
+      "python_hex": "5b2d333833302c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380222c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380225d"
+    },
+    {
+      "agreement": true,
+      "case": 84,
+      "class": "generated",
+      "input": [
+        "\ud82d\udeb6\u0019\u00b7\u00b7h\u0005a\uda0c\udca1\u00c0",
+        "\ud82d\udeb6\u0019\u00b7\u00b7h\u0005a\uda0c\udca1\u00c0",
+        "\ud82d\udeb6\u0019\u00b7\u00b7h\u0005a\uda0c\udca1\u00c0"
+      ],
+      "legacy_hex": "5b225c75643832645c75646562365c75303031395c75303062375c7530306237685c7530303035615c75646130635c75646361315c7530306330222c225c75643832645c75646562365c75303031395c75303062375c7530306237685c7530303035615c75646130635c75646361315c7530306330222c225c75643832645c75646562365c75303031395c75303062375c7530306237685c7530303035615c75646130635c75646361315c7530306330225d",
+      "legacy_matches": false,
+      "node_hex": "5b22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380222c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380222c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380225d",
+      "python_hex": "5b22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380222c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380222c22f09b9ab65c7530303139c2b7c2b7685c753030303561f29382a1c380225d"
+    },
+    {
+      "agreement": true,
+      "case": 85,
+      "class": "generated",
+      "input": [
+        -6.965301582407192e-270
+      ],
+      "legacy_hex": "5b2d362e393635333031353832343037313932652d3237305d",
+      "legacy_matches": true,
+      "node_hex": "5b2d362e393635333031353832343037313932652d3237305d",
+      "python_hex": "5b2d362e393635333031353832343037313932652d3237305d"
+    },
+    {
+      "agreement": true,
+      "case": 86,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 87,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 88,
+      "class": "generated",
+      "input": true,
+      "legacy_hex": "74727565",
+      "legacy_matches": true,
+      "node_hex": "74727565",
+      "python_hex": "74727565"
+    },
+    {
+      "agreement": true,
+      "case": 89,
+      "class": "generated",
+      "input": {
+        "\ud80a\udeeaZ\u0006\u00ce\u00c3r\ud915\udc5eY": {}
+      },
+      "legacy_hex": "7b225c75643830615c75646565615a5c75303030365c75303063655c7530306333725c75643931355c756463356559223a7b7d7d",
+      "legacy_matches": false,
+      "node_hex": "7b22f092abaa5a5c7530303036c38ec38372f195919e59223a7b7d7d",
+      "python_hex": "7b22f092abaa5a5c7530303036c38ec38372f195919e59223a7b7d7d"
+    },
+    {
+      "agreement": true,
+      "case": 90,
+      "class": "generated",
+      "input": {
+        "=\u0090(\u0003": 1e-05,
+        "Ld\u00fa": 9007199254740991,
+        "\u008bT\u0002": 1.072165808045914e+170,
+        "\u00f9x": "\ud91e\udcc6\udab4\udcfe\u00aa",
+        "\udada\udfcf\u00fd\u00fc\u00fa\ud9ca\udee2P\u0019Fi\u00b9": 9007199254740991
+      },
+      "legacy_hex": "7b223d5c7530303930285c7530303033223a31652d30352c224c645c7530306661223a393030373139393235343734303939312c225c7530303862545c7530303032223a312e303732313635383038303435393134652b3137302c225c753030663978223a225c75643931655c75646363365c75646162345c75646366655c7530306161222c225c75646164615c75646663665c75303066645c75303066635c75303066615c75643963615c7564656532505c753030313946695c7530306239223a393030373139393235343734303939317d",
+      "legacy_matches": false,
+      "node_hex": "7b223dc290285c7530303033223a302e30303030312c224c64c3ba223a393030373139393235343734303939312c22c28b545c7530303032223a312e303732313635383038303435393134652b3137302c22c3b978223a22f197a386f2bd83bec2aa222c22f386af8fc3bdc3bcc3baf282aba2505c75303031394669c2b9223a393030373139393235343734303939317d",
+      "python_hex": "7b223dc290285c7530303033223a302e30303030312c224c64c3ba223a393030373139393235343734303939312c22c28b545c7530303032223a312e303732313635383038303435393134652b3137302c22c3b978223a22f197a386f2bd83bec2aa222c22f386af8fc3bdc3bcc3baf282aba2505c75303031394669c2b9223a393030373139393235343734303939317d"
+    },
+    {
+      "agreement": true,
+      "case": 91,
+      "class": "generated",
+      "input": [
+        -4.936158127638506e+23,
+        null,
+        2.4407364273166844e-250
+      ],
+      "legacy_hex": "5b2d342e393336313538313237363338353036652b32332c6e756c6c2c322e34343037333634323733313636383434652d3235305d",
+      "legacy_matches": true,
+      "node_hex": "5b2d342e393336313538313237363338353036652b32332c6e756c6c2c322e34343037333634323733313636383434652d3235305d",
+      "python_hex": "5b2d342e393336313538313237363338353036652b32332c6e756c6c2c322e34343037333634323733313636383434652d3235305d"
+    },
+    {
+      "agreement": true,
+      "case": 92,
+      "class": "generated",
+      "input": [
+        2.4407364273166844e-250,
+        null,
+        2.4407364273166844e-250
+      ],
+      "legacy_hex": "5b322e34343037333634323733313636383434652d3235302c6e756c6c2c322e34343037333634323733313636383434652d3235305d",
+      "legacy_matches": true,
+      "node_hex": "5b322e34343037333634323733313636383434652d3235302c6e756c6c2c322e34343037333634323733313636383434652d3235305d",
+      "python_hex": "5b322e34343037333634323733313636383434652d3235302c6e756c6c2c322e34343037333634323733313636383434652d3235305d"
+    },
+    {
+      "agreement": true,
+      "case": 93,
+      "class": "generated",
+      "input": [
+        2.4407364273166844e-250,
+        2.4407364273166844e-250,
+        2.4407364273166844e-250
+      ],
+      "legacy_hex": "5b322e34343037333634323733313636383434652d3235302c322e34343037333634323733313636383434652d3235302c322e34343037333634323733313636383434652d3235305d",
+      "legacy_matches": true,
+      "node_hex": "5b322e34343037333634323733313636383434652d3235302c322e34343037333634323733313636383434652d3235302c322e34343037333634323733313636383434652d3235305d",
+      "python_hex": "5b322e34343037333634323733313636383434652d3235302c322e34343037333634323733313636383434652d3235302c322e34343037333634323733313636383434652d3235305d"
+    },
+    {
+      "agreement": true,
+      "case": 94,
+      "class": "generated",
+      "input": [
+        [
+          7.372589246813412e+72
+        ],
+        {},
+        []
+      ],
+      "legacy_hex": "5b5b372e333732353839323436383133343132652b37325d2c7b7d2c5b5d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b372e333732353839323436383133343132652b37325d2c7b7d2c5b5d5d",
+      "python_hex": "5b5b372e333732353839323436383133343132652b37325d2c7b7d2c5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 95,
+      "class": "generated",
+      "input": [
+        [],
+        {},
+        []
+      ],
+      "legacy_hex": "5b5b5d2c7b7d2c5b5d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b5d2c7b7d2c5b5d5d",
+      "python_hex": "5b5b5d2c7b7d2c5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 96,
+      "class": "generated",
+      "input": [
+        [],
+        [],
+        []
+      ],
+      "legacy_hex": "5b5b5d2c5b5d2c5b5d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b5d2c5b5d2c5b5d5d",
+      "python_hex": "5b5b5d2c5b5d2c5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 97,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 98,
+      "class": "generated",
+      "input": [
+        {
+          "\u0014\u00c0": null,
+          ", ": "o\u00f9\u00c8\u00a2\u0088(\u000b\uff69\ud88e\udf11",
+          "N": false,
+          "\u0083\u0095\u00dcH\u000f\u00f5\u0005\u00d6Qg\r": 472,
+          "\udaff\udc97\u00e6\u00b6\u0092S\u00f2)\ud861\ude14\u009fL]\u0010": ""
+        },
+        null,
+        {},
+        {
+          "": 0.0
+        }
+      ],
+      "legacy_hex": "5b7b225c75303031345c7530306330223a6e756c6c2c222c20223a226f5c75303066395c75303063385c75303061325c7530303838285c75303030625c75666636395c75643838655c7564663131222c224e223a66616c73652c225c75303038335c75303039355c7530306463485c75303030665c75303066355c75303030355c753030643651675c72223a3437322c225c75646166665c75646339375c75303065365c75303062365c7530303932535c7530306632295c75643836315c75646531345c75303039664c5d5c7530303130223a22227d2c6e756c6c2c7b7d2c7b22223a302e307d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b225c7530303134c380223a6e756c6c2c222c20223a226fc3b9c388c2a2c288285c7530303062efbda9f0b3ac91222c224e223a66616c73652c22c283c295c39c485c7530303066c3b55c7530303035c39651675c72223a3437322c22f38fb297c3a6c2b6c29253c3b229f0a89894c29f4c5d5c7530303130223a22227d2c6e756c6c2c7b7d2c7b22223a307d5d",
+      "python_hex": "5b7b225c7530303134c380223a6e756c6c2c222c20223a226fc3b9c388c2a2c288285c7530303062efbda9f0b3ac91222c224e223a66616c73652c22c283c295c39c485c7530303066c3b55c7530303035c39651675c72223a3437322c22f38fb297c3a6c2b6c29253c3b229f0a89894c29f4c5d5c7530303130223a22227d2c6e756c6c2c7b7d2c7b22223a307d5d"
+    },
+    {
+      "agreement": true,
+      "case": 99,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 100,
+      "class": "generated",
+      "input": [
+        {
+          "\u0014\u00c0": null,
+          ", ": "o\u00f9\u00c8\u00a2\u0088(\u000b\uff69\ud88e\udf11",
+          "N": false,
+          "\u0083\u0095\u00dcH\u000f\u00f5\u0005\u00d6Qg\r": null,
+          "\udaff\udc97\u00e6\u00b6\u0092S\u00f2)\ud861\ude14\u009fL]\u0010": ""
+        }
+      ],
+      "legacy_hex": "5b7b225c75303031345c7530306330223a6e756c6c2c222c20223a226f5c75303066395c75303063385c75303061325c7530303838285c75303030625c75666636395c75643838655c7564663131222c224e223a66616c73652c225c75303038335c75303039355c7530306463485c75303030665c75303066355c75303030355c753030643651675c72223a6e756c6c2c225c75646166665c75646339375c75303065365c75303062365c7530303932535c7530306632295c75643836315c75646531345c75303039664c5d5c7530303130223a22227d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b225c7530303134c380223a6e756c6c2c222c20223a226fc3b9c388c2a2c288285c7530303062efbda9f0b3ac91222c224e223a66616c73652c22c283c295c39c485c7530303066c3b55c7530303035c39651675c72223a6e756c6c2c22f38fb297c3a6c2b6c29253c3b229f0a89894c29f4c5d5c7530303130223a22227d5d",
+      "python_hex": "5b7b225c7530303134c380223a6e756c6c2c222c20223a226fc3b9c388c2a2c288285c7530303062efbda9f0b3ac91222c224e223a66616c73652c22c283c295c39c485c7530303066c3b55c7530303035c39651675c72223a6e756c6c2c22f38fb297c3a6c2b6c29253c3b229f0a89894c29f4c5d5c7530303130223a22227d5d"
+    },
+    {
+      "agreement": true,
+      "case": 101,
+      "class": "generated",
+      "input": {
+        "\u008b": {
+          "": 1.4124185760369807e+172,
+          "\u0007": 102499,
+          "\u0014\ud813\udef4\ud943\udd06\u00fd": false,
+          "*\u00a0\u14ca\uda78\ude86+": null,
+          "er": "\uda7c\udcd7"
+        }
+      },
+      "legacy_hex": "7b225c7530303862223a7b22223a312e34313234313835373630333639383037652b3137322c225c7530303037223a3130323439392c225c75303031345c75643831335c75646566345c75643934335c75646430365c7530306664223a66616c73652c222a5c75303061305c75313463615c75646137385c75646538362b223a6e756c6c2c226572223a225c75646137635c7564636437227d7d",
+      "legacy_matches": false,
+      "node_hex": "7b22c28b223a7b22223a312e34313234313835373630333639383037652b3137322c225c7530303037223a3130323439392c225c7530303134f094bbb4f1a0b486c3bd223a66616c73652c222ac2a0e1938af2ae8a862b223a6e756c6c2c226572223a22f2af8397227d7d",
+      "python_hex": "7b22c28b223a7b22223a312e34313234313835373630333639383037652b3137322c225c7530303037223a3130323439392c225c7530303134f094bbb4f1a0b486c3bd223a66616c73652c222ac2a0e1938af2ae8a862b223a6e756c6c2c226572223a22f2af8397227d7d"
+    },
+    {
+      "agreement": true,
+      "case": 102,
+      "class": "generated",
+      "input": [
+        true
+      ],
+      "legacy_hex": "5b747275655d",
+      "legacy_matches": true,
+      "node_hex": "5b747275655d",
+      "python_hex": "5b747275655d"
+    },
+    {
+      "agreement": true,
+      "case": 103,
+      "class": "generated",
+      "input": [
+        {},
+        {
+          "!\u0003": -1.012340838323476e+16,
+          "T\u00bf\u0091i": false,
+          "\u00c5\udb33\ude18": 1137,
+          "\u00d5\u00cd": 2.220446049250313e-16,
+          "\ud914\udf20\u00a2M": -5.314212355148398e-207
+        }
+      ],
+      "legacy_hex": "5b7b7d2c7b22215c7530303033223a2d312e303132333430383338333233343736652b31362c22545c75303062665c753030393169223a66616c73652c225c75303063355c75646233335c7564653138223a313133372c225c75303064355c7530306364223a322e323230343436303439323530333133652d31362c225c75643931345c75646632305c75303061324d223a2d352e333134323132333535313438333938652d3230377d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b7d2c7b22215c7530303033223a2d31303132333430383338333233343736302c2254c2bfc29169223a66616c73652c22c385f39cb898223a313133372c22c395c38d223a322e323230343436303439323530333133652d31362c22f1958ca0c2a24d223a2d352e333134323132333535313438333938652d3230377d5d",
+      "python_hex": "5b7b7d2c7b22215c7530303033223a2d31303132333430383338333233343736302c2254c2bfc29169223a66616c73652c22c385f39cb898223a313133372c22c395c38d223a322e323230343436303439323530333133652d31362c22f1958ca0c2a24d223a2d352e333134323132333535313438333938652d3230377d5d"
+    },
+    {
+      "agreement": true,
+      "case": 104,
+      "class": "generated",
+      "input": [
+        {},
+        {
+          "!\u0003": -1.012340838323476e+16,
+          "T\u00bf\u0091i": false,
+          "\u00c5\udb33\ude18": 1137,
+          "\u00d5\u00cd": 2.220446049250313e-16,
+          "\ud914\udf20\u00a2M": -5.314212355148398e-207
+        }
+      ],
+      "legacy_hex": "5b7b7d2c7b22215c7530303033223a2d312e303132333430383338333233343736652b31362c22545c75303062665c753030393169223a66616c73652c225c75303063355c75646233335c7564653138223a313133372c225c75303064355c7530306364223a322e323230343436303439323530333133652d31362c225c75643931345c75646632305c75303061324d223a2d352e333134323132333535313438333938652d3230377d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b7d2c7b22215c7530303033223a2d31303132333430383338333233343736302c2254c2bfc29169223a66616c73652c22c385f39cb898223a313133372c22c395c38d223a322e323230343436303439323530333133652d31362c22f1958ca0c2a24d223a2d352e333134323132333535313438333938652d3230377d5d",
+      "python_hex": "5b7b7d2c7b22215c7530303033223a2d31303132333430383338333233343736302c2254c2bfc29169223a66616c73652c22c385f39cb898223a313133372c22c395c38d223a322e323230343436303439323530333133652d31362c22f1958ca0c2a24d223a2d352e333134323132333535313438333938652d3230377d5d"
+    },
+    {
+      "agreement": true,
+      "case": 105,
+      "class": "generated",
+      "input": [
+        {},
+        {}
+      ],
+      "legacy_hex": "5b7b7d2c7b7d5d",
+      "legacy_matches": true,
+      "node_hex": "5b7b7d2c7b7d5d",
+      "python_hex": "5b7b7d2c7b7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 106,
+      "class": "generated",
+      "input": [
+        {},
+        null
+      ],
+      "legacy_hex": "5b7b7d2c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b7b7d2c6e756c6c5d",
+      "python_hex": "5b7b7d2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 107,
+      "class": "generated",
+      "input": [
+        {}
+      ],
+      "legacy_hex": "5b7b7d5d",
+      "legacy_matches": true,
+      "node_hex": "5b7b7d5d",
+      "python_hex": "5b7b7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 108,
+      "class": "generated",
+      "input": {
+        "O\u00ec\u00e4\udae2\udd55\u0004\ua4b8": [],
+        "\u00cai\u00bbV!\u00d7\ud901\udfeb\u00eb\udb20\udfd2\t": [
+          true,
+          1.2885780150456118e-76
+        ],
+        "\ud8ba\ude92\u00e3\u0006\u0082BJ\u00dc\ud87d\udd1f\u00c1@{\u00f4": [],
+        "\ud95e\udc3d\u001b\u009e4\u00b2\b*\u00f7": {},
+        "\uda0c\ude2d\u0086": {
+          "\\\u0082_\u00f1\u0000\u00dc\u0015\u00fd\u009c\u0010": "\ud871\udc22\ud995\udfa8\u0098\u00db\u00c1Y\u0086\u0098\u00fd\u00e6"
+        }
+      },
+      "legacy_hex": "7b224f5c75303065635c75303065345c75646165325c75646435355c75303030345c7561346238223a5b5d2c225c7530306361695c753030626256215c75303064375c75643930315c75646665625c75303065625c75646232305c75646664325c74223a5b747275652c312e32383835373830313530343536313138652d37365d2c225c75643862615c75646539325c75303065335c75303030365c7530303832424a5c75303064635c75643837645c75646431665c7530306331407b5c7530306634223a5b5d2c225c75643935655c75646333645c75303031625c7530303965345c75303062325c622a5c7530306637223a7b7d2c225c75646130635c75646532645c7530303836223a7b225c5c5c75303038325f5c75303066315c75303030305c75303064635c75303031355c75303066645c75303039635c7530303130223a225c75643837315c75646332325c75643939355c75646661385c75303039385c75303064625c7530306331595c75303038365c75303039385c75303066645c7530306536227d7d",
+      "legacy_matches": false,
+      "node_hex": "7b224fc3acc3a4f388a5955c7530303034ea92b8223a5b5d2c22c38a69c2bb5621c397f1909fabc3abf3988f925c74223a5b747275652c312e32383835373830313530343536313138652d37365d2c22f0beaa92c3a35c7530303036c282424ac39cf0af949fc381407bc3b4223a5b5d2c22f1a7a0bd5c7530303162c29e34c2b25c622ac3b7223a7b7d2c22f29388adc286223a7b225c5cc2825fc3b15c7530303030c39c5c7530303135c3bdc29c5c7530303130223a22f0ac90a2f1b59ea8c298c39bc38159c286c298c3bdc3a6227d7d",
+      "python_hex": "7b224fc3acc3a4f388a5955c7530303034ea92b8223a5b5d2c22c38a69c2bb5621c397f1909fabc3abf3988f925c74223a5b747275652c312e32383835373830313530343536313138652d37365d2c22f0beaa92c3a35c7530303036c282424ac39cf0af949fc381407bc3b4223a5b5d2c22f1a7a0bd5c7530303162c29e34c2b25c622ac3b7223a7b7d2c22f29388adc286223a7b225c5cc2825fc3b15c7530303030c39c5c7530303135c3bdc29c5c7530303130223a22f0ac90a2f1b59ea8c298c39bc38159c286c298c3bdc3a6227d7d"
+    },
+    {
+      "agreement": true,
+      "case": 109,
+      "class": "generated",
+      "input": {
+        "\u0012\uda16\udc9c\ud93d\udd24\u0014\u00a2T\u009d\u009b": [
+          null,
+          true,
+          "QX\u00cb"
+        ],
+        "\u0085": [],
+        "\u00f0u\udaf3\uddf2\u0003\u00b7\uda61\uddf7": {
+          "\u0004q\u0005": "",
+          "Z\r\u0092": "\ud9a8\ude18",
+          "\u00d1\udbab\udebd\u0082Q\u00d9\udbcf\ude7dKm": "\udaef\udcd72>\ud8e9\udc28",
+          "\udb5d\uddbd\u009c\ud89c\udfaf\udb9c\udda16\u00d8\u0088\u0087\udb45\ude6f$r\u0093": 1361
+        }
+      },
+      "legacy_hex": "7b225c75303031325c75646131365c75646339635c75643933645c75646432345c75303031345c7530306132545c75303039645c7530303962223a5b6e756c6c2c747275652c2251585c7530306362225d2c225c7530303835223a5b5d2c225c7530306630755c75646166335c75646466325c75303030335c75303062375c75646136315c7564646637223a7b225c7530303034715c7530303035223a22222c225a5c725c7530303932223a225c75643961385c7564653138222c225c75303064315c75646261625c75646562645c7530303832515c75303064395c75646263665c75646537644b6d223a225c75646165665c7564636437323e5c75643865395c7564633238222c225c75646235645c75646462645c75303039635c75643839635c75646661665c75646239635c7564646131365c75303064385c75303038385c75303038375c75646234355c756465366624725c7530303933223a313336317d7d",
+      "legacy_matches": false,
+      "node_hex": "7b225c7530303132f295a29cf19f94a45c7530303134c2a254c29dc29b223a5b6e756c6c2c747275652c225158c38b225d2c22c285223a5b5d2c22c3b075f38cb7b25c7530303033c2b7f2a897b7223a7b225c7530303034715c7530303035223a22222c225a5c72c292223a22f1ba8898222c22c391f3bababdc28251c399f483b9bd4b6d223a22f38bb397323ef18a90a8222c22f3a796bdc29cf0b78eaff3b786a136c398c288c287f3a199af2472c293223a313336317d7d",
+      "python_hex": "7b225c7530303132f295a29cf19f94a45c7530303134c2a254c29dc29b223a5b6e756c6c2c747275652c225158c38b225d2c22c285223a5b5d2c22c3b075f38cb7b25c7530303033c2b7f2a897b7223a7b225c7530303034715c7530303035223a22222c225a5c72c292223a22f1ba8898222c22c391f3bababdc28251c399f483b9bd4b6d223a22f38bb397323ef18a90a8222c22f3a796bdc29cf0b78eaff3b786a136c398c288c287f3a199af2472c293223a313336317d7d"
+    },
+    {
+      "agreement": true,
+      "case": 110,
+      "class": "generated",
+      "input": {
+        "\u0002\u001d<\u0090T\u00b4\ud96e\udd22\u00e9\udaae\ude2a": -8.20360078099792e-47,
+        "6\ud9ba\udeaa\ud992\uddb4,dH\u00f1\u009a\udb76\udfa4\u00a3\u0098\u00c3": [
+          -68719476736,
+          1e+20,
+          7.939073641752598e-106,
+          null,
+          "\b\u00d9\u0093\u00e0"
+        ],
+        "\\": []
+      },
+      "legacy_hex": "7b225c75303030325c75303031643c5c7530303930545c75303062345c75643936655c75646432325c75303065395c75646161655c7564653261223a2d382e3230333630303738303939373932652d34372c22365c75643962615c75646561615c75643939325c75646462342c64485c75303066315c75303039615c75646237365c75646661345c75303061335c75303039385c7530306333223a5b2d36383731393437363733362c31652b32302c372e393339303733363431373532353938652d3130362c6e756c6c2c225c625c75303064395c75303039335c7530306530225d2c225c5c223a5b5d7d",
+      "legacy_matches": false,
+      "node_hex": "7b225c75303030325c75303031643cc29054c2b4f1aba4a2c3a9f2bba8aa223a2d382e3230333630303738303939373932652d34372c2236f1beaaaaf1b4a6b42c6448c3b1c29af3adaea4c2a3c298c383223a5b2d36383731393437363733362c3130303030303030303030303030303030303030302c372e393339303733363431373532353938652d3130362c6e756c6c2c225c62c399c293c3a0225d2c225c5c223a5b5d7d",
+      "python_hex": "7b225c75303030325c75303031643cc29054c2b4f1aba4a2c3a9f2bba8aa223a2d382e3230333630303738303939373932652d34372c2236f1beaaaaf1b4a6b42c6448c3b1c29af3adaea4c2a3c298c383223a5b2d36383731393437363733362c3130303030303030303030303030303030303030302c372e393339303733363431373532353938652d3130362c6e756c6c2c225c62c399c293c3a0225d2c225c5c223a5b5d7d"
+    },
+    {
+      "agreement": true,
+      "case": 111,
+      "class": "generated",
+      "input": {
+        "": {
+          "": {},
+          "1\uda14\udd3f\ud856\udfc8e\u00f1": true
+        },
+        "\ngr-\u0016D\uda39\udcad\u000e\udad0\udc90\u00ba\u00af": [],
+        "\u009c\udba6\udeeb1\r(\u0081(": -235,
+        "\u009d": "\u00c9\u00ff\u00af\udb77\udf7e\u00a3\u009e",
+        "\u00b3\ud872\udfd7\u33d9\u0084": -5.312427021352441e+16
+      },
+      "legacy_hex": "7b22223a7b22223a7b7d2c22315c75646131345c75646433665c75643835365c7564666338655c7530306631223a747275657d2c225c6e67722d5c7530303136445c75646133395c75646361645c75303030655c75646164305c75646339305c75303062615c7530306166223a5b5d2c225c75303039635c75646261365c7564656562315c72285c753030383128223a2d3233352c225c7530303964223a225c75303063395c75303066665c75303061665c75646237375c75646637655c75303061335c7530303965222c225c75303062335c75643837325c75646664375c75333364395c7530303834223a2d352e333132343237303231333532343431652b31367d",
+      "legacy_matches": false,
+      "node_hex": "7b22223a7b22223a7b7d2c2231f29584bff0a5af8865c3b1223a747275657d2c225c6e67722d5c753030313644f29e92ad5c7530303065f3848290c2bac2af223a5b5d2c22c29cf3b9abab315c7228c28128223a2d3233352c22c29d223a22c389c3bfc2aff3adbdbec2a3c29e222c22c2b3f0acaf97e38f99c284223a2d35333132343237303231333532343431307d",
+      "python_hex": "7b22223a7b22223a7b7d2c2231f29584bff0a5af8865c3b1223a747275657d2c225c6e67722d5c753030313644f29e92ad5c7530303065f3848290c2bac2af223a5b5d2c22c29cf3b9abab315c7228c28128223a2d3233352c22c29d223a22c389c3bfc2aff3adbdbec2a3c29e222c22c2b3f0acaf97e38f99c284223a2d35333132343237303231333532343431307d"
+    },
+    {
+      "agreement": true,
+      "case": 112,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 113,
+      "class": "generated",
+      "input": -9.445060568297667e-45,
+      "legacy_hex": "2d392e343435303630353638323937363637652d3435",
+      "legacy_matches": true,
+      "node_hex": "2d392e343435303630353638323937363637652d3435",
+      "python_hex": "2d392e343435303630353638323937363637652d3435"
+    },
+    {
+      "agreement": true,
+      "case": 114,
+      "class": "generated",
+      "input": [
+        {
+          "\u0006\u00f3\u00e9\u0080Q\ud914\udd10\udbaa\uddc8\u001bs\u0098\ud8b1\uded0\udab3\udeec": null,
+          "\u0011\u00f3": -6.966596752544309e+16,
+          "CS\u00ff<\u00d3\ud8ce\ude33bD\uda40\uddf9": null
+        }
+      ],
+      "legacy_hex": "5b7b225c75303030365c75303066335c75303065395c7530303830515c75643931345c75646431305c75646261615c75646463385c7530303162735c75303039385c75643862315c75646564305c75646162335c7564656563223a6e756c6c2c225c75303031315c7530306633223a2d362e393636353936373532353434333039652b31362c2243535c75303066663c5c75303064335c75643863655c756465333362445c75646134305c7564646639223a6e756c6c7d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b225c7530303036c3b3c3a9c28051f1958490f3baa7885c753030316273c298f0bc9b90f2bcbbac223a6e756c6c2c225c7530303131c3b3223a2d36393636353936373532353434333039302c224353c3bf3cc393f183a8b36244f2a087b9223a6e756c6c7d5d",
+      "python_hex": "5b7b225c7530303036c3b3c3a9c28051f1958490f3baa7885c753030316273c298f0bc9b90f2bcbbac223a6e756c6c2c225c7530303131c3b3223a2d36393636353936373532353434333039302c224353c3bf3cc393f183a8b36244f2a087b9223a6e756c6c7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 115,
+      "class": "generated",
+      "input": {
+        "\u000f\udadf\udef6\u00bc": [
+          [],
+          [
+            9.8427923196182e+88,
+            2646,
+            "\u00f1"
+          ],
+          "a\u00edQ",
+          true,
+          ")\u0086\u00f9\u00fe\u0085\u00ef\u00ca\u0087\u00be"
+        ],
+        "\u009c\u0082\u00ff\ud901\ude39\ud9ab\udda1\f\u0081g\ud8bd\ude31": [],
+        "\u00b2|\ud8d4\udf48": {
+          "": 10369,
+          "kHmO\u0097\uda89\udf80<": null,
+          "\u00d0": "\u0003\u00e0\u70c1\u00e1\u0087\u008ez$\udb2a\udd58v"
+        },
+        "\u00d0\uda29\udc78\u00fb\u8a7f\ud975\uded4<\u0003\u0080R\u001a\u00b8\u00e1": [],
+        "\ud932\udf0d\ud810\udc14\u00e3\u00d4\u00d4\u009b\u00e8C\u000e(\u00fdz": {}
+      },
+      "legacy_hex": "7b225c75303030665c75646164665c75646566365c7530306263223a5b5b5d2c5b392e38343237393233313936313832652b38382c323634362c225c7530306631225d2c22615c753030656451222c747275652c22295c75303038365c75303066395c75303066655c75303038355c75303065665c75303063615c75303038375c7530306265225d2c225c75303039635c75303038325c75303066665c75643930315c75646533395c75643961625c75646461315c665c7530303831675c75643862645c7564653331223a5b5d2c225c75303062327c5c75643864345c7564663438223a7b22223a31303336392c226b486d4f5c75303039375c75646138395c75646638303c223a6e756c6c2c225c7530306430223a225c75303030335c75303065305c75373063315c75303065315c75303038375c75303038657a245c75646232615c756464353876227d2c225c75303064305c75646132395c75646337385c75303066625c75386137665c75643937355c75646564343c5c75303030335c7530303830525c75303031615c75303062385c7530306531223a5b5d2c225c75643933325c75646630645c75643831305c75646331345c75303065335c75303064345c75303064345c75303039625c7530306538435c7530303065285c75303066647a223a7b7d7d",
+      "legacy_matches": false,
+      "node_hex": "7b225c7530303066f387bbb6c2bc223a5b5b5d2c5b392e38343237393233313936313832652b38382c323634362c22c3b1225d2c2261c3ad51222c747275652c2229c286c3b9c3bec285c3afc38ac287c2be225d2c22c29cc282c3bff19098b9f1bab6a15c66c28167f0bf98b1223a5b5d2c22c2b27cf1858d88223a7b22223a31303336392c226b486d4fc297f2b29e803c223a6e756c6c2c22c390223a225c7530303033c3a0e78381c3a1c287c28e7a24f39aa59876227d2c22c390f29a91b8c3bbe8a9bff1ad9b943c5c7530303033c280525c7530303161c2b8c3a1223a5b5d2c22f19cac8df0948094c3a3c394c394c29bc3a8435c753030306528c3bd7a223a7b7d7d",
+      "python_hex": "7b225c7530303066f387bbb6c2bc223a5b5b5d2c5b392e38343237393233313936313832652b38382c323634362c22c3b1225d2c2261c3ad51222c747275652c2229c286c3b9c3bec285c3afc38ac287c2be225d2c22c29cc282c3bff19098b9f1bab6a15c66c28167f0bf98b1223a5b5d2c22c2b27cf1858d88223a7b22223a31303336392c226b486d4fc297f2b29e803c223a6e756c6c2c22c390223a225c7530303033c3a0e78381c3a1c287c28e7a24f39aa59876227d2c22c390f29a91b8c3bbe8a9bff1ad9b943c5c7530303033c280525c7530303161c2b8c3a1223a5b5d2c22f19cac8df0948094c3a3c394c394c29bc3a8435c753030306528c3bd7a223a7b7d7d"
+    },
+    {
+      "agreement": true,
+      "case": 116,
+      "class": "generated",
+      "input": {
+        "": null,
+        "then": -6.264095245362106e+142,
+        "\u00bd_\u00ee\udb42\udd6f\u00eb": -36390,
+        "\u00e5D\u00e29\u00b7\u00ec\u00d6\u00f8\u001c\u00da\udb98\udce0/": null,
+        "\ud9d0\udd9fV\uda91\udceeC": 1e-06
+      },
+      "legacy_hex": "7b22223a6e756c6c2c227468656e223a2d362e323634303935323435333632313036652b3134322c225c75303062645f5c75303065655c75646234325c75646436665c7530306562223a2d33363339302c225c7530306535445c7530306532395c75303062375c75303065635c75303064365c75303066385c75303031635c75303064615c75646239385c75646365302f223a6e756c6c2c225c75643964305c7564643966565c75646139315c756463656543223a31652d30367d",
+      "legacy_matches": false,
+      "node_hex": "7b22223a6e756c6c2c227468656e223a2d362e323634303935323435333632313036652b3134322c22c2bd5fc3aef3a0a5afc3ab223a2d33363339302c22c3a544c3a239c2b7c3acc396c3b85c7530303163c39af3b683a02f223a6e756c6c2c22f284869f56f2b493ae43223a302e3030303030317d",
+      "python_hex": "7b22223a6e756c6c2c227468656e223a2d362e323634303935323435333632313036652b3134322c22c2bd5fc3aef3a0a5afc3ab223a2d33363339302c22c3a544c3a239c2b7c3acc396c3b85c7530303163c39af3b683a02f223a6e756c6c2c22f284869f56f2b493ae43223a302e3030303030317d"
+    },
+    {
+      "agreement": true,
+      "case": 117,
+      "class": "generated",
+      "input": {
+        "\u00bd_\u00ee\udb42\udd6f\u00eb": {},
+        "\u00e5D\u00e29\u00b7\u00ec\u00d6\u00f8\u001c\u00da\udb98\udce0/": null
+      },
+      "legacy_hex": "7b225c75303062645f5c75303065655c75646234325c75646436665c7530306562223a7b7d2c225c7530306535445c7530306532395c75303062375c75303065635c75303064365c75303066385c75303031635c75303064615c75646239385c75646365302f223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b22c2bd5fc3aef3a0a5afc3ab223a7b7d2c22c3a544c3a239c2b7c3acc396c3b85c7530303163c39af3b683a02f223a6e756c6c7d",
+      "python_hex": "7b22c2bd5fc3aef3a0a5afc3ab223a7b7d2c22c3a544c3a239c2b7c3acc396c3b85c7530303163c39af3b683a02f223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 118,
+      "class": "generated",
+      "input": {
+        "\u00cf": [],
+        "\u00e6\u00cc\udb33\udfac\u009e": []
+      },
+      "legacy_hex": "7b225c7530306366223a5b5d2c225c75303065365c75303063635c75646233335c75646661635c7530303965223a5b5d7d",
+      "legacy_matches": false,
+      "node_hex": "7b22c38f223a5b5d2c22c3a6c38cf39cbeacc29e223a5b5d7d",
+      "python_hex": "7b22c38f223a5b5d2c22c3a6c38cf39cbeacc29e223a5b5d7d"
+    },
+    {
+      "agreement": true,
+      "case": 119,
+      "class": "generated",
+      "input": [
+        4.697217103266844e-132,
+        -2748,
+        null,
+        "b\u00ed\uda75\udddbi\u00e0"
+      ],
+      "legacy_hex": "5b342e363937323137313033323636383434652d3133322c2d323734382c6e756c6c2c22625c75303065645c75646137355c7564646462695c7530306530225d",
+      "legacy_matches": false,
+      "node_hex": "5b342e363937323137313033323636383434652d3133322c2d323734382c6e756c6c2c2262c3adf2ad979b69c3a0225d",
+      "python_hex": "5b342e363937323137313033323636383434652d3133322c2d323734382c6e756c6c2c2262c3adf2ad979b69c3a0225d"
+    },
+    {
+      "agreement": true,
+      "case": 120,
+      "class": "generated",
+      "input": [
+        4.697217103266844e-132,
+        "b\u00ed\uda75\udddbi\u00e0",
+        null,
+        "b\u00ed\uda75\udddbi\u00e0"
+      ],
+      "legacy_hex": "5b342e363937323137313033323636383434652d3133322c22625c75303065645c75646137355c7564646462695c7530306530222c6e756c6c2c22625c75303065645c75646137355c7564646462695c7530306530225d",
+      "legacy_matches": false,
+      "node_hex": "5b342e363937323137313033323636383434652d3133322c2262c3adf2ad979b69c3a0222c6e756c6c2c2262c3adf2ad979b69c3a0225d",
+      "python_hex": "5b342e363937323137313033323636383434652d3133322c2262c3adf2ad979b69c3a0222c6e756c6c2c2262c3adf2ad979b69c3a0225d"
+    },
+    {
+      "agreement": true,
+      "case": 121,
+      "class": "generated",
+      "input": [
+        4.697217103266844e-132,
+        null,
+        null,
+        "b\u00ed\uda75\udddbi\u00e0"
+      ],
+      "legacy_hex": "5b342e363937323137313033323636383434652d3133322c6e756c6c2c6e756c6c2c22625c75303065645c75646137355c7564646462695c7530306530225d",
+      "legacy_matches": false,
+      "node_hex": "5b342e363937323137313033323636383434652d3133322c6e756c6c2c6e756c6c2c2262c3adf2ad979b69c3a0225d",
+      "python_hex": "5b342e363937323137313033323636383434652d3133322c6e756c6c2c6e756c6c2c2262c3adf2ad979b69c3a0225d"
+    },
+    {
+      "agreement": true,
+      "case": 122,
+      "class": "generated",
+      "input": [
+        null
+      ],
+      "legacy_hex": "5b6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c5d",
+      "python_hex": "5b6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 123,
+      "class": "generated",
+      "input": [
+        -7762,
+        null,
+        "s*\u00ad\uda4a\udfda\u008cC",
+        5685752812599,
+        false
+      ],
+      "legacy_hex": "5b2d373736322c6e756c6c2c22732a5c75303061645c75646134615c75646664615c753030386343222c353638353735323831323539392c66616c73655d",
+      "legacy_matches": false,
+      "node_hex": "5b2d373736322c6e756c6c2c22732ac2adf2a2af9ac28c43222c353638353735323831323539392c66616c73655d",
+      "python_hex": "5b2d373736322c6e756c6c2c22732ac2adf2a2af9ac28c43222c353638353735323831323539392c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 124,
+      "class": "generated",
+      "input": [
+        -7762,
+        null,
+        null,
+        5685752812599,
+        false
+      ],
+      "legacy_hex": "5b2d373736322c6e756c6c2c6e756c6c2c353638353735323831323539392c66616c73655d",
+      "legacy_matches": true,
+      "node_hex": "5b2d373736322c6e756c6c2c6e756c6c2c353638353735323831323539392c66616c73655d",
+      "python_hex": "5b2d373736322c6e756c6c2c6e756c6c2c353638353735323831323539392c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 125,
+      "class": "generated",
+      "input": [
+        -7762,
+        null,
+        null,
+        null
+      ],
+      "legacy_hex": "5b2d373736322c6e756c6c2c6e756c6c2c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b2d373736322c6e756c6c2c6e756c6c2c6e756c6c5d",
+      "python_hex": "5b2d373736322c6e756c6c2c6e756c6c2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 126,
+      "class": "generated",
+      "input": [
+        -7762,
+        -7762,
+        null,
+        null
+      ],
+      "legacy_hex": "5b2d373736322c2d373736322c6e756c6c2c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b2d373736322c2d373736322c6e756c6c2c6e756c6c5d",
+      "python_hex": "5b2d373736322c2d373736322c6e756c6c2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 127,
+      "class": "generated",
+      "input": [
+        -7762,
+        -7762,
+        -7762,
+        null
+      ],
+      "legacy_hex": "5b2d373736322c2d373736322c2d373736322c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b2d373736322c2d373736322c2d373736322c6e756c6c5d",
+      "python_hex": "5b2d373736322c2d373736322c2d373736322c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 128,
+      "class": "generated",
+      "input": [
+        -7762,
+        -7762,
+        null
+      ],
+      "legacy_hex": "5b2d373736322c2d373736322c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b2d373736322c2d373736322c6e756c6c5d",
+      "python_hex": "5b2d373736322c2d373736322c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 129,
+      "class": "generated",
+      "input": [
+        -7762,
+        null,
+        null
+      ],
+      "legacy_hex": "5b2d373736322c6e756c6c2c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b2d373736322c6e756c6c2c6e756c6c5d",
+      "python_hex": "5b2d373736322c6e756c6c2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 130,
+      "class": "generated",
+      "input": {
+        "node_hex": "m^0\u00df\u001d\u00a9"
+      },
+      "legacy_hex": "7b226e6f64655f686578223a226d5e305c75303064665c75303031645c7530306139227d",
+      "legacy_matches": false,
+      "node_hex": "7b226e6f64655f686578223a226d5e30c39f5c7530303164c2a9227d",
+      "python_hex": "7b226e6f64655f686578223a226d5e30c39f5c7530303164c2a9227d"
+    },
+    {
+      "agreement": true,
+      "case": 131,
+      "class": "generated",
+      "input": [
+        [
+          null
+        ],
+        [],
+        [
+          null
+        ]
+      ],
+      "legacy_hex": "5b5b6e756c6c5d2c5b5d2c5b6e756c6c5d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b6e756c6c5d2c5b5d2c5b6e756c6c5d5d",
+      "python_hex": "5b5b6e756c6c5d2c5b5d2c5b6e756c6c5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 132,
+      "class": "generated",
+      "input": [
+        [
+          [
+            null
+          ]
+        ],
+        [],
+        [
+          null
+        ]
+      ],
+      "legacy_hex": "5b5b5b6e756c6c5d5d2c5b5d2c5b6e756c6c5d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b5b6e756c6c5d5d2c5b5d2c5b6e756c6c5d5d",
+      "python_hex": "5b5b5b6e756c6c5d5d2c5b5d2c5b6e756c6c5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 133,
+      "class": "generated",
+      "input": [
+        [
+          null
+        ],
+        null
+      ],
+      "legacy_hex": "5b5b6e756c6c5d2c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b6e756c6c5d2c6e756c6c5d",
+      "python_hex": "5b5b6e756c6c5d2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 134,
+      "class": "generated",
+      "input": [
+        [
+          109443
+        ],
+        5.74030552063975e-193,
+        [],
+        [
+          3.119516038765082e-260,
+          null,
+          null
+        ],
+        [
+          1.0,
+          null,
+          "\u00dd",
+          "\u00b1d\u0019\udac8\udc8f\u008d\u00cf\u00ac\u00f0\u00dc\ud92e\udd50\u00e4"
+        ]
+      ],
+      "legacy_hex": "5b5b3130393434335d2c352e3734303330353532303633393735652d3139332c5b5d2c5b332e313139353136303338373635303832652d3236302c6e756c6c2c6e756c6c5d2c5b312e302c6e756c6c2c225c7530306464222c225c7530306231645c75303031395c75646163385c75646338665c75303038645c75303063665c75303061635c75303066305c75303064635c75643932655c75646435305c7530306534225d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b3130393434335d2c352e3734303330353532303633393735652d3139332c5b5d2c5b332e313139353136303338373635303832652d3236302c6e756c6c2c6e756c6c5d2c5b312c6e756c6c2c22c39d222c22c2b1645c7530303139f382828fc28dc38fc2acc3b0c39cf19ba590c3a4225d5d",
+      "python_hex": "5b5b3130393434335d2c352e3734303330353532303633393735652d3139332c5b5d2c5b332e313139353136303338373635303832652d3236302c6e756c6c2c6e756c6c5d2c5b312c6e756c6c2c22c39d222c22c2b1645c7530303139f382828fc28dc38fc2acc3b0c39cf19ba590c3a4225d5d"
+    },
+    {
+      "agreement": true,
+      "case": 135,
+      "class": "generated",
+      "input": [
+        [
+          109443
+        ],
+        5.74030552063975e-193,
+        [],
+        [
+          3.119516038765082e-260,
+          null,
+          null
+        ],
+        [
+          1.0,
+          null,
+          "\u00b1d\u0019\udac8\udc8f\u008d\u00cf\u00ac\u00f0\u00dc\ud92e\udd50\u00e4",
+          "\u00b1d\u0019\udac8\udc8f\u008d\u00cf\u00ac\u00f0\u00dc\ud92e\udd50\u00e4"
+        ]
+      ],
+      "legacy_hex": "5b5b3130393434335d2c352e3734303330353532303633393735652d3139332c5b5d2c5b332e313139353136303338373635303832652d3236302c6e756c6c2c6e756c6c5d2c5b312e302c6e756c6c2c225c7530306231645c75303031395c75646163385c75646338665c75303038645c75303063665c75303061635c75303066305c75303064635c75643932655c75646435305c7530306534222c225c7530306231645c75303031395c75646163385c75646338665c75303038645c75303063665c75303061635c75303066305c75303064635c75643932655c75646435305c7530306534225d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b3130393434335d2c352e3734303330353532303633393735652d3139332c5b5d2c5b332e313139353136303338373635303832652d3236302c6e756c6c2c6e756c6c5d2c5b312c6e756c6c2c22c2b1645c7530303139f382828fc28dc38fc2acc3b0c39cf19ba590c3a4222c22c2b1645c7530303139f382828fc28dc38fc2acc3b0c39cf19ba590c3a4225d5d",
+      "python_hex": "5b5b3130393434335d2c352e3734303330353532303633393735652d3139332c5b5d2c5b332e313139353136303338373635303832652d3236302c6e756c6c2c6e756c6c5d2c5b312c6e756c6c2c22c2b1645c7530303139f382828fc28dc38fc2acc3b0c39cf19ba590c3a4222c22c2b1645c7530303139f382828fc28dc38fc2acc3b0c39cf19ba590c3a4225d5d"
+    },
+    {
+      "agreement": true,
+      "case": 136,
+      "class": "generated",
+      "input": [
+        [
+          109443
+        ],
+        null
+      ],
+      "legacy_hex": "5b5b3130393434335d2c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b3130393434335d2c6e756c6c5d",
+      "python_hex": "5b5b3130393434335d2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 137,
+      "class": "generated",
+      "input": [
+        [
+          109443
+        ],
+        [
+          109443
+        ]
+      ],
+      "legacy_hex": "5b5b3130393434335d2c5b3130393434335d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b3130393434335d2c5b3130393434335d5d",
+      "python_hex": "5b5b3130393434335d2c5b3130393434335d5d"
+    },
+    {
+      "agreement": true,
+      "case": 138,
+      "class": "generated",
+      "input": [
+        null,
+        1.7382945303732164e+16
+      ],
+      "legacy_hex": "5b6e756c6c2c312e37333832393435333033373332313634652b31365d",
+      "legacy_matches": false,
+      "node_hex": "5b6e756c6c2c31373338323934353330333733323136345d",
+      "python_hex": "5b6e756c6c2c31373338323934353330333733323136345d"
+    },
+    {
+      "agreement": true,
+      "case": 139,
+      "class": "generated",
+      "input": [
+        1.7382945303732164e+16,
+        1.7382945303732164e+16
+      ],
+      "legacy_hex": "5b312e37333832393435333033373332313634652b31362c312e37333832393435333033373332313634652b31365d",
+      "legacy_matches": false,
+      "node_hex": "5b31373338323934353330333733323136342c31373338323934353330333733323136345d",
+      "python_hex": "5b31373338323934353330333733323136342c31373338323934353330333733323136345d"
+    },
+    {
+      "agreement": true,
+      "case": 140,
+      "class": "generated",
+      "input": [
+        []
+      ],
+      "legacy_hex": "5b5b5d5d",
+      "legacy_matches": true,
+      "node_hex": "5b5b5d5d",
+      "python_hex": "5b5b5d5d"
+    },
+    {
+      "agreement": true,
+      "case": 141,
+      "class": "generated",
+      "input": {
+        "\u0000\u008a\u00e8r\u008f\ud8d0\ude12r": {
+          "X\u0013\u00a8\u00cd\u00a3\u001b\udb33\uddd9R": -13315366522,
+          "\ud998\ude13\udbcb\udece": 1515
+        },
+        "\u000bR\u0080\u00fe4\u0084\u00c8(\ud965\udd62\u0018\u008b\u0015": {
+          "\u00c5\uda74\udf25\u00c5\u0004": -3.198395667146584e-233,
+          "\u00d0\u009e\u00b1\u00f2\u00ad\u0014\udb35\udd12\t\ud932\udf05F": "\udb11\udda0\u0084\u00e3S\u0090"
+        },
+        "\ud940\udc3d\u0099\u0083\u0087\u00ca": [
+          -5.6573934037337096e+16,
+          7421806937413368.0,
+          9007199254740991,
+          -1421
+        ]
+      },
+      "legacy_hex": "7b225c75303030305c75303038615c7530306538725c75303038665c75643864305c756465313272223a7b22585c75303031335c75303061385c75303063645c75303061335c75303031625c75646233335c756464643952223a2d31333331353336363532322c225c75643939385c75646531335c75646263625c7564656365223a313531357d2c225c7530303062525c75303038305c7530306665345c75303038345c7530306338285c75643936355c75646436325c75303031385c75303038625c7530303135223a7b225c75303063355c75646137345c75646632355c75303063355c7530303034223a2d332e313938333935363637313436353834652d3233332c225c75303064305c75303039655c75303062315c75303066325c75303061645c75303031345c75646233355c75646431325c745c75643933325c756466303546223a225c75646231315c75646461305c75303038345c7530306533535c7530303930227d2c225c75643934305c75646333645c75303039395c75303038335c75303038375c7530306361223a5b2d352e36353733393334303337333337303936652b31362c373432313830363933373431333336382e302c393030373139393235343734303939312c2d313432315d7d",
+      "legacy_matches": false,
+      "node_hex": "7b225c7530303030c28ac3a872c28ff184889272223a7b22585c7530303133c2a8c38dc2a35c7530303162f39cb79952223a2d31333331353336363532322c22f1b68893f482bb8e223a313531357d2c225c753030306252c280c3be34c284c38828f1a995a25c7530303138c28b5c7530303135223a7b22c385f2ad8ca5c3855c7530303034223a2d332e313938333935363637313436353834652d3233332c22c390c29ec2b1c3b2c2ad5c7530303134f39d94925c74f19cac8546223a22f39496a0c284c3a353c290227d2c22f1a080bdc299c283c287c38a223a5b2d35363537333933343033373333373039362c373432313830363933373431333336382c393030373139393235343734303939312c2d313432315d7d",
+      "python_hex": "7b225c7530303030c28ac3a872c28ff184889272223a7b22585c7530303133c2a8c38dc2a35c7530303162f39cb79952223a2d31333331353336363532322c22f1b68893f482bb8e223a313531357d2c225c753030306252c280c3be34c284c38828f1a995a25c7530303138c28b5c7530303135223a7b22c385f2ad8ca5c3855c7530303034223a2d332e313938333935363637313436353834652d3233332c22c390c29ec2b1c3b2c2ad5c7530303134f39d94925c74f19cac8546223a22f39496a0c284c3a353c290227d2c22f1a080bdc299c283c287c38a223a5b2d35363537333933343033373333373039362c373432313830363933373431333336382c393030373139393235343734303939312c2d313432315d7d"
+    },
+    {
+      "agreement": true,
+      "case": 142,
+      "class": "generated",
+      "input": {
+        "X": {
+          "": true,
+          "|^": 1.192092896e-07,
+          "\u00d2\f": "<=",
+          "\u303c\ud87c\ude3d\u0007": "\u00ad",
+          "\uea11\u00a5\u0083\ud86f\udead": false
+        },
+        "agreement": []
+      },
+      "legacy_hex": "7b2258223a7b22223a747275652c227c5e223a312e313932303932383936652d30372c225c75303064325c66223a223c3d222c225c75333033635c75643837635c75646533645c7530303037223a225c7530306164222c225c75656131315c75303061355c75303038335c75643836665c7564656164223a66616c73657d2c2261677265656d656e74223a5b5d7d",
+      "legacy_matches": false,
+      "node_hex": "7b2258223a7b22223a747275652c227c5e223a312e313932303932383936652d372c22c3925c66223a223c3d222c22e380bcf0af88bd5c7530303037223a22c2ad222c22eea891c2a5c283f0abbaad223a66616c73657d2c2261677265656d656e74223a5b5d7d",
+      "python_hex": "7b2258223a7b22223a747275652c227c5e223a312e313932303932383936652d372c22c3925c66223a223c3d222c22e380bcf0af88bd5c7530303037223a22c2ad222c22eea891c2a5c283f0abbaad223a66616c73657d2c2261677265656d656e74223a5b5d7d"
+    },
+    {
+      "agreement": true,
+      "case": 143,
+      "class": "generated",
+      "input": null,
+      "legacy_hex": "6e756c6c",
+      "legacy_matches": true,
+      "node_hex": "6e756c6c",
+      "python_hex": "6e756c6c"
+    },
+    {
+      "agreement": true,
+      "case": 144,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 145,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 146,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 147,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 148,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 149,
+      "class": "generated",
+      "input": null,
+      "legacy_hex": "6e756c6c",
+      "legacy_matches": true,
+      "node_hex": "6e756c6c",
+      "python_hex": "6e756c6c"
+    },
+    {
+      "agreement": true,
+      "case": 150,
+      "class": "generated",
+      "input": {
+        "values": [
+          -2.7203291949288043e-295,
+          false,
+          false,
+          true,
+          "\ud9c4\udffe6@\u00a8\u00ac\udb6f\udc54-'\u00c7>\u008e\ud941\udf78"
+        ]
+      },
+      "legacy_hex": "7b2276616c756573223a5b2d322e37323033323931393439323838303433652d3239352c66616c73652c66616c73652c747275652c225c75643963345c756466666536405c75303061385c75303061635c75646236665c75646335342d275c75303063373e5c75303038655c75643934315c7564663738225d7d",
+      "legacy_matches": false,
+      "node_hex": "7b2276616c756573223a5b2d322e37323033323931393439323838303433652d3239352c66616c73652c66616c73652c747275652c22f2818fbe3640c2a8c2acf3abb1942d27c3873ec28ef1a09db8225d7d",
+      "python_hex": "7b2276616c756573223a5b2d322e37323033323931393439323838303433652d3239352c66616c73652c66616c73652c747275652c22f2818fbe3640c2a8c2acf3abb1942d27c3873ec28ef1a09db8225d7d"
+    },
+    {
+      "agreement": true,
+      "case": 151,
+      "class": "generated",
+      "input": "\u009c\u00c4\u00bf9\u0013\r\ud9a8\udd3b",
+      "legacy_hex": "225c75303039635c75303063345c7530306266395c75303031335c725c75643961385c756464336222",
+      "legacy_matches": false,
+      "node_hex": "22c29cc384c2bf395c75303031335c72f1ba84bb22",
+      "python_hex": "22c29cc384c2bf395c75303031335c72f1ba84bb22"
+    },
+    {
+      "agreement": true,
+      "case": 152,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 153,
+      "class": "generated",
+      "input": [
+        null,
+        {},
+        -11007768289
+      ],
+      "legacy_hex": "5b6e756c6c2c7b7d2c2d31313030373736383238395d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c2c7b7d2c2d31313030373736383238395d",
+      "python_hex": "5b6e756c6c2c7b7d2c2d31313030373736383238395d"
+    },
+    {
+      "agreement": true,
+      "case": 154,
+      "class": "generated",
+      "input": [
+        null,
+        {},
+        null
+      ],
+      "legacy_hex": "5b6e756c6c2c7b7d2c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c2c7b7d2c6e756c6c5d",
+      "python_hex": "5b6e756c6c2c7b7d2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 155,
+      "class": "generated",
+      "input": [
+        null,
+        {}
+      ],
+      "legacy_hex": "5b6e756c6c2c7b7d5d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c2c7b7d5d",
+      "python_hex": "5b6e756c6c2c7b7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 156,
+      "class": "generated",
+      "input": [
+        null,
+        null
+      ],
+      "legacy_hex": "5b6e756c6c2c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c2c6e756c6c5d",
+      "python_hex": "5b6e756c6c2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 157,
+      "class": "generated",
+      "input": {
+        "": {}
+      },
+      "legacy_hex": "7b22223a7b7d7d",
+      "legacy_matches": true,
+      "node_hex": "7b22223a7b7d7d",
+      "python_hex": "7b22223a7b7d7d"
+    },
+    {
+      "agreement": true,
+      "case": 158,
+      "class": "generated",
+      "input": {
+        "n\u008b\u00cfj\uda32\udeef": "\u00a5\u00c8\u0081t\u00bd\u00e5\u00b5Z",
+        "\udbbb\udc60\u00dc": false
+      },
+      "legacy_hex": "7b226e5c75303038625c75303063666a5c75646133325c7564656566223a225c75303061355c75303063385c7530303831745c75303062645c75303065355c75303062355a222c225c75646262625c75646336305c7530306463223a66616c73657d",
+      "legacy_matches": false,
+      "node_hex": "7b226ec28bc38f6af29cabaf223a22c2a5c388c28174c2bdc3a5c2b55a222c22f3beb1a0c39c223a66616c73657d",
+      "python_hex": "7b226ec28bc38f6af29cabaf223a22c2a5c388c28174c2bdc3a5c2b55a222c22f3beb1a0c39c223a66616c73657d"
+    },
+    {
+      "agreement": true,
+      "case": 159,
+      "class": "generated",
+      "input": [
+        null,
+        false
+      ],
+      "legacy_hex": "5b6e756c6c2c66616c73655d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c2c66616c73655d",
+      "python_hex": "5b6e756c6c2c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 160,
+      "class": "generated",
+      "input": [
+        false,
+        false
+      ],
+      "legacy_hex": "5b66616c73652c66616c73655d",
+      "legacy_matches": true,
+      "node_hex": "5b66616c73652c66616c73655d",
+      "python_hex": "5b66616c73652c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 161,
+      "class": "generated",
+      "input": [
+        {
+          "": false,
+          "i\u0012\u0003\ud911\ude45": null,
+          "\u00a3\u00bf\ud88c\udf95E\u00a0\udba1\ude03\u00e5C\u00b8\u001a\u0091\u00a1": null,
+          "\ud83c\udffb": ""
+        }
+      ],
+      "legacy_hex": "5b7b22223a66616c73652c22695c75303031325c75303030335c75643931315c7564653435223a6e756c6c2c225c75303061335c75303062665c75643838635c7564663935455c75303061305c75646261315c75646530335c7530306535435c75303062385c75303031615c75303039315c7530306131223a6e756c6c2c225c75643833635c7564666662223a22227d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b22223a66616c73652c22695c75303031325c7530303033f1949985223a6e756c6c2c22c2a3c2bff0b38e9545c2a0f3b89883c3a543c2b85c7530303161c291c2a1223a6e756c6c2c22f09f8fbb223a22227d5d",
+      "python_hex": "5b7b22223a66616c73652c22695c75303031325c7530303033f1949985223a6e756c6c2c22c2a3c2bff0b38e9545c2a0f3b89883c3a543c2b85c7530303161c291c2a1223a6e756c6c2c22f09f8fbb223a22227d5d"
+    },
+    {
+      "agreement": true,
+      "case": 162,
+      "class": "generated",
+      "input": [
+        {
+          "\u00a3\u00bf\ud88c\udf95E\u00a0\udba1\ude03\u00e5C\u00b8\u001a\u0091\u00a1": null
+        }
+      ],
+      "legacy_hex": "5b7b225c75303061335c75303062665c75643838635c7564663935455c75303061305c75646261315c75646530335c7530306535435c75303062385c75303031615c75303039315c7530306131223a6e756c6c7d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b22c2a3c2bff0b38e9545c2a0f3b89883c3a543c2b85c7530303161c291c2a1223a6e756c6c7d5d",
+      "python_hex": "5b7b22c2a3c2bff0b38e9545c2a0f3b89883c3a543c2b85c7530303161c291c2a1223a6e756c6c7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 163,
+      "class": "generated",
+      "input": 178267,
+      "legacy_hex": "313738323637",
+      "legacy_matches": true,
+      "node_hex": "313738323637",
+      "python_hex": "313738323637"
+    },
+    {
+      "agreement": true,
+      "case": 164,
+      "class": "generated",
+      "input": [
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~",
+        "6\ud854\udec1",
+        null,
+        false,
+        false
+      ],
+      "legacy_hex": "5b225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e222c22365c75643835345c7564656331222c6e756c6c2c66616c73652c66616c73655d",
+      "legacy_matches": false,
+      "node_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c2236f0a58b81222c6e756c6c2c66616c73652c66616c73655d",
+      "python_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c2236f0a58b81222c6e756c6c2c66616c73652c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 165,
+      "class": "generated",
+      "input": [
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~",
+        "6\ud854\udec1",
+        null,
+        "6\ud854\udec1",
+        false
+      ],
+      "legacy_hex": "5b225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e222c22365c75643835345c7564656331222c6e756c6c2c22365c75643835345c7564656331222c66616c73655d",
+      "legacy_matches": false,
+      "node_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c2236f0a58b81222c6e756c6c2c2236f0a58b81222c66616c73655d",
+      "python_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c2236f0a58b81222c6e756c6c2c2236f0a58b81222c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 166,
+      "class": "generated",
+      "input": [
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~",
+        "6\ud854\udec1",
+        null,
+        null,
+        false
+      ],
+      "legacy_hex": "5b225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e222c22365c75643835345c7564656331222c6e756c6c2c6e756c6c2c66616c73655d",
+      "legacy_matches": false,
+      "node_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c2236f0a58b81222c6e756c6c2c6e756c6c2c66616c73655d",
+      "python_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c2236f0a58b81222c6e756c6c2c6e756c6c2c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 167,
+      "class": "generated",
+      "input": [
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~",
+        null,
+        null,
+        null,
+        false
+      ],
+      "legacy_hex": "5b225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e222c6e756c6c2c6e756c6c2c6e756c6c2c66616c73655d",
+      "legacy_matches": false,
+      "node_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c2c6e756c6c2c6e756c6c2c66616c73655d",
+      "python_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c2c6e756c6c2c6e756c6c2c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 168,
+      "class": "generated",
+      "input": [
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~",
+        null,
+        null,
+        null,
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~"
+      ],
+      "legacy_hex": "5b225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e222c6e756c6c2c6e756c6c2c6e756c6c2c225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e225d",
+      "legacy_matches": false,
+      "node_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c2c6e756c6c2c6e756c6c2c22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e225d",
+      "python_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c2c6e756c6c2c6e756c6c2c22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e225d"
+    },
+    {
+      "agreement": true,
+      "case": 169,
+      "class": "generated",
+      "input": [
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~",
+        null,
+        null,
+        null,
+        null
+      ],
+      "legacy_hex": "5b225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e222c6e756c6c2c6e756c6c2c6e756c6c2c6e756c6c5d",
+      "legacy_matches": false,
+      "node_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c2c6e756c6c2c6e756c6c2c6e756c6c5d",
+      "python_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c2c6e756c6c2c6e756c6c2c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 170,
+      "class": "generated",
+      "input": [
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~",
+        null,
+        null,
+        "\uda16\ude43\ud9aa\udd8d\u00e7y\u00b4\u00d1\udb9c\ude29s\udb0b\udffa0~",
+        null
+      ],
+      "legacy_hex": "5b225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e222c6e756c6c2c6e756c6c2c225c75646131365c75646534335c75643961615c75646438645c7530306537795c75303062345c75303064315c75646239635c7564653239735c75646230625c7564666661307e222c6e756c6c5d",
+      "legacy_matches": false,
+      "node_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c2c6e756c6c2c22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c5d",
+      "python_hex": "5b22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c2c6e756c6c2c22f295a983f1baa68dc3a779c2b4c391f3b788a973f392bfba307e222c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 171,
+      "class": "generated",
+      "input": false,
+      "legacy_hex": "66616c7365",
+      "legacy_matches": true,
+      "node_hex": "66616c7365",
+      "python_hex": "66616c7365"
+    },
+    {
+      "agreement": true,
+      "case": 172,
+      "class": "generated",
+      "input": "\u00f1E\\n",
+      "legacy_hex": "225c7530306631455c5c6e22",
+      "legacy_matches": false,
+      "node_hex": "22c3b1455c5c6e22",
+      "python_hex": "22c3b1455c5c6e22"
+    },
+    {
+      "agreement": true,
+      "case": 173,
+      "class": "generated",
+      "input": {
+        "\ud90b\udfb8\u009a": null
+      },
+      "legacy_hex": "7b225c75643930625c75646662385c7530303961223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b22f192beb8c29a223a6e756c6c7d",
+      "python_hex": "7b22f192beb8c29a223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 174,
+      "class": "generated",
+      "input": {
+        "\ud90b\udfb8\u009a": null
+      },
+      "legacy_hex": "7b225c75643930625c75646662385c7530303961223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b22f192beb8c29a223a6e756c6c7d",
+      "python_hex": "7b22f192beb8c29a223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 175,
+      "class": "generated",
+      "input": {
+        "\u0010\u0006\u00a3\u00cb\u0019v\ud81d\udcef\f\u00b8": "",
+        "\u00c1": -2.220446049250313e-16,
+        "\udab9\udeee\u0089X\u0005": {
+          "\u008b\uda7d\udcb3x+\u00b8\u00fb'\u00b0\u0018\u0000\u00b4": 1.1798815608724444e+16,
+          "\u00d0v\u0015\u00e8(\u0086\u00a0`": null
+        }
+      },
+      "legacy_hex": "7b225c75303031305c75303030365c75303061335c75303063625c7530303139765c75643831645c75646365665c665c7530306238223a22222c225c7530306331223a2d322e323230343436303439323530333133652d31362c225c75646162395c75646565655c7530303839585c7530303035223a7b225c75303038625c75646137645c7564636233782b5c75303062385c7530306662275c75303062305c75303031385c75303030305c7530306234223a312e31373938383135363038373234343434652b31362c225c7530306430765c75303031355c7530306538285c75303038365c753030613060223a6e756c6c7d7d",
+      "legacy_matches": false,
+      "node_hex": "7b225c75303031305c7530303036c2a3c38b5c753030313976f09793af5c66c2b8223a22222c22c381223a2d322e323230343436303439323530333133652d31362c22f2be9baec289585c7530303035223a7b22c28bf2af92b3782bc2b8c3bb27c2b05c75303031385c7530303030c2b4223a31313739383831353630383732343434342c22c390765c7530303135c3a828c286c2a060223a6e756c6c7d7d",
+      "python_hex": "7b225c75303031305c7530303036c2a3c38b5c753030313976f09793af5c66c2b8223a22222c22c381223a2d322e323230343436303439323530333133652d31362c22f2be9baec289585c7530303035223a7b22c28bf2af92b3782bc2b8c3bb27c2b05c75303031385c7530303030c2b4223a31313739383831353630383732343434342c22c390765c7530303135c3a828c286c2a060223a6e756c6c7d7d"
+    },
+    {
+      "agreement": true,
+      "case": 176,
+      "class": "generated",
+      "input": [
+        {}
+      ],
+      "legacy_hex": "5b7b7d5d",
+      "legacy_matches": true,
+      "node_hex": "5b7b7d5d",
+      "python_hex": "5b7b7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 177,
+      "class": "generated",
+      "input": {},
+      "legacy_hex": "7b7d",
+      "legacy_matches": true,
+      "node_hex": "7b7d",
+      "python_hex": "7b7d"
+    },
+    {
+      "agreement": true,
+      "case": 178,
+      "class": "generated",
+      "input": {
+        "F4\u001f\udbdb\udd3e>": null,
+        "\u0085\u00d2\u00fe\u00a6m\u00a7": 1.7976931348623157e+308,
+        "\u00be\u00bd\ud9f2\udd48\u00d1\ud9ac\udf59": "K\u00a6\u00b4\u00aa\ud887\udca2\u00c9\u0003\u001e\u00a3\u008b\ud922\udd0a\u0004"
+      },
+      "legacy_hex": "7b2246345c75303031665c75646264625c75646433653e223a6e756c6c2c225c75303038355c75303064325c75303066655c75303061366d5c7530306137223a312e37393736393331333438363233313537652b3330382c225c75303062655c75303062645c75643966325c75646434385c75303064315c75643961635c7564663539223a224b5c75303061365c75303062345c75303061615c75643838375c75646361325c75303063395c75303030335c75303031655c75303061335c75303038625c75643932325c75646430615c7530303034227d",
+      "legacy_matches": false,
+      "node_hex": "7b2246345c7530303166f486b4be3e223a6e756c6c2c22c285c392c3bec2a66dc2a7223a312e37393736393331333438363233313537652b3330382c22c2bec2bdf28ca588c391f1bb8d99223a224bc2a6c2b4c2aaf0b1b2a2c3895c75303030335c7530303165c2a3c28bf198a48a5c7530303034227d",
+      "python_hex": "7b2246345c7530303166f486b4be3e223a6e756c6c2c22c285c392c3bec2a66dc2a7223a312e37393736393331333438363233313537652b3330382c22c2bec2bdf28ca588c391f1bb8d99223a224bc2a6c2b4c2aaf0b1b2a2c3895c75303030335c7530303165c2a3c28bf198a48a5c7530303034227d"
+    },
+    {
+      "agreement": true,
+      "case": 179,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 180,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 181,
+      "class": "generated",
+      "input": [
+        [],
+        {
+          "\u0005": -300376306631,
+          "\u0092\u00e4\u001eg\u0095\u00b4": null,
+          "\u00a2\u00d3\u001a\uda9f\udc11\u00e6\u001fU \u0081\udb6b\udcad\u00bf\u00b1": false,
+          "\u00a9\u009d\u00d1\u00d5": 32692,
+          "\u00dd=": false
+        },
+        {
+          "\u0006": 3421188,
+          "I~-=\u00c6\u00c0": 1.329821120716114e+81,
+          "\u00ca\u00e5": null
+        }
+      ],
+      "legacy_hex": "5b5b5d2c7b225c7530303035223a2d3330303337363330363633312c225c75303039325c75303065345c7530303165675c75303039355c7530306234223a6e756c6c2c225c75303061325c75303064335c75303031615c75646139665c75646331315c75303065365c753030316655205c75303038315c75646236625c75646361645c75303062665c7530306231223a66616c73652c225c75303061395c75303039645c75303064315c7530306435223a33323639322c225c75303064643d223a66616c73657d2c7b225c7530303036223a333432313138382c22497e2d3d5c75303063365c7530306330223a312e333239383231313230373136313134652b38312c225c75303063615c7530306535223a6e756c6c7d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b5d2c7b225c7530303035223a2d3330303337363330363633312c22c292c3a45c753030316567c295c2b4223a6e756c6c2c22c2a2c3935c7530303161f2b7b091c3a65c75303031665520c281f3aab2adc2bfc2b1223a66616c73652c22c2a9c29dc391c395223a33323639322c22c39d3d223a66616c73657d2c7b225c7530303036223a333432313138382c22497e2d3dc386c380223a312e333239383231313230373136313134652b38312c22c38ac3a5223a6e756c6c7d5d",
+      "python_hex": "5b5b5d2c7b225c7530303035223a2d3330303337363330363633312c22c292c3a45c753030316567c295c2b4223a6e756c6c2c22c2a2c3935c7530303161f2b7b091c3a65c75303031665520c281f3aab2adc2bfc2b1223a66616c73652c22c2a9c29dc391c395223a33323639322c22c39d3d223a66616c73657d2c7b225c7530303036223a333432313138382c22497e2d3dc386c380223a312e333239383231313230373136313134652b38312c22c38ac3a5223a6e756c6c7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 182,
+      "class": "generated",
+      "input": [
+        [],
+        {
+          "\u0005": -300376306631,
+          "\u0092\u00e4\u001eg\u0095\u00b4": null,
+          "\u00a2\u00d3\u001a\uda9f\udc11\u00e6\u001fU \u0081\udb6b\udcad\u00bf\u00b1": false,
+          "\u00a9\u009d\u00d1\u00d5": 32692,
+          "\u00dd=": false
+        },
+        {
+          "\u0005": -300376306631,
+          "\u0092\u00e4\u001eg\u0095\u00b4": null,
+          "\u00a2\u00d3\u001a\uda9f\udc11\u00e6\u001fU \u0081\udb6b\udcad\u00bf\u00b1": false,
+          "\u00a9\u009d\u00d1\u00d5": 32692,
+          "\u00dd=": false
+        }
+      ],
+      "legacy_hex": "5b5b5d2c7b225c7530303035223a2d3330303337363330363633312c225c75303039325c75303065345c7530303165675c75303039355c7530306234223a6e756c6c2c225c75303061325c75303064335c75303031615c75646139665c75646331315c75303065365c753030316655205c75303038315c75646236625c75646361645c75303062665c7530306231223a66616c73652c225c75303061395c75303039645c75303064315c7530306435223a33323639322c225c75303064643d223a66616c73657d2c7b225c7530303035223a2d3330303337363330363633312c225c75303039325c75303065345c7530303165675c75303039355c7530306234223a6e756c6c2c225c75303061325c75303064335c75303031615c75646139665c75646331315c75303065365c753030316655205c75303038315c75646236625c75646361645c75303062665c7530306231223a66616c73652c225c75303061395c75303039645c75303064315c7530306435223a33323639322c225c75303064643d223a66616c73657d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b5d2c7b225c7530303035223a2d3330303337363330363633312c22c292c3a45c753030316567c295c2b4223a6e756c6c2c22c2a2c3935c7530303161f2b7b091c3a65c75303031665520c281f3aab2adc2bfc2b1223a66616c73652c22c2a9c29dc391c395223a33323639322c22c39d3d223a66616c73657d2c7b225c7530303035223a2d3330303337363330363633312c22c292c3a45c753030316567c295c2b4223a6e756c6c2c22c2a2c3935c7530303161f2b7b091c3a65c75303031665520c281f3aab2adc2bfc2b1223a66616c73652c22c2a9c29dc391c395223a33323639322c22c39d3d223a66616c73657d5d",
+      "python_hex": "5b5b5d2c7b225c7530303035223a2d3330303337363330363633312c22c292c3a45c753030316567c295c2b4223a6e756c6c2c22c2a2c3935c7530303161f2b7b091c3a65c75303031665520c281f3aab2adc2bfc2b1223a66616c73652c22c2a9c29dc391c395223a33323639322c22c39d3d223a66616c73657d2c7b225c7530303035223a2d3330303337363330363633312c22c292c3a45c753030316567c295c2b4223a6e756c6c2c22c2a2c3935c7530303161f2b7b091c3a65c75303031665520c281f3aab2adc2bfc2b1223a66616c73652c22c2a9c29dc391c395223a33323639322c22c39d3d223a66616c73657d5d"
+    },
+    {
+      "agreement": true,
+      "case": 183,
+      "class": "generated",
+      "input": [
+        true
+      ],
+      "legacy_hex": "5b747275655d",
+      "legacy_matches": true,
+      "node_hex": "5b747275655d",
+      "python_hex": "5b747275655d"
+    },
+    {
+      "agreement": true,
+      "case": 184,
+      "class": "generated",
+      "input": [
+        false,
+        null
+      ],
+      "legacy_hex": "5b66616c73652c6e756c6c5d",
+      "legacy_matches": true,
+      "node_hex": "5b66616c73652c6e756c6c5d",
+      "python_hex": "5b66616c73652c6e756c6c5d"
+    },
+    {
+      "agreement": true,
+      "case": 185,
+      "class": "generated",
+      "input": [
+        false,
+        false
+      ],
+      "legacy_hex": "5b66616c73652c66616c73655d",
+      "legacy_matches": true,
+      "node_hex": "5b66616c73652c66616c73655d",
+      "python_hex": "5b66616c73652c66616c73655d"
+    },
+    {
+      "agreement": true,
+      "case": 186,
+      "class": "generated",
+      "input": [
+        [
+          5.8018736240540216e+16,
+          "s",
+          null,
+          "\ud8b5\uddd5\u0081\u00a1\u0090\u00a8\u00d6\ud868\udc81"
+        ],
+        null,
+        [
+          -1733474221696
+        ]
+      ],
+      "legacy_hex": "5b5b352e38303138373336323430353430323136652b31362c2273222c6e756c6c2c225c75643862355c75646464355c75303038315c75303061315c75303039305c75303061385c75303064365c75643836385c7564633831225d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b35383031383733363234303534303231362c2273222c6e756c6c2c22f0bd9795c281c2a1c290c2a8c396f0aa8281225d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "python_hex": "5b5b35383031383733363234303534303231362c2273222c6e756c6c2c22f0bd9795c281c2a1c290c2a8c396f0aa8281225d2c6e756c6c2c5b2d313733333437343232313639365d5d"
+    },
+    {
+      "agreement": true,
+      "case": 187,
+      "class": "generated",
+      "input": [
+        [
+          5.8018736240540216e+16,
+          "\ud8b5\uddd5\u0081\u00a1\u0090\u00a8\u00d6\ud868\udc81",
+          null,
+          "\ud8b5\uddd5\u0081\u00a1\u0090\u00a8\u00d6\ud868\udc81"
+        ],
+        null,
+        [
+          -1733474221696
+        ]
+      ],
+      "legacy_hex": "5b5b352e38303138373336323430353430323136652b31362c225c75643862355c75646464355c75303038315c75303061315c75303039305c75303061385c75303064365c75643836385c7564633831222c6e756c6c2c225c75643862355c75646464355c75303038315c75303061315c75303039305c75303061385c75303064365c75643836385c7564633831225d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b35383031383733363234303534303231362c22f0bd9795c281c2a1c290c2a8c396f0aa8281222c6e756c6c2c22f0bd9795c281c2a1c290c2a8c396f0aa8281225d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "python_hex": "5b5b35383031383733363234303534303231362c22f0bd9795c281c2a1c290c2a8c396f0aa8281222c6e756c6c2c22f0bd9795c281c2a1c290c2a8c396f0aa8281225d2c6e756c6c2c5b2d313733333437343232313639365d5d"
+    },
+    {
+      "agreement": true,
+      "case": 188,
+      "class": "generated",
+      "input": [
+        [
+          5.8018736240540216e+16,
+          "\ud8b5\uddd5\u0081\u00a1\u0090\u00a8\u00d6\ud868\udc81",
+          null,
+          -1733474221696
+        ],
+        null,
+        [
+          -1733474221696
+        ]
+      ],
+      "legacy_hex": "5b5b352e38303138373336323430353430323136652b31362c225c75643862355c75646464355c75303038315c75303061315c75303039305c75303061385c75303064365c75643836385c7564633831222c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b35383031383733363234303534303231362c22f0bd9795c281c2a1c290c2a8c396f0aa8281222c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "python_hex": "5b5b35383031383733363234303534303231362c22f0bd9795c281c2a1c290c2a8c396f0aa8281222c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d"
+    },
+    {
+      "agreement": true,
+      "case": 189,
+      "class": "generated",
+      "input": [
+        [
+          "\ud8b5\uddd5\u0081\u00a1\u0090\u00a8\u00d6\ud868\udc81",
+          "\ud8b5\uddd5\u0081\u00a1\u0090\u00a8\u00d6\ud868\udc81",
+          null,
+          -1733474221696
+        ],
+        null,
+        [
+          -1733474221696
+        ]
+      ],
+      "legacy_hex": "5b5b225c75643862355c75646464355c75303038315c75303061315c75303039305c75303061385c75303064365c75643836385c7564633831222c225c75643862355c75646464355c75303038315c75303061315c75303039305c75303061385c75303064365c75643836385c7564633831222c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b22f0bd9795c281c2a1c290c2a8c396f0aa8281222c22f0bd9795c281c2a1c290c2a8c396f0aa8281222c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "python_hex": "5b5b22f0bd9795c281c2a1c290c2a8c396f0aa8281222c22f0bd9795c281c2a1c290c2a8c396f0aa8281222c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d"
+    },
+    {
+      "agreement": true,
+      "case": 190,
+      "class": "generated",
+      "input": [
+        [
+          "\ud8b5\uddd5\u0081\u00a1\u0090\u00a8\u00d6\ud868\udc81",
+          null,
+          null,
+          -1733474221696
+        ],
+        null,
+        [
+          -1733474221696
+        ]
+      ],
+      "legacy_hex": "5b5b225c75643862355c75646464355c75303038315c75303061315c75303039305c75303061385c75303064365c75643836385c7564633831222c6e756c6c2c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "legacy_matches": false,
+      "node_hex": "5b5b22f0bd9795c281c2a1c290c2a8c396f0aa8281222c6e756c6c2c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "python_hex": "5b5b22f0bd9795c281c2a1c290c2a8c396f0aa8281222c6e756c6c2c6e756c6c2c2d313733333437343232313639365d2c6e756c6c2c5b2d313733333437343232313639365d5d"
+    },
+    {
+      "agreement": true,
+      "case": 191,
+      "class": "generated",
+      "input": [
+        null,
+        null,
+        [
+          -1733474221696
+        ]
+      ],
+      "legacy_hex": "5b6e756c6c2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c2c6e756c6c2c5b2d313733333437343232313639365d5d",
+      "python_hex": "5b6e756c6c2c6e756c6c2c5b2d313733333437343232313639365d5d"
+    },
+    {
+      "agreement": true,
+      "case": 192,
+      "class": "generated",
+      "input": [
+        null,
+        0
+      ],
+      "legacy_hex": "5b6e756c6c2c305d",
+      "legacy_matches": true,
+      "node_hex": "5b6e756c6c2c305d",
+      "python_hex": "5b6e756c6c2c305d"
+    },
+    {
+      "agreement": true,
+      "case": 193,
+      "class": "generated",
+      "input": {
+        ":\ud9d1\ude4ed\u0098\ud9ab\udebf\udb94\udc9br`.\b\u00a9": null,
+        "\u009f\u7c6c\u00fa&": 1.7031563631877016e+16,
+        "\u00a0\ud824\udc60\u00f1?\u0010\u0010E\u00ed\u00fb": {
+          "\u0005\u00e1%\b\u00bc\u00ef&\u0084\u008d\u009f\uda86\udca4m": "v\ud9d6\udf11v&\u00e6t\udbd7\udce2",
+          "(": -1.5957732100722984e+16,
+          "g\u00a9\ud984\udc36\u00f5": true,
+          "\u00af\udab6\udfa8\u00c5\u0001}\u00fb\u0007": true,
+          "\uda7c\udeddg\u0012\n": true
+        },
+        "\u00ec'\udb1d\udcda": null
+      },
+      "legacy_hex": "7b223a5c75643964315c7564653465645c75303039385c75643961625c75646562665c75646239345c756463396272602e5c625c7530306139223a6e756c6c2c225c75303039665c75376336635c753030666126223a312e37303331353633363331383737303136652b31362c225c75303061305c75643832345c75646336305c75303066313f5c75303031305c7530303130455c75303065645c7530306662223a7b225c75303030355c7530306531255c625c75303062635c7530306566265c75303038345c75303038645c75303039665c75646138365c75646361346d223a22765c75643964365c756466313176265c7530306536745c75646264375c7564636532222c2228223a2d312e35393537373332313030373232393834652b31362c22675c75303061395c75643938345c75646333365c7530306635223a747275652c225c75303061665c75646162365c75646661385c75303063355c75303030317d5c75303066625c7530303037223a747275652c225c75646137635c7564656464675c75303031325c6e223a747275657d2c225c7530306563275c75646231645c7564636461223a6e756c6c7d",
+      "legacy_matches": false,
+      "node_hex": "7b223af284998e64c298f1bababff3b5829b72602e5c62c2a9223a6e756c6c2c22c29fe7b1acc3ba26223a31373033313536333633313837373031362c22c2a0f09981a0c3b13f5c75303031305c753030313045c3adc3bb223a7b225c7530303035c3a1255c62c2bcc3af26c284c28dc29ff2b1a2a46d223a2276f285ac917626c3a674f485b3a2222c2228223a2d31353935373733323130303732323938342c2267c2a9f1b180b6c3b5223a747275652c22c2aff2bdaea8c3855c75303030317dc3bb5c7530303037223a747275652c22f2af8b9d675c75303031325c6e223a747275657d2c22c3ac27f397939a223a6e756c6c7d",
+      "python_hex": "7b223af284998e64c298f1bababff3b5829b72602e5c62c2a9223a6e756c6c2c22c29fe7b1acc3ba26223a31373033313536333633313837373031362c22c2a0f09981a0c3b13f5c75303031305c753030313045c3adc3bb223a7b225c7530303035c3a1255c62c2bcc3af26c284c28dc29ff2b1a2a46d223a2276f285ac917626c3a674f485b3a2222c2228223a2d31353935373733323130303732323938342c2267c2a9f1b180b6c3b5223a747275652c22c2aff2bdaea8c3855c75303030317dc3bb5c7530303037223a747275652c22f2af8b9d675c75303031325c6e223a747275657d2c22c3ac27f397939a223a6e756c6c7d"
+    },
+    {
+      "agreement": true,
+      "case": 194,
+      "class": "generated",
+      "input": [
+        {
+          "\ud899\udf57\u009f\u00b4": []
+        }
+      ],
+      "legacy_hex": "5b7b225c75643839395c75646635375c75303039665c7530306234223a5b5d7d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b22f0b69d97c29fc2b4223a5b5d7d5d",
+      "python_hex": "5b7b22f0b69d97c29fc2b4223a5b5d7d5d"
+    },
+    {
+      "agreement": true,
+      "case": 195,
+      "class": "generated",
+      "input": {
+        "G\u00fd\u001b\u0013\u00df\u00e2\u0090\udaa7\ude01\\\u0093\udb9d\udf2c\u0005": 7.172669246327091e+16,
+        "a\ud8d2\udde0\u00ef\u0088&\u65a6\ud946\ude5c": -3.703984855856262e+16,
+        "\u00c7": -59182601,
+        "\u00c7w": "\u00fb\uda40\udeed\\`]",
+        "\u00cf\u0005?\u00e3\ud9bc\udc64": true
+      },
+      "legacy_hex": "7b22475c75303066645c75303031625c75303031335c75303064665c75303065325c75303039305c75646161375c75646530315c5c5c75303039335c75646239645c75646632635c7530303035223a372e313732363639323436333237303931652b31362c22615c75643864325c75646465305c75303065665c7530303838265c75363561365c75643934365c7564653563223a2d332e373033393834383535383536323632652b31362c225c7530306337223a2d35393138323630312c225c753030633777223a225c75303066625c75646134305c75646565645c5c605d222c225c75303063665c75303030353f5c75303065335c75643962635c7564633634223a747275657d",
+      "legacy_matches": false,
+      "node_hex": "7b2247c3bd5c75303031625c7530303133c39fc3a2c290f2b9b8815c5cc293f3b79cac5c7530303035223a37313732363639323436333237303931302c2261f184a7a0c3afc28826e696a6f1a1a99c223a2d33373033393834383535383536323632302c22c387223a2d35393138323630312c22c38777223a22c3bbf2a08bad5c5c605d222c22c38f5c75303030353fc3a3f1bf81a4223a747275657d",
+      "python_hex": "7b2247c3bd5c75303031625c7530303133c39fc3a2c290f2b9b8815c5cc293f3b79cac5c7530303035223a37313732363639323436333237303931302c2261f184a7a0c3afc28826e696a6f1a1a99c223a2d33373033393834383535383536323632302c22c387223a2d35393138323630312c22c38777223a22c3bbf2a08bad5c5c605d222c22c38f5c75303030353fc3a3f1bf81a4223a747275657d"
+    },
+    {
+      "agreement": true,
+      "case": 196,
+      "class": "generated",
+      "input": "\u6722\u00bd",
+      "legacy_hex": "225c75363732325c753030626422",
+      "legacy_matches": false,
+      "node_hex": "22e69ca2c2bd22",
+      "python_hex": "22e69ca2c2bd22"
+    },
+    {
+      "agreement": true,
+      "case": 197,
+      "class": "generated",
+      "input": [],
+      "legacy_hex": "5b5d",
+      "legacy_matches": true,
+      "node_hex": "5b5d",
+      "python_hex": "5b5d"
+    },
+    {
+      "agreement": true,
+      "case": 198,
+      "class": "generated",
+      "input": {
+        "\u0001\ud886\udf46\u0085\udabc\udece*\u00bb": "\ud967\udf1d]",
+        "\u0012\u00a4\u0000W": -6.809785603789496e+110,
+        "\u009e\u00ee$\u0099F\udbbe\udd1aA\udb96\udc83\u00f0\uda2e\udc76>\uda6e\udf77": 2010,
+        "\u00f4xxW\u00d4\u00ef\u0087\uda52\udce8\u0000\u00b8": "\ud9e6\udeba\u00b8\u00f9"
+      },
+      "legacy_hex": "7b225c75303030315c75643838365c75646634365c75303038355c75646162635c75646563652a5c7530306262223a225c75643936375c75646631645d222c225c75303031325c75303061345c753030303057223a2d362e383039373835363033373839343936652b3131302c225c75303039655c7530306565245c7530303939465c75646262655c7564643161415c75646239365c75646338335c75303066305c75646132655c75646337363e5c75646136655c7564663737223a323031302c225c75303066347878575c75303064345c75303065665c75303038375c75646135325c75646365385c75303030305c7530306238223a225c75643965365c75646562615c75303062385c7530306639227d",
+      "legacy_matches": false,
+      "node_hex": "7b225c7530303031f0b1ad86c285f2bf8b8e2ac2bb223a22f1a9bc9d5d222c225c7530303132c2a45c753030303057223a2d362e383039373835363033373839343936652b3131302c22c29ec3ae24c29946f3bfa49a41f3b5a283c3b0f29ba1b63ef2abadb7223a323031302c22c3b4787857c394c3afc287f2a4a3a85c7530303030c2b8223a22f289aabac2b8c3b9227d",
+      "python_hex": "7b225c7530303031f0b1ad86c285f2bf8b8e2ac2bb223a22f1a9bc9d5d222c225c7530303132c2a45c753030303057223a2d362e383039373835363033373839343936652b3131302c22c29ec3ae24c29946f3bfa49a41f3b5a283c3b0f29ba1b63ef2abadb7223a323031302c22c3b4787857c394c3afc287f2a4a3a85c7530303030c2b8223a22f289aabac2b8c3b9227d"
+    },
+    {
+      "agreement": true,
+      "case": 199,
+      "class": "generated",
+      "input": [
+        1925,
+        true
+      ],
+      "legacy_hex": "5b313932352c747275655d",
+      "legacy_matches": true,
+      "node_hex": "5b313932352c747275655d",
+      "python_hex": "5b313932352c747275655d"
+    },
+    {
+      "agreement": true,
+      "case": 200,
+      "class": "generated",
+      "input": [
+        1925,
+        0
+      ],
+      "legacy_hex": "5b313932352c305d",
+      "legacy_matches": true,
+      "node_hex": "5b313932352c305d",
+      "python_hex": "5b313932352c305d"
+    },
+    {
+      "agreement": true,
+      "case": 201,
+      "class": "generated",
+      "input": [
+        0,
+        0
+      ],
+      "legacy_hex": "5b302c305d",
+      "legacy_matches": true,
+      "node_hex": "5b302c305d",
+      "python_hex": "5b302c305d"
+    },
+    {
+      "agreement": true,
+      "case": 202,
+      "class": "generated",
+      "input": [
+        {},
+        211,
+        [
+          false,
+          false
+        ],
+        [],
+        {
+          ">\u00c3": -2.8987087605050112e-39,
+          "\u00be_x\t\u0017g<\ud998\ude35U\udb5e\ude57\u0017": 8.226811009568474e-07
+        }
+      ],
+      "legacy_hex": "5b7b7d2c3231312c5b66616c73652c66616c73655d2c5b5d2c7b223e5c7530306333223a2d322e38393837303837363035303530313132652d33392c225c75303062655f785c745c7530303137673c5c75643939385c7564653335555c75646235655c75646535375c7530303137223a382e323236383131303039353638343734652d30377d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b7d2c3231312c5b66616c73652c66616c73655d2c5b5d2c7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d5d",
+      "python_hex": "5b7b7d2c3231312c5b66616c73652c66616c73655d2c5b5d2c7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d5d"
+    },
+    {
+      "agreement": true,
+      "case": 203,
+      "class": "generated",
+      "input": [
+        {
+          ">\u00c3": -2.8987087605050112e-39,
+          "\u00be_x\t\u0017g<\ud998\ude35U\udb5e\ude57\u0017": 8.226811009568474e-07
+        },
+        211,
+        [
+          false,
+          false
+        ],
+        [],
+        {
+          ">\u00c3": -2.8987087605050112e-39,
+          "\u00be_x\t\u0017g<\ud998\ude35U\udb5e\ude57\u0017": 8.226811009568474e-07
+        }
+      ],
+      "legacy_hex": "5b7b223e5c7530306333223a2d322e38393837303837363035303530313132652d33392c225c75303062655f785c745c7530303137673c5c75643939385c7564653335555c75646235655c75646535375c7530303137223a382e323236383131303039353638343734652d30377d2c3231312c5b66616c73652c66616c73655d2c5b5d2c7b223e5c7530306333223a2d322e38393837303837363035303530313132652d33392c225c75303062655f785c745c7530303137673c5c75643939385c7564653335555c75646235655c75646535375c7530303137223a382e323236383131303039353638343734652d30377d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d2c3231312c5b66616c73652c66616c73655d2c5b5d2c7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d5d",
+      "python_hex": "5b7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d2c3231312c5b66616c73652c66616c73655d2c5b5d2c7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d5d"
+    },
+    {
+      "agreement": true,
+      "case": 204,
+      "class": "generated",
+      "input": [
+        {
+          ">\u00c3": -2.8987087605050112e-39,
+          "\u00be_x\t\u0017g<\ud998\ude35U\udb5e\ude57\u0017": 8.226811009568474e-07
+        },
+        false,
+        [
+          false,
+          false
+        ],
+        [],
+        {
+          ">\u00c3": -2.8987087605050112e-39,
+          "\u00be_x\t\u0017g<\ud998\ude35U\udb5e\ude57\u0017": 8.226811009568474e-07
+        }
+      ],
+      "legacy_hex": "5b7b223e5c7530306333223a2d322e38393837303837363035303530313132652d33392c225c75303062655f785c745c7530303137673c5c75643939385c7564653335555c75646235655c75646535375c7530303137223a382e323236383131303039353638343734652d30377d2c66616c73652c5b66616c73652c66616c73655d2c5b5d2c7b223e5c7530306333223a2d322e38393837303837363035303530313132652d33392c225c75303062655f785c745c7530303137673c5c75643939385c7564653335555c75646235655c75646535375c7530303137223a382e323236383131303039353638343734652d30377d5d",
+      "legacy_matches": false,
+      "node_hex": "5b7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d2c66616c73652c5b66616c73652c66616c73655d2c5b5d2c7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d5d",
+      "python_hex": "5b7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d2c66616c73652c5b66616c73652c66616c73655d2c5b5d2c7b223ec383223a2d322e38393837303837363035303530313132652d33392c22c2be5f785c745c7530303137673cf1b688b555f3a7a9975c7530303137223a382e323236383131303039353638343734652d377d5d"
+    },
+    {
+      "agreement": true,
+      "case": 205,
+      "class": "generated",
+      "input": -5.685850463227984e-20,
+      "legacy_hex": "2d352e363835383530343633323237393834652d3230",
+      "legacy_matches": true,
+      "node_hex": "2d352e363835383530343633323237393834652d3230",
+      "python_hex": "2d352e363835383530343633323237393834652d3230"
+    },
+    {
+      "agreement": true,
+      "case": 206,
+      "class": "generated",
+      "input": {
+        "": null,
+        "\ud852\uddcb": -372
+      },
+      "legacy_hex": "7b22223a6e756c6c2c225c75643835325c7564646362223a2d3337327d",
+      "legacy_matches": false,
+      "node_hex": "7b22223a6e756c6c2c22f0a4a78b223a2d3337327d",
+      "python_hex": "7b22223a6e756c6c2c22f0a4a78b223a2d3337327d"
+    },
+    {
+      "agreement": true,
+      "case": 207,
+      "class": "generated",
+      "input": {
+        "@\u00e1\uda66\udc3b\u00dc": true,
+        "\u00f7\ud881\udfe7\u00eb\u00b9\ud99f\udc6c\u008c": 814990
+      },
+      "legacy_hex": "7b22405c75303065315c75646136365c75646333625c7530306463223a747275652c225c75303066375c75643838315c75646665375c75303065625c75303062395c75643939665c75646336635c7530303863223a3831343939307d",
+      "legacy_matches": false,
+      "node_hex": "7b2240c3a1f2a9a0bbc39c223a747275652c22c3b7f0b09fa7c3abc2b9f1b7b1acc28c223a3831343939307d",
+      "python_hex": "7b2240c3a1f2a9a0bbc39c223a747275652c22c3b7f0b09fa7c3abc2b9f1b7b1acc28c223a3831343939307d"
+    }
+  ],
+  "runtime": {
+    "hypothesis": "6.179.0",
+    "js_jcs": "2.1.0",
+    "node": "v24.24.0",
+    "python": "3.12.16",
+    "python_jcs": "0.1.4"
+  }
+}

@@ -1,56 +1,35 @@
-// Independent ordinary Node.js implementation; no Python client imports.
-const crypto = require('node:crypto');
-const CAP='example.outcome.service', EXT='example.outcome.observation', VERSION='2026-08-25';
-function canonical(value) {
-  if (Array.isArray(value)) return '['+value.map(canonical).join(',')+']';
-  if (value && typeof value==='object') return '{'+Object.keys(value).sort().map(k=>JSON.stringify(k)+':'+canonical(value[k])).join(',')+'}';
-  return JSON.stringify(value);
+// SPDX-License-Identifier: Apache-2.0
+// Ordinary v0.2 client; cryptography delegated to pinned jose package.
+// Use npm ci in infrastructure/merchant-web, then pass synthetic JSON on stdin.
+// Effect recorded is not a claim of independent fulfillment.
+const fs=require("node:fs");
+const crypto=require("node:crypto");
+const path=require("node:path");
+const canon=x=>JSON.stringify(x,(_,v)=>v&&typeof v==="object"&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
+const digest=x=>crypto.createHash("sha256").update(canon(x)).digest("hex");
+const toksha=x=>crypto.createHash("sha256").update(x,"ascii").digest("hex");
+const key=x=>crypto.createPublicKey({key:Buffer.concat([Buffer.from("302a300506032b6570032100","hex"),Buffer.from(x,"hex")]),format:"der",type:"spki"});
+async function run(a){
+ const {jwtVerify}=await import(require.resolve("jose",{paths:[path.join(__dirname,"merchant-web")]}));
+ if(!/^http:\/\/127\.0\.0\.1:[0-9]+$/.test(a.merchant))throw Error("loopback only");
+ if(!["digital-build","equipment-reservation"].includes(a.domain))throw Error("unsupported domain");
+ const t={domain:a.domain,service:a.domain,units:1,limit:12,cost:2};
+ const get=async(p,b)=>{const r=await fetch(a.merchant+p,b===undefined?{redirect:"error"}:{method:"POST",headers:{"content-type":"application/json"},body:canon(b),redirect:"error"});return {status:r.status,body:p==="/"?await r.text():await r.json()}};
+ let page=await get("/");if(page.status!==200||!page.body.includes('href="/profile"'))return {status:"not-discovered"};
+ let profile=await get("/profile");if(profile.status!==200||profile.body.service!==a.domain||profile.body.profile!=="oc-commitment-v0.2")return {status:"unsupported-profile"};
+ const check=async(token,pub,typ,iss,aud,fields)=>{
+   const v=await jwtVerify(token,key(pub),{algorithms:["EdDSA"],issuer:iss,audience:aud,typ,requiredClaims:["iat","nbf","exp","iss","aud","sub","jti"]});
+   if(canon(v.protectedHeader)!==canon({alg:"EdDSA",typ})||Object.keys(v.payload).sort().join(",")!==fields.slice().sort().join(",")||!["iat","nbf","exp"].every(k=>Number.isInteger(v.payload[k]))||v.payload.exp-v.payload.iat>600||v.payload.iat>v.payload.nbf||v.payload.nbf>=v.payload.exp)throw Error("bad token scope");
+   return v.payload;
+ };
+ const g=await check(a.grant,a.authority_public,"oc-delegation+jwt","oc-authority","oc-service:"+a.domain,["iss","aud","sub","jti","iat","nbf","exp","tx","terms_sha256","budget"]);
+ if(g.aud!=="oc-service:"+a.domain||g.tx!==a.tx||g.jti!==a.tx||g.sub!==a.client||g.terms_sha256!==digest(t)||!Number.isInteger(g.budget)||g.budget<t.cost)throw Error("unauthorized");
+ const commit=await get("/commit",{tx:a.tx,terms:t,client:a.client,grant:a.grant,profile:{ucp:profile.body.ucp}});
+ if(commit.status!==200)return {status:"commit-refused",http:commit.status};
+ const receipt=commit.body.receipt;
+ const c=await check(receipt,a.merchant_public,"oc-commitment+jwt","oc-merchant:"+a.domain,"oc-receiver:"+a.domain,["iss","aud","sub","jti","iat","nbf","exp","tx","terms_sha256","delegation_sha256"]);
+ if(c.aud!=="oc-receiver:"+a.domain||c.tx!==a.tx||c.jti!==a.tx||c.sub!==a.client||c.terms_sha256!==digest(t)||c.delegation_sha256!==toksha(a.grant)||c.exp>g.exp||commit.body.tx!==a.tx||commit.body.terms!==digest(t))throw Error("commitment mismatch");
+ const effect=await get("/execute",{tx:a.tx,terms:t,grant:a.grant,receipt});
+ return {status:effect.status===200?"effect-recorded-not-verified":"execute-refused",http:effect.status,receipt,effect:effect.body};
 }
-const sha = x => crypto.createHash('sha256').update(canonical(x)).digest('hex');
-function evidence(wire, role, tx, fingerprint, domain) {
-  try {
-    const b=wire.body,p=b.predicate,m=crypto.createHmac('sha256','public-demo-only-'+role).update(canonical(b)).digest('hex');
-    if (typeof wire.mac!=='string'||wire.mac.length!==64||!crypto.timingSafeEqual(Buffer.from(m),Buffer.from(wire.mac)))return null;
-    if (b._type!=='https://in-toto.io/Statement/v1'||b.predicateType!=='https://example.invalid/outcome/fulfillment/v1')return null;
-    if(canonical(b.subject)!==canonical([{name:'commitment',digest:{sha256:fingerprint}}]))return null;
-    return p.tx===tx&&p.domain===domain&&['met','not_met'].includes(p.status)?p.status:null;
-  } catch {return null}
-}
-async function run(a) {
-  const records=[],merchant=a.merchant,receiver=a.receiver,tx=a.tx,grant=a.grant;
-  if (![merchant,receiver].every(u=>u.startsWith('http://127.0.0.1:')))throw Error('loopback only');
-  async function request(origin,path,obj) {
-    const raw=obj===undefined?undefined:canonical(obj),start=process.hrtime.bigint();
-    const resp=await fetch(origin+path,{method:raw===undefined?'GET':'POST',headers:raw===undefined?{}:{'Content-Type':'application/json'},body:raw,signal:AbortSignal.timeout(5000)});
-    const text=await resp.text(),body=path==='/'?text:JSON.parse(text);
-    records.push({path,status:resp.status,request_bytes:Buffer.byteLength(raw??''),response_bytes:Buffer.byteLength(text),elapsed_us:Number((process.hrtime.bigint()-start)/1000n),body});
-    return [resp.status,body];
-  }
-  const result=decision=>({decision,events:records});
-  let [code,body]=await request(merchant,'/');
-  if(code!==200||!body.includes('href="/profile"'))return result('defer');
-  [code,body]=await request(merchant,'/profile');
-  if(code!==200||body.service!==a.domain)return result('defer');
-  const capabilities={[CAP]:[{version:VERSION}],[EXT]:[{version:VERSION,extends:[CAP]}]};
-  if(a.mode==='orphan-extension')delete capabilities[CAP];
-  const profile={ucp:{version:a.mode==='unsupported-version'?'2025-01-01':VERSION,capabilities}};
-  [code,body]=await request(merchant,'/negotiate',{profile});
-  if(code!==200||!(CAP in (body.capabilities??{})))return result('reject');
-  const terms=a.mode==='altered-terms'?{...a.terms,units:2}:a.terms,fingerprint=sha(terms);
-  [code,body]=await request(merchant,'/commit',{tx,terms,grant,client:a.client,profile});
-  if(code!==200)return result('reject');
-  if(body.terms!==fingerprint||body.tx!==tx)return result('defer');
-  const execution={tx,terms:fingerprint,grant,lose_response:a.mode==='lost-response'};
-  [code,body]=await request(merchant,'/execute',execution);
-  if(code===503){execution.lose_response=false;[code,body]=await request(merchant,'/execute',execution);}
-  if(code!==200)return result('defer');
-  const claim=evidence(body,'merchant',tx,fingerprint,a.domain);
-  const faults={'missing-observation':'missing','wrong-subject':'wrong-subject','bad-signature':'bad-signature','conflicting-observation':'conflict'};
-  [code,body]=await request(receiver,'/observe',{tx,fault:faults[a.mode]??'none'});
-  if(claim===null)return result('defer');
-  if(a.policy==='merchant-signed')return result(claim==='met'?'approve':'reject');
-  const observed=code===200?evidence(body,'observer',tx,fingerprint,a.domain):null;
-  if(observed===null||observed!==claim)return result('defer');
-  return result(observed==='met'?'approve':'reject');
-}
-(async()=>{let text='';for await(const x of process.stdin)text+=x;process.stdout.write(JSON.stringify(await run(JSON.parse(text)))+'\n')})().catch(e=>{console.error(e.message);process.exit(1)});
+run(JSON.parse(fs.readFileSync(0,"utf8"))).then(x=>console.log(JSON.stringify(x))).catch(e=>{console.error(e.message);process.exitCode=1});

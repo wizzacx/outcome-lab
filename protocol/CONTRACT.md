@@ -94,3 +94,8 @@ designated evidence is unknown/defer; an authentic false claim cannot
 override the predicate. Independent organizations and non-digital claims
 remain open; this profile does not repair missing merchant acceptance or
 concurrent commitment races or grant production authority.
+
+
+### Closed commitment kernel (EXP-038 v1)
+
+The earlier local HMAC interface above documents immutable historical studies, not the new hardened implementation. The current local HTTP service uses a restricted typed integral/ASCII terms profile and role-bound Ed25519 JWTs from actual PyJWT. A delegation binds a transaction, principal, audience, budget, exact terms digest and expiry. The merchant creates and persists a distinct signed receipt under an atomic write transaction before returning it. The receiver independently verifies both and stores a unique transaction effect with both token digests. A matching idempotent retry may return the existing effect; a conflicting grant, absent proof, invalid signature, scope or budget may not. The merchant role is trusted not to sign conflicting receipts outside this kernel; external trust and revocation remain open. This is not a general JCS implementation or OAuth conformance. The observer's signed status is recorded; fulfillment must be evaluated separately by the contract evidence profile. Existing A2A/MCP paths remain historical or unintegrated with this kernel.

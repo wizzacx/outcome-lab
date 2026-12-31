@@ -16,11 +16,17 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 > **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. A real local merchant website button and two separately implemented official SDK clients now exercise the same invoice service. The two local model roles now also drive that SDK path; their over-budget mistakes show why independent authorization is necessary. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
 
+[**Latest research update: what changed, how and why**](https://wizzacx.github.io/outcome-lab/update-2026-12-31.html) · [Runnable standards-backed follow-up](research-design/EXP-040-v1/README.md)
+
+## Adversarial commitment test (EXP-038)
+
+A user grant is not merchant acceptance. The hardened local HTTP kernel checks both distinct signed tokens, binds their exact transaction, terms and delegation, and commits durable state before acknowledging. The regression test runs overlapping competing merchant and receiver requests alongside unauthorized direct calls. [Case study](case-studies/EXP-038-v1/index.md) · [Frozen test design](research-design/EXP-038-v1/PLAN.md) · [Reproduce](infrastructure/README.md#closed-commitment-kernel)
+
 ## Verification: use what already works
 
 [EXP-039](case-studies/EXP-039-v1/index.md) tested a **full existing in-toto verifier**, not just whether a task completed. Two independently authored policies (manual and contract-generated) used the same established engine and signed layout/link evidence. The buyer's contract defined the obligation, not the exact answer. Both accepted valid alternative outputs, rejected a signed false witness claim, and deferred missing evidence. **48/48 each; adopt in-toto for the tested digital contracts.** The witness retrieved customer input and delivered artifacts over separate local HTTP origins, not from a receiver database. All roles still shared one test administration.
 
-The gap is now narrower: how to bind such evidence to interoperable business commitments, enforce authority and resolve uncertainty across independently operated firms. The uncommitted receiver and conflicting commitment race test is still pending verified publication.
+The gap is now narrower: how to bind such evidence to interoperable business commitments, enforce authority and resolve uncertainty across independently operated firms. The local adversarial test addresses merchant bypass and conflicting commitments. Its benchmark does not establish a business transaction or independent organization.
 
 [Run the adopted verifier](infrastructure/README.md#contract-derived-verification) · [Full reference index](https://wizzacx.github.io/outcome-lab/references.html)
 

@@ -304,6 +304,114 @@ SHA-256 of inspected file: `04d4d7385da6e041288db36407fab9340447b1ec67a9633c06d8
 
 SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92cac018689cd585`
 
+### jwt-bcp · JWT Best Current Practices
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc8725.html) · RFC 8725 · primary specification or documentation reviewed; bounded method exercised · reviewed 2026-12-31
+
+**Location:** Section 3 validation recommendations
+
+**Source claim (paraphrased):** Explicit token typing, algorithm and identity validation separate contexts.
+
+**Research impact:** Pin EdDSA, role-specific type, signing key, issuer and audience.
+
+**Limit:** No full conformance, production deployment or cross-organization trust claim.
+
+### rar · OAuth Rich Authorization Requests
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc9396.html) · RFC 9396 · primary specification or documentation reviewed; bounded method exercised · reviewed 2026-12-31
+
+**Location:** Sections 2 and 9
+
+**Source claim (paraphrased):** Structured authorization details carry fine-grained authority and resource servers enforce granted scope.
+
+**Research impact:** Compare the local grant with portable authorization details; the existing profile is not full OAuth.
+
+**Limit:** No full conformance, production deployment or cross-organization trust claim.
+
+### sqlite-transaction · SQLite Transaction Control
+
+[Primary source](https://www.sqlite.org/lang_transaction.html) · online documentation · primary specification or documentation reviewed; bounded method exercised · reviewed 2026-12-31
+
+**Location:** Sections 2 and 2.2
+
+**Source claim (paraphrased):** One write transaction at a time; immediate transactions acquire write access.
+
+**Research impact:** Serialize commitment compare-and-insert before responding.
+
+**Limit:** No full conformance, production deployment or cross-organization trust claim.
+
+### porcupine · Porcupine linearizability checker
+
+[Primary source](https://github.com/anishathalye/porcupine/tree/v1.3.1) · v1.3.1 · primary source or installed upstream implementation inspected and exercised in preliminary checks · reviewed 2026-12-31
+
+**Location:** Model and CheckOperationsVerbose API
+
+**Source claim (paraphrased):** Actual operation histories checked against pure sequential state model.
+
+**Research impact:** Adopt independent API history oracle for captured race histories.
+
+**Limit:** Retrospective on EXP-038, not an independently repeated workload.
+
+### tlc · TLA+ TLC model checker
+
+[Primary source](https://github.com/tlaplus/tlaplus/releases/download/v1.8.0/tla2tools.jar) · downloaded artifact SHA-256 recorded in research-design/EXP-040-v1/README.md · primary source or installed upstream implementation inspected and exercised in preliminary checks · reviewed 2026-12-31
+
+**Location:** finite model checking
+
+**Source claim (paraphrased):** TLC checked bounded model invariants; separate counterexamples in legacy abstraction.
+
+**Research impact:** Track commitment and effect safety in a versioned formal model.
+
+**Limit:** Small finite model, not a proof of implementation, distributed agreement or liveness.
+
+### jcs · JSON Canonicalization Scheme
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc8785.html) · RFC 8785 · primary source or installed upstream implementation inspected and exercised in preliminary checks · reviewed 2026-12-31
+
+**Location:** Canonical serialization and sorting rules
+
+**Source claim (paraphrased):** Canonical representation allows consistent hash and signature across implementations.
+
+**Research impact:** Use JCS in explicit new profile only; keep historical digest algorithms frozen.
+
+**Limit:** Only generated inputs and strict local validation subset tested.
+
+### jcs-python · Trail of Bits Python RFC 8785 implementation
+
+[Primary source](https://github.com/trailofbits/rfc8785.py) · 0.1.4 installed package · primary source or installed upstream implementation inspected and exercised in preliminary checks · reviewed 2026-12-31
+
+**Location:** rfc8785.dumps
+
+**Source claim (paraphrased):** Actual package produced canonical bytes used in cross-language comparison.
+
+**Research impact:** Reuse maintained implementation instead of building own cryptographic serializer.
+
+**Limit:** No universal implementation conformance claimed.
+
+### jcs-js · JavaScript canonicalize
+
+[Primary source](https://github.com/erdtman/canonicalize) · 2.1.0 installed package · primary source or installed upstream implementation inspected and exercised in preliminary checks · reviewed 2026-12-31
+
+**Location:** npm canonicalize call
+
+**Source claim (paraphrased):** Independent JS package produced canonical bytes for the same inputs.
+
+**Research impact:** Cross-language oracle for accepted profile.
+
+**Limit:** Constructed and generated inputs only.
+
+### hypothesis · Hypothesis stateful testing
+
+[Primary source](https://hypothesis.readthedocs.io/en/latest/stateful.html) · 6.179.0 installed package · primary source or installed upstream implementation inspected and exercised in preliminary checks · reviewed 2026-12-31
+
+**Location:** RuleBasedStateMachine and invariants
+
+**Source claim (paraphrased):** Generated operation sequences against actual kernel.
+
+**Research impact:** Add repeatable generated durability and authorization checks.
+
+**Limit:** One generated local workload; no statistical sampling guarantee.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -401,6 +509,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-039-v1/metrics.json) · [Manifest](../experiments/EXP-039-v1/manifest.json) · [Case study](../case-studies/EXP-039-v1/index.md)
 
 Metrics SHA-256: `75c7a189cbb04e3866e21918fa3660a8fec260911c4b9ad2e0b1c060afe7af44`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-038-v1
+
+**Claim:** Hardened kernel: all six domain/repeat groups classified all forty-two cases correctly. Each group had thirty-four races, no double merchant acceptance, no losing receiver success and no invalid direct effects.
+
+**Limit:** Actual local HTTP role processes and durable synthetic effects. Old fixture is a regression comparison, not industry baseline. No independently administered witness or real fulfillment.
+
+[Metrics](../experiments/EXP-038-v1/metrics.json) · [Manifest](../experiments/EXP-038-v1/manifest.json) · [Case study](../case-studies/EXP-038-v1/index.md)
+
+Metrics SHA-256: `06d666fbc11c33c0f4593f912080612427d02a1470658285670576d4dd35500b`
 
 Structured checks are in [ledger.json](ledger.json).
 

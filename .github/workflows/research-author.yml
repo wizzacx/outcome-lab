@@ -15,7 +15,7 @@ concurrency:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
         with:
@@ -37,7 +37,7 @@ jobs:
         run: |
           python3 -m venv "$RUNNER_TEMP/outcome-infra"
           "$RUNNER_TEMP/outcome-infra/bin/python" -m pip install --disable-pip-version-check -r infrastructure/requirements.txt
-          "$RUNNER_TEMP/outcome-infra/bin/python" -B research-design/EXP-033-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/outcome-infra-results"
+          "$RUNNER_TEMP/outcome-infra/bin/python" -B research-design/EXP-033-v1/run.py --implementation experiments/EXP-033-v1 --output "$RUNNER_TEMP/outcome-infra-results"
           cmp "$RUNNER_TEMP/outcome-infra-results/metrics.json" experiments/EXP-033-v1/metrics.json
       - name: Re-run the official SDK agency integration
         run: |
@@ -59,6 +59,28 @@ jobs:
           "$RUNNER_TEMP/outcome-contract/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r infrastructure/contract-requirements.txt
           "$RUNNER_TEMP/outcome-contract/bin/python" research-design/EXP-039-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/contract-results"
           "$RUNNER_TEMP/outcome-contract/bin/python" tools/contract_regression.py "$RUNNER_TEMP/contract-results"
+      - name: Re-run adverse commitment and receiver races
+        run: |
+          python3 -m venv "$RUNNER_TEMP/outcome-kernel"
+          "$RUNNER_TEMP/outcome-kernel/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r research-design/EXP-038-v1/kernel-requirements.txt
+          "$RUNNER_TEMP/outcome-kernel/bin/python" -B research-design/EXP-038-v1/run.py --implementation infrastructure --legacy experiments/EXP-033-v1/service.py --output "$RUNNER_TEMP/kernel-results"
+          "$RUNNER_TEMP/outcome-kernel/bin/python" tools/kernel_regression.py "$RUNNER_TEMP/kernel-results"
+      - uses: actions/setup-go@v6
+        with:
+          go-version: '1.25.0'
+          cache-dependency-path: research-design/EXP-040-v1/history/go.sum
+      - name: Check real concurrent histories with Porcupine
+        run: |
+          cd research-design/EXP-040-v1/history
+          go run . -trace "../../../experiments/EXP-038-v1/kernel-trace.json" -out "$RUNNER_TEMP/history-check"
+          python ../check_history.py "$RUNNER_TEMP/history-check"
+      - name: Cross-language canonicalization and stateful kernel tests
+        run: |
+          "$RUNNER_TEMP/outcome-kernel/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r research-design/EXP-040-v1/canonical/requirements.txt
+          npm ci --prefix research-design/EXP-040-v1/canonical
+          "$RUNNER_TEMP/outcome-kernel/bin/python" research-design/EXP-040-v1/canonical/run.py --output "$RUNNER_TEMP/jcs-check"
+          "$RUNNER_TEMP/outcome-kernel/bin/python" research-design/EXP-040-v1/stateful/run.py --output "$RUNNER_TEMP/stateful-check"
+          python tools/research_update.py --check
       - name: Validate historical and new research
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check

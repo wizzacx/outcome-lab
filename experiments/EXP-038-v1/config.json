@@ -1,0 +1,27 @@
+{
+  "baseline": "legacy-fixture",
+  "candidate": "closed-kernel",
+  "conditions": [
+    "digital-build",
+    "equipment-reservation"
+  ],
+  "deterministic": false,
+  "repeats": 3,
+  "seeds": [
+    38001,
+    38002,
+    38003
+  ],
+  "inputs": "Two fixed synthetic service domains, eight direct HTTP scenarios and 34 simultaneous conflicting authorization pairs per group followed by paired receiver attempts. Actual historic fixture and hardened live implementation.",
+  "generator": "python run.py --implementation . --legacy legacy_service.py --output NEW_DIR",
+  "model_settings": "None; deterministic request construction, actual concurrent scheduling; PyJWT 2.13.0 / cryptography 50.0.0 and SQLite.",
+  "uncertainty_method": "Constructed cases and descriptive observed races; repeat identifiers do not make scheduling independent or random. No population inference.",
+  "gate": {
+    "condition": "digital-build",
+    "policy": "closed-kernel",
+    "min_correct": 42,
+    "max_false_approvals": 0,
+    "max_false_rejections": 0,
+    "max_deferrals": 0
+  }
+}
