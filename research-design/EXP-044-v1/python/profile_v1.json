@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "fields": {
+    "resource": "equipment",
+    "start": "starts",
+    "end": "ends",
+    "minor": "price_cents",
+    "currency": "ccy",
+    "action": "operation"
+  },
+  "action_value": "hold"
+}

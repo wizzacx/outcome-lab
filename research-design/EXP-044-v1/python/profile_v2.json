@@ -1,0 +1,12 @@
+{
+  "version": "v2",
+  "fields": {
+    "resource": "asset",
+    "start": "from",
+    "end": "to",
+    "minor": "price_minor",
+    "currency": "currency",
+    "action": "verb"
+  },
+  "action_value": "reserve-slot"
+}

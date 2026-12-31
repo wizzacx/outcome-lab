@@ -1,0 +1,12 @@
+{
+  "version": "v2",
+  "fields": {
+    "resource": "unit",
+    "start": "windowStart",
+    "end": "windowEnd",
+    "minor": "amount",
+    "currency": "currencyCode",
+    "action": "activity"
+  },
+  "action_value": "reserve-time"
+}

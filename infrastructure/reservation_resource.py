@@ -8,14 +8,21 @@ from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
 from canonical_contract import canonical,digest
 from portable_authority import check
 from portable_lifecycle import ISSUER,RESOURCE,merchant_token,verify_commit,token_sha
-def valid(c):
+def valid(c,approved=None):
+    # Legacy EXP-043 profile remains unchanged. New deployments explicitly
+    # pin locally approved pairs and exact mapping artifact digests.
+    def profile_ok():
+        pair=c["buyer_profile"]+"|"+c["seller_profile"]
+        if approved is None:return pair=="buyer-json-v1|seller-rdf-v1"
+        return c["mapping_sha256"] in approved.get(pair,[])
+
     try:
-        return (set(c)=={"version","service","mapping_sha256","buyer_profile","seller_profile","transaction","resource","buyer","start","end","price_minor","currency","action"} and c["version"]=="oc-portable-v1" and c["service"]=="equipment-reservation" and c["action"]=="reserve" and re.fullmatch(r"[a-f0-9]{64}",c["mapping_sha256"]) and c["buyer_profile"]=="buyer-json-v1" and c["seller_profile"]=="seller-rdf-v1" and type(c["resource"]) is int and 0<=c["resource"]<=1000000000 and c["end"]>c["start"] and c["currency"]=="CAD" and type(c["price_minor"]) is int and 0<=c["price_minor"]<=100000000)
+        return (set(c)=={"version","service","mapping_sha256","buyer_profile","seller_profile","transaction","resource","buyer","start","end","price_minor","currency","action"} and c["version"]=="oc-portable-v1" and c["service"]=="equipment-reservation" and c["action"]=="reserve" and re.fullmatch(r"[a-f0-9]{64}",c["mapping_sha256"]) and profile_ok() and type(c["resource"]) is int and 0<=c["resource"]<=1000000000 and c["end"]>c["start"] and c["currency"]=="CAD" and type(c["price_minor"]) is int and 0<=c["price_minor"]<=100000000)
     except (TypeError,KeyError):return False
-def authorized(c,g,key,action):
-    return valid(c) and check(c,g,authority_public=key,issuer=ISSUER,resource=RESOURCE,subject=c["buyer"],action=action)
-def merchant_commit(db,c,g,authority,merchant):
-    if not authorized(c,g,authority,"commit"):return {"state":"blocked","reason":"authority"}
+def authorized(c,g,key,action,approved=None):
+    return valid(c,approved) and check(c,g,authority_public=key,issuer=ISSUER,resource=RESOURCE,subject=c["buyer"],action=action)
+def merchant_commit(db,c,g,authority,merchant,approved=None):
+    if not authorized(c,g,authority,"commit",approved):return {"state":"blocked","reason":"authority"}
     with sqlite3.connect(db,isolation_level=None) as z:
         z.execute("CREATE TABLE IF NOT EXISTS commitments(tx TEXT PRIMARY KEY,contract TEXT,grant_hash TEXT,receipt TEXT)")
         z.execute("BEGIN IMMEDIATE")
@@ -38,9 +45,10 @@ def observed_ok(c,receipt,proof,pub):
     except Exception:return {"enforcement":"block","booking":"not-established","pickup":"not-established","reason":"invalid-binding-or-type"}
 def run(a):
     key=load_pem_private_key(Path(a.keyfile).read_bytes(),None)
+    approved=json.loads(Path(a.agreements_file).read_text()) if a.agreements_file else None
     def reserve(v):
         c,g,r=v["contract"],v["grant"],v["receipt"]
-        if not authorized(c,g,a.authority,"execute") or not verify_commit(c,g,r,a.merchant):return {"state":"blocked","reason":"authority-or-commitment"}
+        if not authorized(c,g,a.authority,"execute",approved) or not verify_commit(c,g,r,a.merchant):return {"state":"blocked","reason":"authority-or-commitment"}
         try:
             with psycopg.connect(host="127.0.0.1",port=a.pgport,user="postgres",dbname="postgres") as z:
                 # Only table name from fixed command-line allowlist, never request bytes.
@@ -75,4 +83,4 @@ def run(a):
             return self.respond(packet({"kind":"reservation-confirmed","transaction":tx,"resource":resource,"contract_sha256":h,"receipt_sha256":rh,"start":b,"end":e,"active":active},key))
     s=ThreadingHTTPServer(("127.0.0.1",a.port),Handler);print(s.server_port,flush=True);s.serve_forever()
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--pgport",type=int,required=True);p.add_argument("--port",type=int,default=0);p.add_argument("--table",choices=["manual","profile"],required=True);p.add_argument("--keyfile",required=True);p.add_argument("--authority",required=True);p.add_argument("--merchant",required=True);run(p.parse_args())
+    p=argparse.ArgumentParser();p.add_argument("--pgport",type=int,required=True);p.add_argument("--port",type=int,default=0);p.add_argument("--table",choices=["manual","profile","direct","jq"],required=True);p.add_argument("--keyfile",required=True);p.add_argument("--agreements-file");p.add_argument("--authority",required=True);p.add_argument("--merchant",required=True);run(p.parse_args())

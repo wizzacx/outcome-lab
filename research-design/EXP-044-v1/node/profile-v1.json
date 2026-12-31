@@ -1,0 +1,12 @@
+{
+  "version": "v1",
+  "fields": {
+    "resource": "machine",
+    "start": "begin",
+    "end": "finish",
+    "minor": "quotedMinor",
+    "currency": "denom",
+    "action": "intent"
+  },
+  "action_value": "book"
+}
