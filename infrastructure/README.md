@@ -199,3 +199,7 @@ Use a new output directory for every run. Reproduction erratum: the frozen EXP-0
 ## Independent local boundary and exact ingress
 
 [EXP-044](../research-design/EXP-044-v1/README.md) provides separately implemented Python/Node adapters and actual jq comparison. [EXP-045](../research-design/EXP-045-v1/README.md) preserves the initial defects and correction. The reusable `exact_ingress.normalize_request(raw)` checks exact mathematical safe integers, forbids duplicate decoded names and invalid Unicode, and returns a normalized object or refusal; it is scoped to numeric-integer transaction profiles, not general JSON. The reservation receiver only uses this gate when an operator-controlled `--agreements-file` supplies approved exact mapping pairs/digests. Merchant acceptance and authorization remain separate cryptographic checks. No public endpoints, actual business adoption or novel mapping language are established.
+
+## Governed profiles and synthetic cancellation
+
+[EXP-046](../research-design/EXP-046-v1/README.md) adopts actual upstream TUF for secure policy distribution. `governed_profile.py` is an experimental local prototype: verified target installation with monotonic application epoch, atomic resource policy checks, exact prior effect replay, explicit signed cancellation authorization and signed state observation. A post-score regression requires expiry recheck after resource lock. No real OAuth server, production identity, legal cancellation, or independent administrator.

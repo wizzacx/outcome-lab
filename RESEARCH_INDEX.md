@@ -17,3 +17,4 @@ Historical EXP-001–030 are retrospective records with partial artifact evidenc
 - [EXP-043-v1 — Cross-vocabulary semantic agreement and resource reservation](case-studies/EXP-043-v1/index.md): passed-under-model
 - [EXP-044-v1 — Independent mapping implementations and integration friction](case-studies/EXP-044-v1/index.md): passed-under-model
 - [EXP-045-v1 — Exact numeric ingress and symmetric cross-runtime conformance](case-studies/EXP-045-v1/index.md): passed-under-model
+- [EXP-046-v1 — Governed mapping publication, revocation and cancellation](case-studies/EXP-046-v1/index.md): passed-under-model

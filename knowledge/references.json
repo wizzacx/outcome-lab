@@ -1,14 +1,14 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 124,
+    "exact_url_spellings": 128,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 57,
-    "studies": 45,
-    "unique_references": 124,
-    "versioned_experiment_records": 13
+    "reviewed_ledger_entries": 61,
+    "studies": 46,
+    "unique_references": 128,
+    "versioned_experiment_records": 14
   },
   "historical_source_records": [
     {
@@ -3806,7 +3806,8 @@
     },
     {
       "experiments": [
-        "EXP-043-v1"
+        "EXP-043-v1",
+        "EXP-046-v1"
       ],
       "id": "REF-577e438b26b9",
       "key": "https://www.postgresql.org/docs/16/explicit-locking.html",
@@ -3834,6 +3835,15 @@
       "occurrences": [
         {
           "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
+          "experiment": "EXP-046-v1",
+          "generated_report": "case-studies/EXP-046-v1/index.md",
+          "label": "PostgreSQL explicit locking",
+          "location": "/references/4",
+          "path": "experiments/EXP-046-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
           "experiment": null,
           "label": "PostgreSQL explicit locking",
           "location": "/sources/56",
@@ -3853,7 +3863,8 @@
       "review_status": "ledger-reviewed (see depth and boundary)",
       "roles": [
         "candidate / design reference",
-        "reviewed ledger source"
+        "reviewed ledger source",
+        "versioned experiment citation"
       ],
       "title": "PostgreSQL explicit locking",
       "urls": [
@@ -4133,6 +4144,70 @@
       ]
     },
     {
+      "experiments": [
+        "EXP-046-v1"
+      ],
+      "id": "REF-6a0232b4e408",
+      "key": "https://theupdateframework.github.io/specification/v1.0.34",
+      "kind": "documentation / guidance",
+      "labels": [
+        "The Update Framework specification"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "TUF does not decide business authorization or prove actual service delivery.",
+          "bytes": null,
+          "claim": "TUF verifies approved target metadata, version, expiration and content integrity with trusted root.",
+          "depth": "relevant official sections and implemented upstream client where identified",
+          "id": "tuf-spec",
+          "impact": "Adopt TUF for signed map publication and test application epoch separately.",
+          "locator": "Version 1.0.34; signed roles and client update workflow",
+          "reviewed": "2026-12-31",
+          "revision": "official published specification or upstream repository",
+          "sha256": null,
+          "title": "The Update Framework specification"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://theupdateframework.github.io/specification/v1.0.34/",
+          "experiment": "EXP-046-v1",
+          "generated_report": "case-studies/EXP-046-v1/index.md",
+          "label": "The Update Framework specification",
+          "location": "/references/0",
+          "path": "experiments/EXP-046-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://theupdateframework.github.io/specification/v1.0.34/",
+          "experiment": null,
+          "label": "The Update Framework specification",
+          "location": "/sources/57",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://theupdateframework.github.io/specification/v1.0.34/",
+          "context": "Existing standards: TUF spec https://theupdateframework.github.io/specification/v1.0.34/; Python reference https://github.com/theupdateframework/python-tuf; RFC 7009 revocation and RFC 7662 introspection motivate live authority checking but are not implemented by a TUF profile update. PostgreSQL range/exclusion and explicit locking remain established DB techniques. Scope: a signed profile lifecycle, not token revocation, separately administered businesses, novel trust metadata or legal cancellation.",
+          "experiment": "EXP-046-v1",
+          "location": "line 10",
+          "path": "research-design/EXP-046-v1/PLAN.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "The Update Framework specification",
+      "urls": [
+        "https://theupdateframework.github.io/specification/v1.0.34/"
+      ]
+    },
+    {
       "experiments": [],
       "id": "REF-35a9c75a93ef",
       "key": "https://cs.stanford.edu/people/widom/paper-writing.html",
@@ -4399,7 +4474,7 @@
           "context": "- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.",
           "experiment": null,
           "label": "A2A protocol and SDK",
-          "location": "line 147",
+          "location": "line 153",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -4553,7 +4628,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "ACP",
-          "location": "line 146",
+          "location": "line 152",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -4890,7 +4965,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "in-toto attestation",
-          "location": "line 148",
+          "location": "line 154",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -5702,6 +5777,70 @@
       ]
     },
     {
+      "experiments": [
+        "EXP-046-v1"
+      ],
+      "id": "REF-82b4ab26ab6d",
+      "key": "https://github.com/theupdateframework/python-tuf",
+      "kind": "repository / source",
+      "labels": [
+        "Python TUF reference implementation"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Same engine and local administrator; not independent conformance.",
+          "bytes": null,
+          "claim": "The upstream library implements the secure update client and metadata APIs.",
+          "depth": "relevant official sections and implemented upstream client where identified",
+          "id": "python-tuf",
+          "impact": "Actual pinned tuf 7.0.1 Updater and threshold metadata used in both arms.",
+          "locator": "Repository README and reference API",
+          "reviewed": "2026-12-31",
+          "revision": "official published specification or upstream repository",
+          "sha256": null,
+          "title": "Python TUF reference implementation"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/theupdateframework/python-tuf",
+          "experiment": "EXP-046-v1",
+          "generated_report": "case-studies/EXP-046-v1/index.md",
+          "label": "Python TUF reference implementation",
+          "location": "/references/1",
+          "path": "experiments/EXP-046-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://github.com/theupdateframework/python-tuf",
+          "experiment": null,
+          "label": "Python TUF reference implementation",
+          "location": "/sources/58",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/theupdateframework/python-tuf",
+          "context": "Existing standards: TUF spec https://theupdateframework.github.io/specification/v1.0.34/; Python reference https://github.com/theupdateframework/python-tuf; RFC 7009 revocation and RFC 7662 introspection motivate live authority checking but are not implemented by a TUF profile update. PostgreSQL range/exclusion and explicit locking remain established DB techniques. Scope: a signed profile lifecycle, not token revocation, separately administered businesses, novel trust metadata or legal cancellation.",
+          "experiment": "EXP-046-v1",
+          "location": "line 10",
+          "path": "research-design/EXP-046-v1/PLAN.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "Python TUF reference implementation",
+      "urls": [
+        "https://github.com/theupdateframework/python-tuf"
+      ]
+    },
+    {
       "experiments": [],
       "id": "REF-49fcebacc84f",
       "key": "https://github.com/RDFLib/rdflib",
@@ -6189,7 +6328,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "UCP reference implementation",
-          "location": "line 146",
+          "location": "line 152",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -6598,7 +6737,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "RIFL",
-          "location": "line 148",
+          "location": "line 154",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -6756,7 +6895,7 @@
           "context": "- [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.",
           "experiment": null,
           "label": "Xing et al. (2001)",
-          "location": "line 145",
+          "location": "line 151",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -7317,6 +7456,116 @@
       "title": "OAuth Rich Authorization Requests",
       "urls": [
         "https://www.rfc-editor.org/rfc/rfc9396.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-046-v1"
+      ],
+      "id": "REF-80790969b697",
+      "key": "https://www.rfc-editor.org/rfc/rfc7662.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "OAuth token introspection"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Reviewed RFC, not executed here.",
+          "bytes": null,
+          "claim": "A resource can query token active state, expiry and revocation.",
+          "depth": "relevant official sections and implemented upstream client where identified",
+          "id": "oauth-introspect",
+          "impact": "Next benchmark for live authority in independently administered systems.",
+          "locator": "Active token response and security considerations",
+          "reviewed": "2026-12-31",
+          "revision": "official published specification or upstream repository",
+          "sha256": null,
+          "title": "OAuth token introspection"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+          "experiment": "EXP-046-v1",
+          "generated_report": "case-studies/EXP-046-v1/index.md",
+          "label": "OAuth token introspection",
+          "location": "/references/3",
+          "path": "experiments/EXP-046-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+          "experiment": null,
+          "label": "OAuth token introspection",
+          "location": "/sources/60",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "OAuth token introspection",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc7662.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-046-v1"
+      ],
+      "id": "REF-6de02dfd2c80",
+      "key": "https://www.rfc-editor.org/rfc/rfc7009.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "OAuth token revocation"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Reviewed RFC, no OAuth revocation endpoint implemented.",
+          "bytes": null,
+          "claim": "Access-token revocation has a separate authorization-server operation.",
+          "depth": "relevant official sections and implemented upstream client where identified",
+          "id": "oauth-revoke",
+          "impact": "Distinguish installed mapping policy revocation from actual access-token revocation.",
+          "locator": "Revocation endpoint and semantics",
+          "reviewed": "2026-12-31",
+          "revision": "official published specification or upstream repository",
+          "sha256": null,
+          "title": "OAuth token revocation"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
+          "experiment": "EXP-046-v1",
+          "generated_report": "case-studies/EXP-046-v1/index.md",
+          "label": "OAuth token revocation",
+          "location": "/references/2",
+          "path": "experiments/EXP-046-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
+          "experiment": null,
+          "label": "OAuth token revocation",
+          "location": "/sources/59",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "OAuth token revocation",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc7009.html"
       ]
     },
     {
@@ -8653,6 +8902,17 @@
         "REF-c21e53dcd807",
         "REF-c6710f5bcfec",
         "REF-fe4dd298229f"
+      ],
+      "status": "recorded versioned study sources; check per-source review depth"
+    },
+    {
+      "experiment": "EXP-046-v1",
+      "references": [
+        "REF-577e438b26b9",
+        "REF-6a0232b4e408",
+        "REF-6de02dfd2c80",
+        "REF-80790969b697",
+        "REF-82b4ab26ab6d"
       ],
       "status": "recorded versioned study sources; check per-source review depth"
     }

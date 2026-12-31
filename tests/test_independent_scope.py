@@ -30,5 +30,5 @@ class IndependentStudyTest(unittest.TestCase):
         t=copy.deepcopy(self.ingress);r=next(x for x in t["rows"] if x["case"]=="precision-trap");r["normalized"][0]={"not":"expected"}
         with self.assertRaises(AssertionError):ingress_audit(t)
     def test_scope_registry(self):
-        text,_=render();self.assertIn("independently administered businesses",text);self.assertIn("13 versioned evidence bundles",text)
+        text,_=render();self.assertIn("independently administered businesses",text);self.assertIn(str(len([p for p in (ROOT/"experiments").iterdir() if (p/"record.json").exists()]))+" versioned evidence bundles",text)
 if __name__=="__main__":unittest.main()

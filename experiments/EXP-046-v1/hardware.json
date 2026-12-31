@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "No real purchase or metered API",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 21231,
+  "log_provenance": "Actual trace runtime and post-run host CPU/memory readout.",
+  "memory": "10206448 kB",
+  "model": "No AI; deterministic fixture and real local process effects",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "runtime": "Python 3.12.16; TUF 7.0.1; pinned PostgreSQL 16.2"
+}

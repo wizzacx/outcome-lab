@@ -87,10 +87,12 @@ def cancel(pgport,grant,authority):
     h=digest(grant)
     try:
         with conn(pgport) as z:
+            z.execute("SET LOCAL lock_timeout='5s'")
             row=z.execute("SELECT resource FROM governed_booking WHERE tx=%s",(b["transaction"],)).fetchone()
             if not row:return {"state":"blocked","reason":"unknown-booking"}
             z.execute("SELECT pg_advisory_xact_lock(%s::bigint)",(row[0],))
             r=z.execute("SELECT contract,receipt_hash,buyer,can_cancel,active,cancel_hash FROM governed_booking WHERE tx=%s FOR UPDATE",(b["transaction"],)).fetchone()
+            if int(time.time())>=b["exp"]:return {"state":"blocked","reason":"cancellation-expired-while-waiting"}
             if tuple(r[:3])!=(b["contract_sha256"],b["receipt_sha256"],b["buyer"]) or not r[3]:return {"state":"blocked","reason":"cancellation-scope"}
             if not r[4]:return {"state":"cancelled","replayed":True} if r[5]==h else {"state":"blocked","reason":"cancellation-conflict"}
             z.execute("UPDATE governed_booking SET active=false,cancel_hash=%s WHERE tx=%s",(h,b["transaction"]));z.commit()

@@ -28,6 +28,8 @@ WebMCP, UCP, ACP and AP2 already cover substantial pieces of this vision. Our ca
 
 **Current finding:** independent local Python/Node implementations with different vocabularies match existing jq transformations. A versioned profile has not demonstrated lower integration friction. The exact numeric ingress correction improves both custom and existing mechanisms; the gap remains unestablished until independent operators measure onboarding and real fulfillment. [Study coverage and acceptance tests](../STUDY_SCOPE.md) · [Latest results](UPDATE-2026-12-31-INTEGRATION.md).
 
+**Governance finding:** actual TUF already secures signed mapping-policy updates. The separate transaction boundary must reject semantically older policy epochs, distinguish revocation from cancellation, and safely recover when a child exits before an acknowledgment. The local test also exposed expiry while waiting for a database lock; [correction and evidence](UPDATE-2026-12-31-GOVERNANCE.md). No independently administered company or live OAuth revocation established.
+
 ## 1. The big idea, explained simply
 
 Imagine you ask a group of digital assistants to arrange a shipment of 100 kilograms of goods to Germany, deliver it within five days, and spend less than US$500.

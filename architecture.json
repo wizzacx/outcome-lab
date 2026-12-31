@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-31",
   "maturity": "Working locally composed prototype; independent implementation tested, independent administration open",
-  "summary": "Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review. The contract-derived evidence experiment demonstrates that the full existing in-toto verifier suffices for two bounded digital service predicates; it uses a separately fetched artifact and independent local inspection rather than a prewritten result. The hardened local HTTP kernel now independently enforces merchant commitment and exact delegated authority before receiver effects; the adversarial tests use the immutable historical fixture as regression comparator. Preliminary follow-up applied real Porcupine history checking, TLC model checking and independent RFC 8785 canonicalizers; generated stateful tests exercised the kernel. These are not external interoperability or organizational evidence. Preliminary actual fit-gap comparisons of RAR, ODRL, UBL and SCITT now delimit existing authorization, policy, procurement and transparency primitives; a separate assessment adapter distinguishes disposition, binding and fulfillment. Integrated local digital lifecycle now composes the hardened commitment, authority, and complete evidence gate over actual SDK transport. Direct strong composition and the envelope agree; no correctness advantage was observed. Two independently represented local vocabularies now exercise actual RDF/SHACL validation, explicit/pinned semantic mapping and real PostgreSQL resource contention. Manual standards composition and generic profile agree on tested dispositions; no novel ontology mechanism is established. EXP-044 compares independently authored Python and Node mapping services, actual jq and an explicit profile pin, with separate local stores, role keys, and resource process restart. All three map the ordinary grid equivalently; neither portable wrapper nor mapping profile demonstrates a gap over competent existing approaches. EXP-045 symmetrically faults both peers and shows exact numeric representation is necessary: the existing tools and both local approaches benefit equally. New approved mapping receiver ingress integrates the exact numeric check; booking still is not physical fulfillment. Full CI exposed a prior concurrent booking disconnect; the actual expanded before/after PostgreSQL stress trial captured deadlock exceptions. Resource-scoped advisory transaction locking and bounded rollback retry eliminated disconnects within the new constructed race grid, without relaxing exclusion or signed authority.",
-  "next": "Recruit consenting independent business operators to implement and administer their own services and mappings. Compare blinded human onboarding effort with direct standards composition; test production identity, mapping review/rotation/revocation, actual interrupted response, cancellation, multiple service categories, settlement and truly external evidence. No novelty claim.",
+  "summary": "Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review. The contract-derived evidence experiment demonstrates that the full existing in-toto verifier suffices for two bounded digital service predicates; it uses a separately fetched artifact and independent local inspection rather than a prewritten result. The hardened local HTTP kernel now independently enforces merchant commitment and exact delegated authority before receiver effects; the adversarial tests use the immutable historical fixture as regression comparator. Preliminary follow-up applied real Porcupine history checking, TLC model checking and independent RFC 8785 canonicalizers; generated stateful tests exercised the kernel. These are not external interoperability or organizational evidence. Preliminary actual fit-gap comparisons of RAR, ODRL, UBL and SCITT now delimit existing authorization, policy, procurement and transparency primitives; a separate assessment adapter distinguishes disposition, binding and fulfillment. Integrated local digital lifecycle now composes the hardened commitment, authority, and complete evidence gate over actual SDK transport. Direct strong composition and the envelope agree; no correctness advantage was observed. Two independently represented local vocabularies now exercise actual RDF/SHACL validation, explicit/pinned semantic mapping and real PostgreSQL resource contention. Manual standards composition and generic profile agree on tested dispositions; no novel ontology mechanism is established. EXP-044 compares independently authored Python and Node mapping services, actual jq and an explicit profile pin, with separate local stores, role keys, and resource process restart. All three map the ordinary grid equivalently; neither portable wrapper nor mapping profile demonstrates a gap over competent existing approaches. EXP-045 symmetrically faults both peers and shows exact numeric representation is necessary: the existing tools and both local approaches benefit equally. New approved mapping receiver ingress integrates the exact numeric check; booking still is not physical fulfillment. Full CI exposed a prior concurrent booking disconnect; the actual expanded before/after PostgreSQL stress trial captured deadlock exceptions. Resource-scoped advisory transaction locking and bounded rollback retry eliminated disconnects within the new constructed race grid, without relaxing exclusion or signed authority. EXP-046 adopts actual TUF threshold-signed mapping publication and persisted update cache; existing direct reference and bridge clients agree. A resource-side policy epoch prevents semantic rollback even when transport metadata is valid. Real local profile retirement/revocation blocks pending new effects without rewriting historical bookings, explicit cancellation-specific signed grant releases one booked slot, and an actual child exits after durable commit before response; safe retry retrieves the existing booking. Post-score expiry during lock wait exposed and fixed an unauthorized cancellation.",
+  "next": "Real independently administered business operators, live OAuth token revocation and introspection, authenticated external witness and procurement/settlement; production-grade durable outbox/inbox across independent services, network partition and sustained load. Measure blinded human onboarding and maintenance effort against existing standards; no novel protocol claim.",
   "stages": [
     {
       "id": "discover",
@@ -23,7 +23,8 @@
         "model-sdk",
         "semantic-reservation",
         "independent-mapping",
-        "exact-ingress"
+        "exact-ingress",
+        "governed-profile"
       ]
     },
     {
@@ -33,8 +34,8 @@
       "status": "loopback",
       "input": "Bounded permission, identity, terms, expiry",
       "output": "Scoped authorization or refusal",
-      "established": "Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution. Ephemeral asymmetric signed grants scoped to exact offer, audience, expiry and maximum synthetic cost; 18 expired, forged or altered input requests caused no effect. Actual Chromium opened a quote and submitted a local synthetic consent form; the separate fixture issuer returned exact scoped grants to each peer. In EXP-037 the buyer model accepted all three unaffordable quotes. A deterministic budget guard refused all three before grant issuance and receiver execution. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. Tested actual upstream RAR parser/assignment and separate portable signed authority adapter; not yet a deployed OAuth integration. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names.",
-      "gap": "Legacy model-role budget guard was supervising-harness only. Current integrated local receiver independently verifies exact scoped grants, approved-map pin and merchant proof. Production identity, externally administered trust, real consent, revocation and actual commerce remain open.",
+      "established": "Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution. Ephemeral asymmetric signed grants scoped to exact offer, audience, expiry and maximum synthetic cost; 18 expired, forged or altered input requests caused no effect. Actual Chromium opened a quote and submitted a local synthetic consent form; the separate fixture issuer returned exact scoped grants to each peer. In EXP-037 the buyer model accepted all three unaffordable quotes. A deterministic budget guard refused all three before grant issuance and receiver execution. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. Tested actual upstream RAR parser/assignment and separate portable signed authority adapter; not yet a deployed OAuth integration. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names. EXP-046 actual TUF profile updates, application epoch rollback refusal, mapping revocation and separately scoped cancellation. Actual child process terminated after commit; retry recovered durable row. Post-score expired cancellation fails closed after waiting for lock.",
+      "gap": "Local mapping policy retirement/revocation and cancellation-specific signed grant now exercised, not OAuth token revocation or live introspection. Production identity, externally administered trust, real consent and actual commerce remain open.",
       "acceptance": "Verify a scoped authorization from a separate client; stale, revoked, replayed and altered authorizations must not trigger effects.",
       "groups": [
         "commitment",
@@ -48,7 +49,8 @@
         "integrated-portable",
         "semantic-reservation",
         "independent-mapping",
-        "exact-ingress"
+        "exact-ingress",
+        "governed-profile"
       ]
     },
     {
@@ -58,7 +60,7 @@
       "status": "loopback",
       "input": "Offer + approved exact terms",
       "output": "Stable commitment ID and accepted conditions",
-      "established": "Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact. SDK-backed provider returns exact schema validation quote and digest bound to the actual document and authorized execution. Both SDKs extracted the precise same service/domain/cost/input-digest terms from official task artifacts. Actual SDK quote artifacts were sent back to the separate buyer model on the Mac before authorization; both controls and model roles share the same exact terms. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names.",
+      "established": "Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact. SDK-backed provider returns exact schema validation quote and digest bound to the actual document and authorized execution. Both SDKs extracted the precise same service/domain/cost/input-digest terms from official task artifacts. Actual SDK quote artifacts were sent back to the separate buyer model on the Mac before authorization; both controls and model roles share the same exact terms. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names. EXP-046 actual TUF profile updates, application epoch rollback refusal, mapping revocation and separately scoped cancellation. Actual child process terminated after commit; retry recovered durable row. Post-score expired cancellation fails closed after waiting for lock.",
       "gap": "Current bounded new profile uses actual RFC 8785 and signed durable commitment; legacy paths are not equivalent. Negotiated third-party profile governance, expiry/revocation, independent organization and production trust remain open.",
       "acceptance": "Clients and merchants using only a versioned contract agree on identical canonical terms, refuse changes and bind authorized effects to the commitment.",
       "groups": [
@@ -75,7 +77,8 @@
         "integrated-portable",
         "semantic-reservation",
         "independent-mapping",
-        "exact-ingress"
+        "exact-ingress",
+        "governed-profile"
       ]
     },
     {
@@ -85,8 +88,8 @@
       "status": "loopback",
       "input": "Authorized commitment + stable effect identity",
       "output": "Durable effect or explicit unresolved state",
-      "established": "Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated. Separate MCP receiver atomically committed 30 expected rows; six injected failed task retries and six paired concurrent retries each replayed one existing record. Eighteen peer transactions plus three browser interactions persisted exactly twenty-one distinct fixture effects through the MCP receiver. Twelve expected receiver effects across both model and ordinary controls; no over-budget effect. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names. A CI-triggered four-party actual PostgreSQL stress regression reproduced old deadlock disconnects and corrected them with transaction-scoped advisory locks and bounded rollback retry.",
-      "gap": "Current local tests terminate and restart peer/resource processes and replay one booked effect; prior injected acknowledgment faults and real contention are bounded. Lose response before client observes it, isolate networks and independent administration, cancel/revoke pending work and measure sustained load.",
+      "established": "Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated. Separate MCP receiver atomically committed 30 expected rows; six injected failed task retries and six paired concurrent retries each replayed one existing record. Eighteen peer transactions plus three browser interactions persisted exactly twenty-one distinct fixture effects through the MCP receiver. Twelve expected receiver effects across both model and ordinary controls; no over-budget effect. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names. A CI-triggered four-party actual PostgreSQL stress regression reproduced old deadlock disconnects and corrected them with transaction-scoped advisory locks and bounded rollback retry. EXP-046 actual TUF profile updates, application epoch rollback refusal, mapping revocation and separately scoped cancellation. Actual child process terminated after commit; retry recovered durable row. Post-score expired cancellation fails closed after waiting for lock.",
+      "gap": "Actual four-party contention, process restarts, child termination after commit before response, explicit local cancellation and expiry while waiting are tested. Network partition, independent end-to-end outbox/inbox, token revocation during work, production-like load and cross-business recovery remain open.",
       "acceptance": "Separate services recover after lost acknowledgments and reject conflicting or duplicate effects; noncooperative uncertainty must remain unresolved, not silently repeat work.",
       "groups": [
         "recovery",
@@ -99,7 +102,8 @@
         "integrated-portable",
         "semantic-reservation",
         "independent-mapping",
-        "exact-ingress"
+        "exact-ingress",
+        "governed-profile"
       ]
     },
     {
@@ -126,7 +130,8 @@
         "model-sdk",
         "contract-verifier",
         "integrated-portable",
-        "semantic-reservation"
+        "semantic-reservation",
+        "governed-profile"
       ]
     },
     {
@@ -148,7 +153,8 @@
         "sdk",
         "portal",
         "model-sdk",
-        "contract-verifier"
+        "contract-verifier",
+        "governed-profile"
       ]
     }
   ],
@@ -375,13 +381,23 @@
       "finding": "Symmetric cross-runtime input faults exposed false holds from strict lexical number checking and false agreement in a naive jq conversion pipeline after rounding mathematically fractional values. Two independent exact normalization implementations corrected both across all arms.",
       "decision": "Adopt JSON Schema integer semantics with lossless safe-integer validation and fail-closed duplicate-key checking before mapping or canonical signature binding. Current approved-map receiver integrates the reusable exact ingress gate; preserve historical versions.",
       "boundary": "Representation-only formal experiment has no effect requests. Separate post-score receiver regression exercises booking and retry; this is local, not independent firms or proof of novel technology."
+    },
+    {
+      "id": "governed-profile",
+      "title": "Secure profile publication, revocation and transaction-specific cancellation",
+      "refs": [
+        "EXP-046-v1"
+      ],
+      "finding": "Actual TUF upstream client blocks rollback, tampering, insufficient target signatures, expiry, mismatched metadata and missing target in both direct and bridge. Separate application epoch prevents signed semantic rollback. Actual PostgreSQL lifecycle blocks retired/revoked pending mapping, preserves exact historical bookings, survives a child exit after durable commit, and accepts separately signed cancellation followed by rebooking. Post-score expired cancellation while waiting for lock was reproduced and fixed.",
+      "decision": "Adopt TUF for signed mapping publication rather than new update scheme; preserve policy state and atomic check, exact accepted contract, explicit operation-specific cancellation authority and durable observation. Expiration must be rechecked after locks.",
+      "boundary": "Same administrator, two synthetic target keys, only local resource booking. TUF is not OAuth token revocation, the signed resource record does not prove pickup, and legal cancellation, external custody, network partition and actual operator friction are open."
     }
   ],
   "gates": [
     {
       "title": "Problem and differentiation",
       "status": "open",
-      "evidence": "Existing full in-toto sufficient for tested digital predicates. Strong direct composition and existing jq equal candidate on ordinary mappings; profile not superior on version change proxies. Exact representation correction helps all. No foundational technology gap shown.",
+      "evidence": "Existing full in-toto sufficient for tested digital predicates. Strong direct composition and existing jq equal candidate on ordinary mappings; profile not superior on version change proxies. Exact representation correction helps all. No foundational technology gap shown. Actual TUF direct and bridge agree on signed profile delivery; reuse existing update-security infrastructure. Operational application semantics are separate, not evidence of a new standard.",
       "done_when": "A concrete, reproducible comparison distinguishes a useful remaining gap or standards-compatible implementation opportunity."
     },
     {
@@ -399,7 +415,7 @@
     {
       "title": "Independent evidence and security",
       "status": "next",
-      "evidence": "EXP-038 tested direct receiver bypass and conflicting commitment races; EXP-039 and EXP-042 use actual in-toto and separate local artifact retrieval. EXP-044 pins approved maps, tests process restart, signed booking; external independent evidence is still absent.",
+      "evidence": "EXP-038 tested direct receiver bypass and conflicting commitment races; EXP-039 and EXP-042 use actual in-toto and separate local artifact retrieval. EXP-044 pins approved maps, tests process restart, signed booking; external independent evidence is still absent. EXP-046 actual signed policy lifecycle and resource readback, child crash and cancellation. External witness and independently administered firms still absent.",
       "done_when": "Separate verifier/observer and realistic trust boundaries, authenticated evidence, scoped authority, adversarial tests and independent reproduction."
     },
     {
@@ -465,6 +481,11 @@
       "area": "Semantic mapping and strict numeric representation",
       "standards": "R2RML, SHACL, JSON Schema, jq, JSONata, RFC 8259, RFC 8785",
       "treatment": "Reuse semantic tools; no mandatory private ontology or new mapping language. Require exact parse, safe integral minor units, no duplicate keys, independently approved mapping versions; JSONata/R2RML are candidate stronger alternative implementations, not yet executed in this study."
+    },
+    {
+      "area": "Signed profile distribution and version governance",
+      "standards": "The Update Framework (TUF); OAuth 2.0 RFC 7009 and RFC 7662",
+      "treatment": "Actual upstream TUF threshold, rollback and integrity checks used for policy publication. Application epoch, operation-specific cancellation and effect guards remain separate; real OAuth token revocation/introspection not yet implemented."
     }
   ]
 }

@@ -1,0 +1,4 @@
+3f2ce3ac5577f81b89cab4d252be02a63a5861466650ffcebf85efc6bd5e689b  research-design/EXP-046-v1/post-score/cancellation-expiry-initial.json
+fb81e3bdffd72ddb46cdc8847f1dfff21ddabd3043f8b4fd402abd0935f62036  research-design/EXP-046-v1/post-score/cancellation-expiry-repeat.json
+7affec8b312651817c032c916363b62b9e67cb69dd68673fba68ed121d3caf12  research-design/EXP-046-v1/post-score/governed_profile_before.py
+7bdb21d167207fa4f02b51f888493770a375a1721c09e95d6e4c117068cbdcc6  infrastructure/governed_profile.py

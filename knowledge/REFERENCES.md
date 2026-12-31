@@ -1,6 +1,6 @@
 # Research reference index
 
-**124 distinct external references** (124 URL spellings), 57 reviewed ledger entries, 3 additional bibliographic checks, 45 study records.
+**128 distinct external references** (128 URL spellings), 61 reviewed ledger entries, 3 additional bibliographic checks, 46 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -595,10 +595,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [postgres-locking](README.md#postgres-locking):** official documentation · PostgreSQL 16 docs. Actual narrow race regression; no general performance claim.
 
-**Role(s):** candidate / design reference, reviewed ledger source
-**Study references:** EXP-043-v1
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-043-v1, EXP-046-v1
 
 **Recorded at:**
+- [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/4)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/56)
 - [research-design/EXP-043-v1/ci-contention/README.md](../research-design/EXP-043-v1/ci-contention/README.md) (candidate / design reference; line 27)
 
@@ -682,6 +683,22 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/24)
+
+### REF-6a0232b4e408 — The Update Framework specification
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://theupdateframework.github.io/specification/v1.0.34/](https://theupdateframework.github.io/specification/v1.0.34/)
+
+**Ledger [tuf-spec](README.md#tuf-spec):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. TUF does not decide business authorization or prove actual service delivery.
+
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-046-v1
+
+**Recorded at:**
+- [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/0)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/57)
+- [research-design/EXP-046-v1/PLAN.md](../research-design/EXP-046-v1/PLAN.md) (candidate / design reference; line 10)
 
 ### REF-35a9c75a93ef — Tips for Writing Technical Papers
 
@@ -777,7 +794,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-042-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 147)
+- [README.md](../README.md) (documentation reference; line 153)
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/3)
 
 ### REF-3b7b3ffa0ed2 — A2A Python SDK 1.4.1
@@ -826,7 +843,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 146)
+- [README.md](../README.md) (documentation reference; line 152)
 
 ### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
 
@@ -922,7 +939,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 148)
+- [README.md](../README.md) (documentation reference; line 154)
 
 ### REF-89013046099c — in-toto Attestation Framework — Statement v1
 
@@ -1148,6 +1165,22 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/48)
 
+### REF-82b4ab26ab6d — Python TUF reference implementation
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/theupdateframework/python-tuf](https://github.com/theupdateframework/python-tuf)
+
+**Ledger [python-tuf](README.md#python-tuf):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Same engine and local administrator; not independent conformance.
+
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-046-v1
+
+**Recorded at:**
+- [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/58)
+- [research-design/EXP-046-v1/PLAN.md](../research-design/EXP-046-v1/PLAN.md) (candidate / design reference; line 10)
+
 ### REF-49fcebacc84f — RDFLib
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1295,7 +1328,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 146)
+- [README.md](../README.md) (documentation reference; line 152)
 
 ### REF-4fd048848f57 — UCP reference negotiation checks and regression examples
 
@@ -1366,7 +1399,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-032-v1, EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 148)
+- [README.md](../README.md) (documentation reference; line 154)
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 40)
 - [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/2)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/4)
@@ -1408,7 +1441,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 145)
+- [README.md](../README.md) (documentation reference; line 151)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/7)
 
@@ -1558,6 +1591,36 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/6)
 - [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/7)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/23)
+
+### REF-80790969b697 — OAuth token introspection
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc7662.html](https://www.rfc-editor.org/rfc/rfc7662.html)
+
+**Ledger [oauth-introspect](README.md#oauth-introspect):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Reviewed RFC, not executed here.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-046-v1
+
+**Recorded at:**
+- [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/3)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/60)
+
+### REF-6de02dfd2c80 — OAuth token revocation
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc7009.html](https://www.rfc-editor.org/rfc/rfc7009.html)
+
+**Ledger [oauth-revoke](README.md#oauth-revoke):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Reviewed RFC, no OAuth revocation endpoint implemented.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-046-v1
+
+**Recorded at:**
+- [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/2)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/59)
 
 ### REF-35323998a0a9 — ODRL Information Model
 
@@ -2087,6 +2150,14 @@ Versioned studies point to their structured record citations plus other authored
 - [jq manual](https://jqlang.org/manual/v1.7/) · REF-c21e53dcd807
 - [JSON Schema numeric types](https://json-schema.org/understanding-json-schema/reference/numeric) · REF-c6710f5bcfec
 - [JSON data interchange](https://www.rfc-editor.org/rfc/rfc8259.html) · REF-fe4dd298229f
+
+### EXP-046-v1
+
+- [PostgreSQL explicit locking](https://www.postgresql.org/docs/16/explicit-locking.html) · REF-577e438b26b9
+- [The Update Framework specification](https://theupdateframework.github.io/specification/v1.0.34/) · REF-6a0232b4e408
+- [OAuth token revocation](https://www.rfc-editor.org/rfc/rfc7009.html) · REF-6de02dfd2c80
+- [OAuth token introspection](https://www.rfc-editor.org/rfc/rfc7662.html) · REF-80790969b697
+- [Python TUF reference implementation](https://github.com/theupdateframework/python-tuf) · REF-82b4ab26ab6d
 
 ## Historical citations without public URLs
 60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.

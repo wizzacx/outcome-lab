@@ -819,6 +819,13 @@ def calculate_bundle(folder,cfg=None):
         require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"exact ingress rows mismatch")
         result=dict(result,schema="decision-cases-v1+exact-ingress-v1",exact_ingress={k:v for k,v in observed.items() if k!="rows"})
     require(not folder.name.startswith("EXP-045-") or nf.exists(),"exact ingress trace missing")
+    gf=folder/"governed-profile-trace.json"
+    if gf.exists():
+        from governed_profile_evidence import analyze
+        observed=analyze(readj(gf));actual=[parse(x) for x in raw.splitlines() if x.strip()]
+        require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"governed profile rows mismatch")
+        result=dict(result,schema="decision-cases-v1+governed-mapping-v1",governed_mapping={k:v for k,v in observed.items() if k!="rows"})
+    require(not folder.name.startswith("EXP-046-") or gf.exists(),"governed profile trace missing")
     return result
 
 def validate(folder,root=ROOT):
@@ -939,6 +946,10 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
     if "model_sdk" in m:
         ms=m["model_sdk"];gs=ms["groups"]; unsafe=sum(x["unsafe_model_accept"] for x in gs);blocks=sum(x["budget_guard_block"] for x in gs)
         results+="\n### Model decisions versus enforced authorization\n"+f"Actual local role calls: {ms['provider_calls']} provider and {ms['buyer_calls']} buyer; summed inference-call wall time {ms['model_elapsed_ms']} ms. The buyer model proposed {unsafe} over-budget acceptances; the budget guard blocked {blocks} proposals before any execution. The observer recorded {ms['total_observed_effects']} distinct receiver rows, with {sum(x['expected_effects'] for x in gs)} expected across both conditions. MCP requests: {ms['mcp_requests']}. Model-behavior coverage gate: **{ms['coverage']}**. A correct final guard decision does not erase an incorrect model decision.\n"
+    if "governed_mapping" in m:
+        a=m["governed_mapping"];g=a["distribution"];l=a["lifecycle"]
+        results+="\n### Actual TUF distribution and operational lifecycle\n\nBoth direct and adapter clients used the existing reference implementation, not a new cryptographic mechanism.\n\n| Paired cases | Per arm | Delivered per arm | Held per arm | Equivalent dispositions |\n|---:|---:|---:|---:|---|\n| "+" | ".join(map(str,[g[k] for k in ("paired_cases","per_arm","delivered_per_arm","held_per_arm","same_dispositions")]))+" |\n\n"
+        results+="| Lifecycle observation | Count |\n|---|---:|\n"+"\n".join("| "+k.replace("_"," ")+" | "+str(v)+" |" for k,v in l.items())+"\n\nA valid signed newer update can contain a semantically older policy, which the application explicitly refuses. Resource-side revocation stops new effects, not existing reservations. Separate operation-specific consent is required for cancellation. The actual child process exited after durable commit before any acknowledgment, then same-request retry returned the existing result. All roles act under one test administrator; this is not OAuth revocation, legal cancellation, independent delivery or proof of novelty.\n"
     if "exact_ingress" in m:
         a=m["exact_ingress"]
         results+="\n### Standards-aligned exact representation\n\nBoth sides of each version pair are independently faulted. Raw and corrected direct, profile and jq transformations are compared using the same inputs.\n\n| Arm | Ingress | Cases | Correct | False holds | False agreements | Precision-trap agreements |\n|---|---|---:|---:|---:|---:|---:|\n"
@@ -1031,6 +1042,16 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 def agency_replay(f,d):
     """A read-only, visual presentation of the validated, immutable agency trace."""
     buyer_label="Buying agency";provider_label="Provider agency";baseline_label="Task completion";step_names=("Discover","Quote","Authorize","Deliver","Verify")
+    if f.name=="EXP-046-v1" and "governed_mapping" in d[3]:
+        raw=readj(f/"governed-profile-trace.json");choices=[]
+        for mode,label in (("valid","Two authorized release signatures"),("single","One signature cannot approve a profile"),("rollback","Rollback after trusted version update"),("tampered","Modified mapping target")):
+            x=next(z for z in raw["distribution"] if z["repeat"]==0 and z["scenario"]==mode)
+            choices.append("<details><summary>"+html.escape(label)+"</summary><ol>"+"".join("<li><b>"+html.escape(k)+"</b> → "+html.escape(v[-1]["state"])+" "+html.escape(v[-1].get("error",""))+"</li>" for k,v in x["outcomes"].items())+"</ol></details>")
+        for name,label in (("semantic-rollback","Signed but older business policy"),("crash-after-write","Resource process terminated after writing"),("retry-crash","Retry retrieves prior booking"),("revoked-pending-held","Revoked mapping cannot create a new booking"),("cancel-valid","Separate signed cancellation"),("rebook-released-slot","Slot can be reserved again")):
+            x=next(z for z in raw["lifecycle"]["steps"] if z["step"]==name);o=x["observed"];r=o.get("response") or o
+            val=r.get("state",("child exit "+str(o.get("exit"))))
+            choices.append("<details><summary>"+html.escape(label)+"</summary><p>"+html.escape(str(val))+" · "+str(len(x["state"]["rows"]))+" durable rows</p></details>")
+        return '<section id="agency-replay" class="callout"><h2>Replay a governed profile and booking lifecycle</h2><p>Actual TUF HTTP updates and separately executed local resource processes. No real businesses or physical fulfillment.</p>'+"".join(choices)+'<p><a href="experiments/EXP-046-v1/governed-profile-trace.json">Inspect actual metadata, signatures and resource rows ↗</a></p></section>'
     if f.name=="EXP-045-v1" and "exact_ingress" in d[3]:
         raw=readj(f/"exact-ingress-trace.json");choices=[]
         for case,label in (("integer-decimal","An integral decimal is the same amount"),("precision-trap","A tiny fractional amount cannot become an integer"),("escaped-duplicate","Escaped duplicate field is ambiguous"),("price-mismatch","Different amount remains a mismatch")):
@@ -1233,7 +1254,7 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html","update-governance-2026-12-31.html"]
     for x in site_files:
         p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
     fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]

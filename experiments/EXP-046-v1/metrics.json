@@ -1,0 +1,85 @@
+{
+  "governed_mapping": {
+    "distribution": {
+      "delivered_per_arm": 2,
+      "held_per_arm": 12,
+      "paired_cases": 14,
+      "per_arm": 14,
+      "same_dispositions": true
+    },
+    "independent_organizations": "not-established",
+    "lifecycle": {
+      "active_rows": 2,
+      "cancel_grants_blocked": 2,
+      "cancelled_rows": 1,
+      "crash_after_commit_exit": 79,
+      "durable_booking_rows": 3,
+      "historical_replays": 3,
+      "pending_mapping_blocks": 2,
+      "physical_pickup_verified": 0,
+      "policy_installs": 4,
+      "signed_readbacks": 3,
+      "signed_semantic_rollback_holds": 1,
+      "steps": 21,
+      "unauthorized_effects": 0,
+      "unavailable_policy_holds": 1
+    },
+    "novelty": "not-established"
+  },
+  "groups": [
+    {
+      "cases": 7,
+      "condition": "distribution",
+      "correct": 7,
+      "deferrals": 6,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 0,
+      "policy": "direct",
+      "repeat": 1,
+      "unknown": 6
+    },
+    {
+      "cases": 7,
+      "condition": "distribution",
+      "correct": 7,
+      "deferrals": 6,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 0,
+      "policy": "direct",
+      "repeat": 2,
+      "unknown": 6
+    },
+    {
+      "cases": 7,
+      "condition": "distribution",
+      "correct": 7,
+      "deferrals": 6,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 0,
+      "policy": "bridge",
+      "repeat": 1,
+      "unknown": 6
+    },
+    {
+      "cases": 7,
+      "condition": "distribution",
+      "correct": 7,
+      "deferrals": 6,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 1,
+      "not_met": 0,
+      "policy": "bridge",
+      "repeat": 2,
+      "unknown": 6
+    }
+  ],
+  "schema": "decision-cases-v1+governed-mapping-v1",
+  "status": "passed-under-model"
+}

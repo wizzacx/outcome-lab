@@ -26,7 +26,7 @@ jobs:
       - name: Install pinned free SDK dependencies
         run: |
           python3 -m venv "$RUNNER_TEMP/outcome-sdk"
-          "$RUNNER_TEMP/outcome-sdk/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r infrastructure/sdk-requirements.txt rfc8785==0.1.4 rdflib==7.1.4 pyshacl==0.30.1
+          "$RUNNER_TEMP/outcome-sdk/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r infrastructure/sdk-requirements.txt rfc8785==0.1.4 rdflib==7.1.4 pyshacl==0.30.1 tuf==7.0.1 urllib3==2.8.1 securesystemslib==1.6.0
       - name: Test the hard evidence gate
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" -m unittest discover -s tests -v
@@ -114,6 +114,16 @@ jobs:
           "$RUNNER_TEMP/outcome-semantics/bin/python" tools/reservation_contention_regression.py --audit research-design/EXP-043-v1/ci-contention/trace.json
           python tools/study_scope.py --check
           python tools/integration_update.py --check
+      - name: Actual TUF policy governance and interrupted resource lifecycle
+        run: |
+          python3 -m venv "$RUNNER_TEMP/outcome-governed"
+          "$RUNNER_TEMP/outcome-governed/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r research-design/EXP-046-v1/requirements.txt
+          "$RUNNER_TEMP/outcome-governed/bin/python" research-design/EXP-046-v1/run.py --output "$RUNNER_TEMP/governed-results"
+          "$RUNNER_TEMP/outcome-governed/bin/python" tools/governed_profile_evidence.py "$RUNNER_TEMP/governed-results/trace.json"
+          "$RUNNER_TEMP/outcome-governed/bin/python" tools/cancellation_expiry_regression.py "$RUNNER_TEMP/cancellation-expiry.json"
+          "$RUNNER_TEMP/outcome-governed/bin/python" tools/cancellation_expiry_regression.py --audit research-design/EXP-046-v1/post-score/cancellation-expiry-initial.json
+          "$RUNNER_TEMP/outcome-governed/bin/python" tools/cancellation_expiry_regression.py --audit research-design/EXP-046-v1/post-score/cancellation-expiry-repeat.json
+          python tools/governed_update.py --check
       - name: Validate historical and new research
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check
@@ -164,7 +174,7 @@ jobs:
       - name: Install pinned evidence verification dependency
         run: |
           python3 -m venv "$RUNNER_TEMP/outcome-author"
-          "$RUNNER_TEMP/outcome-author/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: cryptography==50.0.0 rfc8785==0.1.4 rdflib==7.1.4 pyshacl==0.30.1
+          "$RUNNER_TEMP/outcome-author/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: cryptography==50.0.0 rfc8785==0.1.4 rdflib==7.1.4 pyshacl==0.30.1 tuf==7.0.1 urllib3==2.8.1 securesystemslib==1.6.0
       - name: Generate only from validated artifacts
         run: |
           "$RUNNER_TEMP/outcome-author/bin/python" tools/author.py --publish

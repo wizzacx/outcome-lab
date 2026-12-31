@@ -1,0 +1,25 @@
+{
+  "baseline": "direct",
+  "candidate": "bridge",
+  "conditions": [
+    "distribution"
+  ],
+  "deterministic": true,
+  "gate": {
+    "condition": "distribution",
+    "max_deferrals": 6,
+    "max_false_approvals": 0,
+    "max_false_rejections": 0,
+    "min_correct": 7,
+    "policy": "bridge"
+  },
+  "generator": "python research-design/EXP-046-v1/run.py --output NEW_DIR",
+  "inputs": "Seven paired TUF update cases per repeat, both clients use actual reference Updater and loopback HTTP. Separate twenty-one-step resource lifecycle with verified signed policy epochs, actual PostgreSQL reservation and child process abrupt exit after commit.",
+  "model_settings": "No AI model; tuf 7.0.1, securesystemslib 1.6.0, PostgreSQL 16.2, PyJWT 2.15.1 and JCS 0.1.4.",
+  "repeats": 2,
+  "seeds": [
+    4601,
+    4602
+  ],
+  "uncertainty_method": "Two deterministic matched repeats, not independent organizations or random population samples. Separate application lifecycle is a constructed sequence; no production timing or availability estimate."
+}

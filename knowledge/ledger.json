@@ -786,6 +786,58 @@
       "impact": "Transaction resource lock serializes cooperating writers while GiST remains authoritative.",
       "boundary": "Actual narrow race regression; no general performance claim.",
       "sha256": null
+    },
+    {
+      "id": "tuf-spec",
+      "title": "The Update Framework specification",
+      "url": "https://theupdateframework.github.io/specification/v1.0.34/",
+      "revision": "official published specification or upstream repository",
+      "reviewed": "2026-12-31",
+      "depth": "relevant official sections and implemented upstream client where identified",
+      "locator": "Version 1.0.34; signed roles and client update workflow",
+      "claim": "TUF verifies approved target metadata, version, expiration and content integrity with trusted root.",
+      "impact": "Adopt TUF for signed map publication and test application epoch separately.",
+      "boundary": "TUF does not decide business authorization or prove actual service delivery.",
+      "sha256": null
+    },
+    {
+      "id": "python-tuf",
+      "title": "Python TUF reference implementation",
+      "url": "https://github.com/theupdateframework/python-tuf",
+      "revision": "official published specification or upstream repository",
+      "reviewed": "2026-12-31",
+      "depth": "relevant official sections and implemented upstream client where identified",
+      "locator": "Repository README and reference API",
+      "claim": "The upstream library implements the secure update client and metadata APIs.",
+      "impact": "Actual pinned tuf 7.0.1 Updater and threshold metadata used in both arms.",
+      "boundary": "Same engine and local administrator; not independent conformance.",
+      "sha256": null
+    },
+    {
+      "id": "oauth-revoke",
+      "title": "OAuth token revocation",
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.html",
+      "revision": "official published specification or upstream repository",
+      "reviewed": "2026-12-31",
+      "depth": "relevant official sections and implemented upstream client where identified",
+      "locator": "Revocation endpoint and semantics",
+      "claim": "Access-token revocation has a separate authorization-server operation.",
+      "impact": "Distinguish installed mapping policy revocation from actual access-token revocation.",
+      "boundary": "Reviewed RFC, no OAuth revocation endpoint implemented.",
+      "sha256": null
+    },
+    {
+      "id": "oauth-introspect",
+      "title": "OAuth token introspection",
+      "url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+      "revision": "official published specification or upstream repository",
+      "reviewed": "2026-12-31",
+      "depth": "relevant official sections and implemented upstream client where identified",
+      "locator": "Active token response and security considerations",
+      "claim": "A resource can query token active state, expiry and revocation.",
+      "impact": "Next benchmark for live authority in independently administered systems.",
+      "boundary": "Reviewed RFC, not executed here.",
+      "sha256": null
     }
   ],
   "hypotheses": [
@@ -1808,6 +1860,45 @@
         }
       ],
       "boundary": "Local symmetric representation study, no effect requests. The correction works with established mapping tooling and is not proof of a novel protocol or independently operated firms."
+    },
+    {
+      "study": "EXP-046-v1",
+      "claim": "Both actual TUF direct and bridge clients correctly handled all fourteen each, delivered two and held twelve. The separate twenty-one-step lifecycle installed four policies, retained prior effects, rejected two inactive pending mappings, one signed semantic rollback and two invalid cancellation grants, recovered actual child exit before acknowledgment, cancelled one of three durable rows with zero unauthorized effects and zero physical pickup verification.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "direct"
+          },
+          "count": 2,
+          "equals": {
+            "cases": 7,
+            "correct": 7,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 6
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "bridge"
+          },
+          "count": 2,
+          "equals": {
+            "cases": 7,
+            "correct": 7,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 6
+          }
+        }
+      ],
+      "boundary": "One local administrator; actual TUF and resource database, no full OAuth token revocation, independent business, production or physical evidence. Application lifecycle separately audited."
     }
   ]
 }

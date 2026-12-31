@@ -22,6 +22,12 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 [**Research update: independent ontologies, shared transaction meaning**](https://wizzacx.github.io/outcome-lab/update-semantics-2026-12-31.html)
 
+## Signed profile governance and recovery (EXP-046)
+
+Actual TUF reference implementation and its direct API/bridge both correctly resolved the same fourteen secure update cases. Application policy separately prevents semantic rollback: authentic metadata cannot by itself authorize a stale mapping, or cancel an existing booking. A real child process exited after the resource committed, before acknowledgment; exact retry recovered the prior result. Explicit scope-bound cancellation released one durable booking, allowing a fresh authorized reservation. A post-score test exposed expiration during lock wait and fixed that failure. All roles remain under one local administrator. This is not OAuth token revocation, independent business deployment, physical proof or a novel trust system.
+
+[Research update](https://wizzacx.github.io/outcome-lab/update-governance-2026-12-31.html) · [EXP-046 report](case-studies/EXP-046-v1/index.md) · [Runnable TUF and resource test](research-design/EXP-046-v1/README.md).
+
 ## Independent implementations and friction (EXP-044/045)
 
 Two separately authored Python and Node services use incompatible internal vocabularies. The direct and versioned mapping profile achieve the same ordinary decisions as an existing jq comparator. The profile has **no demonstrated integration-friction advantage**. Both custom mapping paths initially refused equivalent number spellings; the naive existing-tool conversion rounded a fractional precision trap. Exact lossless ingress corrected both; all three arms achieved 144/144 in the symmetric test. The current approved-map resource receiver uses exact ingress and durable signed commitment. Independent business operators, actual human onboarding effort, and external fulfillment are not yet established. The full CI rerun also exposed a prior concurrency disconnect: a bounded real PostgreSQL before/after regression reproduced six pre-fix deadlock disconnects in 160 attempts and none after transaction-level resource locking and bounded rollback retry. [CI contention finding and raw evidence](research-design/EXP-043-v1/ci-contention/).

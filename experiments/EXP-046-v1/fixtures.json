@@ -1,0 +1,38 @@
+{
+  "distribution": [
+    "valid",
+    "rollback",
+    "tampered",
+    "single",
+    "expired",
+    "mixed",
+    "missing"
+  ],
+  "lifecycle_steps": [
+    "install-v1",
+    "old-booked",
+    "rotate-v2",
+    "old-pending-held",
+    "old-booked-replay",
+    "crash-after-write",
+    "retry-crash",
+    "readback-after-crash",
+    "semantic-rollback",
+    "failed-refresh-hold",
+    "revoke-v3",
+    "revoked-pending-held",
+    "revoked-booked-replay",
+    "cancel-missing",
+    "cancel-forged",
+    "cancel-valid",
+    "cancel-retry",
+    "cancel-readback",
+    "fresh-v4",
+    "rebook-released-slot",
+    "fresh-readback"
+  ],
+  "repeats": [
+    1,
+    2
+  ]
+}

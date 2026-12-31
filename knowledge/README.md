@@ -724,6 +724,54 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 **Limit:** Actual narrow race regression; no general performance claim.
 
+### tuf-spec · The Update Framework specification
+
+[Primary source](https://theupdateframework.github.io/specification/v1.0.34/) · official published specification or upstream repository · relevant official sections and implemented upstream client where identified · reviewed 2026-12-31
+
+**Location:** Version 1.0.34; signed roles and client update workflow
+
+**Source claim (paraphrased):** TUF verifies approved target metadata, version, expiration and content integrity with trusted root.
+
+**Research impact:** Adopt TUF for signed map publication and test application epoch separately.
+
+**Limit:** TUF does not decide business authorization or prove actual service delivery.
+
+### python-tuf · Python TUF reference implementation
+
+[Primary source](https://github.com/theupdateframework/python-tuf) · official published specification or upstream repository · relevant official sections and implemented upstream client where identified · reviewed 2026-12-31
+
+**Location:** Repository README and reference API
+
+**Source claim (paraphrased):** The upstream library implements the secure update client and metadata APIs.
+
+**Research impact:** Actual pinned tuf 7.0.1 Updater and threshold metadata used in both arms.
+
+**Limit:** Same engine and local administrator; not independent conformance.
+
+### oauth-revoke · OAuth token revocation
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc7009.html) · official published specification or upstream repository · relevant official sections and implemented upstream client where identified · reviewed 2026-12-31
+
+**Location:** Revocation endpoint and semantics
+
+**Source claim (paraphrased):** Access-token revocation has a separate authorization-server operation.
+
+**Research impact:** Distinguish installed mapping policy revocation from actual access-token revocation.
+
+**Limit:** Reviewed RFC, no OAuth revocation endpoint implemented.
+
+### oauth-introspect · OAuth token introspection
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc7662.html) · official published specification or upstream repository · relevant official sections and implemented upstream client where identified · reviewed 2026-12-31
+
+**Location:** Active token response and security considerations
+
+**Source claim (paraphrased):** A resource can query token active state, expiry and revocation.
+
+**Research impact:** Next benchmark for live authority in independently administered systems.
+
+**Limit:** Reviewed RFC, not executed here.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -881,6 +929,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-045-v1/metrics.json) · [Manifest](../experiments/EXP-045-v1/manifest.json) · [Case study](../case-studies/EXP-045-v1/index.md)
 
 Metrics SHA-256: `6019685054aeee635f960d36b5216052fdb6a6da8f8dcc1d8997adb408df5158`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-046-v1
+
+**Claim:** Both actual TUF direct and bridge clients correctly handled all fourteen each, delivered two and held twelve. The separate twenty-one-step lifecycle installed four policies, retained prior effects, rejected two inactive pending mappings, one signed semantic rollback and two invalid cancellation grants, recovered actual child exit before acknowledgment, cancelled one of three durable rows with zero unauthorized effects and zero physical pickup verification.
+
+**Limit:** One local administrator; actual TUF and resource database, no full OAuth token revocation, independent business, production or physical evidence. Application lifecycle separately audited.
+
+[Metrics](../experiments/EXP-046-v1/metrics.json) · [Manifest](../experiments/EXP-046-v1/manifest.json) · [Case study](../case-studies/EXP-046-v1/index.md)
+
+Metrics SHA-256: `1b88cb5eb869c060a607850cf08a663f52b6af4b1cb7ef69f70f953b4840a359`
 
 Structured checks are in [ledger.json](ledger.json).
 

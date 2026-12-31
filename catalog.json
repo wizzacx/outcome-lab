@@ -454,5 +454,17 @@
     "source_release": "EXP-045-v1",
     "summary": "Primary candidate correct decisions: 18–18/18 per repeat. Gate: passed-under-model.",
     "title": "Exact numeric ingress and symmetric cross-runtime conformance"
+  },
+  {
+    "html": "EXP-046-v1.html",
+    "id": "EXP-046",
+    "limitations": "Synthetic local reservation and one administrator. Both distribution clients use the same reference library and trust bootstrap; distinct targets signers are not independent organizations. Application epoch rejects old policy bytes even when their transport metadata is valid. Mapping revocation is not access-token revocation and does not cancel existing bookings. The cancellation operation uses a synthetic expressly permitted policy, not real legal or financial settlement. No network partition, external OAuth identity, external independent evidence, pickup, production service or general TUF conformance claim. Crash is deliberately injected after commit with actual child termination. No novelty or measured integration cost established.",
+    "next": "Use established OAuth introspection and revocation with independently administered authorities, explore real network interruption and durable outbox recovery, externally verify settlement and physical outcomes; compare human onboarding against existing solutions.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-046-v1/",
+    "revision": 1,
+    "source_release": "EXP-046-v1",
+    "summary": "Primary candidate correct decisions: 7–7/7 per repeat. Gate: passed-under-model.",
+    "title": "Governed mapping publication, revocation and cancellation"
   }
 ]

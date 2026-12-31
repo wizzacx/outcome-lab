@@ -1,0 +1,42 @@
+{
+  "assumptions": "Trusted root provisioned out of band; target threshold requires distinct keys under one administrator. Signed current policy expires; refresh failure makes new effects unavailable. Existing accepted exact contract and receipt remain unchanged. Resource locks serialize policy application and writes within one database. Synthetic cancellation terms permit a separate signed grant.",
+  "date": "2026-12-31",
+  "design_commit": "e1daae0a9a211e51309db190236b1da33d0a7735",
+  "hypothesis": "The existing reference update client should reject unauthorized target changes, old metadata and expired metadata. Additional business-policy rules should prevent a signed but semantically older policy and stale pending effects, preserve recorded reservations, and permit explicitly authorized cancellation and recovery.",
+  "id": "EXP-046",
+  "input_file": "fixtures.json",
+  "limitations": "Synthetic local reservation and one administrator. Both distribution clients use the same reference library and trust bootstrap; distinct targets signers are not independent organizations. Application epoch rejects old policy bytes even when their transport metadata is valid. Mapping revocation is not access-token revocation and does not cancel existing bookings. The cancellation operation uses a synthetic expressly permitted policy, not real legal or financial settlement. No network partition, external OAuth identity, external independent evidence, pickup, production service or general TUF conformance claim. Crash is deliberately injected after commit with actual child termination. No novelty or measured integration cost established.",
+  "method": "Create actual threshold-signed target metadata using the upstream TUF library, loopback HTTP repository, and separately persisted direct and bridge client trust caches. Compare matched update faults with the same real upstream Updater. Resource application installs verified target policy under a transaction lock, with independent epoch monotonicity and exact mapping pin. Issue distinct signed authority and merchant receipts, actual PostgreSQL effect requests from child processes, terminate one immediately after commit and before output, then retry and check signed resource state. Explicitly revoke pending map effects, preserve prior commitments, issue fresh operation-specific cancellation grant and release a slot before booking it again.",
+  "next_hypothesis": "Use established OAuth introspection and revocation with independently administered authorities, explore real network interruption and durable outbox recovery, externally verify settlement and physical outcomes; compare human onboarding against existing solutions.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can an existing secure update framework distribute approved mapping policies, while the resource enforces application-specific lifecycle boundaries?",
+  "references": [
+    {
+      "title": "The Update Framework specification",
+      "url": "https://theupdateframework.github.io/specification/v1.0.34/"
+    },
+    {
+      "title": "Python TUF reference implementation",
+      "url": "https://github.com/theupdateframework/python-tuf"
+    },
+    {
+      "title": "OAuth token revocation",
+      "url": "https://www.rfc-editor.org/rfc/rfc7009.html"
+    },
+    {
+      "title": "OAuth token introspection",
+      "url": "https://www.rfc-editor.org/rfc/rfc7662.html"
+    },
+    {
+      "title": "PostgreSQL explicit locking",
+      "url": "https://www.postgresql.org/docs/16/explicit-locking.html"
+    }
+  ],
+  "related_work": "The Update Framework secures trusted content distribution and updates; business semantics of policy objects remain application specific. OAuth revocation and introspection define access-token lifecycle services; this test does not implement them. PostgreSQL exclusion and transactional locking are existing techniques. Digital receipts prove resource records, not physical outcomes.",
+  "revision": 1,
+  "run_command": "python -m pip install -r research-design/EXP-046-v1/requirements.txt; python research-design/EXP-046-v1/run.py --output NEW_DIR; python tools/governed_profile_evidence.py NEW_DIR/trace.json",
+  "source_commit": "e1daae0a9a211e51309db190236b1da33d0a7735",
+  "source_file": "run.py",
+  "source_license": "Project code Apache-2.0; upstream TUF and dependencies under their licenses. Synthetic public keys, signed metadata and test tokens only.",
+  "title": "Governed mapping publication, revocation and cancellation"
+}
