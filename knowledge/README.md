@@ -250,6 +250,34 @@ SHA-256 of inspected file: `00a07234db37f4ddb51ae976a3d23e3b98c6509befcaca75f2ae
 
 SHA-256 of inspected file: `81e22d776d1c80dac66220eaa169ca8a435b66e1f65281d84cf8ff3b3b4d2a67`
 
+### a2a-typescript-sdk · Official A2A TypeScript SDK
+
+[Primary source](https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/README.md) · 29417a5bb4038f804f310ce4fffd267a9375aa90 · pinned release installed and exercised · reviewed 2026-12-30
+
+**Location:** README compatibility and client overview
+
+**Source claim (paraphrased):** The official SDK implements native A2A protocol version one with JSON-RPC, REST and gRPC client and server support.
+
+**Research impact:** Use the installed pinned SDK native JSON-RPC client as a separately implemented peer, not handwritten protocol emulation.
+
+**Limit:** Actual SDK package version 1.3.0 with npm integrity locked, one local invoice application and native JSON-RPC; not full conformance or separately operated business.
+
+SHA-256 of inspected file: `17c91c04c633c92f0466da5d644f5c902e7e14038f4c341271d0463524a147fe`
+
+### a2a-typescript-factory · Official TypeScript SDK ClientFactory
+
+[Primary source](https://github.com/a2aproject/a2a-js/blob/29417a5bb4038f804f310ce4fffd267a9375aa90/src/client/factory.ts) · 29417a5bb4038f804f310ce4fffd267a9375aa90 · pinned release installed and exercised · reviewed 2026-12-30
+
+**Location:** src/client/factory.ts ClientFactory.createFromUrl and transport selection
+
+**Source claim (paraphrased):** The client factory resolves a published card then selects a transport from supported interfaces.
+
+**Research impact:** Reuse native card resolution and transport matching while capturing actual peer exchanges.
+
+**Limit:** Actual SDK package version 1.3.0 with npm integrity locked, one local invoice application and native JSON-RPC; not full conformance or separately operated business.
+
+SHA-256 of inspected file: `04d4d7385da6e041288db36407fab9340447b1ec67a9633c06d85f83cc4ccfac`
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -311,6 +339,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-035-v1/metrics.json) · [Manifest](../experiments/EXP-035-v1/manifest.json) · [Case study](../case-studies/EXP-035-v1/index.md)
 
 Metrics SHA-256: `31d050ab6e1cf1dd953ff4e4a19a161d680e4c3a72892668e9c9d9b544a3f664`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-036-v1
+
+**Claim:** Both official SDK peers scored 3/3 versus 1/3 per repeat for signed observation vs task completion; 18 peer transactions, three real Chromium flows and 21 observed receiver effects across both.
+
+**Limit:** Actual Python and TypeScript SDK libraries, one synthetic invoice merchant on loopback, separate local receiver and signed observer, real Chromium at fixed mobile viewport. No model calls, real money, independent operators or full conformance.
+
+[Metrics](../experiments/EXP-036-v1/metrics.json) · [Manifest](../experiments/EXP-036-v1/manifest.json) · [Case study](../case-studies/EXP-036-v1/index.md)
+
+Metrics SHA-256: `43d0e3658a0c43b5c07fea09fde2639fdf889f86d552f5ca878d40fdf214bc98`
 
 Structured checks are in [ledger.json](ledger.json).
 

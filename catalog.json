@@ -358,5 +358,17 @@
     "source_release": "EXP-035-v1",
     "summary": "Primary candidate correct decisions: 8–8/8 per repeat. Gate: passed-under-model.",
     "title": "Official agent and tool SDKs with signed scoped service evidence"
+  },
+  {
+    "html": "EXP-036-v1.html",
+    "id": "EXP-036",
+    "limitations": "The website and service are local synthetic fixtures on a single host under one test administration. The local issuer allows clients to request fixed fixture authority; browser confirmation is not verified real consent. The signed observer reads the same receiver ledger and is not an independent organization. Only a single invoice service is tested on the website; the earlier cross domain tests are separate. Actual model roles were not available in this run, and no fallback is counted as a model run. No full conformance suite, process loss, revocation, portable identity, real payments, adoption or sustained load is evaluated. Browser checks cover a narrow mobile viewport and do not establish accessibility conformance. The raw network records are parsed payloads, not packet captures.",
+    "next": "Combine the actual local model roles with the official SDK merchant website when available, add portable standard evidence, and test delegated authority, revocation, actual network and process interruption and independent service deployment.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-036-v1/",
+    "revision": 1,
+    "source_release": "EXP-036-v1",
+    "summary": "Primary candidate correct decisions: 3–3/3 per repeat. Gate: passed-under-model.",
+    "title": "Merchant website discovery with separate official client SDKs"
   }
 ]
