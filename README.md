@@ -14,7 +14,29 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 </div>
 
-> **Research status: working loopback prototype.** The repository now contains reusable merchant/receiver HTTP processes and two ordinary clients, with actual pinned UCP capability negotiation and scoped synthetic commitments. A separate local Ollama agency adapter now exchanges A2A-style quotes and delivers inspectable service artifacts. The lab tests this infrastructure in bounded synthetic experiments. It is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
+> **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. Combining those model roles with the official SDK path and a working merchant website button is a next milestone, not a released capability. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
+
+## See it catch something
+
+Imagine a business offers to check an invoice. Its rule says the total must be zero or higher. Here is the actual synthetic input from [EXP-035](experiments/EXP-035-v1/fixtures.json):
+
+```json
+{"invoice": "demo-invoice", "total": -1}
+```
+
+The promised service is to report whether the invoice meets the rule, not to approve the invoice itself. The correct report says **invalid: total below minimum**. Now change that report after the service executes, or withhold the observation of what the service actually produced.
+
+| Recorded case | Task-completed check | Commitment + signed observation |
+| --- | --- | --- |
+| Correct invalid-invoice report | Approve | Approve |
+| Changed report, task still completed | Approve | **Reject** |
+| Completed task, observation withheld | Approve | **Defer** |
+
+These are three actual paired outcomes from the same invoice fixture in [the raw decision records](experiments/EXP-035-v1/results.jsonl#L1-L6). The receiver's recorded validation is checked against the accepted terms and the returned artifact. Here, approve means the agreed **service** was fulfilled; it does not mean the invoice was valid.
+
+[**Watch the recorded transaction replay**](https://wizzacx.github.io/outcome-lab/EXP-035-v1.html#agency-replay) · [Read the full methods and results](case-studies/EXP-035-v1/index.md) · [Run the official SDK experiment locally](experiments/EXP-035-v1/)
+
+This is a controlled local trial using generated signing keys and a separately signed receiver observation under the same test administration. The baseline checks task completion only, not every verification feature of existing commerce protocols. No real invoice or payment was involved.
 
 ## The problem
 
@@ -109,7 +131,7 @@ The candidate gap is **independently assessed fulfillment tied to an exact accep
 
 ## Research and contribution
 
-The first documented loopback exchange now works. Next: compare against a complete compatible upstream transport and attestation implementation, strengthen authenticated delegation and observer separation, and test real interruptions/concurrent retry and integration effort.
+The loopback exchange and official SDK adapter now work. Next: connect a real local merchant website discovery button to those SDKs, combine the two local model roles with that transport, test an independently implemented client, strengthen portable trust and authorization, and measure real interruptions, recovery and integration effort.
 
 [Full executive guide](docs/EXECUTIVE_OVERVIEW.md) · [Research decisions](RESEARCH_DECISIONS.md) · [Research index](RESEARCH_INDEX.md) · [Contribution guide](CONTRIBUTING.md) · [Security boundaries](SECURITY.md) · [Download research record](research-archive.zip)
 
