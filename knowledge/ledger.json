@@ -1,6 +1,6 @@
 {
   "schema": "outcome-knowledge-v1",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "sources": [
     {
       "id": "okfctl",
@@ -290,6 +290,20 @@
       "claim": "The local chat API accepts a JSON schema in the format field to constrain output structure; response validation remains a caller responsibility.",
       "impact": "Use a bounded structured decision interface; distinguish syntax from semantic budget and authorization correctness.",
       "boundary": "One actual installed model; no guarantee that schema-compliant decisions obey budget or intent."
+    },
+    {
+      "id": "intoto-full-verifier-v31",
+      "revision": "c82fe5d21aaa61c7f1a213db20a46f10bb3f411a",
+      "url": "https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py",
+      "sha256": "2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92cac018689cd585",
+      "bytes": 56136,
+      "title": "in-toto 3.1.0 full verification engine",
+      "reviewed": "2026-12-31",
+      "depth": "pinned source inspected and installed file byte matched; actual library exercised",
+      "locator": "in_toto_verify workflow: verify layout, link signatures and threshold, artifact rules, local inspection",
+      "claim": "Full verification authenticates owner layout and functionaries, enforces artifact rules, and executes trusted inspection; reported command alignment is a warning, not a hard safety check.",
+      "impact": "Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism.",
+      "boundary": "One installed upstream implementation under local trust; no full organizational or general service interoperability."
     }
   ],
   "hypotheses": [
@@ -860,6 +874,75 @@
         }
       ],
       "boundary": "One installed local model, separate role contexts, actual cloud-local official SDK tasks, synthetic fixed invoice and budget. No direct model network/external payments or independent organization; model behavior gate remains review."
+    },
+    {
+      "study": "EXP-039-v1",
+      "claim": "Both complete in-toto policies correctly classified 8/8 in all six domain/repeat groups; 48/48 each, six explicit deferrals each. Existing verifier adopted for bounded digital predicates.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "manual-in-toto-policy"
+          },
+          "count": 6,
+          "equals": {
+            "cases": 8,
+            "correct": 8,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 1
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "contract-compiled-in-toto"
+          },
+          "count": 6,
+          "equals": {
+            "cases": 8,
+            "correct": 8,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 1
+          }
+        },
+        {
+          "path": [
+            "contract_verifier",
+            "groups"
+          ],
+          "where": {
+            "case": "alternate-valid"
+          },
+          "count": 6,
+          "equals": {
+            "decision": "approve",
+            "contract_predicate_met": 1,
+            "agreement": 1
+          }
+        },
+        {
+          "path": [
+            "contract_verifier",
+            "groups"
+          ],
+          "where": {
+            "case": "lying-witness"
+          },
+          "count": 6,
+          "equals": {
+            "decision": "reject",
+            "authorized_witness": 1,
+            "contract_predicate_met": 0
+          }
+        }
+      ],
+      "boundary": "Same upstream verifier and inspection, two constrained digital predicates, distinct local roles and HTTP evidence sources. No prewritten output answer, but not organizational independence or general physical truth."
     }
   ]
 }

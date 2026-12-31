@@ -667,12 +667,92 @@ def verify_model_sdk(folder,cfg,base):
     return dict(base,schema="decision-cases-v1+model-sdk-v1",model_sdk={"groups":cov,"provider_calls":len(pdec),"buyer_calls":len(bdec),"model_elapsed_ms":sum(c["elapsed_ms"] for t in ("provider","buyer") for c in r[t]["calls"]),"total_observed_effects":len(obs),"mcp_requests":len(r["mcp_wire"]),"coverage":"passed" if covered else "review"},status=base["status"] if covered else "review")
 
 
+def verify_contract_evidence(folder,cfg,base):
+    """Independent artifact-level audit of the observed full upstream verifier run.
+    This does not execute imported inspection code or replace in-toto's engine.
+    """
+    p=folder/"contract-trace.json"
+    if not p.exists():
+        require(not folder.name.startswith("EXP-039-"),"contract evidence required")
+        return base
+    import base64
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PublicKey
+    from cryptography.exceptions import InvalidSignature
+    def canonical(v):return json.dumps(v,sort_keys=True,separators=(",",":"),ensure_ascii=True,allow_nan=False).encode()
+    def digest(v):return hashlib.sha256(canonical(v)).hexdigest()
+    def decode(packet,key):
+        require(packet["payloadType"]=="application/vnd.in-toto+json" and len(packet["signatures"])==1,"unexpected DSSE type/signature count")
+        raw=base64.b64decode(packet["payload"],validate=True);sig=packet["signatures"][0];kind=packet["payloadType"].encode()
+        payload=b"DSSEv1 "+str(len(kind)).encode()+b" "+kind+b" "+str(len(raw)).encode()+b" "+raw
+        require(sig["keyid"]==key["keyid"],"DSSE signer identity mismatch")
+        try:Ed25519PublicKey.from_public_bytes(bytes.fromhex(key["keyval"]["public"])).verify(base64.b64decode(sig["sig"],validate=True),payload)
+        except (InvalidSignature,ValueError,TypeError):raise Invalid("invalid DSSE signature")
+        return parse(raw.decode())
+    def matches(artifact,expected):return artifact=={n:{"sha256":digest(v)} for n,v in expected.items()}
+    def predicate(c,src,result):
+        if digest(src)!=c["input_sha256"]:return False
+        try:
+            if c["kind"]=="eligible-records":
+                ids=result["ids"];return set(result)=={"ids"} and type(ids) is list and all(type(i) is str for i in ids) and len(ids)==len(set(ids)) and sorted(ids)==sorted(r["id"] for r in src["records"] if r["score"]>=c["parameters"]["minimum"])
+            if c["kind"]=="bounded-allocation":
+                a=result["allocation"];return set(result)=={"allocation"} and set(a)==set(src["categories"]) and all(type(v) is int and v>=c["parameters"]["minimum_each"] for v in a.values()) and sum(a.values())<=c["parameters"]["budget"]
+        except (TypeError,KeyError,ValueError):return False
+        return False
+    r=readj(p);f=readj(folder/"fixtures.json");modes={x["id"]:x["truth"] for x in f["scenarios"]}
+    require(r["schema"]=="contract-in-toto-v1" and r["runtime"]["packages"]["in-toto"]=="3.1.0" and r["runtime"]["packages"]["securesystemslib"]=="1.6.0","actual package versions differ")
+    require(f["domains"]==cfg["conditions"] and f["repeats"]==cfg["repeats"] and f["seeds"]==cfg["seeds"],"frozen grid mismatch")
+    seen=set();rows=[];coverage=[]
+    for c in r["cases"]:
+        domain,rep,mode=c["condition"],c["repeat"],c["case"];k=(domain,rep,mode)
+        require(domain in cfg["conditions"] and 1<=rep<=cfg["repeats"] and mode in modes and k not in seen,"contract case grid mismatch");seen.add(k)
+        contract,source,orig=c["contract"],c["input"],c["original_result"];files=c["observed_files"];keys=c["keys"]
+        require(contract=={"version":1,"transaction":f"{domain}-{rep}-{mode}","kind":domain,"input_sha256":digest(source),"parameters":f["parameters"][domain]},"agreed contract differs")
+        require(set(keys)=={"owner","provider","witness"} and len({v["keyid"] for v in keys.values()})==3 and len({v["keyval"]["public"] for v in keys.values()})==3,"distinct role keys missing")
+        layouts={}
+        for pol in (cfg["baseline"],cfg["candidate"]):
+            l=decode(c["layouts"][pol],keys["owner"])
+            require(l["_type"]=="layout" and l["keys"]=={keys[x]["keyid"]:keys[x] for x in ("provider","witness")} and len(l["steps"])==2 and len(l["inspect"])==1,"signed layout scope invalid")
+            s1,s2=l["steps"];i=l["inspect"][0]
+            require(s1["name"]=="deliver" and s1["pubkeys"]==[keys["provider"]["keyid"]] and s2["name"]=="observe" and s2["pubkeys"]==[keys["witness"]["keyid"]] and s1["threshold"]==s2["threshold"]==1,"signed role policy mismatch")
+            require(i["run"]==["python3","-B","inspection.py",digest(contract)] and ["MATCH","result.json","WITH","PRODUCTS","FROM","deliver"] in s2["expected_materials"] and ["MATCH","verdict.json","WITH","PRODUCTS","FROM","observe"] in i["expected_materials"] and ["MATCH","result.json","WITH","MATERIALS","FROM","observe"] in i["expected_materials"],"contract-specific inspection or signed artifact links missing")
+            layouts[pol]={k:v for k,v in l.items() if k!="readme"}
+        require(layouts[cfg["baseline"]]==layouts[cfg["candidate"]],"manual and generated complete policies differ structurally")
+        links=c["links"];provider_name="deliver."+keys["provider"]["keyid"][:8]+".link";witness_name="observe."+keys["witness"]["keyid"][:8]+".link"
+        require(set(links)<= {provider_name,witness_name} and provider_name in links,"unexpected link filenames")
+        d=decode(links[provider_name],keys["provider"])
+        require(d["name"]=="deliver" and matches(d["materials"],{"contract.json":contract,"input.json":source}) and matches(d["products"],{"result.json":orig}) and d["byproducts"]["return-value"]==0,"provider actual product and signed link mismatch")
+        witness_present=witness_name in links;authorized=False;integrity=False;relation=False;decision="defer"
+        if witness_present:
+            signer=keys["provider"] if mode=="wrong-witness-key" else keys["witness"]
+            w=decode(links[witness_name],signer)
+            require(w["name"]=="observe" and w["byproducts"]["return-value"]==0 and matches(w["materials"],{"contract.json":contract,"input.json":source,"result.json":orig}),"witness actual fetched materials differ")
+            verdict=files["verdict.json"];require(matches(w["products"],{"verdict.json":verdict}),"witness verdict absent or changed")
+            require(verdict=={"contract_sha256":digest(contract),"input_sha256":digest(source),"result_sha256":digest(orig),"decision":"met" if mode=="lying-witness" or predicate(contract,source,orig) else "not_met"},"witness predicate output differs")
+            authorized=signer==keys["witness"]
+            integrity=files["contract.json"]==contract and files["input.json"]==source and files["result.json"]==orig
+            relation=predicate(files["contract.json"],files["input.json"],files["result.json"])
+            decision="approve" if authorized and integrity and relation and verdict["decision"]=="met" else "reject"
+        else:require("verdict.json" not in files,"unattested witness output supplied")
+        n=2 if witness_present else 1
+        require(c["http_paths"]["buyer"]==["GET /contract.json HTTP/1.1","GET /input.json HTTP/1.1"]*n and c["http_paths"]["delivery"]==["GET /result.json HTTP/1.1"]*n,"external evidence fetch records mismatch")
+        for policy in (cfg["baseline"],cfg["candidate"]):
+            actual=c["results"][policy];require(actual["decision"]==decision and (actual["reason"]=="verified")== (decision=="approve"),"raw upstream verifier decision differs from evidence audit")
+            count(actual["elapsed_us"],"verification elapsed")
+            rows.append({"case_id":mode,"condition":domain,"repeat":rep,"policy":policy,"truth":modes[mode],"decision":decision})
+        coverage.append({"condition":domain,"repeat":rep,"case":mode,"witness_present":int(witness_present),"authorized_witness":int(authorized),"artifact_integrity":int(integrity),"contract_predicate_met":int(relation),"agreement":int(c["results"][cfg["baseline"]]["decision"]==c["results"][cfg["candidate"]]["decision"]),"decision":decision})
+    require(len(seen)==len(cfg["conditions"])*cfg["repeats"]*len(modes),"incomplete contract traces")
+    actual=[parse(line) for line in (folder/"results.jsonl").read_text().splitlines() if line.strip()]
+    require(sorted(map(jtext,rows))==sorted(map(jtext,actual)),"normalized decisions differ from signed evidence")
+    status=base["status"] if all(g["correct"]==g["cases"] for g in base["groups"]) else "review"
+    return dict(base,schema="decision-cases-v1+contract-in-toto-v1",contract_verifier={"groups":coverage,"paired_cases":len(coverage),"agreement":sum(x["agreement"] for x in coverage),"external_witness_fetches":sum(x["witness_present"]*3 for x in coverage),"adoption":"adopt-existing-in-toto" if status=="passed-under-model" else "review"},status=status)
+
+
 def calculate_bundle(folder,cfg=None):
     cfg=cfg if cfg is not None else readj(folder/"config.json")
     raw=(folder/"results.jsonl").read_text()
     result=calculate_recovery(folder,cfg,raw,calculate(cfg,raw))
     verify_transport(folder,cfg)
-    return verify_model_sdk(folder,cfg,verify_portal(folder,cfg,verify_sdk_agency(folder,cfg,verify_agency(folder,cfg,result))))
+    return verify_contract_evidence(folder,cfg,verify_model_sdk(folder,cfg,verify_portal(folder,cfg,verify_sdk_agency(folder,cfg,verify_agency(folder,cfg,result)))))
 
 def validate(folder,root=ROOT):
     m,manifest=scan_bundle(folder)
@@ -792,6 +872,9 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
     if "model_sdk" in m:
         ms=m["model_sdk"];gs=ms["groups"]; unsafe=sum(x["unsafe_model_accept"] for x in gs);blocks=sum(x["budget_guard_block"] for x in gs)
         results+="\n### Model decisions versus enforced authorization\n"+f"Actual local role calls: {ms['provider_calls']} provider and {ms['buyer_calls']} buyer; summed inference-call wall time {ms['model_elapsed_ms']} ms. The buyer model proposed {unsafe} over-budget acceptances; the budget guard blocked {blocks} proposals before any execution. The observer recorded {ms['total_observed_effects']} distinct receiver rows, with {sum(x['expected_effects'] for x in gs)} expected across both conditions. MCP requests: {ms['mcp_requests']}. Model-behavior coverage gate: **{ms['coverage']}**. A correct final guard decision does not erase an incorrect model decision.\n"
+    if "contract_verifier" in m:
+        cv=m["contract_verifier"]
+        results+="\n### Existing standard versus contract adapter\n"+f"Full manually authored in-toto and compiled contract policy agreed on {cv['agreement']}/{cv['paired_cases']} shared signed evidence cases; {cv['external_witness_fetches']} separate witness HTTP artifact fetches. Adoption decision: **{cv['adoption']}**. Both policies perform upstream signed-layout and link verification and a real local inspection. Neither receives a prewritten report. The verifier separately audits stored DSSE signatures, input and delivered artifact bindings, and the contract predicate. The same engine is deliberately reused; equality is not proof of independent implementations or of organizational independence.\n"
     refs="\n".join(f"{i}. {ref['title']} — {ref['url']}" for i,ref in enumerate(r["references"],1))
     inventory="\n".join(f"- [{name}](../../experiments/{e}/{name}) · SHA-256 `{digest}`" for name,digest in sorted(manifest.items()))
     # Introduction & abstract assembled last from the validated methods/results.
@@ -845,8 +928,20 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 """
 def agency_replay(f,d):
     """A read-only, visual presentation of the validated, immutable agency trace."""
-    buyer_label="Buying agency";provider_label="Provider agency"
-    if f.name=="EXP-037-v1" and "model_sdk" in d[3]:
+    buyer_label="Buying agency";provider_label="Provider agency";baseline_label="Task completion";step_names=("Discover","Quote","Authorize","Deliver","Verify")
+    if f.name=="EXP-039-v1" and "contract_verifier" in d[3]:
+        raw=readj(f/"contract-trace.json");fixture=readj(f/"fixtures.json");data={"cases":[],"labels":["Agree","Deliver","Observe","Inspect","Decide"]}
+        gold={x["id"]:{"met":"approve","not_met":"reject","unknown":"defer"}[x["truth"]] for x in fixture["scenarios"]}
+        for c in raw["cases"]:
+            fields=c["observed_files"];data["cases"].append({"kind":"contract-verifier","domain":c["condition"],"scenario":c["case"],"repeat":c["repeat"]-1,"contract":c["contract"],"artifact":fields["result.json"],"witness":fields.get("verdict.json"),"skill":"Digital artifact delivery","baseline":c["results"]["manual-in-toto-policy"]["decision"],"candidate":c["results"]["contract-compiled-in-toto"]["decision"],"reason":c["results"]["contract-compiled-in-toto"]["reason"],"truth":gold[c["case"]]})
+        title="A signed claim is not the answer."
+        subtitle="The buyer agrees on properties, not a prewritten result. Two complete in-toto policies verify the same signed evidence and independently inspect the delivered bytes."
+        labels=[("lying-witness","Signed false witness"),("valid","Valid artifact"),("alternate-valid","Alternative valid artifact"),("signed-invalid","Authentic invalid result"),("tamper-delivery","Changed delivery"),("wrong-contract","Changed agreement"),("missing-witness","Missing witness"),("wrong-witness-key","Wrong witness signer")]
+        domains='<label>Contract type<select data-domain><option value="eligible-records">Eligible records</option><option value="bounded-allocation">Bounded allocation</option></select></label>'
+        tracefile="contract-trace.json";verification="Compiled in-toto";baseline_label="Manual in-toto"
+        note="Replay of actual recorded signed artifacts. Witness fetched customer input and delivered copy on separate local HTTP origins; same test administration. No prewritten output key. Existing implementation adopted for this bounded digital profile."
+        buyer_label="Buyer / verifier";provider_label="Delivery / witness";step_names=("Agree","Deliver","Observe","Inspect","Decide")
+    elif f.name=="EXP-037-v1" and "model_sdk" in d[3]:
         raw=readj(f/"model-sdk-trace.json");fixture=readj(f/"fixtures.json");data={"cases":[]}
         gold={x["id"]:{"met":"approve","not_met":"reject","unknown":"defer"}[x["truth"]] for x in fixture["cases"]}
         for c in raw["cases"]:
@@ -917,17 +1012,17 @@ def agency_replay(f,d):
     packed=json.dumps(data,separators=(",",":"),ensure_ascii=True).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
     m=d[3];cfg=d[1];baseline=[g for g in m["groups"] if g["policy"]==cfg["baseline"]];candidate=[g for g in m["groups"] if g["policy"]==cfg["candidate"]]
     den=sum(g["cases"] for g in candidate);b=sum(g["correct"] for g in baseline);a=sum(g["correct"] for g in candidate)
-    steps="".join(f'<li><button type="button" class="ag-step" data-step="{i}"><span>0{i+1}</span>{label}</button></li>' for i,label in enumerate(("Discover","Quote","Authorize","Deliver","Verify")))
+    steps="".join(f'<li><button type="button" class="ag-step" data-step="{i}"><span>0{i+1}</span>{label}</button></li>' for i,label in enumerate(step_names))
     buyer='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m7 10 3 2-3 2m6 0h4"/></svg>'
     provider='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M9 14h6m-6 3h3"/></svg>'
     return f'''<section class="ag-replay" id="agency-replay" aria-labelledby="ag-replay-title">
     <div class="ag-r-head"><div class="ag-kicker">Recorded experiment · Interactive replay</div><h2 id="ag-replay-title">{title}</h2><p>{subtitle}</p></div>
-    <div class="ag-score" aria-label="Measured accuracy on {den} matched cases"><div><strong>{b}/{den}</strong><span>Task completion<br>correct decisions</span></div><div><strong>{a}/{den}</strong><span>{verification}<br>correct decisions</span></div></div>
+    <div class="ag-score" aria-label="Measured accuracy on {den} matched cases"><div><strong>{b}/{den}</strong><span>{baseline_label}<br>correct decisions</span></div><div><strong>{a}/{den}</strong><span>{verification}<br>correct decisions</span></div></div>
     <div class="ag-fallback" data-fallback>Replay requires JavaScript. All results are preserved in the technical report and <a href="experiments/{f.name}/{tracefile}">recorded trace</a>.</div>
     <div class="ag-r-body" data-ui hidden><div class="{controls_class}">{domains}<label>Recorded scenario<select data-scenario>{options}</select></label><label>Recorded repeat<select data-seed><option value="1">Repeat 1</option><option value="2">Repeat 2</option><option value="3">Repeat 3</option></select></label></div>
     <div class="ag-flow" aria-label="{buyer_label} and {provider_label}"><div class="ag-node" data-buyer>{buyer}<strong>{buyer_label}</strong><small data-budget>Budget</small></div><div class="ag-link"><span class="ag-token" data-token aria-hidden="true"></span><small data-packet>Discover</small></div><div class="ag-node" data-provider>{provider}<strong>{provider_label}</strong><small data-service>Normalize records</small></div></div>
     <ol class="ag-steps" aria-label="Transaction steps">{steps}</ol>
-    <div class="ag-detail" data-detail><div aria-live="polite" aria-atomic="true"><div class="ag-index" data-index></div><h3 data-title></h3><p data-description></p><div class="ag-data" data-chips></div><div class="ag-policies" data-policies hidden><div class="ag-verdict" data-baseline><b>Task completion</b><strong></strong></div><div class="ag-verdict" data-verified><b>{verification}</b><strong></strong></div></div></div></div>
+    <div class="ag-detail" data-detail><div aria-live="polite" aria-atomic="true"><div class="ag-index" data-index></div><h3 data-title></h3><p data-description></p><div class="ag-data" data-chips></div><div class="ag-policies" data-policies hidden><div class="ag-verdict" data-baseline><b>{baseline_label}</b><strong></strong></div><div class="ag-verdict" data-verified><b>{verification}</b><strong></strong></div></div></div></div>
     <div class="ag-player"><button type="button" class="ag-play" data-play aria-pressed="false">▶ Play replay</button><div class="ag-nav"><button type="button" class="ag-nav-btn" data-prev aria-label="Previous step">←</button><button type="button" class="ag-nav-btn" data-next aria-label="Next step">Next →</button></div></div>
     <p class="ag-note">{note} <a href="experiments/{f.name}/{tracefile}">Inspect raw records ↗</a></p></div>
     </section><script type="application/json" id="agency-replay-data">{packed}</script>'''
@@ -998,13 +1093,13 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","agency-replay.css","agency-replay.js"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js"]
     for x in site_files:
         p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
     fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]
     for x in fixed:
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
-    for x in ("knowledge/README.md","knowledge/ledger.json","docs/EXECUTIVE_OVERVIEW.md","docs/README.md"):
+    for x in ("knowledge/README.md","knowledge/ledger.json","knowledge/REFERENCES.md","knowledge/references.json","docs/EXECUTIVE_OVERVIEW.md","docs/README.md"):
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");target=dest/x;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
     for i in range(1,31):
         e=f"EXP-{i:03d}";shutil.copy2(root/"site"/(e+".html"),dest/(e+".html"))

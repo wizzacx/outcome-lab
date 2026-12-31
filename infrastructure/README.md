@@ -125,3 +125,39 @@ mv NEW_DIR/buyer-trace.tmp NEW_DIR/buyer-trace.json
 The independently signed receiver observation is deterministic. Actual model
 inference is not a CI dependency. The GitHub regression re-executes SDK
 transport with recorded model decisions; it does not claim fresh inference.
+
+## Contract-derived verification
+
+**Adopted for the bounded digital profile (EXP-039):** actual in-toto 3.1.0 and
+its DSSE signed layout/links, rather than a new signature or fulfillment
+engine. The buyer pins the exact accepted contract and independent role keys.
+The contract compiler supports only allowlisted typed relations (eligible
+records and bounded allocation); both permit multiple valid outcomes. The
+witness independently obtains a customer source and delivered artifact from
+outside the provider process, and the local inspection calculates compliance
+from their relation to the accepted contract. A valid signature never implies
+that a claim is true. A missing designated witness gives defer.
+
+```sh
+python3 -m venv /tmp/outcome-verify
+/tmp/outcome-verify/bin/python -m pip install -r infrastructure/contract-requirements.txt
+/tmp/outcome-verify/bin/python research-design/EXP-039-v1/run.py --implementation infrastructure --output /tmp/outcome-contract-run
+/tmp/outcome-verify/bin/python tools/contract_regression.py /tmp/outcome-contract-run
+```
+
+For an actual offline evidence bundle, the buyer supplies trusted accepted
+JSON (contract, expiry and pinned owner/provider/witness public keys), not a
+file handed to them blindly by the merchant. The evidence folder contains
+layout.json, contract.json, input.json, result.json, verdict.json and the
+designated in-toto link files. The CLI copies only the fixed artifacts and
+runs the installed trusted inspection, never a delivered executable.
+
+```sh
+/tmp/outcome-verify/bin/python infrastructure/verify_bundle.py --accepted accepted.json --evidence delivery
+```
+
+The old SDK experimental verifier remains frozen for reproducibility; the new
+profile is not yet wired into all transport adapters. Independent operating
+organizations, real identity/revocation, general service predicates, the
+merchant-commitment bypass/race and production-scale tests remain separate
+acceptance gates.

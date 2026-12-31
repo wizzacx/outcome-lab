@@ -53,11 +53,18 @@ jobs:
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/portal_regression.py "$RUNNER_TEMP/portal-results"
       - name: Re-run SDK transport with recorded local role decisions
         run: '"$RUNNER_TEMP/outcome-sdk/bin/python" tools/model_sdk_regression.py'
+      - name: Re-run the full established in-toto verifier
+        run: |
+          python3 -m venv "$RUNNER_TEMP/outcome-contract"
+          "$RUNNER_TEMP/outcome-contract/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r infrastructure/contract-requirements.txt
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/EXP-039-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/contract-results"
+          "$RUNNER_TEMP/outcome-contract/bin/python" tools/contract_regression.py "$RUNNER_TEMP/contract-results"
       - name: Validate historical and new research
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check
           python3 tools/architecture.py --check
           python3 tools/knowledge.py --check
+          python3 tools/references.py --check
   build:
     needs: validate
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -79,9 +86,11 @@ jobs:
           "$RUNNER_TEMP/outcome-author/bin/python" tools/author.py --publish
           python3 tools/architecture.py --publish
           python3 tools/knowledge.py --publish
+          python3 tools/references.py --publish
+          python3 tools/references.py --check-generated
       - name: Commit versioned generated case studies
         run: |
-          git add -- case-studies catalog.json site research-archive.zip RESEARCH_INDEX.md ARCHITECTURE.md knowledge/README.md
+          git add -- case-studies catalog.json site research-archive.zip RESEARCH_INDEX.md ARCHITECTURE.md knowledge/README.md knowledge/REFERENCES.md knowledge/references.json
           if ! git diff --cached --quiet; then
             git -c user.name='research-author[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'docs: generate evidence-validated case studies'
             git push origin HEAD:main

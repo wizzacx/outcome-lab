@@ -16,6 +16,14 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 > **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. A real local merchant website button and two separately implemented official SDK clients now exercise the same invoice service. The two local model roles now also drive that SDK path; their over-budget mistakes show why independent authorization is necessary. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
 
+## Verification: use what already works
+
+[EXP-039](case-studies/EXP-039-v1/index.md) tested a **full existing in-toto verifier**, not just whether a task completed. Two independently authored policies (manual and contract-generated) used the same established engine and signed layout/link evidence. The buyer's contract defined the obligation, not the exact answer. Both accepted valid alternative outputs, rejected a signed false witness claim, and deferred missing evidence. **48/48 each; adopt in-toto for the tested digital contracts.** The witness retrieved customer input and delivered artifacts over separate local HTTP origins, not from a receiver database. All roles still shared one test administration.
+
+The gap is now narrower: how to bind such evidence to interoperable business commitments, enforce authority and resolve uncertainty across independently operated firms. The uncommitted receiver and conflicting commitment race test is still pending verified publication.
+
+[Run the adopted verifier](infrastructure/README.md#contract-derived-verification) · [Full reference index](https://wizzacx.github.io/outcome-lab/references.html)
+
 ## See it catch something
 
 Imagine a business offers to check an invoice. Its rule says the total must be zero or higher. Here is the actual synthetic input from [EXP-035](experiments/EXP-035-v1/fixtures.json):
@@ -60,6 +68,7 @@ flowchart LR
 
 | Measured result | What it tells us | Evidence |
 | --- | --- | --- |
+| 48/48 vs 48/48 | Full in-toto manual policy vs contract-derived policy; existing verifier adopted for bounded digital predicates. | [EXP-039](case-studies/EXP-039-v1/index.md) |
 | 18/18 vs 12/18 (model behavior: review) | Actual Ollama roles and official SDK control; all three unsafe model budget acceptances blocked, twelve intended effects. | [EXP-037](case-studies/EXP-037-v1/index.md) |
 | 18/18 vs 6/18 | Real merchant website discovery using official Python and TypeScript A2A SDKs; three real Chromium button journeys, 21 unique effects. | [EXP-036](case-studies/EXP-036-v1/index.md) |
 | 8/8 vs 6/8 | Actual official agency and tool SDKs, signed scoped grants, separately signed receiver observations and durable retry; each domain/repeat recorded five intended effects. | [EXP-035](case-studies/EXP-035-v1/index.md) |

@@ -17,6 +17,15 @@
    }
  }
  function frame(c,i){
+   if(c.kind==='contract-verifier'){
+    const state={index:i,actor:'buyer',motion:'local',packet:'',title:'',body:'',chips:[],policies:false};
+    const ob=c.witness;
+    if(i===0)return {...state,motion:'send',packet:'Signed layout',title:'Agree on a checkable property',body:'The buyer signs policies bound to the actual contract and customer input, not a predetermined output.',chips:[c.contract.kind,JSON.stringify(c.contract.parameters)]};
+    if(i===1)return {...state,actor:'provider',motion:'return',packet:'Signed link',title:'Deliver the digital artifact',body:'The provider signs the actual product hashes. A signature authenticates the claim, not whether it meets the promise.',chips:[JSON.stringify(c.artifact)]};
+    if(i===2)return {...state,actor:'provider',motion:'return',packet:ob?'Witness evidence':'Absent',title:ob?'Fetch and observe outside the provider':'Required witness is absent',body:ob?'A separate process fetched customer and delivery artifacts over HTTP and signed its own verdict.':'No designated witness evidence was recorded.',chips:ob?['Witness claim: '+ob.decision,'Separate local role']:['No witness']};
+    if(i===3)return {...state,packet:'Inspect',title:'Verify the signed chain and actual contract',body:'The full in-toto engine validates layout, link signatures and artifact rules, then evaluates the delivered bytes using trusted contract inspection.',chips:[c.reason]};
+    if(i===4)return {...state,packet:'Decision',title:c.candidate==='approve'?'The actual contract is satisfied':c.candidate==='defer'?'Missing evidence: defer':'Evidence or obligation failed',body:'Both complete policies returned the same recorded disposition. The existing engine is adopted, not replaced.',chips:['Manual: '+c.baseline,'Compiled: '+c.candidate],policies:true};
+   }
    if(c.kind==='model-sdk'){
    const model=c.domain==='model-backed',blocked=c.buyerDecision==='accept'&&c.offer&&c.offer.cost>c.budget;
    const st={index:i,actor:'buyer',motion:'local',packet:'',title:'',body:'',chips:[],policies:false};
@@ -50,8 +59,8 @@
    function paint(animate){
      const c=find();if(!c){stop();return}
      const f=frame(c,step);
-     setText('[data-index]',(step+1)+' / '+labels.length+' · '+labels[step]);
-     setText('[data-title]',f.title);setText('[data-description]',f.body);setText('[data-packet]',f.packet);setText('[data-budget]','Budget '+c.budget+' test credits');setText('[data-service]',c.skill);
+     setText('[data-index]',(step+1)+' / '+(data.labels||labels).length+' · '+(data.labels||labels)[step]);
+     setText('[data-title]',f.title);setText('[data-description]',f.body);setText('[data-packet]',f.packet);setText('[data-budget]',c.kind==='contract-verifier'?'Signed contract':'Budget '+c.budget+' test credits');setText('[data-service]',c.skill);
      const chips=$('[data-chips]');chips.replaceChildren(...f.chips.map(v=>{const el=document.createElement('span');el.className='ag-chip';el.textContent=v;return el}));
      $('[data-buyer]').classList.toggle('active',f.actor==='buyer');$('[data-provider]').classList.toggle('active',f.actor==='provider');
      token.className='ag-token';panel.classList.remove('swap');

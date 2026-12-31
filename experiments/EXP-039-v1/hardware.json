@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "Local hosted sandbox and free installed libraries; no real payment or paid APIs",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 56868,
+  "log_provenance": "Actual in-toto DSSE envelopes, distinct generated role keys, HTTP request paths, stored observed artifacts, upstream verifier exit reasons and runtime captured. No private signing key or identifying paths.",
+  "memory": "10206448 kB",
+  "model": "None; ordinary deterministic digital service and witness",
+  "os": "Linux 6.18.64",
+  "runtime": "Python 3.12.16; cryptography 50.0.0, in-toto 3.1.0, securesystemslib 1.6.0"
+}

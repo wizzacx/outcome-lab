@@ -80,3 +80,17 @@ This guard is currently enforced by the supervising buyer, not a portable
 receiver-verifiable user delegation. The next security milestone is to move
 that independent bound to the service-side authorization contract and test a
 client that deliberately bypasses the buyer guard.
+
+### Adopted contract evidence profile (EXP-039)
+
+A buyer-approved typed predicate and source digest determine the claim, not
+a prewritten report. The actual upstream in-toto verifier validates the
+buyer-signed layout, designated provider and witness signatures, strict
+artifact bindings, and trusted local inspection against current delivered
+bytes. The contract compiler selects only fixed known inspection code; it
+does not execute commands from delivered data. The witness obtains the
+customer source and delivered artifact from separate HTTP origins. Missing
+designated evidence is unknown/defer; an authentic false claim cannot
+override the predicate. Independent organizations and non-digital claims
+remain open; this profile does not repair missing merchant acceptance or
+concurrent commitment races or grant production authority.

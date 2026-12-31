@@ -1,0 +1,35 @@
+{
+  "schema": "outcome-reference-metadata-v1",
+  "verified": [
+    {
+      "url": "https://arxiv.org/abs/1503.00310",
+      "title": "Data Fusion: Resolving Conflicts from Multiple Sources",
+      "authors": ["Xin Luna Dong", "Laure Berti-Equille", "Divesh Srivastava"],
+      "kind": "research paper",
+      "identifier": "arXiv:1503.00310v1 (2015); DOI 10.48550/arXiv.1503.00310",
+      "checked_on": "2026-12-30",
+      "depth": "Primary arXiv landing page; title, authors and abstract checked, not full-paper review or reproduction",
+      "note": "The frozen retrospective reports abbreviate this citation as Dong and Srivastava; the primary record credits Berti-Equille as well. This index records the complete attribution without rewriting historical reports."
+    },
+    {
+      "url": "https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/",
+      "title": "Architecture for Agentic Overlay Networks",
+      "authors": ["Jinliang Xu", "Bingqi Li", "Runkai Zhu"],
+      "kind": "Internet-Draft",
+      "identifier": "draft-xu-agentic-overlay-network-architecture-01 (as retrieved)",
+      "checked_on": "2026-12-30",
+      "depth": "Primary IETF Datatracker record; document type and revision checked",
+      "note": "Active individual Internet-Draft at time checked, not an approved IETF standard. The unversioned citation may resolve to a later revision."
+    },
+    {
+      "url": "https://www.w3.org/TR/prov-dm/",
+      "title": "PROV-DM: The PROV Data Model",
+      "authors": ["W3C; editors Luc Moreau and Paolo Missier"],
+      "kind": "standard / recommendation",
+      "identifier": "W3C Recommendation, 30 April 2013",
+      "checked_on": "2026-12-30",
+      "depth": "Primary W3C document; publication status, editors and abstract checked",
+      "note": "Provenance data modelling is prior art. A citation does not establish independent outcome observation."
+    }
+  ]
+}

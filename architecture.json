@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "maturity": "Working loopback prototype",
-  "summary": "Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review.",
-  "next": "Promote the budget/entitlement guard into a service-verifiable delegated authorization rule, verify portable signed evidence, and stress actual network/process interruptions and scale across separately operated merchant origins.",
+  "summary": "Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review. The contract-derived evidence experiment demonstrates that the full existing in-toto verifier suffices for two bounded digital service predicates; it uses a separately fetched artifact and independent local inspection rather than a prewritten result.",
+  "next": "Close the uncommitted receiver and conflicting commitment race (EXP-038 remains unpublished); integrate the adopted in-toto verifier with the merchant path, then test separate trust administration, portable delegated authority and actual interruptions and load.",
   "stages": [
     {
       "id": "discover",
@@ -61,7 +61,8 @@
         "agency",
         "sdk",
         "portal",
-        "model-sdk"
+        "model-sdk",
+        "contract-verifier"
       ]
     },
     {
@@ -90,8 +91,8 @@
       "status": "loopback",
       "input": "Commitment-bound claims, observations and provenance",
       "output": "Met, not met, or unknown",
-      "established": "Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline. A deterministic artifact oracle correctly rejected each of three incomplete completed tasks, which the completion-only policy accepted. A distinct short-lived observer process read the actual receiver ledger read-only and signed records with a separate Ed25519 key. The candidate accepted correct effects, rejected tampered artifacts and deferred withheld evidence. Both official SDK peers on the same merchant yielded nine out of nine correct bound-evidence decisions each, versus three out of nine completion-only. Both model-backed and ordinary controls scored nine out of nine with deterministic verification versus six out of nine task-only; model behavior itself failed its budget gate.",
-      "gap": "Distinct local key/process is not independent organizational administration; fixture trust anchors, deterministic validation oracle, no external trust registry or general attestation conformance.",
+      "established": "Separate role signatures and commitment-bound statements were checked in Python and Node clients; the candidate matched all twenty case dispositions per domain and repeat versus twelve from the signed merchant baseline. A deterministic artifact oracle correctly rejected each of three incomplete completed tasks, which the completion-only policy accepted. A distinct short-lived observer process read the actual receiver ledger read-only and signed records with a separate Ed25519 key. The candidate accepted correct effects, rejected tampered artifacts and deferred withheld evidence. Both official SDK peers on the same merchant yielded nine out of nine correct bound-evidence decisions each, versus three out of nine completion-only. Both model-backed and ordinary controls scored nine out of nine with deterministic verification versus six out of nine task-only; model behavior itself failed its budget gate. Full in-toto manual and generated contract policies both classified 48/48 paired cases including alternative valid outputs, an authentic wrong result, a lying witness, changed artifacts and missing evidence; no receiver database or answer key.",
+      "gap": "Bounded digital predicates only; separate witness sources and cryptographic roles on one host, not independent organizations. Physical or ambiguous promises, portable trust, revocation, actual merchant integration and independent reproduction are open.",
       "acceptance": "Separate observer and verifier validate bound evidence under missing, delayed, duplicate and adversarial conditions; independently reproduced tests must report false approvals and deferrals.",
       "groups": [
         "witness",
@@ -104,7 +105,8 @@
         "agency",
         "sdk",
         "portal",
-        "model-sdk"
+        "model-sdk",
+        "contract-verifier"
       ]
     },
     {
@@ -114,7 +116,7 @@
       "status": "fixture",
       "input": "Commitment, effect records, evidence and decision",
       "output": "Traceable outcome, dispute or next review step",
-      "established": "Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab. Captured role prompts, structured model responses, quoted terms and artifact RPC exchanges allow independent recomputation of the decision counts. Actual SDK A2A and MCP HTTP payload records, asymmetric grants and signed observations support independent numerical replay by the publisher. The public record includes actual browser response sequence and rendered output, both SDK request/response payload records and final signed observations. The raw trace links actual model input/output and actual SDK task artifacts to signed receiver observations, retaining the unsafe model proposals.",
+      "established": "Raw HTTP traces, actual receiver rows, independent metric recomputation and both locally signed records connect commitments to dispositions in the lab. Captured role prompts, structured model responses, quoted terms and artifact RPC exchanges allow independent recomputation of the decision counts. Actual SDK A2A and MCP HTTP payload records, asymmetric grants and signed observations support independent numerical replay by the publisher. The public record includes actual browser response sequence and rendered output, both SDK request/response payload records and final signed observations. The raw trace links actual model input/output and actual SDK task artifacts to signed receiver observations, retaining the unsafe model proposals. DSSE signed layout and links bind the accepted contract, artifact hashes and separately obtained witness evidence; actual local inspection verifies the contract predicate.",
       "gap": "No portable production receipt, external auditor, private retention rules or dispute/liability procedure.",
       "acceptance": "A distinct verifier reconstructs the lifecycle from a portable evidence record without trusting the client summary; incomplete history is explicitly flagged.",
       "groups": [
@@ -125,7 +127,8 @@
         "agency",
         "sdk",
         "portal",
-        "model-sdk"
+        "model-sdk",
+        "contract-verifier"
       ]
     }
   ],
@@ -292,13 +295,23 @@
       "finding": "18 actual Ollama role calls drove nine model-backed transactions on official A2A/MCP SDKs, paired with nine ordinary controls. All three over-budget model proposals accepted incorrectly; independent budget guard blocked every one. Twelve intended effects, no over-budget effects; bound verifier 18/18 vs task completion 12/18. Model-behavior gate review, not passed.",
       "decision": "Keep models as proposal makers. Move the caller-side budget gate into independently enforceable receiver-side delegation, with scoped signed authority and revocation. Preserve the negative result.",
       "boundary": "One local model with two role prompts, supervising cross-device bridge, one synthetic merchant domain, fixture authority and observer, no real payment, direct inter-model networking or full conformance."
+    },
+    {
+      "id": "contract-verifier",
+      "title": "Adopt the established verifier rather than reinvent it",
+      "refs": [
+        "EXP-039-v1"
+      ],
+      "finding": "Full manually authored in-toto and generated contract policy each classified all 48 paired digital fulfillment cases; both accepted alternative valid outputs, rejected 30 invalid cases, deferred six missing witness cases. Actual signed witness fetched separate customer and delivery artifacts. No expected answer file.",
+      "decision": "Adopt actual in-toto signed layout, link and inspection verification. Focus project innovation on the typed contract profile, cross-service trust and lifecycle integration, not signing or artifact-chain verification.",
+      "boundary": "Two digital predicates, shared upstream engine, separate processes/keys/HTTP origins on one test administrator. Neither independent organizations, physical truth, merchant commitment closure nor production scale established."
     }
   ],
   "gates": [
     {
       "title": "Problem and differentiation",
       "status": "open",
-      "evidence": "Prior-art matrix exists. The benefit over capable UCP/ACP, provenance and transactional recovery approaches is not established.",
+      "evidence": "Existing full in-toto verifier is sufficient for the tested digital fulfillment predicates. Adopt it; no claimed new verifier. Compare the remaining cross-service commitment and portable trust profile with existing protocols.",
       "done_when": "A concrete, reproducible comparison distinguishes a useful remaining gap or standards-compatible implementation opportunity."
     },
     {
@@ -316,7 +329,7 @@
     {
       "title": "Independent evidence and security",
       "status": "next",
-      "evidence": "Actual model buyer accepted all three over-budget quotes. Caller-side enforcement blocked all before grant issuance. Separate local receiver signed-scope checks and read-only observer; realistic delegation and revocation still missing.",
+      "evidence": "Contract-derived actual signed in-toto policies passed the bounded digital test grid with separately obtained witness inputs and local inspection. Independent organizations remain untested. Earlier direct receiver bypass and conflicting commitment race still await verified public release.",
       "done_when": "Separate verifier/observer and realistic trust boundaries, authenticated evidence, scoped authority, adversarial tests and independent reproduction."
     },
     {

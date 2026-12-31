@@ -36,3 +36,10 @@ for(const c of modelSdk.cases){
  if(c.condition==='model-backed'&&c.case==='over-budget'){assert.match(frame(x,2).title,/budget guard refused/);assert.match(frame(x,4).body,/incorrect/);}
 }
 console.log('Model SDK replay: all 18 actual transactions retain the model budget failures.');
+const contract39=require('./experiments/EXP-039-v1/contract-trace.json');
+for(const c of contract39.cases){
+ const x={kind:'contract-verifier',domain:c.condition,scenario:c.case,contract:c.contract,artifact:c.observed_files['result.json'],witness:c.observed_files['verdict.json'],baseline:c.results['manual-in-toto-policy'].decision,candidate:c.results['contract-compiled-in-toto'].decision,reason:c.results['contract-compiled-in-toto'].reason,truth:['valid','alternate-valid'].includes(c.case)?'approve':c.case==='missing-witness'?'defer':'reject'};
+ for(let i=0;i<5;i++)assert.ok(frame(x,i).title);
+ assert.ok(outcome(x,x.candidate).correct);
+}
+console.log('Contract replay: 48 signed-artifact cases checked.');

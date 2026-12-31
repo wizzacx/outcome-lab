@@ -1,0 +1,38 @@
+{
+  "assumptions": "Buyer locally pins the accepted contract, owner and role keys and expiry. The contract compiler selects only a known predicate and trusted local inspection; untrusted artifacts do not provide executable verification logic. Input bytes are customer controlled, the witness obtains a delivered copy over a separate local origin, and the verifier checks current bytes. Actual result is evaluated against relational obligations and not compared to a preassigned output. Private keys are synthetic and not released. Missing witness evidence defers rather than silently approving.",
+  "date": "2026-12-31",
+  "design_commit": "8ded916f4807d9b0849271d4fcfdfc5ec0c4eb31",
+  "hypothesis": "The existing signed layout and inspection engine should suffice for supported digital predicates with separately obtained evidence. A restricted contract compiler should produce equivalent policies without inventing another verification mechanism.",
+  "id": "EXP-039",
+  "input_file": "fixtures.json",
+  "limitations": "Only bounded digital predicates on synthetic inputs are tested. Multiple acceptable results exist but properties must be specified in the agreed contract; no general semantic or physical truth is inferred. The witness and provider have distinct processes and signing keys and the witness retrieves artifacts outside the provider, but all run on one host under one administration. The witness can deliberately lie; an independently executed local predicate catches the tested lie because the customer has access to the required digital artifacts. Neither independent organizations, remote physical evidence, key revocation, legal enforcement, actual merchant settlement, general transport conformance nor scale is established. Both policies intentionally use the same upstream verification engine and inspection, so this is not independent implementation verification. The previous merchant commitment bypass and race experiment is not closed by this study.",
+  "method": "Freeze typed customer contracts and case conditions before execution. Actual in toto signed layout and link envelopes use distinct generated EdDSA role keys. The provider records an actual digital artifact. A separate witness process fetches customer source and delivered product from two loopback HTTP origins and evaluates the agreed relation independently of the inspection implementation. A verifier fetches the current bytes and runs the complete upstream verification engine against both a manually authored policy and a generated policy. The signed layout requires designated role links, artifact matches and a local trusted inspection of the agreed contract. Both policies share the execution and evidence. Test alternate valid outputs, authentic but incorrect results, a deliberately lying witness, changed delivered bytes, changed contract, absent witness and the wrong witness signer. No receiver database is queried.",
+  "next_hypothesis": "Retain the established in toto verifier and add a versioned contract evidence profile. Test the service side authorization boundary separately, then operate a witness and buyer verifier with independent trust administration and distinct merchant services. For noncomputable promises, evaluate attestation sources and explicit unknown outcomes rather than manufacturing truth.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can a competent established signed evidence verifier validate bounded service fulfillment from the agreed contract rather than a prewritten answer?",
+  "references": [
+    {
+      "title": "in-toto specification",
+      "url": "https://github.com/in-toto/specification/blob/master/in-toto-spec.md"
+    },
+    {
+      "title": "in-toto 3.1.0 verifier exact source",
+      "url": "https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py"
+    },
+    {
+      "title": "in-toto verification documentation",
+      "url": "https://in-toto.readthedocs.io/en/stable/command-line-tools/in-toto-verify.html"
+    },
+    {
+      "title": "in-toto layout creation example",
+      "url": "https://in-toto.readthedocs.io/en/stable/layout-creation-example.html"
+    }
+  ],
+  "related_work": "The in toto specification and maintained implementation already authenticate roles, artifact chains and signed owner policies, and run client side inspections. The library warns but does not decisively enforce declared functionary commands, so the test uses explicit trusted inspection and artifact rules. The manual baseline exercises the full existing implementation; the candidate uses the same implementation with an automatically derived restricted layout. Equal success supports reuse, not superiority or novelty.",
+  "revision": 1,
+  "run_command": "python -m pip install -r contract-requirements.txt; python run.py --implementation . --output NEW_DIR",
+  "source_commit": "8ded916f4807d9b0849271d4fcfdfc5ec0c4eb31",
+  "source_file": "run.py",
+  "source_license": "Original project software Apache-2.0 to the extent held by Mayank Badole; in-toto Apache-2.0 and separate dependencies under their upstream terms; no upstream source or keys bundled. Research narrative and non-code evidence remain reserved where applicable.",
+  "title": "Contract derived digital fulfillment with the existing in toto verifier"
+}
