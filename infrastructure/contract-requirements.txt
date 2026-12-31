@@ -1,0 +1,10 @@
+attrs==26.2.0
+cffi==2.1.1
+cryptography==50.0.0
+in-toto==3.1.0
+iso8601==2.1.0
+pathspec==1.1.1
+pycparser==3.12
+python-dateutil==4.0.0
+securesystemslib==1.6.0
+tzdata==2026.6
