@@ -1,0 +1,26 @@
+{
+  "baseline": "manual",
+  "candidate": "profile",
+  "conditions": [
+    "reservation"
+  ],
+  "deterministic": true,
+  "gate": {
+    "condition": "reservation",
+    "max_deferrals": 12,
+    "max_false_approvals": 0,
+    "max_false_rejections": 0,
+    "min_correct": 22,
+    "policy": "profile"
+  },
+  "generator": "python research-design/EXP-043-v1/run.py --output NEW_DIR",
+  "inputs": "Matched constructed grid of semantic and resource cases per profile; repeat identifiers not random sampling; additional paired concurrent distinct transaction attempts. Actual separate RDF, SQLite and PostgreSQL stores, signed HTTP interaction and source observations.",
+  "model_settings": "No AI inference; rdflib 7.1.4, pyshacl 0.30.1, PostgreSQL 16.2 with built-in GiST range exclusion, PyJWT 2.15.1, RFC 8785 implementation 0.1.4.",
+  "repeats": 3,
+  "seeds": [
+    4301,
+    4302,
+    4303
+  ],
+  "uncertainty_method": "Paired deterministic constructed examples; actual contention scheduling and race winner vary. No population estimate or proof of semantic equivalence beyond this bounded domain."
+}

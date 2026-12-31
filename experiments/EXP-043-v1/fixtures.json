@@ -1,0 +1,33 @@
+{
+  "cases": [
+    "equivalent",
+    "adjacent",
+    "other-resource",
+    "retry",
+    "overlap",
+    "tentative",
+    "pickup-intent",
+    "unknown-profile",
+    "missing-field",
+    "duplicate-field",
+    "currency",
+    "minor-unit",
+    "resource",
+    "interval",
+    "naive-time",
+    "tampered-mapping",
+    "missing-merchant",
+    "wrong-receipt",
+    "over-budget",
+    "missing-observation",
+    "false-pickup",
+    "tampered-observation"
+  ],
+  "domain": "reservation",
+  "repeat_ids": [
+    1,
+    2,
+    3
+  ],
+  "separate_concurrent_pairs_per_style": 3
+}

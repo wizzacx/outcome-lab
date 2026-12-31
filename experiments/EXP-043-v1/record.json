@@ -1,0 +1,54 @@
+{
+  "assumptions": "A trusted local mapping digest identifies the approved version and exact supported vocabulary. Buyer record and seller graph describe an explicit bounded reservation. Resource scheduler is authoritative for booking state, but not physical possession. Synthetic role keys and loopback transport do not constitute production trust.",
+  "date": "2026-12-31",
+  "design_commit": "5e564d53d4b49382bd1090c1bd24975160d826e5",
+  "hypothesis": "Explicit adapters and a pinned declarative mapping should agree on exact transaction meaning when compatible and hold ambiguous or incompatible terms before work. Existing resource constraints should prevent overlapping bookings regardless of representation.",
+  "id": "EXP-043",
+  "input_file": "fixtures.json",
+  "limitations": "Both adapters share the same resource and authorization implementation under one host administrator. Distinct local representations and keys are not independently administered organizations. Only a bounded synthetic reservation, approved vocabularies, exact compatibility and controlled faults were tested. Resource owner readback is evidence of a digital booking in its own system, not independent proof of physical pickup. No real money, sales, external payment, general ontology negotiation, revocation or actual process interruption. Decision correctness measures dispositions under designed conditions, not a reliability percentage for the world.",
+  "method": "Persist relational buyer requests separately from seller RDF graphs; validate closed graph shapes with an existing validator and buyer JSON Schema. Compare independently authored direct field mapping to pinned exact vocabulary mapping, normalize amounts and time intervals and compare requested meanings. If matched, issue bounded signed authority and persist signed merchant acceptance. Actual resource owner HTTP process independently verifies both proofs and uses PostgreSQL half-open range exclusion before a durable reservation. Independent local retrieval of signed resource confirmation checks the exact contract and merchant receipt; distinguish reservation from pickup. Record actual SQL conflicts, retries, semantic holds, signed evidence and separate concurrent distinct transaction pairs.",
+  "next_hypothesis": "Compare independent operator implementations and real integration burden, typed vocabulary revisions, revocation and actual interruptions, external pickup or service delivery evidence. Adopt existing interoperability profiles if they cover the same function.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can two local business representations independently negotiate a timed equipment reservation without adopting the same internal ontology? Does a versioned semantic boundary outperform a competent existing direct adapter?",
+  "references": [
+    {
+      "title": "SHACL Recommendation",
+      "url": "https://www.w3.org/TR/shacl/"
+    },
+    {
+      "title": "SKOS Reference",
+      "url": "https://www.w3.org/TR/skos-reference/"
+    },
+    {
+      "title": "Web of Things Thing Description",
+      "url": "https://www.w3.org/TR/wot-thing-description11/"
+    },
+    {
+      "title": "OWL-S semantic web services",
+      "url": "https://www.w3.org/submissions/OWL-S/"
+    },
+    {
+      "title": "PostgreSQL range types",
+      "url": "https://www.postgresql.org/docs/16/rangetypes.html"
+    },
+    {
+      "title": "iCalendar standard",
+      "url": "https://www.rfc-editor.org/rfc/rfc5545.html"
+    },
+    {
+      "title": "Rich Authorization Requests",
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.html"
+    },
+    {
+      "title": "JSON Canonicalization Scheme",
+      "url": "https://www.rfc-editor.org/rfc/rfc8785.html"
+    }
+  ],
+  "related_work": "RDF, SHACL and SKOS support interoperable graph representations, shape validation and concept mappings. These do not independently grant authority or prove real-world work. Internet calendaring uses half-open event ends and PostgreSQL range exclusion enforces non-overlap. Existing rich authorization requests, canonical encoding and signed commitment controls are reused.",
+  "revision": 1,
+  "run_command": "python -m pip install -r research-design/EXP-043-v1/requirements.txt; python research-design/EXP-043-v1/run.py --output NEW_DIR; python research-design/EXP-043-v1/audit.py NEW_DIR/trace.json",
+  "source_commit": "5e564d53d4b49382bd1090c1bd24975160d826e5",
+  "source_file": "run.py",
+  "source_license": "Original project code Apache-2.0; dependencies under upstream terms. Only synthetic public keys and test tokens; no private credentials.",
+  "title": "Cross-vocabulary semantic agreement and resource reservation"
+}

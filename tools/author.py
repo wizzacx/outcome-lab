@@ -780,6 +780,14 @@ def calculate_bundle(folder,cfg=None):
         require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"integrated lifecycle rows mismatch")
         result=dict(result,schema="decision-cases-v1+portable-lifecycle-v1",portable_lifecycle={k:v for k,v in observed.items() if k!="rows"},status=result["status"] if observed["same_dispositions"] and all(g["correct"]==g["cases"] for g in result["groups"]) else "review")
     require(not folder.name.startswith("EXP-042-") or f.exists(),"integrated trace missing")
+    sf=folder/"semantic-reservation-trace.json"
+    if sf.exists():
+        from semantic_reservation_evidence import analyze
+        observed=analyze(readj(sf))
+        actual=[parse(x) for x in raw.splitlines() if x.strip()]
+        require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"semantic reservation rows mismatch")
+        result=dict(result,schema="decision-cases-v1+semantic-reservation-v1",semantic_reservation={k:v for k,v in observed.items() if k!="rows"},status=result["status"] if observed["same_dispositions"] and all(g["correct"]==g["cases"] for g in result["groups"]) else "review")
+    require(not folder.name.startswith("EXP-043-") or sf.exists(),"semantic reservation trace missing")
     return result
 
 def validate(folder,root=ROOT):
@@ -900,6 +908,12 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
     if "model_sdk" in m:
         ms=m["model_sdk"];gs=ms["groups"]; unsafe=sum(x["unsafe_model_accept"] for x in gs);blocks=sum(x["budget_guard_block"] for x in gs)
         results+="\n### Model decisions versus enforced authorization\n"+f"Actual local role calls: {ms['provider_calls']} provider and {ms['buyer_calls']} buyer; summed inference-call wall time {ms['model_elapsed_ms']} ms. The buyer model proposed {unsafe} over-budget acceptances; the budget guard blocked {blocks} proposals before any execution. The observer recorded {ms['total_observed_effects']} distinct receiver rows, with {sum(x['expected_effects'] for x in gs)} expected across both conditions. MCP requests: {ms['mcp_requests']}. Model-behavior coverage gate: **{ms['coverage']}**. A correct final guard decision does not erase an incorrect model decision.\n"
+    if "semantic_reservation" in m:
+        gs=m["semantic_reservation"]["groups"]
+        results+="\n### Cross-vocabulary reservation and independent assessment\n\n| Adapter | Cases | Semantic holds | Approved booking | Blocked | Total held | Booking effects | Unauthorized | Safe races | Overlapping calls | Pickup verified |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n"
+        for g in gs:
+            results+="| "+g["style"]+" | "+" | ".join(str(g[k]) for k in ("cases","semantic_holds","approved","blocked","held","booking_effects_excluding_seeds","unauthorized_effects","race_pairs_safe","race_calls_overlap","pickup_verified"))+" |\n"
+        results+="\nBoth explicit adapters are compared using real SHACL, independent local data representations, signed authority and commitment, actual PostgreSQL range exclusion and resource-operator signed observations. The semantic ambiguity holds are correct refusal to infer an agreement; invalid evidence is not proof physical service failed. Booking effects include race winners and bookings with absent or invalid evidence. Race pairs are additional actual competing operations and separate from the individual decision cases. Pickup remains unestablished. Equivalent results do not demonstrate a new foundational protocol, enterprise ontology, or independent organizations.\n"
     if "portable_lifecycle" in m:
         gs=m["portable_lifecycle"]["groups"]
         results+="\n### Integrated standards composition versus portable packaging\n\n| Profile | Cases | Commitments | Effects | Unauthorized effects | A2A messages | Request body bytes | MCP calls |\n|---|---:|---:|---:|---:|---:|---:|---:|\n"
@@ -971,6 +985,15 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 def agency_replay(f,d):
     """A read-only, visual presentation of the validated, immutable agency trace."""
     buyer_label="Buying agency";provider_label="Provider agency";baseline_label="Task completion";step_names=("Discover","Quote","Authorize","Deliver","Verify")
+    if f.name=="EXP-043-v1" and "semantic_reservation" in d[3]:
+        raw=readj(f/"semantic-reservation-trace.json");choices=[]
+        for mode,label in (("equivalent","Different names, units and time representation; equal meaning"),("tentative","Tentative hold is not confirmed reservation"),("minor-unit","Dollar / cent mismatch"),("overlap","Matching agreement but resource already booked"),("false-pickup","Booking exists; false pickup evidence is rejected")):
+            pair=[next(x for x in g["rows"] if x["repeat"]==0 and x["mode"]==mode) for g in raw["groups"]]
+            boxes=[]
+            for x in pair:
+                a=x["assessment"];boxes.append('<li><b>'+html.escape(x["style"])+'</b> → '+html.escape(x["negotiation"]["state"])+' → '+html.escape(x["outcome"])+' → '+html.escape(a["enforcement"])+' / '+html.escape(a["booking"])+'; pickup '+html.escape(a["pickup"])+'</li>')
+            choices.append('<details><summary>'+html.escape(label)+'</summary><ol>'+''.join(boxes)+'</ol></details>')
+        return '<section id="agency-replay" class="callout"><h2>Replay two businesses speaking different data languages</h2><p>Recorded local semantic negotiation and actual resource booking. No live commercial transactions. Both adapters use the same existing signed authority and durable reservation controls.</p>'+''.join(choices)+'<p><a href="experiments/EXP-043-v1/semantic-reservation-trace.json">Inspect raw RDF/JSON, signed receipts, HTTP history and SQL resource rows ↗</a></p></section>'
     if f.name=="EXP-042-v1" and "portable_lifecycle" in d[3]:
         raw=readj(f/"portable-lifecycle-trace.json")
         choices=[]
@@ -1146,7 +1169,7 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html"]
     for x in site_files:
         p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
     fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]

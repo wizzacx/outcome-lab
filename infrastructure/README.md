@@ -190,3 +190,8 @@ Use a new output directory for every run. Reproduction erratum: the frozen EXP-0
 ## Integrated portable digital lifecycle (EXP-042)
 
 `portable_lifecycle.py` composes actual A2A and MCP SDK services with JCS contract identity, RAR-shaped signed authority, a separately keyed merchant's durable commitment proof and an atomic receiver effect, plus contract-derived in-toto evidence. A separate witness fetches the buyer's source and delivered bytes outside the receiver ledger. Compare direct named fields against a versioned wrapper using exactly the same strong controls. The matched local study found no correctness benefit for the wrapper; see [reproduction and independent client smoke](../research-design/EXP-042-v1/README.md). Both digital predicates are local synthetic; do not expose test fault controls or claim full standards conformance. No real reservation, external operator or production trust is demonstrated.
+
+
+## Semantic transaction boundary (EXP-043)
+
+`semantic_boundary.py` compares a manually authored direct adapter against a version-pinned SKOS-style exact mapping, both using ordinary buyer JSON Schema, actual RDF and SHACL. No unknown or close match grants permission; explicit units, time zone and promise must agree. `reservation_resource.py` independently enforces authority and merchant proof before an actual PostgreSQL booking; its separate signed confirmation attests only resource reservation, never physical pickup. Scope remains local synthetic: do not expose trust-authenticated disposable database or test endpoints publicly. [Reproduce the cross-vocabulary reservation](../research-design/EXP-043-v1/README.md).

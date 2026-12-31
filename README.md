@@ -20,6 +20,12 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 [**Prior-art fit-gap findings**](https://wizzacx.github.io/outcome-lab/update-standards-2026-12-31.html) · [Independent operator test kit](research-design/EXP-041-v1/README.md)
 
+[**Research update: independent ontologies, shared transaction meaning**](https://wizzacx.github.io/outcome-lab/update-semantics-2026-12-31.html)
+
+## Cross-vocabulary reservation (EXP-043)
+
+A buyer with an ordinary relational/JSON model and a seller with a separate RDF graph can negotiate exact time-bound reservation terms without sharing their entire internal ontology. Both a competent explicit mapping and the pinned declarative profile passed the bounded test. Ambiguous/unmapped meanings held before execution; real PostgreSQL enforced contention across distinct transaction IDs. Booking confirmation does not prove equipment pickup. [Case study](case-studies/EXP-043-v1/index.md) · [Runnable independent checks](research-design/EXP-043-v1/README.md).
+
 ## Integrated standards-backed lifecycle (EXP-042)
 
 The new bounded local study compares a strong direct composition using actual A2A/MCP, RAR-shaped authority, JCS, durable merchant/receiver commitment and full in-toto verification with a portable envelope over the same controls. Both reach equivalent outcomes. The wrapper adds bytes rather than a demonstrated capability. [Case study](case-studies/EXP-042-v1/index.md) · [Run it yourself](research-design/EXP-042-v1/README.md).

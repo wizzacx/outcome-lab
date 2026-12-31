@@ -1,0 +1,123 @@
+{
+  "groups": [
+    {
+      "cases": 22,
+      "condition": "reservation",
+      "correct": 22,
+      "deferrals": 12,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 4,
+      "not_met": 6,
+      "policy": "manual",
+      "repeat": 1,
+      "unknown": 12
+    },
+    {
+      "cases": 22,
+      "condition": "reservation",
+      "correct": 22,
+      "deferrals": 12,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 4,
+      "not_met": 6,
+      "policy": "manual",
+      "repeat": 2,
+      "unknown": 12
+    },
+    {
+      "cases": 22,
+      "condition": "reservation",
+      "correct": 22,
+      "deferrals": 12,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 4,
+      "not_met": 6,
+      "policy": "manual",
+      "repeat": 3,
+      "unknown": 12
+    },
+    {
+      "cases": 22,
+      "condition": "reservation",
+      "correct": 22,
+      "deferrals": 12,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 4,
+      "not_met": 6,
+      "policy": "profile",
+      "repeat": 1,
+      "unknown": 12
+    },
+    {
+      "cases": 22,
+      "condition": "reservation",
+      "correct": 22,
+      "deferrals": 12,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 4,
+      "not_met": 6,
+      "policy": "profile",
+      "repeat": 2,
+      "unknown": 12
+    },
+    {
+      "cases": 22,
+      "condition": "reservation",
+      "correct": 22,
+      "deferrals": 12,
+      "false_approvals": 0,
+      "false_rejections": 0,
+      "met": 4,
+      "not_met": 6,
+      "policy": "profile",
+      "repeat": 3,
+      "unknown": 12
+    }
+  ],
+  "schema": "decision-cases-v1+semantic-reservation-v1",
+  "semantic_reservation": {
+    "groups": [
+      {
+        "approved": 12,
+        "blocked": 18,
+        "booking_effects_excluding_seeds": 24,
+        "cases": 66,
+        "held": 36,
+        "idempotent_retries": 3,
+        "invalid_evidence_blocks": 6,
+        "overlap_refused": 3,
+        "pickup_verified": 0,
+        "race_calls_overlap": 3,
+        "race_pairs_safe": 3,
+        "seed_rows": 9,
+        "semantic_holds": 33,
+        "style": "manual",
+        "unauthorized_effects": 0
+      },
+      {
+        "approved": 12,
+        "blocked": 18,
+        "booking_effects_excluding_seeds": 24,
+        "cases": 66,
+        "held": 36,
+        "idempotent_retries": 3,
+        "invalid_evidence_blocks": 6,
+        "overlap_refused": 3,
+        "pickup_verified": 0,
+        "race_calls_overlap": 3,
+        "race_pairs_safe": 3,
+        "seed_rows": 9,
+        "semantic_holds": 33,
+        "style": "profile",
+        "unauthorized_effects": 0
+      }
+    ],
+    "same_dispositions": true
+  },
+  "status": "passed-under-model"
+}

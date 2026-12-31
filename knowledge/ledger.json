@@ -542,6 +542,146 @@
       "claim": "Coverage measures factor combinations, not merely test count.",
       "impact": "Report feasible pairwise coverage of frozen authorization grid plus mandatory attacks.",
       "boundary": "No probabilistic reliability inference."
+    },
+    {
+      "id": "shacl",
+      "revision": "W3C Recommendation",
+      "url": "https://www.w3.org/TR/shacl/",
+      "sha256": null,
+      "bytes": null,
+      "title": "Shapes Constraint Language",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "Core validation and closed shapes",
+      "claim": "Validate graph structure and cardinality.",
+      "impact": "Used actual pySHACL to reject incomplete or duplicate RDF fields.",
+      "boundary": "Shape validity does not establish authorization or truth."
+    },
+    {
+      "id": "skos",
+      "revision": "W3C Recommendation",
+      "url": "https://www.w3.org/TR/skos-reference/",
+      "sha256": null,
+      "bytes": null,
+      "title": "SKOS Mapping Properties",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "Section 10 mapping relationships",
+      "claim": "Exact, close, broader and narrower mapping relationships distinguish different alignment types.",
+      "impact": "Pin approved exact local mapping; closeMatch never grants authority.",
+      "boundary": "Concept links do not establish business equivalence by themselves."
+    },
+    {
+      "id": "owl-s",
+      "revision": "2004 W3C submission",
+      "url": "https://www.w3.org/submissions/OWL-S/",
+      "sha256": null,
+      "bytes": null,
+      "title": "OWL-S Semantic Markup for Web Services",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "Service profile, process model and grounding",
+      "claim": "Prior art expresses semantic service discovery and invocation.",
+      "impact": "Compare actual service interface and contract semantics; no novelty claim for describing services.",
+      "boundary": "Document review, not an implementation test."
+    },
+    {
+      "id": "wot-td",
+      "revision": "W3C Recommendation",
+      "url": "https://www.w3.org/TR/wot-thing-description11/",
+      "sha256": null,
+      "bytes": null,
+      "title": "Web of Things Thing Description 1.1",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "Properties, actions, events, forms and semantic annotations",
+      "claim": "Machine-readable affordances and protocol bindings.",
+      "impact": "Compare thin public service interface independent of private enterprise model.",
+      "boundary": "Document review, not full TD implementation."
+    },
+    {
+      "id": "rdf-canon",
+      "revision": "RDFC-1.0",
+      "url": "https://www.w3.org/TR/rdf-canon/",
+      "sha256": null,
+      "bytes": null,
+      "title": "RDF Dataset Canonicalization",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "Dataset isomorphism and canonical quads",
+      "claim": "Graph canonicalization does not infer equivalence of different vocabularies.",
+      "impact": "Keep canonical agreement encoding distinct from semantic alignment.",
+      "boundary": "Document review; current mapping hashes exact source bytes."
+    },
+    {
+      "id": "postgres-range",
+      "revision": "PostgreSQL 16",
+      "url": "https://www.postgresql.org/docs/16/rangetypes.html",
+      "sha256": null,
+      "bytes": null,
+      "title": "PostgreSQL Range Types",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "Constraints on ranges",
+      "claim": "GiST exclusion prevents overlapping range pairs.",
+      "impact": "Actual PostgreSQL enforces resource interval uniqueness across transaction IDs.",
+      "boundary": "Bounded local resource store; does not establish fulfillment or custody."
+    },
+    {
+      "id": "icalendar",
+      "revision": "RFC 5545",
+      "url": "https://www.rfc-editor.org/rfc/rfc5545.html",
+      "sha256": null,
+      "bytes": null,
+      "title": "iCalendar",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "VEVENT DTSTART and non-inclusive DTEND",
+      "claim": "Half-open interval semantics support interoperable scheduling.",
+      "impact": "Normalize explicit time zones and half-open reservation bounds.",
+      "boundary": "No full iCalendar or CalDAV implementation."
+    },
+    {
+      "id": "owl-open-world",
+      "revision": "W3C Recommendation",
+      "url": "https://www.w3.org/TR/owl2-primer/",
+      "sha256": null,
+      "bytes": null,
+      "title": "OWL 2 Primer",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "Open-world assumption",
+      "claim": "Missing fact can be unknown rather than false.",
+      "impact": "Missing transactional meaning blocks or holds effect independently of ontology inference.",
+      "boundary": "No OWL reasoning engine exercised in this study."
+    },
+    {
+      "id": "rdflib",
+      "revision": "7.1.4 installed",
+      "url": "https://github.com/RDFLib/rdflib",
+      "sha256": null,
+      "bytes": null,
+      "title": "RDFLib",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "Graph parse, RDF terms",
+      "claim": "Actual RDF graph parsing used for seller local representation.",
+      "impact": "No need to mandate common private schema.",
+      "boundary": "Local RDF fixture graph only."
+    },
+    {
+      "id": "pyshacl",
+      "revision": "0.30.1 installed",
+      "url": "https://github.com/RDFLib/pySHACL",
+      "sha256": null,
+      "bytes": null,
+      "title": "pySHACL",
+      "reviewed": "2026-12-31",
+      "depth": "primary standard or implementation inspected; actual use where specified",
+      "locator": "SHACL validate closed graph",
+      "claim": "Actual upstream validator checked controlled graph shapes.",
+      "impact": "Reuse tested shape validator before semantic agreement.",
+      "boundary": "No general SHACL conformance claim."
     }
   ],
   "hypotheses": [
@@ -1313,6 +1453,81 @@
         }
       ],
       "boundary": "Same service/verification engines, matched actual local SDK exchanges and separate witness HTTP sources. Not independent organizations or physical fulfillment."
+    },
+    {
+      "study": "EXP-043-v1",
+      "claim": "Both explicit and declarative adapters correctly classified all sixty-six matched reservation dispositions; each held thirty-three semantic mismatches, produced twenty-four nonseed durable bookings including three concurrent pair winners, and no unauthorized effects or pickup verification.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "manual"
+          },
+          "count": 3,
+          "equals": {
+            "cases": 22,
+            "correct": 22,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 12
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "profile"
+          },
+          "count": 3,
+          "equals": {
+            "cases": 22,
+            "correct": 22,
+            "false_approvals": 0,
+            "false_rejections": 0,
+            "deferrals": 12
+          }
+        },
+        {
+          "path": [
+            "semantic_reservation",
+            "groups"
+          ],
+          "where": {
+            "style": "manual"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 66,
+            "semantic_holds": 33,
+            "booking_effects_excluding_seeds": 24,
+            "unauthorized_effects": 0,
+            "race_pairs_safe": 3,
+            "pickup_verified": 0
+          }
+        },
+        {
+          "path": [
+            "semantic_reservation",
+            "groups"
+          ],
+          "where": {
+            "style": "profile"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 66,
+            "semantic_holds": 33,
+            "booking_effects_excluding_seeds": 24,
+            "unauthorized_effects": 0,
+            "race_pairs_safe": 3,
+            "pickup_verified": 0
+          }
+        }
+      ],
+      "boundary": "One local scheduler and common administrator. Actual RDF/SHACL and relational representations; pinned mappings, not universal semantic inference. Resource booking readback, not physical evidence."
     }
   ]
 }

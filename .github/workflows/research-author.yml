@@ -26,7 +26,7 @@ jobs:
       - name: Install pinned free SDK dependencies
         run: |
           python3 -m venv "$RUNNER_TEMP/outcome-sdk"
-          "$RUNNER_TEMP/outcome-sdk/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r infrastructure/sdk-requirements.txt rfc8785==0.1.4
+          "$RUNNER_TEMP/outcome-sdk/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r infrastructure/sdk-requirements.txt rfc8785==0.1.4 rdflib==7.1.4 pyshacl==0.30.1
       - name: Test the hard evidence gate
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" -m unittest discover -s tests -v
@@ -85,6 +85,7 @@ jobs:
           "$RUNNER_TEMP/outcome-contract/bin/python" research-design/EXP-041-v1/assessment/run.py --trace "$RUNNER_TEMP/contract-results/contract-trace.json" --output "$RUNNER_TEMP/assessment-check"
           "$RUNNER_TEMP/outcome-contract/bin/python" research-design/EXP-041-v1/assessment/check.py "$RUNNER_TEMP/assessment-check"
           python tools/standards_gap.py --check
+          python tools/semantic_update.py --check
       - name: Re-run integrated portable lifecycle and full independent artifact assessment
         run: |
           python3 -m venv "$RUNNER_TEMP/outcome-integrated"
@@ -92,6 +93,12 @@ jobs:
           "$RUNNER_TEMP/outcome-integrated/bin/python" research-design/EXP-042-v1/run.py --output "$RUNNER_TEMP/integrated-results"
           "$RUNNER_TEMP/outcome-integrated/bin/python" research-design/EXP-042-v1/audit.py "$RUNNER_TEMP/integrated-results/trace.json"
           "$RUNNER_TEMP/outcome-integrated/bin/python" research-design/EXP-042-v1/peer_smoke.py "$RUNNER_TEMP/peer-smoke.json"
+      - name: Re-run semantic boundary and actual PostgreSQL reservation contention
+        run: |
+          python3 -m venv "$RUNNER_TEMP/outcome-semantics"
+          "$RUNNER_TEMP/outcome-semantics/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r research-design/EXP-043-v1/requirements.txt
+          "$RUNNER_TEMP/outcome-semantics/bin/python" research-design/EXP-043-v1/run.py --output "$RUNNER_TEMP/semantic-results"
+          "$RUNNER_TEMP/outcome-semantics/bin/python" research-design/EXP-043-v1/audit.py "$RUNNER_TEMP/semantic-results/trace.json"
       - name: Validate historical and new research
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check
@@ -113,7 +120,7 @@ jobs:
       - name: Install pinned evidence verification dependency
         run: |
           python3 -m venv "$RUNNER_TEMP/outcome-author"
-          "$RUNNER_TEMP/outcome-author/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: cryptography==50.0.0 rfc8785==0.1.4
+          "$RUNNER_TEMP/outcome-author/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: cryptography==50.0.0 rfc8785==0.1.4 rdflib==7.1.4 pyshacl==0.30.1
       - name: Generate only from validated artifacts
         run: |
           "$RUNNER_TEMP/outcome-author/bin/python" tools/author.py --publish

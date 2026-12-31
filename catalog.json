@@ -418,5 +418,17 @@
     "source_release": "EXP-042-v1",
     "summary": "Primary candidate correct decisions: 12–12/12 per repeat. Gate: passed-under-model.",
     "title": "Integrated digital lifecycle using existing standards and a portable envelope"
+  },
+  {
+    "html": "EXP-043-v1.html",
+    "id": "EXP-043",
+    "limitations": "Both adapters share the same resource and authorization implementation under one host administrator. Distinct local representations and keys are not independently administered organizations. Only a bounded synthetic reservation, approved vocabularies, exact compatibility and controlled faults were tested. Resource owner readback is evidence of a digital booking in its own system, not independent proof of physical pickup. No real money, sales, external payment, general ontology negotiation, revocation or actual process interruption. Decision correctness measures dispositions under designed conditions, not a reliability percentage for the world.",
+    "next": "Compare independent operator implementations and real integration burden, typed vocabulary revisions, revocation and actual interruptions, external pickup or service delivery evidence. Adopt existing interoperability profiles if they cover the same function.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-043-v1/",
+    "revision": 1,
+    "source_release": "EXP-043-v1",
+    "summary": "Primary candidate correct decisions: 22–22/22 per repeat. Gate: passed-under-model.",
+    "title": "Cross-vocabulary semantic agreement and resource reservation"
   }
 ]
