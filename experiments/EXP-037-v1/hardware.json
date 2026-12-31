@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64 SDK host; arm64 Ollama host",
+  "compute_cost": "Free local installed model and hosted sandbox; wall time includes waiting for cross-device handoff, no paid API or payment",
+  "cpu": "AMD EPYC 9V74 80-Core Processor SDK host; Ollama host arm64 (chip not re-queried in this run)",
+  "elapsed_ms": 39165,
+  "log_provenance": "SDK HTTP hooks and receiver observer signed actual ledger. Local model API content and response timing/token metadata, role prompts, model digest and runtime captured on Mac. CPU/memory read on SDK host; model host architecture/OS captured in each batch.",
+  "memory": "10206448 kB SDK host; model-host memory not re-queried",
+  "model": "qwen3.5:4b digest 7f3251fa6878a78a606bcb3c074283306e5ad2ea411a7774a9dd98a4bc7f2d13 (same model, two isolated role prompts)",
+  "os": "Linux 6.18.64 SDK host; Darwin 27.2.0 Ollama host",
+  "runtime": "Python 3.12.16 SDK host; a2a-sdk 1.4.1, cryptography 50.0.0, httpx 0.28.1, jsonschema 4.26.0, mcp 2.4.1, uvicorn 0.52.1; Ollama 0.40.26 and Python 3.15.2 model host"
+}

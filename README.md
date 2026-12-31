@@ -14,7 +14,7 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 </div>
 
-> **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. A real local merchant website button and two separately implemented official SDK clients now exercise the same invoice service. Combining the model roles with that SDK path remains a next milestone. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
+> **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. A real local merchant website button and two separately implemented official SDK clients now exercise the same invoice service. The two local model roles now also drive that SDK path; their over-budget mistakes show why independent authorization is necessary. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
 
 ## See it catch something
 
@@ -60,6 +60,7 @@ flowchart LR
 
 | Measured result | What it tells us | Evidence |
 | --- | --- | --- |
+| 18/18 vs 12/18 (model behavior: review) | Actual Ollama roles and official SDK control; all three unsafe model budget acceptances blocked, twelve intended effects. | [EXP-037](case-studies/EXP-037-v1/index.md) |
 | 18/18 vs 6/18 | Real merchant website discovery using official Python and TypeScript A2A SDKs; three real Chromium button journeys, 21 unique effects. | [EXP-036](case-studies/EXP-036-v1/index.md) |
 | 8/8 vs 6/8 | Actual official agency and tool SDKs, signed scoped grants, separately signed receiver observations and durable retry; each domain/repeat recorded five intended effects. | [EXP-035](case-studies/EXP-035-v1/index.md) |
 | 9/9 vs 6/9 | Two local model-backed agencies transacted a real synthetic data service; checking accepted terms and content rejected all three incomplete completed tasks. | [EXP-034](case-studies/EXP-034-v1/index.md) |
@@ -134,7 +135,7 @@ The candidate gap is **independently assessed fulfillment tied to an exact accep
 
 ## Research and contribution
 
-The loopback exchange and official SDK adapter now work. The merchant discovery button and two independent SDK implementations have now been tested on one local service. Next: combine the two local model roles with that transport, strengthen portable trust and authorization, test distinct independently operated service origins, and measure real interruptions, recovery and integration effort.
+The loopback exchange and official SDK adapter now work. The real merchant portal now supports ordinary software and two actual model-backed roles. Next: independently enforce delegated budgets at the receiver (not just the buyer harness), strengthen portable trust and revocation, test distinct service origins, and measure real interruptions, recovery and integration effort.
 
 [Full executive guide](docs/EXECUTIVE_OVERVIEW.md) · [Research decisions](RESEARCH_DECISIONS.md) · [Research index](RESEARCH_INDEX.md) · [Contribution guide](CONTRIBUTING.md) · [Security boundaries](SECURITY.md) · [Download research record](research-archive.zip)
 

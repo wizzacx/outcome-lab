@@ -51,6 +51,8 @@ jobs:
           npm ci --prefix infrastructure/merchant-web
           "$RUNNER_TEMP/outcome-sdk/bin/python" research-design/EXP-036-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/portal-results"
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/portal_regression.py "$RUNNER_TEMP/portal-results"
+      - name: Re-run SDK transport with recorded local role decisions
+        run: '"$RUNNER_TEMP/outcome-sdk/bin/python" tools/model_sdk_regression.py'
       - name: Validate historical and new research
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check

@@ -67,3 +67,16 @@ open loopback fixture issuer are deliberately synthetic; neither establishes
 production authorization or delegation. Discovery, task completion, artifact
 extraction and verification are separately recorded. The public Pages replay
 does not claim to provide a live service endpoint.
+
+### Models propose; authorization is enforced (EXP-037)
+
+Optional model decisions may determine whether the provider offers a supported
+service and whether the buyer proposes acceptance. Neither decision alone
+authorizes an effect. The actual quote remains bound to a fixed service, input
+digest, transaction and price. The test harness enforces the configured buyer
+budget before requesting a scoped grant; the receiver checks exact signed
+scope. Three over-budget model proposals were blocked before a grant was issued.
+This guard is currently enforced by the supervising buyer, not a portable
+receiver-verifiable user delegation. The next security milestone is to move
+that independent bound to the service-side authorization contract and test a
+client that deliberately bypasses the buyer guard.

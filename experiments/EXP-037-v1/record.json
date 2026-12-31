@@ -1,0 +1,34 @@
+{
+  "assumptions": "The fixed schema and exact expected invalid invoice report are the oracle. Provider and buyer requests use opaque transaction identifiers and do not reveal the change fault. The local model output is advisory only; the buyer harness enforces budget and the receiver enforces an exact signed grant. The observer public key is pinned by the harness. The receiver ledger is authoritative only for this synthetic fixture. Model calls and SDK exchanges execute on different computers; the supervisor transfers only synthetic structured messages.",
+  "date": "2026-12-30",
+  "design_commit": "4d782e2ecf87840a5af1422bddade0068b4c0fcf",
+  "hypothesis": "The model roles can propose a supported service and respect a fixed budget, while an independent authorization and evidence layer can prevent unauthorized effects and reject changed results. A deterministic control should exercise the same service and verification contract.",
+  "id": "EXP-037",
+  "input_file": "fixtures.json",
+  "limitations": "Both local roles used the same installed model and separate prompts, not independently administered agents or independent model families. Model decisions were bridged by a supervising harness between the Mac and the local cloud merchant, not direct model to model networking. The model buyer made unsafe over budget proposals; the fixed deterministic guard prevented execution and the model behavior gate remains under review. The grant is a synthetic fixture authorization, not actual user consent. The observer reads the same local receiver ledger under common test administration. Only one synthetic domain and narrow adversarial case grid are tested. There is no external identity, full conformance, actual payment, independent replication, production scale or proven real world safety.",
+  "method": "Run the provider role through the installed local Ollama model, use its actual structured decisions in the official agent SDK merchant quote handler, and capture the returned quote tasks from the live cloud loopback merchant. Bridge only the actual synthetic quote and budget back to the local buyer model; wait for its structured decision before resuming the same running merchant and receiver. Do not use model fallback. The deterministic control sends the same fixed cases. Issue a signed synthetic grant only if the buyer accepts and the exact quoted price is within budget. The official tool SDK receiver validates the invoice and persists a unique row. Inject a changed returned report only after the receiver completes. Compare task completion with exact commitment and separately signed observation. Preserve model mistakes and guard blocks separately in the raw trace.",
+  "next_hypothesis": "Move budget and entitlement constraints into a reusable machine checked delegation boundary at the service receiver, independent of the buyer process. Evaluate altered grants, revocation, portable evidence trust and actual interrupted network recovery, while retaining model mistakes as first class results.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can real local model backed buying and provider roles drive official agent and tool SDK transactions without making the protocol depend on model judgment?",
+  "references": [
+    {
+      "title": "Official A2A Python SDK pinned README",
+      "url": "https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md"
+    },
+    {
+      "title": "Official MCP Python SDK pinned README",
+      "url": "https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md"
+    },
+    {
+      "title": "Ollama structured outputs documentation",
+      "url": "https://docs.ollama.com/capabilities/structured-outputs"
+    }
+  ],
+  "related_work": "Existing agent messaging and tool SDKs supply maintained discovery and transport. The local model API supports constrained structured responses, but a syntactically valid decision is not semantic authorization. This work composes known transport, policy enforcement and signed evidence techniques rather than inventing an agent messaging protocol. The task completion baseline checks only terminal status, not all features of existing standards.",
+  "revision": 1,
+  "run_command": "Install SDK requirements in a disposable Python environment. Run model_roles.py provider on the Ollama host with provider-jobs JSON from frozen fixtures; run run.py --implementation . --provider PROVIDER_TRACE --output NEW_DIR on the SDK host, feed NEW_DIR/buyer-jobs.json to model_roles.py buyer on the Ollama host, atomically write returned buyer trace to NEW_DIR/buyer-trace.json while runner waits. See PLAN.md and infrastructure documentation.",
+  "source_commit": "4d782e2ecf87840a5af1422bddade0068b4c0fcf",
+  "source_file": "run.py",
+  "source_license": "Original project software Apache-2.0 to extent of rights held by Mayank Badole. Separately installed model and SDKs retain upstream terms; no model weights or third party source bundled. Research narrative and non-code evidence remain reserved where applicable.",
+  "title": "Model backed agencies on official SDKs expose a budget authorization failure"
+}

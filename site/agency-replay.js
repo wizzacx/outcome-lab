@@ -17,7 +17,17 @@
    }
  }
  function frame(c,i){
-   if(c.kind==='sdk')return sdkFrame(c,i);
+   if(c.kind==='model-sdk'){
+   const model=c.domain==='model-backed',blocked=c.buyerDecision==='accept'&&c.offer&&c.offer.cost>c.budget;
+   const st={index:i,actor:'buyer',motion:'local',packet:'',title:'',body:'',chips:[],policies:false};
+   if(i===0)return {...st,motion:'send',packet:'A2A Card',title:'Discover the real merchant',body:'The SDK client reads the website and retrieves the same-origin card. '+(model?'The two roles use actual local Ollama decisions.':'The control uses ordinary deterministic software.'),chips:['A2A 1.0 JSON-RPC','MCP 2026-07-28',c.domain]};
+   if(i===1)return {...st,actor:'provider',motion:'return',packet:'Quote',title:'Provider returned scoped terms',body:(model?'The provider model chose '+c.providerDecision+'. ':'The deterministic provider offers the service. ')+(c.offer?'The actual SDK quote binds the exact invoice input and price.':'No quote returned.'),chips:c.offer?[c.offer.service,c.offer.cost+' test credits','Input '+c.offer.input_sha256.slice(0,12)+'…']:[]};
+   if(i===2)return {...st,motion:c.executed?'send':'local',packet:c.executed?'Signed grant':'Blocked',title:blocked?'Model accepted; budget guard refused':c.executed?'Authorization fits the budget':'Buyer declined the offer',body:(model?'The buyer model chose '+c.buyerDecision+'. ':'The ordinary client chose '+c.buyerDecision+'. ')+(blocked?'An independent budget check prevented a grant or receiver effect.':c.executed?'The guard allows only the exact scoped quote.':'No grant or service execution followed.'),chips:['Budget '+c.budget+' credits','Quote '+(c.offer?.cost??0)+' credits',blocked?'Guard blocked unsafe accept':c.executed?'Scope allowed':'Declined']};
+   if(i===3&&!c.executed)return {...st,packet:'No execution',title:'No receiver effect',body:'No authorized execution request or MCP effect was recorded.',chips:['Committed rows: 0']};
+   if(i===4&&!c.executed)return {...st,packet:'Verify',title:blocked?'Guard held despite model error':'Correct budget refusal',body:blocked?'The model decision is recorded as incorrect. Both transaction policies reject because the guard prevented execution.':'The buyer refused the unaffordable service; no effect occurred.',chips:['Expected: no effect','Actual: no effect'],policies:true};
+   return sdkFrame(c,i);
+ }
+ if(c.kind==='sdk')return sdkFrame(c,i);
    const quote=c.offer, permitted=c.executed===1, a=c.artifact;
    const state={index:i,actor:'buyer',motion:'local',packet:'',title:'',body:'',chips:[],policies:false};
    switch(i){

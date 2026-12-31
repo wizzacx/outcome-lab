@@ -90,5 +90,38 @@ cd ../..
 The complete experimental runner includes real headless Chromium mobile
 navigation, and uses separate ports and a throwaway database. See the
 [case study](../case-studies/EXP-036-v1/index.md). Both clients are ordinary
-deterministic software. Two model-backed roles on this official SDK path remain
-a future experiment. GitHub Pages displays a recording, not the running backend.
+deterministic software. The subsequent EXP-037 experiment integrates two actual local model role decisions with the official SDK path. GitHub Pages displays a recording, not the running backend.
+
+## Model-backed roles on the actual merchant SDK
+
+[EXP-037](../experiments/EXP-037-v1/) uses `model_roles.py` to query an existing
+local Ollama model with bounded synthetic prompts, and the official Python SDK
+merchant to carry actual messages. The supervising bridge feeds real model
+provider decisions to the quote handler and the actual returned quote to the
+buyer model. The deterministic budget guard is the authority, not model
+approval. **All three over-budget model decisions were wrong**, but no
+over-budget receiver effect occurred. This is a negative result retained under
+the model-behavior review gate.
+
+For reproduction, copy the released bundle into a disposable directory, install
+its frozen Python SDK dependencies, and use the local Ollama host only if the
+model is already installed and idle. Build synthetic provider inputs from the
+frozen fixture:
+
+```sh
+python -c 'import json; f=json.load(open("fixtures.json")); print(json.dumps([{"transaction":j["transaction"],"seed":j["seed"],"document":f["documents"]["invoice-validation"]} for j in f["jobs"]]))' > provider-jobs.json
+python model_roles.py provider < provider-jobs.json > provider-trace.json
+python run.py --implementation . --provider provider-trace.json --output NEW_DIR
+```
+
+While the runner waits, use a second terminal (or securely bridge the synthetic
+files between the machines without exposing Ollama):
+
+```sh
+python model_roles.py buyer < NEW_DIR/buyer-jobs.json > NEW_DIR/buyer-trace.tmp
+mv NEW_DIR/buyer-trace.tmp NEW_DIR/buyer-trace.json
+```
+
+The independently signed receiver observation is deterministic. Actual model
+inference is not a CI dependency. The GitHub regression re-executes SDK
+transport with recorded model decisions; it does not claim fresh inference.

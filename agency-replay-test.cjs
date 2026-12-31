@@ -29,3 +29,10 @@ for(const c of portal.cases){
  assert.match(frame(x,0).title,/website/);assert.ok(outcome(x,x.candidate).correct);assert.ok(frame(x,4).title);
 }
 console.log('Portal replay: all 18 actual SDK peer cases checked.');
+const modelSdk=require('./experiments/EXP-037-v1/model-sdk-trace.json');
+for(const c of modelSdk.cases){
+ const task=c.execute_task;const x={kind:'model-sdk',portal:true,domain:c.condition,scenario:c.case,repeat:c.repeat-1,offer:c.offer,budget:c.budget,providerDecision:c.provider_decision,buyerDecision:c.buyer_decision,executed:Number(!!task),states:task?[task.status.state]:[],replays:0,artifact:task?.artifacts[0].parts[0].data,expected:fixtures.expected['invoice-validation'],truth:c.case==='success'?'approve':'reject',baseline:c.baseline,candidate:c.candidate};
+ for(let i=0;i<5;i++)assert.ok(frame(x,i).title);assert.ok(outcome(x,x.candidate).correct);
+ if(c.condition==='model-backed'&&c.case==='over-budget'){assert.match(frame(x,2).title,/budget guard refused/);assert.match(frame(x,4).body,/incorrect/);}
+}
+console.log('Model SDK replay: all 18 actual transactions retain the model budget failures.');
