@@ -760,6 +760,32 @@
       "impact": "Candidate for deployment metadata/profile maintenance.",
       "boundary": "Transforms descriptions, not necessarily business semantics; not executed.",
       "sha256": null
+    },
+    {
+      "id": "postgres-retry",
+      "title": "PostgreSQL serialization failure handling",
+      "url": "https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html",
+      "revision": "PostgreSQL 16 docs",
+      "reviewed": "2026-12-31",
+      "depth": "official documentation",
+      "locator": "Serialization Failure Handling",
+      "claim": "Retry a complete transaction after suitable rollback-class errors, not just an individual failing statement.",
+      "impact": "Receiver retries rolled-back transactions with bounded attempts and preserves unknown outcomes.",
+      "boundary": "Does not establish production resilience or exactly-once effects across remote systems.",
+      "sha256": null
+    },
+    {
+      "id": "postgres-locking",
+      "title": "PostgreSQL explicit locking",
+      "url": "https://www.postgresql.org/docs/16/explicit-locking.html",
+      "revision": "PostgreSQL 16 docs",
+      "reviewed": "2026-12-31",
+      "depth": "official documentation",
+      "locator": "Deadlocks and advisory locks",
+      "claim": "Consistent lock ordering or retry can address deadlocks; advisory locks are application-defined.",
+      "impact": "Transaction resource lock serializes cooperating writers while GiST remains authoritative.",
+      "boundary": "Actual narrow race regression; no general performance claim.",
+      "sha256": null
     }
   ],
   "hypotheses": [

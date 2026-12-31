@@ -700,6 +700,30 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 **Limit:** Transforms descriptions, not necessarily business semantics; not executed.
 
+### postgres-retry · PostgreSQL serialization failure handling
+
+[Primary source](https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html) · PostgreSQL 16 docs · official documentation · reviewed 2026-12-31
+
+**Location:** Serialization Failure Handling
+
+**Source claim (paraphrased):** Retry a complete transaction after suitable rollback-class errors, not just an individual failing statement.
+
+**Research impact:** Receiver retries rolled-back transactions with bounded attempts and preserves unknown outcomes.
+
+**Limit:** Does not establish production resilience or exactly-once effects across remote systems.
+
+### postgres-locking · PostgreSQL explicit locking
+
+[Primary source](https://www.postgresql.org/docs/16/explicit-locking.html) · PostgreSQL 16 docs · official documentation · reviewed 2026-12-31
+
+**Location:** Deadlocks and advisory locks
+
+**Source claim (paraphrased):** Consistent lock ordering or retry can address deadlocks; advisory locks are application-defined.
+
+**Research impact:** Transaction resource lock serializes cooperating writers while GiST remains authoritative.
+
+**Limit:** Actual narrow race regression; no general performance claim.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.

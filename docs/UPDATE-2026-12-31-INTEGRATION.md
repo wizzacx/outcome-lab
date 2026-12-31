@@ -26,6 +26,10 @@ A record containing 2000.00000000000000000000001 is not an integer amount. The n
 
 Do not let ambiguous numbers reach agreement, authority or durable effects. The post-score real resource receiver rejects the precision trap and duplicate member before writes, accepts a signed exact integral decimal, then safely replays canonical retry. Recorded durable rows: 1. The exact check applies only to the new approved integer-valued reservation profile; general JSON values and frozen legacy experiments retain their own rules.
 
+## CI found a prior race defect
+
+The full release replay caught an intermittent reservation disconnect. A separate real PostgreSQL stress regression reproduced 6 deadlock exceptions and 6 disconnects in 160 pre-fix attempts. With transaction-scoped resource advisory locks and bounded rollback retry: 0 disconnects and 120 explicit blocks in 160 attempts; 40 single durable winners, no double effects. This is a bounded correction, not a throughput guarantee.
+
 ## Where the study stands
 
 The full historical record stays intact. The study-wide acceptance map distinguishes bounded local evidence from unresolved governance, independently administered businesses, cancellation/revocation, settlement, external observation and sustained load. Real independent operator trials require distinct operators, origins, key custody and evidence. No external firm has participated; a reproducible open operator kit is provided. Measure human onboarding time and maintenance effort against strong existing standards before any novelty claim.

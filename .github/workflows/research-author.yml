@@ -109,6 +109,9 @@ jobs:
           "$RUNNER_TEMP/outcome-semantics/bin/python" tools/ingress_receiver_regression.py "$RUNNER_TEMP/exact-receiver.json"
           "$RUNNER_TEMP/outcome-semantics/bin/python" tools/ingress_receiver_regression.py --audit "$RUNNER_TEMP/exact-receiver.json"
           "$RUNNER_TEMP/outcome-semantics/bin/python" tools/ingress_receiver_regression.py --audit research-design/EXP-045-v1/post-score/receiver-regression.json
+          "$RUNNER_TEMP/outcome-semantics/bin/python" tools/reservation_contention_regression.py "$RUNNER_TEMP/contention-regression.json" --rounds 20
+          "$RUNNER_TEMP/outcome-semantics/bin/python" tools/reservation_contention_regression.py --audit "$RUNNER_TEMP/contention-regression.json"
+          "$RUNNER_TEMP/outcome-semantics/bin/python" tools/reservation_contention_regression.py --audit research-design/EXP-043-v1/ci-contention/trace.json
           python tools/study_scope.py --check
           python tools/integration_update.py --check
       - name: Validate historical and new research

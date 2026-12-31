@@ -51,6 +51,7 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [research-design/EXP-038-v1/run.py](research-design/EXP-038-v1/run.py)
 - [research-design/EXP-043-v1/run.py](research-design/EXP-043-v1/run.py)
 - [research-design/EXP-044-v1/run.py](research-design/EXP-044-v1/run.py)
+- [tools/reservation_contention_regression.py](tools/reservation_contention_regression.py)
 
 ### Is the promised work actually verified rather than merely completed?
 

@@ -1,0 +1,27 @@
+{
+  "schema": "reservation-contention-regression-v1",
+  "groups": [
+    {
+      "mode": "before",
+      "rounds": 40,
+      "attempts": 160,
+      "reserved": 40,
+      "blocked": 114,
+      "disconnects": 6,
+      "deadlock_exceptions": 6,
+      "durable_rows": 40,
+      "double_effects": 0
+    },
+    {
+      "mode": "after",
+      "rounds": 40,
+      "attempts": 160,
+      "reserved": 40,
+      "blocked": 120,
+      "disconnects": 0,
+      "deadlock_exceptions": 0,
+      "durable_rows": 40,
+      "double_effects": 0
+    }
+  ]
+}

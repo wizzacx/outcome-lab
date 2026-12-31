@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 122,
+    "exact_url_spellings": 124,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 55,
+    "reviewed_ledger_entries": 57,
     "studies": 45,
-    "unique_references": 122,
+    "unique_references": 124,
     "versioned_experiment_records": 13
   },
   "historical_source_records": [
@@ -3808,6 +3808,62 @@
       "experiments": [
         "EXP-043-v1"
       ],
+      "id": "REF-577e438b26b9",
+      "key": "https://www.postgresql.org/docs/16/explicit-locking.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "PostgreSQL explicit locking",
+        "explicit locking"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Actual narrow race regression; no general performance claim.",
+          "bytes": null,
+          "claim": "Consistent lock ordering or retry can address deadlocks; advisory locks are application-defined.",
+          "depth": "official documentation",
+          "id": "postgres-locking",
+          "impact": "Transaction resource lock serializes cooperating writers while GiST remains authoritative.",
+          "locator": "Deadlocks and advisory locks",
+          "reviewed": "2026-12-31",
+          "revision": "PostgreSQL 16 docs",
+          "sha256": null,
+          "title": "PostgreSQL explicit locking"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
+          "experiment": null,
+          "label": "PostgreSQL explicit locking",
+          "location": "/sources/56",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
+          "context": "and [explicit locking](https://www.postgresql.org/docs/16/explicit-locking.html)",
+          "experiment": "EXP-043-v1",
+          "label": "explicit locking",
+          "location": "line 27",
+          "path": "research-design/EXP-043-v1/ci-contention/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "PostgreSQL explicit locking",
+      "urls": [
+        "https://www.postgresql.org/docs/16/explicit-locking.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-043-v1"
+      ],
       "id": "REF-4a465202223a",
       "key": "https://www.postgresql.org/docs/16/rangetypes.html",
       "kind": "documentation / guidance",
@@ -3858,6 +3914,62 @@
       "title": "PostgreSQL Range Types",
       "urls": [
         "https://www.postgresql.org/docs/16/rangetypes.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-d05084afbf68",
+      "key": "https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "PostgreSQL serialization and rollback retry guidance",
+        "PostgreSQL serialization failure handling"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Does not establish production resilience or exactly-once effects across remote systems.",
+          "bytes": null,
+          "claim": "Retry a complete transaction after suitable rollback-class errors, not just an individual failing statement.",
+          "depth": "official documentation",
+          "id": "postgres-retry",
+          "impact": "Receiver retries rolled-back transactions with bounded attempts and preserves unknown outcomes.",
+          "locator": "Serialization Failure Handling",
+          "reviewed": "2026-12-31",
+          "revision": "PostgreSQL 16 docs",
+          "sha256": null,
+          "title": "PostgreSQL serialization failure handling"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html",
+          "experiment": null,
+          "label": "PostgreSQL serialization failure handling",
+          "location": "/sources/55",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html",
+          "context": "[PostgreSQL serialization and rollback retry guidance](https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html)",
+          "experiment": "EXP-043-v1",
+          "label": "PostgreSQL serialization and rollback retry guidance",
+          "location": "line 26",
+          "path": "research-design/EXP-043-v1/ci-contention/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "PostgreSQL serialization failure handling",
+      "urls": [
+        "https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html"
       ]
     },
     {
@@ -8505,6 +8617,7 @@
         "REF-2cd6a12efc72",
         "REF-4a465202223a",
         "REF-51ba42e86ad5",
+        "REF-577e438b26b9",
         "REF-87ce3ba7f056",
         "REF-91994435c327",
         "REF-953dba0851e1",
@@ -8512,6 +8625,7 @@
         "REF-a6043d2b9974",
         "REF-a85fcf77b562",
         "REF-c0e4a53eb164",
+        "REF-d05084afbf68",
         "REF-d74b01f88951",
         "REF-fa334aea9ba1",
         "REF-ff40d4d876c8"

@@ -8,17 +8,239 @@
     "agency-pilot": "Historical local model agency development kit, not an independent business trial."
   },
   "dimensions": [
-    {"id":"discovery","question":"Can any compatible software find a participating merchant and discover versioned offers?","status":"bounded-local","groups":["meaning","transport","portal","sdk"],"supplements":[],"tests":["research-design/EXP-036-v1/run.py","tests/test_portal_evidence.py"],"next":"Real independently governed HTTPS origins; standard discovery relation, capability negotiation changes, unsupported versions and malicious endpoint metadata."},
-    {"id":"semantic-portability","question":"Can different internal vocabularies agree on exact transaction meaning?","status":"bounded-local","groups":["meaning","cross-domain","semantic-reservation","independent-mapping","exact-ingress"],"supplements":[],"tests":["research-design/EXP-043-v1/run.py","research-design/EXP-044-v1/run.py","research-design/EXP-045-v1/run.py"],"next":"Independent operators author vocabularies and approve mappings; nonlinear unit/currency conversions, changing policy and multi-domain contract compatibility."},
-    {"id":"authority","question":"Does authority bind user, business, action, price, expiration and terms?","status":"bounded-local","groups":["commitment","closed-kernel","model-sdk","integrated-portable","semantic-reservation","independent-mapping"],"supplements":["EXP-041-v1"],"tests":["research-design/EXP-038-v1/run.py","research-design/EXP-042-v1/run.py","research-design/EXP-044-v1/run.py"],"next":"Actual OAuth identity and restricted delegation; revocation during work, key rotation, replay across origins, consent and trust federation."},
-    {"id":"commitment-integrity","question":"Can either side bypass or change signed merchant acceptance or mapping?","status":"bounded-local","groups":["closed-kernel","integrated-portable","semantic-reservation","independent-mapping"],"supplements":["EXP-040-v1"],"tests":["research-design/EXP-038-v1/run.py","research-design/EXP-043-v1/run.py","research-design/EXP-044-v1/run.py"],"next":"Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version."},
-    {"id":"recovery-contention","question":"Can conflicting, repeated and interrupted effects remain safe?","status":"bounded-local","groups":["recovery","faults","closed-kernel","semantic-reservation","independent-mapping"],"supplements":["EXP-040-v1"],"tests":["research-design/EXP-038-v1/run.py","research-design/EXP-043-v1/run.py","research-design/EXP-044-v1/run.py"],"next":"Kill before/after durable write, drop acknowledgment before client sees it, partition, cancel/revoke while effect is pending, run concurrent sustained production-like load."},
-    {"id":"fulfillment","question":"Is the promised work actually verified rather than merely completed?","status":"bounded-local","groups":["witness","triage","dependency","timing","contract-verifier","integrated-portable","semantic-reservation"],"supplements":["EXP-041-v1"],"tests":["research-design/EXP-039-v1/run.py","research-design/EXP-042-v1/run.py","research-design/EXP-043-v1/run.py"],"next":"Independent external observer controlled by different organization; counterparty dispute, missing/late evidence, contract-specific physical delivery."},
-    {"id":"model-neutrality","question":"Can ordinary software and different AI providers use the same transaction controls?","status":"bounded-local","groups":["agency","sdk","portal","model-sdk","integrated-portable"],"supplements":["agency-pilot"],"tests":["research-design/EXP-036-v1/run.py","research-design/EXP-037-v1/run.py","research-design/EXP-042-v1/run.py"],"next":"Independent non-AI implementations and different models/providers, no model-specific privilege or hidden prewritten answer key."},
-    {"id":"friction","question":"Does this architecture reduce integration and maintenance work beyond current standards?","status":"not-demonstrated","groups":["integrated-portable","semantic-reservation","independent-mapping","exact-ingress"],"supplements":["EXP-041-v1"],"tests":["research-design/EXP-044-v1/run.py","research-design/EXP-045-v1/run.py"],"next":"Blinded independent operators randomize order of direct vs standards profile setup, measure real time, errors, changes and regressions, compare strong existing tooling."},
-    {"id":"administration","question":"Can independently administered businesses transact without common custody?","status":"open","groups":["portal","independent-mapping"],"supplements":["EXP-041-v1"],"tests":["research-design/EXP-044-v1/OPERATOR-TRIAL.md"],"next":"Consenting external business operators provision separate domains, credentials, infrastructure and independently verifiable evidence; publish redacted trial."},
-    {"id":"settlement","question":"Can commerce records, cancellation, settlement and dispute reconcile safely?","status":"open","groups":["commitment","integrated-portable"],"supplements":["EXP-041-v1"],"tests":["research-design/EXP-041-v1/README.md"],"next":"Actual UBL/Peppol business rule validation and end-to-end cross-document references, settlement in sandbox, refunds, cancellation and dispute; no payment implies fulfillment."},
-    {"id":"audit-privacy","question":"Can parties validate evidence without disclosing unnecessary private data?","status":"open","groups":["witness","dependency","triage","contract-verifier"],"supplements":["EXP-041-v1"],"tests":["tools/author.py","tools/knowledge.py","research-design/EXP-039-v1/run.py"],"next":"External receipt transparency, data minimization/redaction, retention and selective disclosure, independent audit and disputes."},
-    {"id":"scalability","question":"Does performance hold at realistic scale without a central AI service?","status":"open","groups":["timing","transport","closed-kernel","semantic-reservation"],"supplements":["EXP-040-v1"],"tests":["research-design/EXP-038-v1/run.py","research-design/EXP-043-v1/run.py"],"next":"Measured throughput and p50/p95/p99, CPU/memory/storage, contention, multi-host partitions and resource constraints; avoid population inference from synthetic grid."}
+    {
+      "id": "discovery",
+      "question": "Can any compatible software find a participating merchant and discover versioned offers?",
+      "status": "bounded-local",
+      "groups": [
+        "meaning",
+        "transport",
+        "portal",
+        "sdk"
+      ],
+      "supplements": [],
+      "tests": [
+        "research-design/EXP-036-v1/run.py",
+        "tests/test_portal_evidence.py"
+      ],
+      "next": "Real independently governed HTTPS origins; standard discovery relation, capability negotiation changes, unsupported versions and malicious endpoint metadata."
+    },
+    {
+      "id": "semantic-portability",
+      "question": "Can different internal vocabularies agree on exact transaction meaning?",
+      "status": "bounded-local",
+      "groups": [
+        "meaning",
+        "cross-domain",
+        "semantic-reservation",
+        "independent-mapping",
+        "exact-ingress"
+      ],
+      "supplements": [],
+      "tests": [
+        "research-design/EXP-043-v1/run.py",
+        "research-design/EXP-044-v1/run.py",
+        "research-design/EXP-045-v1/run.py"
+      ],
+      "next": "Independent operators author vocabularies and approve mappings; nonlinear unit/currency conversions, changing policy and multi-domain contract compatibility."
+    },
+    {
+      "id": "authority",
+      "question": "Does authority bind user, business, action, price, expiration and terms?",
+      "status": "bounded-local",
+      "groups": [
+        "commitment",
+        "closed-kernel",
+        "model-sdk",
+        "integrated-portable",
+        "semantic-reservation",
+        "independent-mapping"
+      ],
+      "supplements": [
+        "EXP-041-v1"
+      ],
+      "tests": [
+        "research-design/EXP-038-v1/run.py",
+        "research-design/EXP-042-v1/run.py",
+        "research-design/EXP-044-v1/run.py"
+      ],
+      "next": "Actual OAuth identity and restricted delegation; revocation during work, key rotation, replay across origins, consent and trust federation."
+    },
+    {
+      "id": "commitment-integrity",
+      "question": "Can either side bypass or change signed merchant acceptance or mapping?",
+      "status": "bounded-local",
+      "groups": [
+        "closed-kernel",
+        "integrated-portable",
+        "semantic-reservation",
+        "independent-mapping"
+      ],
+      "supplements": [
+        "EXP-040-v1"
+      ],
+      "tests": [
+        "research-design/EXP-038-v1/run.py",
+        "research-design/EXP-043-v1/run.py",
+        "research-design/EXP-044-v1/run.py"
+      ],
+      "next": "Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version."
+    },
+    {
+      "id": "recovery-contention",
+      "question": "Can conflicting, repeated and interrupted effects remain safe?",
+      "status": "bounded-local",
+      "groups": [
+        "recovery",
+        "faults",
+        "closed-kernel",
+        "semantic-reservation",
+        "independent-mapping"
+      ],
+      "supplements": [
+        "EXP-040-v1"
+      ],
+      "tests": [
+        "research-design/EXP-038-v1/run.py",
+        "research-design/EXP-043-v1/run.py",
+        "research-design/EXP-044-v1/run.py",
+        "tools/reservation_contention_regression.py"
+      ],
+      "next": "Kill before/after durable write, drop acknowledgment before client sees it, partition, cancel/revoke while effect is pending, run concurrent sustained production-like load."
+    },
+    {
+      "id": "fulfillment",
+      "question": "Is the promised work actually verified rather than merely completed?",
+      "status": "bounded-local",
+      "groups": [
+        "witness",
+        "triage",
+        "dependency",
+        "timing",
+        "contract-verifier",
+        "integrated-portable",
+        "semantic-reservation"
+      ],
+      "supplements": [
+        "EXP-041-v1"
+      ],
+      "tests": [
+        "research-design/EXP-039-v1/run.py",
+        "research-design/EXP-042-v1/run.py",
+        "research-design/EXP-043-v1/run.py"
+      ],
+      "next": "Independent external observer controlled by different organization; counterparty dispute, missing/late evidence, contract-specific physical delivery."
+    },
+    {
+      "id": "model-neutrality",
+      "question": "Can ordinary software and different AI providers use the same transaction controls?",
+      "status": "bounded-local",
+      "groups": [
+        "agency",
+        "sdk",
+        "portal",
+        "model-sdk",
+        "integrated-portable"
+      ],
+      "supplements": [
+        "agency-pilot"
+      ],
+      "tests": [
+        "research-design/EXP-036-v1/run.py",
+        "research-design/EXP-037-v1/run.py",
+        "research-design/EXP-042-v1/run.py"
+      ],
+      "next": "Independent non-AI implementations and different models/providers, no model-specific privilege or hidden prewritten answer key."
+    },
+    {
+      "id": "friction",
+      "question": "Does this architecture reduce integration and maintenance work beyond current standards?",
+      "status": "not-demonstrated",
+      "groups": [
+        "integrated-portable",
+        "semantic-reservation",
+        "independent-mapping",
+        "exact-ingress"
+      ],
+      "supplements": [
+        "EXP-041-v1"
+      ],
+      "tests": [
+        "research-design/EXP-044-v1/run.py",
+        "research-design/EXP-045-v1/run.py"
+      ],
+      "next": "Blinded independent operators randomize order of direct vs standards profile setup, measure real time, errors, changes and regressions, compare strong existing tooling."
+    },
+    {
+      "id": "administration",
+      "question": "Can independently administered businesses transact without common custody?",
+      "status": "open",
+      "groups": [
+        "portal",
+        "independent-mapping"
+      ],
+      "supplements": [
+        "EXP-041-v1"
+      ],
+      "tests": [
+        "research-design/EXP-044-v1/OPERATOR-TRIAL.md"
+      ],
+      "next": "Consenting external business operators provision separate domains, credentials, infrastructure and independently verifiable evidence; publish redacted trial."
+    },
+    {
+      "id": "settlement",
+      "question": "Can commerce records, cancellation, settlement and dispute reconcile safely?",
+      "status": "open",
+      "groups": [
+        "commitment",
+        "integrated-portable"
+      ],
+      "supplements": [
+        "EXP-041-v1"
+      ],
+      "tests": [
+        "research-design/EXP-041-v1/README.md"
+      ],
+      "next": "Actual UBL/Peppol business rule validation and end-to-end cross-document references, settlement in sandbox, refunds, cancellation and dispute; no payment implies fulfillment."
+    },
+    {
+      "id": "audit-privacy",
+      "question": "Can parties validate evidence without disclosing unnecessary private data?",
+      "status": "open",
+      "groups": [
+        "witness",
+        "dependency",
+        "triage",
+        "contract-verifier"
+      ],
+      "supplements": [
+        "EXP-041-v1"
+      ],
+      "tests": [
+        "tools/author.py",
+        "tools/knowledge.py",
+        "research-design/EXP-039-v1/run.py"
+      ],
+      "next": "External receipt transparency, data minimization/redaction, retention and selective disclosure, independent audit and disputes."
+    },
+    {
+      "id": "scalability",
+      "question": "Does performance hold at realistic scale without a central AI service?",
+      "status": "open",
+      "groups": [
+        "timing",
+        "transport",
+        "closed-kernel",
+        "semantic-reservation"
+      ],
+      "supplements": [
+        "EXP-040-v1"
+      ],
+      "tests": [
+        "research-design/EXP-038-v1/run.py",
+        "research-design/EXP-043-v1/run.py"
+      ],
+      "next": "Measured throughput and p50/p95/p99, CPU/memory/storage, contention, multi-host partitions and resource constraints; avoid population inference from synthetic grid."
+    }
   ]
 }

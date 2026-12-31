@@ -1,6 +1,6 @@
 # Research reference index
 
-**122 distinct external references** (122 URL spellings), 55 reviewed ledger entries, 3 additional bibliographic checks, 45 study records.
+**124 distinct external references** (124 URL spellings), 57 reviewed ledger entries, 3 additional bibliographic checks, 45 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -587,6 +587,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/35)
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
 
+### REF-577e438b26b9 — PostgreSQL explicit locking
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.postgresql.org/docs/16/explicit-locking.html](https://www.postgresql.org/docs/16/explicit-locking.html)
+
+**Ledger [postgres-locking](README.md#postgres-locking):** official documentation · PostgreSQL 16 docs. Actual narrow race regression; no general performance claim.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/56)
+- [research-design/EXP-043-v1/ci-contention/README.md](../research-design/EXP-043-v1/ci-contention/README.md) (candidate / design reference; line 27)
+
 ### REF-4a465202223a — PostgreSQL Range Types
 
 **Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
@@ -601,6 +616,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/4)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/44)
+
+### REF-d05084afbf68 — PostgreSQL serialization failure handling
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html](https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html)
+
+**Ledger [postgres-retry](README.md#postgres-retry):** official documentation · PostgreSQL 16 docs. Does not establish production resilience or exactly-once effects across remote systems.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/55)
+- [research-design/EXP-043-v1/ci-contention/README.md](../research-design/EXP-043-v1/ci-contention/README.md) (candidate / design reference; line 26)
 
 ### REF-d7850e5472a5 — Primary Article Template
 
@@ -2027,6 +2057,7 @@ Versioned studies point to their structured record citations plus other authored
 - [OWL-S Semantic Markup for Web Services](https://www.w3.org/submissions/OWL-S/) · REF-2cd6a12efc72
 - [PostgreSQL Range Types](https://www.postgresql.org/docs/16/rangetypes.html) · REF-4a465202223a
 - [http://www.w3.org/ns/shacl#](http://www.w3.org/ns/shacl#) · REF-51ba42e86ad5
+- [PostgreSQL explicit locking](https://www.postgresql.org/docs/16/explicit-locking.html) · REF-577e438b26b9
 - [SKOS Mapping Properties](https://www.w3.org/TR/skos-reference/) · REF-87ce3ba7f056
 - [OAuth Rich Authorization Requests](https://www.rfc-editor.org/rfc/rfc9396.html) · REF-91994435c327
 - [JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785.html) · REF-953dba0851e1
@@ -2034,6 +2065,7 @@ Versioned studies point to their structured record citations plus other authored
 - [http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core#) · REF-a6043d2b9974
 - [http://www.w3.org/1999/02/22-rdf-syntax-ns#](http://www.w3.org/1999/02/22-rdf-syntax-ns#) · REF-a85fcf77b562
 - [https://pypi.org/project/pgserver/](https://pypi.org/project/pgserver/) · REF-c0e4a53eb164
+- [PostgreSQL serialization failure handling](https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html) · REF-d05084afbf68
 - [Web of Things Thing Description 1.1](https://www.w3.org/TR/wot-thing-description11/) · REF-d74b01f88951
 - [iCalendar](https://www.rfc-editor.org/rfc/rfc5545.html) · REF-fa334aea9ba1
 - [http://www.w3.org/2001/XMLSchema#](http://www.w3.org/2001/XMLSchema#) · REF-ff40d4d876c8

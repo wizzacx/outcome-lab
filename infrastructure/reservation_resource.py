@@ -49,18 +49,35 @@ def run(a):
     def reserve(v):
         c,g,r=v["contract"],v["grant"],v["receipt"]
         if not authorized(c,g,a.authority,"execute",approved) or not verify_commit(c,g,r,a.merchant):return {"state":"blocked","reason":"authority-or-commitment"}
-        try:
-            with psycopg.connect(host="127.0.0.1",port=a.pgport,user="postgres",dbname="postgres") as z:
-                # Only table name from fixed command-line allowlist, never request bytes.
-                old=z.execute(f"SELECT contract,grant_hash,receipt_hash FROM {a.table} WHERE tx=%s",(c["transaction"],)).fetchone()
-                fp=(digest(c),token_sha(g),token_sha(r))
-                if old:
-                    return {"state":"reserved","replayed":True} if tuple(old)==fp else {"state":"blocked","reason":"transaction-conflict"}
-                z.execute(f"INSERT INTO {a.table}(tx,resource,slot,contract,grant_hash,receipt_hash,start_iso,end_iso) VALUES (%s,%s,tstzrange(%s,%s,'[)'),%s,%s,%s,%s,%s)",(c["transaction"],c["resource"],c["start"],c["end"],*fp,c["start"],c["end"]))
-                z.commit()
-                return {"state":"reserved","replayed":False}
-        except psycopg.errors.ExclusionViolation:return {"state":"blocked","reason":"resource-overlap","sqlstate":"23P01"}
-        except psycopg.errors.UniqueViolation:return {"state":"blocked","reason":"concurrent-duplicate","sqlstate":"23505"}
+        # Cooperating writers serialize one resource inside the database, not
+        # through process-local locks. GiST exclusion remains authoritative
+        # against overlapping ranges, independently of this advisory lock.
+        # Retry only complete rolled-back transactions; unknown connection
+        # failure is not evidence that a write did not happen.
+        for attempt in range(3):
+            try:
+                with psycopg.connect(host="127.0.0.1",port=a.pgport,user="postgres",dbname="postgres",connect_timeout=3) as z:
+                    z.execute("SET LOCAL lock_timeout = '2s'")
+                    z.execute("SET LOCAL statement_timeout = '4s'")
+                    z.execute("SELECT pg_advisory_xact_lock(%s::bigint)",(c["resource"],))
+                    if not authorized(c,g,a.authority,"execute",approved) or not verify_commit(c,g,r,a.merchant):
+                        return {"state":"blocked","reason":"authority-or-commitment"}
+                    old=z.execute(f"SELECT contract,grant_hash,receipt_hash FROM {a.table} WHERE tx=%s",(c["transaction"],)).fetchone()
+                    fp=(digest(c),token_sha(g),token_sha(r))
+                    if old:
+                        return {"state":"reserved","replayed":True} if tuple(old)==fp else {"state":"blocked","reason":"transaction-conflict"}
+                    z.execute(f"INSERT INTO {a.table}(tx,resource,slot,contract,grant_hash,receipt_hash,start_iso,end_iso) VALUES (%s,%s,tstzrange(%s,%s,'[)'),%s,%s,%s,%s,%s)",(c["transaction"],c["resource"],c["start"],c["end"],*fp,c["start"],c["end"]))
+                    z.commit()
+                    return {"state":"reserved","replayed":False}
+            except psycopg.errors.ExclusionViolation:return {"state":"blocked","reason":"resource-overlap","sqlstate":"23P01"}
+            except (psycopg.errors.DeadlockDetected,psycopg.errors.SerializationFailure,psycopg.errors.UniqueViolation,psycopg.errors.LockNotAvailable) as exc:
+                if attempt==2:return {"state":"unresolved","reason":"transaction-retry-exhausted","sqlstate":exc.sqlstate}
+                time.sleep(.015*(attempt+1))
+            except psycopg.OperationalError:
+                return {"state":"unresolved","reason":"database-state-unknown"}
+            except psycopg.Error:
+                return {"state":"unresolved","reason":"database-error"}
+        return {"state":"unresolved","reason":"transaction-retry-exhausted"}
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*args):pass
         def respond(self,x,status=200):
