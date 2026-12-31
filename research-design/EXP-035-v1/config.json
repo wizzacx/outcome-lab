@@ -1,0 +1,13 @@
+{
+  "baseline":"sdk-task-completion",
+  "candidate":"sdk-bound-observer",
+  "conditions":["invoice-validation","build-validation"],
+  "deterministic":true,
+  "repeats":3,
+  "seeds":[35035,35035,35035],
+  "inputs":"Eight frozen conditions for each service domain and repeat. Two synthetic documents each violate one declared schema minimum. Both policies share each actual SDK exchange and receiver ledger.",
+  "generator":"python3 run.py --implementation . --output NEW_DIRECTORY",
+  "model_settings":"None; deterministic ordinary SDK client and service implementation. A2A SDK 1.4.1 and MCP SDK 2.4.1, Ed25519 signing via cryptography 50.0.0, actual Draft 2020-12 jsonschema 4.26.0. Fresh signing keys, task IDs and time vary; only case dispositions and effect counts are deterministic.",
+  "uncertainty_method":"Fixed constructed case grid, deterministic label/effect repeats; key and task identifiers may vary; measured sequential and paired concurrent latency descriptive only.",
+  "gate":{"condition":"invoice-validation","policy":"sdk-bound-observer","min_correct":8,"max_false_approvals":0,"max_false_rejections":0,"max_deferrals":1}
+}
