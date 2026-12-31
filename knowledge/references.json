@@ -1,14 +1,14 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 101,
+    "exact_url_spellings": 116,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 39,
-    "studies": 42,
-    "unique_references": 101,
-    "versioned_experiment_records": 10
+    "reviewed_ledger_entries": 49,
+    "studies": 43,
+    "unique_references": 116,
+    "versioned_experiment_records": 11
   },
   "historical_source_records": [
     {
@@ -2994,6 +2994,63 @@
       ]
     },
     {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-c0e4a53eb164",
+      "key": "https://pypi.org/project/pgserver",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://pypi.org/project/pgserver/",
+          "experiment": "EXP-043-v1",
+          "location": "line 5",
+          "path": "research-design/EXP-043-v1/START.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://pypi.org/project/pgserver/",
+      "urls": [
+        "https://pypi.org/project/pgserver/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-276df57431e7",
+      "key": "https://www.postgresql.org/docs/15/rangetypes.html",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.postgresql.org/docs/15/rangetypes.html",
+          "context": "Proposed unscored capability smoke (Dec 31): official PostgreSQL range types https://www.postgresql.org/docs/15/rangetypes.html supply existing durable overlap exclusion, and RFC 5545 https://www.rfc-editor.org/rfc/rfc5545.html uses noninclusive event end. RFC 4791 and RFC 6638 define calendar APIs/scheduling, not proof of pickup. Do not use bare calendar event acceptance as the strong booking baseline.",
+          "experiment": "EXP-043-v1",
+          "location": "line 3",
+          "path": "research-design/EXP-043-v1/START.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://www.postgresql.org/docs/15/rangetypes.html",
+      "urls": [
+        "https://www.postgresql.org/docs/15/rangetypes.html"
+      ]
+    },
+    {
       "experiments": [],
       "id": "REF-203e6943d913",
       "key": "https://hypothesis.readthedocs.io/en/latest/stateful.html",
@@ -3562,6 +3619,62 @@
       ]
     },
     {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-4a465202223a",
+      "key": "https://www.postgresql.org/docs/16/rangetypes.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "PostgreSQL Range Types",
+        "PostgreSQL range types"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Bounded local resource store; does not establish fulfillment or custody.",
+          "bytes": null,
+          "claim": "GiST exclusion prevents overlapping range pairs.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "postgres-range",
+          "impact": "Actual PostgreSQL enforces resource interval uniqueness across transaction IDs.",
+          "locator": "Constraints on ranges",
+          "reviewed": "2026-12-31",
+          "revision": "PostgreSQL 16",
+          "sha256": null,
+          "title": "PostgreSQL Range Types"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/rangetypes.html",
+          "experiment": "EXP-043-v1",
+          "generated_report": "case-studies/EXP-043-v1/index.md",
+          "label": "PostgreSQL range types",
+          "location": "/references/4",
+          "path": "experiments/EXP-043-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/rangetypes.html",
+          "experiment": null,
+          "label": "PostgreSQL Range Types",
+          "location": "/sources/44",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "PostgreSQL Range Types",
+      "urls": [
+        "https://www.postgresql.org/docs/16/rangetypes.html"
+      ]
+    },
+    {
       "experiments": [],
       "id": "REF-d7850e5472a5",
       "key": "https://www.acm.org/publications/proceedings-template",
@@ -3988,7 +4101,7 @@
           "context": "- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.",
           "experiment": null,
           "label": "A2A protocol and SDK",
-          "location": "line 135",
+          "location": "line 141",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -4142,7 +4255,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "ACP",
-          "location": "line 134",
+          "location": "line 140",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -4479,7 +4592,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "in-toto attestation",
-          "location": "line 136",
+          "location": "line 142",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -5192,6 +5305,92 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-ca7a69123995",
+      "key": "https://github.com/RDFLib/pySHACL",
+      "kind": "repository / source",
+      "labels": [
+        "pySHACL"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No general SHACL conformance claim.",
+          "bytes": null,
+          "claim": "Actual upstream validator checked controlled graph shapes.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "pyshacl",
+          "impact": "Reuse tested shape validator before semantic agreement.",
+          "locator": "SHACL validate closed graph",
+          "reviewed": "2026-12-31",
+          "revision": "0.30.1 installed",
+          "sha256": null,
+          "title": "pySHACL"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/RDFLib/pySHACL",
+          "experiment": null,
+          "label": "pySHACL",
+          "location": "/sources/48",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "pySHACL",
+      "urls": [
+        "https://github.com/RDFLib/pySHACL"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-49fcebacc84f",
+      "key": "https://github.com/RDFLib/rdflib",
+      "kind": "repository / source",
+      "labels": [
+        "RDFLib"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Local RDF fixture graph only.",
+          "bytes": null,
+          "claim": "Actual RDF graph parsing used for seller local representation.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "rdflib",
+          "impact": "No need to mandate common private schema.",
+          "locator": "Graph parse, RDF terms",
+          "reviewed": "2026-12-31",
+          "revision": "7.1.4 installed",
+          "sha256": null,
+          "title": "RDFLib"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/RDFLib/rdflib",
+          "experiment": null,
+          "label": "RDFLib",
+          "location": "/sources/47",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "RDFLib",
+      "urls": [
+        "https://github.com/RDFLib/rdflib"
+      ]
+    },
+    {
       "experiments": [
         "EXP-041-v1"
       ],
@@ -5636,7 +5835,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "UCP reference implementation",
-          "location": "line 134",
+          "location": "line 140",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -6045,7 +6244,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "RIFL",
-          "location": "line 136",
+          "location": "line 142",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -6203,7 +6402,7 @@
           "context": "- [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.",
           "experiment": null,
           "label": "Xing et al. (2001)",
-          "location": "line 133",
+          "location": "line 139",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -6238,7 +6437,36 @@
     },
     {
       "experiments": [
-        "EXP-041-v1"
+        "EXP-043-v1"
+      ],
+      "id": "REF-a85fcf77b562",
+      "key": "http://www.w3.org/1999/02/22-rdf-syntax-ns",
+      "kind": "standard / recommendation",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "experiment": "EXP-043-v1",
+          "location": "line 4",
+          "path": "experiments/EXP-043-v1/seller-shape.txt",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+      "urls": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-041-v1",
+        "EXP-043-v1"
       ],
       "id": "REF-ff40d4d876c8",
       "key": "http://www.w3.org/2001/XMLSchema",
@@ -6247,6 +6475,13 @@
       "ledger_records": [],
       "metadata": null,
       "occurrences": [
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": "EXP-043-v1",
+          "location": "line 3",
+          "path": "experiments/EXP-043-v1/seller-shape.txt",
+          "role": "documentation reference"
+        },
         {
           "cited_url": "http://www.w3.org/2001/XMLSchema#",
           "experiment": "EXP-041-v1",
@@ -6264,11 +6499,40 @@
       ],
       "review_status": "indexed citation only; not independently checked in this index",
       "roles": [
-        "candidate / design reference"
+        "candidate / design reference",
+        "documentation reference"
       ],
       "title": "http://www.w3.org/2001/XMLSchema#",
       "urls": [
         "http://www.w3.org/2001/XMLSchema#"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-a6043d2b9974",
+      "key": "http://www.w3.org/2004/02/skos/core",
+      "kind": "standard / recommendation",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://www.w3.org/2004/02/skos/core#",
+          "experiment": "EXP-043-v1",
+          "location": "line 3",
+          "path": "experiments/EXP-043-v1/mapping.txt",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "http://www.w3.org/2004/02/skos/core#",
+      "urls": [
+        "http://www.w3.org/2004/02/skos/core#"
       ]
     },
     {
@@ -6308,7 +6572,101 @@
     },
     {
       "experiments": [
-        "EXP-042-v1"
+        "EXP-043-v1"
+      ],
+      "id": "REF-51ba42e86ad5",
+      "key": "http://www.w3.org/ns/shacl",
+      "kind": "standard / recommendation",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": "EXP-043-v1",
+          "location": "line 2",
+          "path": "experiments/EXP-043-v1/seller-shape.txt",
+          "role": "documentation reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "documentation reference"
+      ],
+      "title": "http://www.w3.org/ns/shacl#",
+      "urls": [
+        "http://www.w3.org/ns/shacl#"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-fa334aea9ba1",
+      "key": "https://www.rfc-editor.org/rfc/rfc5545.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "iCalendar",
+        "iCalendar standard"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No full iCalendar or CalDAV implementation.",
+          "bytes": null,
+          "claim": "Half-open interval semantics support interoperable scheduling.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "icalendar",
+          "impact": "Normalize explicit time zones and half-open reservation bounds.",
+          "locator": "VEVENT DTSTART and non-inclusive DTEND",
+          "reviewed": "2026-12-31",
+          "revision": "RFC 5545",
+          "sha256": null,
+          "title": "iCalendar"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc5545.html",
+          "experiment": "EXP-043-v1",
+          "generated_report": "case-studies/EXP-043-v1/index.md",
+          "label": "iCalendar standard",
+          "location": "/references/5",
+          "path": "experiments/EXP-043-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc5545.html",
+          "experiment": null,
+          "label": "iCalendar",
+          "location": "/sources/45",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc5545.html",
+          "context": "Proposed unscored capability smoke (Dec 31): official PostgreSQL range types https://www.postgresql.org/docs/15/rangetypes.html supply existing durable overlap exclusion, and RFC 5545 https://www.rfc-editor.org/rfc/rfc5545.html uses noninclusive event end. RFC 4791 and RFC 6638 define calendar APIs/scheduling, not proof of pickup. Do not use bare calendar event acceptance as the strong booking baseline.",
+          "experiment": "EXP-043-v1",
+          "location": "line 3",
+          "path": "research-design/EXP-043-v1/START.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "iCalendar",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc5545.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-042-v1",
+        "EXP-043-v1"
       ],
       "id": "REF-953dba0851e1",
       "key": "https://www.rfc-editor.org/rfc/rfc8785.html",
@@ -6340,6 +6698,15 @@
           "label": "JSON Canonicalization Scheme",
           "location": "/references/1",
           "path": "experiments/EXP-042-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8785.html",
+          "experiment": "EXP-043-v1",
+          "generated_report": "case-studies/EXP-043-v1/index.md",
+          "label": "JSON Canonicalization Scheme",
+          "location": "/references/7",
+          "path": "experiments/EXP-043-v1/record.json",
           "role": "versioned experiment citation"
         },
         {
@@ -6429,13 +6796,15 @@
     {
       "experiments": [
         "EXP-038-v1",
-        "EXP-042-v1"
+        "EXP-042-v1",
+        "EXP-043-v1"
       ],
       "id": "REF-91994435c327",
       "key": "https://www.rfc-editor.org/rfc/rfc9396.html",
       "kind": "standard / recommendation",
       "labels": [
-        "OAuth Rich Authorization Requests"
+        "OAuth Rich Authorization Requests",
+        "Rich Authorization Requests"
       ],
       "ledger_records": [
         {
@@ -6470,6 +6839,15 @@
           "label": "OAuth Rich Authorization Requests",
           "location": "/references/0",
           "path": "experiments/EXP-042-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc9396.html",
+          "experiment": "EXP-043-v1",
+          "generated_report": "case-studies/EXP-043-v1/index.md",
+          "label": "Rich Authorization Requests",
+          "location": "/references/6",
+          "path": "experiments/EXP-043-v1/record.json",
           "role": "versioned experiment citation"
         },
         {
@@ -6532,6 +6910,105 @@
       "title": "ODRL Information Model",
       "urls": [
         "https://www.w3.org/TR/odrl-model/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-11456e4bed09",
+      "key": "https://www.w3.org/TR/owl2-primer",
+      "kind": "standard / recommendation",
+      "labels": [
+        "OWL 2 Primer"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No OWL reasoning engine exercised in this study.",
+          "bytes": null,
+          "claim": "Missing fact can be unknown rather than false.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "owl-open-world",
+          "impact": "Missing transactional meaning blocks or holds effect independently of ontology inference.",
+          "locator": "Open-world assumption",
+          "reviewed": "2026-12-31",
+          "revision": "W3C Recommendation",
+          "sha256": null,
+          "title": "OWL 2 Primer"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/TR/owl2-primer/",
+          "experiment": null,
+          "label": "OWL 2 Primer",
+          "location": "/sources/46",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "OWL 2 Primer",
+      "urls": [
+        "https://www.w3.org/TR/owl2-primer/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-2cd6a12efc72",
+      "key": "https://www.w3.org/submissions/OWL-S",
+      "kind": "standard / recommendation",
+      "labels": [
+        "OWL-S Semantic Markup for Web Services",
+        "OWL-S semantic web services"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Document review, not an implementation test.",
+          "bytes": null,
+          "claim": "Prior art expresses semantic service discovery and invocation.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "owl-s",
+          "impact": "Compare actual service interface and contract semantics; no novelty claim for describing services.",
+          "locator": "Service profile, process model and grounding",
+          "reviewed": "2026-12-31",
+          "revision": "2004 W3C submission",
+          "sha256": null,
+          "title": "OWL-S Semantic Markup for Web Services"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/submissions/OWL-S/",
+          "experiment": "EXP-043-v1",
+          "generated_report": "case-studies/EXP-043-v1/index.md",
+          "label": "OWL-S semantic web services",
+          "location": "/references/3",
+          "path": "experiments/EXP-043-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.w3.org/submissions/OWL-S/",
+          "experiment": null,
+          "label": "OWL-S Semantic Markup for Web Services",
+          "location": "/sources/41",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "OWL-S Semantic Markup for Web Services",
+      "urls": [
+        "https://www.w3.org/submissions/OWL-S/"
       ]
     },
     {
@@ -6871,6 +7348,49 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-350f2ec9bf60",
+      "key": "https://www.w3.org/TR/rdf-canon",
+      "kind": "standard / recommendation",
+      "labels": [
+        "RDF Dataset Canonicalization"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Document review; current mapping hashes exact source bytes.",
+          "bytes": null,
+          "claim": "Graph canonicalization does not infer equivalence of different vocabularies.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "rdf-canon",
+          "impact": "Keep canonical agreement encoding distinct from semantic alignment.",
+          "locator": "Dataset isomorphism and canonical quads",
+          "reviewed": "2026-12-31",
+          "revision": "RDFC-1.0",
+          "sha256": null,
+          "title": "RDF Dataset Canonicalization"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/TR/rdf-canon/",
+          "experiment": null,
+          "label": "RDF Dataset Canonicalization",
+          "location": "/sources/43",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "RDF Dataset Canonicalization",
+      "urls": [
+        "https://www.w3.org/TR/rdf-canon/"
+      ]
+    },
+    {
       "experiments": [
         "EXP-035-v1"
       ],
@@ -6976,6 +7496,118 @@
       ]
     },
     {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-a5a07c3ded6c",
+      "key": "https://www.w3.org/TR/shacl",
+      "kind": "standard / recommendation",
+      "labels": [
+        "SHACL Recommendation",
+        "Shapes Constraint Language"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Shape validity does not establish authorization or truth.",
+          "bytes": null,
+          "claim": "Validate graph structure and cardinality.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "shacl",
+          "impact": "Used actual pySHACL to reject incomplete or duplicate RDF fields.",
+          "locator": "Core validation and closed shapes",
+          "reviewed": "2026-12-31",
+          "revision": "W3C Recommendation",
+          "sha256": null,
+          "title": "Shapes Constraint Language"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/TR/shacl/",
+          "experiment": "EXP-043-v1",
+          "generated_report": "case-studies/EXP-043-v1/index.md",
+          "label": "SHACL Recommendation",
+          "location": "/references/0",
+          "path": "experiments/EXP-043-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.w3.org/TR/shacl/",
+          "experiment": null,
+          "label": "Shapes Constraint Language",
+          "location": "/sources/39",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "Shapes Constraint Language",
+      "urls": [
+        "https://www.w3.org/TR/shacl/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-87ce3ba7f056",
+      "key": "https://www.w3.org/TR/skos-reference",
+      "kind": "standard / recommendation",
+      "labels": [
+        "SKOS Mapping Properties",
+        "SKOS Reference"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Concept links do not establish business equivalence by themselves.",
+          "bytes": null,
+          "claim": "Exact, close, broader and narrower mapping relationships distinguish different alignment types.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "skos",
+          "impact": "Pin approved exact local mapping; closeMatch never grants authority.",
+          "locator": "Section 10 mapping relationships",
+          "reviewed": "2026-12-31",
+          "revision": "W3C Recommendation",
+          "sha256": null,
+          "title": "SKOS Mapping Properties"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/TR/skos-reference/",
+          "experiment": "EXP-043-v1",
+          "generated_report": "case-studies/EXP-043-v1/index.md",
+          "label": "SKOS Reference",
+          "location": "/references/1",
+          "path": "experiments/EXP-043-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.w3.org/TR/skos-reference/",
+          "experiment": null,
+          "label": "SKOS Mapping Properties",
+          "location": "/sources/40",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "SKOS Mapping Properties",
+      "urls": [
+        "https://www.w3.org/TR/skos-reference/"
+      ]
+    },
+    {
       "experiments": [],
       "id": "REF-f1ff16175db2",
       "key": "https://www.w3.org/TR/prov-constraints",
@@ -7003,6 +7635,62 @@
       "title": "W3C PROV constraints",
       "urls": [
         "https://www.w3.org/TR/prov-constraints/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-043-v1"
+      ],
+      "id": "REF-d74b01f88951",
+      "key": "https://www.w3.org/TR/wot-thing-description11",
+      "kind": "standard / recommendation",
+      "labels": [
+        "Web of Things Thing Description",
+        "Web of Things Thing Description 1.1"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Document review, not full TD implementation.",
+          "bytes": null,
+          "claim": "Machine-readable affordances and protocol bindings.",
+          "depth": "primary standard or implementation inspected; actual use where specified",
+          "id": "wot-td",
+          "impact": "Compare thin public service interface independent of private enterprise model.",
+          "locator": "Properties, actions, events, forms and semantic annotations",
+          "reviewed": "2026-12-31",
+          "revision": "W3C Recommendation",
+          "sha256": null,
+          "title": "Web of Things Thing Description 1.1"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/TR/wot-thing-description11/",
+          "experiment": "EXP-043-v1",
+          "generated_report": "case-studies/EXP-043-v1/index.md",
+          "label": "Web of Things Thing Description",
+          "location": "/references/2",
+          "path": "experiments/EXP-043-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.w3.org/TR/wot-thing-description11/",
+          "experiment": null,
+          "label": "Web of Things Thing Description 1.1",
+          "location": "/sources/42",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "Web of Things Thing Description 1.1",
+      "urls": [
+        "https://www.w3.org/TR/wot-thing-description11/"
       ]
     }
   ],
@@ -7413,6 +8101,26 @@
         "REF-91994435c327",
         "REF-953dba0851e1",
         "REF-b275ec28fddd"
+      ],
+      "status": "recorded versioned study sources; check per-source review depth"
+    },
+    {
+      "experiment": "EXP-043-v1",
+      "references": [
+        "REF-276df57431e7",
+        "REF-2cd6a12efc72",
+        "REF-4a465202223a",
+        "REF-51ba42e86ad5",
+        "REF-87ce3ba7f056",
+        "REF-91994435c327",
+        "REF-953dba0851e1",
+        "REF-a5a07c3ded6c",
+        "REF-a6043d2b9974",
+        "REF-a85fcf77b562",
+        "REF-c0e4a53eb164",
+        "REF-d74b01f88951",
+        "REF-fa334aea9ba1",
+        "REF-ff40d4d876c8"
       ],
       "status": "recorded versioned study sources; check per-source review depth"
     }

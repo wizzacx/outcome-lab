@@ -508,6 +508,126 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 **Limit:** No probabilistic reliability inference.
 
+### shacl · Shapes Constraint Language
+
+[Primary source](https://www.w3.org/TR/shacl/) · W3C Recommendation · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** Core validation and closed shapes
+
+**Source claim (paraphrased):** Validate graph structure and cardinality.
+
+**Research impact:** Used actual pySHACL to reject incomplete or duplicate RDF fields.
+
+**Limit:** Shape validity does not establish authorization or truth.
+
+### skos · SKOS Mapping Properties
+
+[Primary source](https://www.w3.org/TR/skos-reference/) · W3C Recommendation · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** Section 10 mapping relationships
+
+**Source claim (paraphrased):** Exact, close, broader and narrower mapping relationships distinguish different alignment types.
+
+**Research impact:** Pin approved exact local mapping; closeMatch never grants authority.
+
+**Limit:** Concept links do not establish business equivalence by themselves.
+
+### owl-s · OWL-S Semantic Markup for Web Services
+
+[Primary source](https://www.w3.org/submissions/OWL-S/) · 2004 W3C submission · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** Service profile, process model and grounding
+
+**Source claim (paraphrased):** Prior art expresses semantic service discovery and invocation.
+
+**Research impact:** Compare actual service interface and contract semantics; no novelty claim for describing services.
+
+**Limit:** Document review, not an implementation test.
+
+### wot-td · Web of Things Thing Description 1.1
+
+[Primary source](https://www.w3.org/TR/wot-thing-description11/) · W3C Recommendation · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** Properties, actions, events, forms and semantic annotations
+
+**Source claim (paraphrased):** Machine-readable affordances and protocol bindings.
+
+**Research impact:** Compare thin public service interface independent of private enterprise model.
+
+**Limit:** Document review, not full TD implementation.
+
+### rdf-canon · RDF Dataset Canonicalization
+
+[Primary source](https://www.w3.org/TR/rdf-canon/) · RDFC-1.0 · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** Dataset isomorphism and canonical quads
+
+**Source claim (paraphrased):** Graph canonicalization does not infer equivalence of different vocabularies.
+
+**Research impact:** Keep canonical agreement encoding distinct from semantic alignment.
+
+**Limit:** Document review; current mapping hashes exact source bytes.
+
+### postgres-range · PostgreSQL Range Types
+
+[Primary source](https://www.postgresql.org/docs/16/rangetypes.html) · PostgreSQL 16 · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** Constraints on ranges
+
+**Source claim (paraphrased):** GiST exclusion prevents overlapping range pairs.
+
+**Research impact:** Actual PostgreSQL enforces resource interval uniqueness across transaction IDs.
+
+**Limit:** Bounded local resource store; does not establish fulfillment or custody.
+
+### icalendar · iCalendar
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc5545.html) · RFC 5545 · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** VEVENT DTSTART and non-inclusive DTEND
+
+**Source claim (paraphrased):** Half-open interval semantics support interoperable scheduling.
+
+**Research impact:** Normalize explicit time zones and half-open reservation bounds.
+
+**Limit:** No full iCalendar or CalDAV implementation.
+
+### owl-open-world · OWL 2 Primer
+
+[Primary source](https://www.w3.org/TR/owl2-primer/) · W3C Recommendation · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** Open-world assumption
+
+**Source claim (paraphrased):** Missing fact can be unknown rather than false.
+
+**Research impact:** Missing transactional meaning blocks or holds effect independently of ontology inference.
+
+**Limit:** No OWL reasoning engine exercised in this study.
+
+### rdflib · RDFLib
+
+[Primary source](https://github.com/RDFLib/rdflib) · 7.1.4 installed · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** Graph parse, RDF terms
+
+**Source claim (paraphrased):** Actual RDF graph parsing used for seller local representation.
+
+**Research impact:** No need to mandate common private schema.
+
+**Limit:** Local RDF fixture graph only.
+
+### pyshacl · pySHACL
+
+[Primary source](https://github.com/RDFLib/pySHACL) · 0.30.1 installed · primary standard or implementation inspected; actual use where specified · reviewed 2026-12-31
+
+**Location:** SHACL validate closed graph
+
+**Source claim (paraphrased):** Actual upstream validator checked controlled graph shapes.
+
+**Research impact:** Reuse tested shape validator before semantic agreement.
+
+**Limit:** No general SHACL conformance claim.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -629,6 +749,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-042-v1/metrics.json) · [Manifest](../experiments/EXP-042-v1/manifest.json) · [Case study](../case-studies/EXP-042-v1/index.md)
 
 Metrics SHA-256: `86dd2f5153976b731b2f2bf7771ea22efe076d21606be1be5065616c73b1110e`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-043-v1
+
+**Claim:** Both explicit and declarative adapters correctly classified all sixty-six matched reservation dispositions; each held thirty-three semantic mismatches, produced twenty-four nonseed durable bookings including three concurrent pair winners, and no unauthorized effects or pickup verification.
+
+**Limit:** One local scheduler and common administrator. Actual RDF/SHACL and relational representations; pinned mappings, not universal semantic inference. Resource booking readback, not physical evidence.
+
+[Metrics](../experiments/EXP-043-v1/metrics.json) · [Manifest](../experiments/EXP-043-v1/manifest.json) · [Case study](../case-studies/EXP-043-v1/index.md)
+
+Metrics SHA-256: `a24cebab642fd4f3ad22f797f73339b1fbf08dfd7d4c3da5d0e912a894d57069`
 
 Structured checks are in [ledger.json](ledger.json).
 

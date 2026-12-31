@@ -1,6 +1,6 @@
 # Research reference index
 
-**101 distinct external references** (101 URL spellings), 39 reviewed ledger entries, 3 additional bibliographic checks, 42 study records.
+**116 distinct external references** (116 URL spellings), 49 reviewed ledger entries, 3 additional bibliographic checks, 43 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -346,6 +346,30 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
 
+### REF-c0e4a53eb164 — https://pypi.org/project/pgserver/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://pypi.org/project/pgserver/](https://pypi.org/project/pgserver/)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [research-design/EXP-043-v1/START.md](../research-design/EXP-043-v1/START.md) (candidate / design reference; line 5)
+
+### REF-276df57431e7 — https://www.postgresql.org/docs/15/rangetypes.html
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.postgresql.org/docs/15/rangetypes.html](https://www.postgresql.org/docs/15/rangetypes.html)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [research-design/EXP-043-v1/START.md](../research-design/EXP-043-v1/START.md) (candidate / design reference; line 3)
+
 ### REF-203e6943d913 — Hypothesis stateful testing
 
 **Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
@@ -516,6 +540,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/35)
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
 
+### REF-4a465202223a — PostgreSQL Range Types
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.postgresql.org/docs/16/rangetypes.html](https://www.postgresql.org/docs/16/rangetypes.html)
+
+**Ledger [postgres-range](README.md#postgres-range):** primary standard or implementation inspected; actual use where specified · PostgreSQL 16. Bounded local resource store; does not establish fulfillment or custody.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/4)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/44)
+
 ### REF-d7850e5472a5 — Primary Article Template
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -661,7 +700,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-042-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 135)
+- [README.md](../README.md) (documentation reference; line 141)
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/3)
 
 ### REF-3b7b3ffa0ed2 — A2A Python SDK 1.4.1
@@ -710,7 +749,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 134)
+- [README.md](../README.md) (documentation reference; line 140)
 
 ### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
 
@@ -806,7 +845,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 136)
+- [README.md](../README.md) (documentation reference; line 142)
 
 ### REF-89013046099c — in-toto Attestation Framework — Statement v1
 
@@ -1004,6 +1043,32 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/25)
 - [research-design/EXP-040-v1/README.md](../research-design/EXP-040-v1/README.md) (candidate / design reference; line 5)
 
+### REF-ca7a69123995 — pySHACL
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/RDFLib/pySHACL](https://github.com/RDFLib/pySHACL)
+
+**Ledger [pyshacl](README.md#pyshacl):** primary standard or implementation inspected; actual use where specified · 0.30.1 installed. No general SHACL conformance claim.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/48)
+
+### REF-49fcebacc84f — RDFLib
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/RDFLib/rdflib](https://github.com/RDFLib/rdflib)
+
+**Ledger [rdflib](README.md#rdflib):** primary standard or implementation inspected; actual use where specified · 7.1.4 installed. Local RDF fixture graph only.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/47)
+
 ### REF-2875eeb1545c — Scittles transparency service
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1138,7 +1203,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 134)
+- [README.md](../README.md) (documentation reference; line 140)
 
 ### REF-4fd048848f57 — UCP reference negotiation checks and regression examples
 
@@ -1209,7 +1274,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-032-v1, EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 136)
+- [README.md](../README.md) (documentation reference; line 142)
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 40)
 - [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/2)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/4)
@@ -1251,9 +1316,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 133)
+- [README.md](../README.md) (documentation reference; line 139)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/7)
+
+### REF-a85fcf77b562 — http://www.w3.org/1999/02/22-rdf-syntax-ns#
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.w3.org/1999/02/22-rdf-syntax-ns#](http://www.w3.org/1999/02/22-rdf-syntax-ns#)
+
+**Role(s):** documentation reference
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/seller-shape.txt](../experiments/EXP-043-v1/seller-shape.txt) (documentation reference; line 4)
 
 ### REF-ff40d4d876c8 — http://www.w3.org/2001/XMLSchema#
 
@@ -1261,12 +1338,25 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **URL:** [http://www.w3.org/2001/XMLSchema#](http://www.w3.org/2001/XMLSchema#)
 
-**Role(s):** candidate / design reference
-**Study references:** EXP-041-v1
+**Role(s):** candidate / design reference, documentation reference
+**Study references:** EXP-041-v1, EXP-043-v1
 
 **Recorded at:**
+- [experiments/EXP-043-v1/seller-shape.txt](../experiments/EXP-043-v1/seller-shape.txt) (documentation reference; line 3)
 - [research-design/EXP-041-v1/odrl/narrow.cjs](../research-design/EXP-041-v1/odrl/narrow.cjs) (candidate / design reference; line 6)
 - [research-design/EXP-041-v1/odrl/run.cjs](../research-design/EXP-041-v1/odrl/run.cjs) (candidate / design reference; line 6)
+
+### REF-a6043d2b9974 — http://www.w3.org/2004/02/skos/core#
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core#)
+
+**Role(s):** documentation reference
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/mapping.txt](../experiments/EXP-043-v1/mapping.txt) (documentation reference; line 3)
 
 ### REF-9cca8b373805 — http://www.w3.org/ns/odrl/2/
 
@@ -1281,6 +1371,34 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [research-design/EXP-041-v1/odrl/narrow.cjs](../research-design/EXP-041-v1/odrl/narrow.cjs) (candidate / design reference; line 6)
 - [research-design/EXP-041-v1/odrl/run.cjs](../research-design/EXP-041-v1/odrl/run.cjs) (candidate / design reference; line 6)
 
+### REF-51ba42e86ad5 — http://www.w3.org/ns/shacl#
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.w3.org/ns/shacl#](http://www.w3.org/ns/shacl#)
+
+**Role(s):** documentation reference
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/seller-shape.txt](../experiments/EXP-043-v1/seller-shape.txt) (documentation reference; line 2)
+
+### REF-fa334aea9ba1 — iCalendar
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc5545.html](https://www.rfc-editor.org/rfc/rfc5545.html)
+
+**Ledger [icalendar](README.md#icalendar):** primary standard or implementation inspected; actual use where specified · RFC 5545. No full iCalendar or CalDAV implementation.
+
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/5)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/45)
+- [research-design/EXP-043-v1/START.md](../research-design/EXP-043-v1/START.md) (candidate / design reference; line 3)
+
 ### REF-953dba0851e1 — JSON Canonicalization Scheme
 
 **Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
@@ -1290,10 +1408,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Ledger [jcs](README.md#jcs):** primary source or installed upstream implementation inspected and exercised in preliminary checks · RFC 8785. Only generated inputs and strict local validation subset tested.
 
 **Role(s):** reviewed ledger source, versioned experiment citation
-**Study references:** EXP-042-v1
+**Study references:** EXP-042-v1, EXP-043-v1
 
 **Recorded at:**
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/1)
+- [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/7)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/27)
 
 ### REF-1c6a1cf4e259 — JWT Best Current Practices
@@ -1321,11 +1440,12 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Ledger [rar](README.md#rar):** primary specification or documentation reviewed; bounded method exercised · RFC 9396. No full conformance, production deployment or cross-organization trust claim.
 
 **Role(s):** reviewed ledger source, versioned experiment citation
-**Study references:** EXP-038-v1, EXP-042-v1
+**Study references:** EXP-038-v1, EXP-042-v1, EXP-043-v1
 
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/1)
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/0)
+- [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/6)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/23)
 
 ### REF-35323998a0a9 — ODRL Information Model
@@ -1340,6 +1460,34 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/33)
+
+### REF-11456e4bed09 — OWL 2 Primer
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.w3.org/TR/owl2-primer/](https://www.w3.org/TR/owl2-primer/)
+
+**Ledger [owl-open-world](README.md#owl-open-world):** primary standard or implementation inspected; actual use where specified · W3C Recommendation. No OWL reasoning engine exercised in this study.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/46)
+
+### REF-2cd6a12efc72 — OWL-S Semantic Markup for Web Services
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.w3.org/submissions/OWL-S/](https://www.w3.org/submissions/OWL-S/)
+
+**Ledger [owl-s](README.md#owl-s):** primary standard or implementation inspected; actual use where specified · 2004 W3C submission. Document review, not an implementation test.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/3)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/41)
 
 ### REF-9238a1b3f33e — PROV-DM: The PROV Data Model
 
@@ -1387,6 +1535,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 77)
 - [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/4)
 
+### REF-350f2ec9bf60 — RDF Dataset Canonicalization
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.w3.org/TR/rdf-canon/](https://www.w3.org/TR/rdf-canon/)
+
+**Ledger [rdf-canon](README.md#rdf-canon):** primary standard or implementation inspected; actual use where specified · RDFC-1.0. Document review; current mapping hashes exact source bytes.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/43)
+
 ### REF-ca2d814d7466 — RFC 8032 Edwards-Curve Digital Signature Algorithm
 
 **Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
@@ -1423,6 +1584,36 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 24)
 - [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/3)
 
+### REF-a5a07c3ded6c — Shapes Constraint Language
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.w3.org/TR/shacl/](https://www.w3.org/TR/shacl/)
+
+**Ledger [shacl](README.md#shacl):** primary standard or implementation inspected; actual use where specified · W3C Recommendation. Shape validity does not establish authorization or truth.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/0)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/39)
+
+### REF-87ce3ba7f056 — SKOS Mapping Properties
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.w3.org/TR/skos-reference/](https://www.w3.org/TR/skos-reference/)
+
+**Ledger [skos](README.md#skos):** primary standard or implementation inspected; actual use where specified · W3C Recommendation. Concept links do not establish business equivalence by themselves.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/40)
+
 ### REF-f1ff16175db2 — W3C PROV constraints
 
 **Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
@@ -1433,6 +1624,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 14)
+
+### REF-d74b01f88951 — Web of Things Thing Description 1.1
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.w3.org/TR/wot-thing-description11/](https://www.w3.org/TR/wot-thing-description11/)
+
+**Ledger [wot-td](README.md#wot-td):** primary standard or implementation inspected; actual use where specified · W3C Recommendation. Document review, not full TD implementation.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-043-v1
+
+**Recorded at:**
+- [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/2)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/42)
 
 ## References by experiment
 
@@ -1718,6 +1924,23 @@ Versioned studies point to their structured record citations plus other authored
 - [OAuth Rich Authorization Requests](https://www.rfc-editor.org/rfc/rfc9396.html) · REF-91994435c327
 - [JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785.html) · REF-953dba0851e1
 - [MCP Python SDK](https://github.com/modelcontextprotocol/python-sdk) · REF-b275ec28fddd
+
+### EXP-043-v1
+
+- [https://www.postgresql.org/docs/15/rangetypes.html](https://www.postgresql.org/docs/15/rangetypes.html) · REF-276df57431e7
+- [OWL-S Semantic Markup for Web Services](https://www.w3.org/submissions/OWL-S/) · REF-2cd6a12efc72
+- [PostgreSQL Range Types](https://www.postgresql.org/docs/16/rangetypes.html) · REF-4a465202223a
+- [http://www.w3.org/ns/shacl#](http://www.w3.org/ns/shacl#) · REF-51ba42e86ad5
+- [SKOS Mapping Properties](https://www.w3.org/TR/skos-reference/) · REF-87ce3ba7f056
+- [OAuth Rich Authorization Requests](https://www.rfc-editor.org/rfc/rfc9396.html) · REF-91994435c327
+- [JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785.html) · REF-953dba0851e1
+- [Shapes Constraint Language](https://www.w3.org/TR/shacl/) · REF-a5a07c3ded6c
+- [http://www.w3.org/2004/02/skos/core#](http://www.w3.org/2004/02/skos/core#) · REF-a6043d2b9974
+- [http://www.w3.org/1999/02/22-rdf-syntax-ns#](http://www.w3.org/1999/02/22-rdf-syntax-ns#) · REF-a85fcf77b562
+- [https://pypi.org/project/pgserver/](https://pypi.org/project/pgserver/) · REF-c0e4a53eb164
+- [Web of Things Thing Description 1.1](https://www.w3.org/TR/wot-thing-description11/) · REF-d74b01f88951
+- [iCalendar](https://www.rfc-editor.org/rfc/rfc5545.html) · REF-fa334aea9ba1
+- [http://www.w3.org/2001/XMLSchema#](http://www.w3.org/2001/XMLSchema#) · REF-ff40d4d876c8
 
 ## Historical citations without public URLs
 60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.
