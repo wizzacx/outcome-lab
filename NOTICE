@@ -1,0 +1,13 @@
+Outcome Commons
+Copyright 2026 Mayank Badole
+
+This project includes original software developed for the Outcome Commons
+research programme led by Mayank Badole. Original project software is licensed
+under the Apache License, Version 2.0, to the extent the applicable rights are
+held by Mayank Badole. See COPYRIGHT.md for the distinction between software,
+research publications, branding, and separately licensed materials.
+
+This project also includes an unmodified UCP negotiation implementation under
+the Apache License, Version 2.0. Its original copyright and license notices
+are retained in infrastructure/THIRD_PARTY.md, infrastructure/UCP-LICENSE.txt,
+the source file, and the corresponding experiment bundle.

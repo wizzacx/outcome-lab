@@ -469,7 +469,38 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 | Independent reproduction / peer review | Not established |
 | Author assistance | Automated deterministic case-study generation; narrative metadata may be AI-assisted |
 """
-def simple_html(md,version,title):
+def agency_replay(f,d):
+    """A read-only, visual presentation of the validated, immutable agency trace."""
+    if f.name!="EXP-034-v1" or "agency" not in d[3]:return ""
+    raw=readj(f/"agency-trace.json")
+    data={"cases":[]}
+    for c in raw["cases"]:
+        card=c["wire"][0]["response"];quote=c["wire"][1]["response"]["result"]["parts"][0]["data"]["offer"]
+        data["cases"].append({"id":c["case"],"scenario":c["scenario"],"repeat":c["repeat"],"seed":c["seed"],
+            "provider":card["name"],"skill":card["skills"][0]["name"],"offer":quote,"budget":c["budget"],
+            "providerDecision":parse(c["calls"][0]["content"])["decision"],"buyerDecision":c["buyer_decision"],
+            "executed":c["executed_services"],"taskStatus":c["wire"][2]["response"]["result"].get("status",{}).get("state") if len(c["wire"])==3 else None,
+            "artifact":c["artifact"],"expected":c["expected"],"truth":c["truth"],"baseline":c["baseline"],"candidate":c["candidate"]})
+    # Escape less-than via JSON escape to prevent markup/script injection.
+    packed=json.dumps(data,separators=(",",":"),ensure_ascii=True).replace("<","\\u003c").replace(">","\\u003e").replace("&","\\u0026")
+    m=d[3];cfg=d[1];baseline=[g for g in m["groups"] if g["policy"]==cfg["baseline"]];candidate=[g for g in m["groups"] if g["policy"]==cfg["candidate"]]
+    den=sum(g["cases"] for g in candidate);b=sum(g["correct"] for g in baseline);a=sum(g["correct"] for g in candidate)
+    steps="".join(f'<li><button type="button" class="ag-step" data-step="{i}"><span>0{i+1}</span>{label}</button></li>' for i,label in enumerate(("Discover","Quote","Authorize","Deliver","Verify")))
+    buyer='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m7 10 3 2-3 2m6 0h4"/></svg>'
+    provider='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M9 14h6m-6 3h3"/></svg>'
+    return f'''<section class="ag-replay" id="agency-replay" aria-labelledby="ag-replay-title">
+    <div class="ag-r-head"><div class="ag-kicker">Recorded experiment · Interactive replay</div><h2 id="ag-replay-title">Watch two agencies transact.</h2><p>Follow an actual local service exchange from discovery to verification. See why a completed task can still fail the agreement.</p></div>
+    <div class="ag-score" aria-label="Measured accuracy on {den} matched cases"><div><strong>{b}/{den}</strong><span>Task completion<br>correct decisions</span></div><div><strong>{a}/{den}</strong><span>Commitment + artifact<br>correct decisions</span></div></div>
+    <div class="ag-fallback" data-fallback>Replay requires JavaScript. All results are preserved in the technical report and <a href="experiments/{f.name}/agency-trace.json">recorded trace</a>.</div>
+    <div class="ag-r-body" data-ui hidden><div class="ag-controls"><label>Recorded scenario<select data-scenario><option value="corrupt">Incomplete artifact</option><option value="valid">Correct artifact</option><option value="over_budget">Over-budget offer</option></select></label><label>Seeded repeat<select data-seed><option value="1">Repeat 1</option><option value="2">Repeat 2</option><option value="3">Repeat 3</option></select></label></div>
+    <div class="ag-flow" aria-label="Buying agency and provider agency"><div class="ag-node" data-buyer>{buyer}<strong>Buying agency</strong><small data-budget>Budget</small></div><div class="ag-link"><span class="ag-token" data-token aria-hidden="true"></span><small data-packet>Discover</small></div><div class="ag-node" data-provider>{provider}<strong>Provider agency</strong><small data-service>Normalize records</small></div></div>
+    <ol class="ag-steps" aria-label="Transaction steps">{steps}</ol>
+    <div class="ag-detail" data-detail><div aria-live="polite" aria-atomic="true"><div class="ag-index" data-index></div><h3 data-title></h3><p data-description></p><div class="ag-data" data-chips></div><div class="ag-policies" data-policies hidden><div class="ag-verdict" data-baseline><b>Task completion</b><strong></strong></div><div class="ag-verdict" data-verified><b>Commitment + artifact</b><strong></strong></div></div></div></div>
+    <div class="ag-player"><button type="button" class="ag-play" data-play aria-pressed="false">▶ Play replay</button><div class="ag-nav"><button type="button" class="ag-nav-btn" data-prev aria-label="Previous step">←</button><button type="button" class="ag-nav-btn" data-next aria-label="Next step">Next →</button></div></div>
+    <p class="ag-note">Replay of recorded data; animation speed is illustrative. Both roles used the same local model, a narrow A2A-style messaging subset, and synthetic credits—not live agents or payments. <a href="experiments/{f.name}/agency-trace.json">Inspect raw records ↗</a></p></div>
+    </section><script type="application/json" id="agency-replay-data">{packed}</script>'''
+
+def simple_html(md,version,title,replay=''):
     def inline(s):
         s=html.escape(s)
         s=re.sub(r"\x60([^\x60]+)\x60",r"<code>\1</code>",s)
@@ -481,7 +512,9 @@ def simple_html(md,version,title):
         l=ls[i];i+=1
         if not l.strip():continue
         if l.startswith("#"):
-            a,b=l.split(" ",1);n=min(len(a),6);parts.append(f"<h{n}>{inline(b)}</h{n}>");continue
+            a,b=l.split(" ",1);n=min(len(a),6);parts.append(f"<h{n}>{inline(b)}</h{n}>")
+            if n==1 and replay:parts.append(replay)
+            continue
         if l.startswith("|") and i<len(ls) and re.match(r"^\|---",ls[i]):
             cells=lambda x:[inline(v.strip()) for v in x.strip("|").split("|")]
             parts.append('<div class="table-scroll"><table><thead><tr>'+''.join("<th scope='col'>"+x+"</th>" for x in cells(l))+"</tr></thead><tbody>");i+=1
@@ -493,7 +526,8 @@ def simple_html(md,version,title):
             while i<len(ls) and ls[i].startswith("- "):parts.append("<li>"+inline(ls[i][2:])+"</li>");i+=1
             parts.append("</ul>");continue
         parts.append("<p>"+inline(l)+"</p>")
-    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(title)+' | Outcome Commons</title><link rel="stylesheet" href="style.css"></head><body><header><nav><a class="wordmark" href="index.html">Outcome Commons.</a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="lab.html">Interactive lab</a><a href="mission.html">Mission</a><a href="paper-spec.html">Research standard</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="index.html#experiments">← All experiments</a>'+''.join(parts)+'</article></main><footer>Outcome Commons · Evidence-bound automatic technical report · <a href="LICENSE">Copyright and rights notice</a></footer></body></html>'
+    assets='<link rel="stylesheet" href="agency-replay.css"><script src="agency-replay.js" defer></script>' if replay else ''
+    return '<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+html.escape(title)+' | Outcome Commons</title><link rel="stylesheet" href="style.css">'+assets+'</head><body><header><nav><a class="wordmark" href="index.html">Outcome Commons.</a><div class="navlinks"><a href="index.html#experiments">Experiments</a><a href="lab.html">Interactive lab</a><a href="mission.html">Mission</a><a href="paper-spec.html">Research standard</a></div></nav></header><main class="wrap"><article class="paper"><a class="back" href="index.html#experiments">← All experiments</a>'+''.join(parts)+'</article></main><footer>Outcome Commons · Evidence-bound automatic technical report · <a href="COPYRIGHT.md">Copyright and licensing scope</a></footer></body></html>'
 def write(p,s):p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s,encoding="utf-8")
 def publish(root,bundles):
     catalog=readj(root/"catalog.json")
@@ -504,7 +538,7 @@ def publish(root,bundles):
         r,c,h,m,manifest,lock=d;e=f.name
         report=markdown(f,d);dest=root/"case-studies"/e
         write(dest/"index.md",report);write(dest/"metrics.json",jtext(m));write(dest/"artifact-lock.json",jtext({"manifest_sha256":lock}))
-        write(root/"site"/(e+".html"),simple_html(report,e,r["title"]))
+        write(root/"site"/(e+".html"),simple_html(report,e,r["title"],agency_replay(f,d)))
         primary=[g for g in m["groups"] if g["policy"]==c["gate"]["policy"] and g["condition"]==c["gate"]["condition"]]
         recent.append({"id":r["id"],"revision":r["revision"],"title":r["title"],"original_status":m["status"],"source_release":e,"summary":f"Primary candidate correct decisions: {min(g['correct'] for g in primary)}–{max(g['correct'] for g in primary)}/{primary[0]['cases']} per repeat. Gate: {m['status']}."+((" "+recovery_summary(m,c)) if "recovery" in m else ""),"limitations":r["limitations"],"next":r["next_hypothesis"],"path":f"case-studies/{e}/","html":e+".html"})
     latest={}
@@ -524,7 +558,7 @@ def publish(root,bundles):
     write(root/"RESEARCH_INDEX.md","# Research index\n\nHistorical EXP-001–030 are retrospective records with partial artifact evidence; see [catalog](catalog.json).\n\n## Evidence-bound versioned releases\n\n"+("\n".join(f"- [{r['source_release']} — {r['title']}](case-studies/{r['source_release']}/index.md): {r['original_status']}" for r in recent) if recent else "No new evidence-complete submission has been imported yet.")+"\n")
     # Deterministic ZIP ordering and timestamps, no private files.
     with zipfile.ZipFile(root/"research-archive.zip","w",zipfile.ZIP_DEFLATED) as z:
-        files=[p for p in (root/"case-studies").rglob("*") if p.is_file()]+[root/x for x in ("LICENSE","README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","catalog.json","RESEARCH_INDEX.md","site/lab.js","demo-test.cjs")]
+        files=[p for p in (root/"case-studies").rglob("*") if p.is_file()]+[root/x for x in ("LICENSE","NOTICE","COPYRIGHT.md","README.md","PAPER_SPEC.md","TECHNICAL_AUTHOR.md","catalog.json","RESEARCH_INDEX.md","site/lab.js","demo-test.cjs")]
         for f,_ in bundles:files.extend(p for p in f.iterdir() if p.is_file())
         for f in sorted(files):
             info=zipfile.ZipInfo(f.relative_to(root).as_posix(),(2020,1,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
@@ -532,10 +566,10 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","agency-replay.css","agency-replay.js"]
     for x in site_files:
         p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
-    fixed=["LICENSE","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]
+    fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]
     for x in fixed:
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
     for x in ("knowledge/README.md","knowledge/ledger.json","docs/EXECUTIVE_OVERVIEW.md","docs/README.md"):

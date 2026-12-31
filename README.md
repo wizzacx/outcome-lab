@@ -4,7 +4,7 @@
 
 ### One button. Any agent. A traceable outcome.
 
-**Project lead: Mayank Badole**
+**Project lead: Mayank Badole** · [Apache 2.0 software](LICENSE)
 
 Researching a provider-neutral way for software to discover what businesses offer,<br>act with permission, and verify that an agreed service was actually delivered.
 
@@ -67,6 +67,7 @@ python3 tools/knowledge.py --check
 python3 -m unittest discover -s tests -v
 node demo-test.cjs
 node landing-test.cjs
+node agency-replay-test.cjs
 
 # Recompute the metrics for a released experiment from its records.
 python3 tools/author.py --calculate experiments/EXP-032-v1
@@ -110,6 +111,6 @@ The first documented loopback exchange now works. Next: compare against a comple
 
 [Full executive guide](docs/EXECUTIVE_OVERVIEW.md) · [Research decisions](RESEARCH_DECISIONS.md) · [Research index](RESEARCH_INDEX.md) · [Contribution guide](CONTRIBUTING.md) · [Security boundaries](SECURITY.md) · [Download research record](research-archive.zip)
 
-**Copyright © 2026 Mayank Badole. All rights reserved** in original project materials to the extent that he holds those rights. Public access is not an open-source license. See [LICENSE](LICENSE) for the scope of this notice and [third-party terms](infrastructure/THIRD_PARTY.md) for separately licensed components. Existing legal rights and permissions are unaffected.
+**Copyright © 2026 Mayank Badole.** Original project software is open source under the [Apache License 2.0](LICENSE) to the extent of rights held by Mayank Badole. Rights in original research publications, non-code evidence and branding remain reserved where applicable. See [licensing scope](COPYRIGHT.md), [NOTICE](NOTICE), and [third-party terms](infrastructure/THIRD_PARTY.md). Existing legal rights and permissions are unaffected.
 
 <sub>Outcome Commons is a research programme. Outcome Lab is the original experiment environment.</sub>

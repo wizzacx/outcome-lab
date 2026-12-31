@@ -134,7 +134,7 @@ The browser simulation runs locally in your browser and calculates an explicitly
 - [Public website](https://wizzacx.github.io/outcome-lab/) — reader-friendly interface.
 - [Download archive](../research-archive.zip) — retrospective report sources and metric summaries.
 
-Original raw experiment files remain private until reviewed for safety, licensing and identifying details. Public availability does not grant a general open-source license. See the [copyright and reservation of rights](../LICENSE) for original project materials and the separate terms for third-party materials.
+Original raw experiment files remain private until reviewed for safety, licensing and identifying details. Original project software is open source under [Apache 2.0](../LICENSE), with Mayank Badole’s attribution. Original research publications, non-code evidence and branding remain reserved where applicable. See [licensing scope](../COPYRIGHT.md) and separate terms for third-party materials.
 
 ## 7. How the science works
 
