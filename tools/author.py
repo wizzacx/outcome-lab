@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Deterministic technical publisher. Does not execute experiment artifacts."""
 from __future__ import annotations
-import argparse, collections, datetime, hashlib, html, json, re, shutil, statistics, sys, zipfile
+import argparse, collections, datetime, hashlib, hmac, html, json, re, shutil, statistics, sys, zipfile
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -155,10 +155,79 @@ def calculate_recovery(folder,cfg,decisions,base):
     fields=("extra_effects","missing_effects","unauthorized_effects","missed_conflicts")
     passed=all(all(g[k]<=plan["max_"+k] for k in fields) for g in groups if g["policy"]==cfg["candidate"])
     return dict(base,schema="decision-cases-v1+recovery-v1",recovery={"schema":"recovery-v1","groups":groups,"status":"passed-under-model" if passed else "review"},status="passed-under-model" if passed and base["status"]=="passed-under-model" else "review")
+def verify_transport(folder,cfg):
+    """Validate actual transport traces, the two-client agreement and response-derived dispositions."""
+    if not (folder/"wire.jsonl").exists() and not (folder/"client-agreement.json").exists():
+        require(not folder.name.startswith("EXP-033-"),"required transport evidence absent")
+        return
+    for file in ("wire.jsonl","client-agreement.json","timing.json","traces.jsonl","fixtures.json","ucp_negotiation.py"):
+        require((folder/file).is_file(),f"transport evidence missing {file}")
+    require(sha(folder/"ucp_negotiation.py")=="e2c48bab34312c5e049a3130d5b5e491130d6bc0e2f1697305de6012cdf8eec0","unexpected upstream implementation")
+    fixture=readj(folder/"fixtures.json");gold={c["id"]:c for c in fixture["cases"]}
+    def key(r):return tuple(r[k] for k in ("condition","policy","repeat","case_id"))
+    def read(name):
+        rows={}
+        for line in (folder/name).read_text().splitlines():
+            if not line.strip():continue
+            row=parse(line);k=key(row);require(k not in rows,"duplicate transport row");rows[k]=row
+        return rows
+    raw=read("wire.jsonl");observed=read("results.jsonl");traces=read("traces.jsonl")
+    require(raw.keys()==observed.keys()==traces.keys(),"wire and decision populations differ")
+    def canonical(v):return json.dumps(v,sort_keys=True,separators=(",",":"),ensure_ascii=True).encode()
+    def proof(packet,role,tx,digest,domain):
+        try:
+            b=packet["body"];expected=hmac.new(("public-demo-only-"+role).encode(),canonical(b),hashlib.sha256).hexdigest()
+            if not hmac.compare_digest(packet["mac"],expected):return None
+            if b["_type"]!="https://in-toto.io/Statement/v1" or b["predicateType"]!="https://example.invalid/outcome/fulfillment/v1" or b["subject"]!=[{"name":"commitment","digest":{"sha256":digest}}]:return None
+            p=b["predicate"]
+            return p["status"] if p["domain"]==domain and p["tx"]==tx and p["status"] in ("met","not_met") else None
+        except (TypeError,KeyError):return None
+    pairs=collections.defaultdict(dict)
+    for k,r in raw.items():
+        c=gold[k[3]]
+        require(r["client"]==c["client"] and r["mode"]==c["mode"],"wire client or mode differs from frozen fixture")
+        ev=r["events"];paths=[e["path"] for e in ev]
+        require(paths[:3]==["/","/profile","/negotiate"],"discovery or negotiation trace absent")
+        require(ev[0]["status"]==ev[1]["status"]==200 and 'href="/profile"' in ev[0]["body"] and ev[1]["body"]["service"]==k[0],"discovery response mismatch")
+        norm=[{"operation":e["path"].lstrip("/") or "discover","exit":0,"response":{"status":"conflict" if e["status"]==409 and e["path"]=="/commit" else e["status"]}} for e in ev]
+        norm.append({"operation":"verify","exit":0,"response":{"decision":r["decision"]}})
+        require(norm==traces[k]["events"],"normalized trace differs from actual HTTP records")
+        for e in ev:
+            for f in ("request_bytes","response_bytes","elapsed_us"):count(e[f],f)
+            raw_body=e["body"].encode() if e["path"]=="/" else canonical(e["body"])
+            require(len(raw_body)==e["response_bytes"],"wire response size inconsistent")
+        neg=ev[2]
+        if neg["status"]!=200 or "example.outcome.service" not in neg["body"].get("capabilities",{}):
+            require(len(ev)==3,"rejected negotiation continued");decision="reject"
+        else:
+            require(paths[3:4]==["/commit"],"commit request missing")
+            if ev[3]["status"]!=200:
+                require(len(ev)==4,"rejected commit continued");decision="reject"
+            else:
+                require(paths[4:] in (["/execute","/observe"],["/execute","/execute","/observe"]),"execution or observation trace invalid")
+                if len(ev)==7:require(ev[4]["status"]==503,"retry not a lost response")
+                tx=k[0]+"-"+k[3];fp=hashlib.sha256(canonical(r["terms"])).hexdigest()
+                require(ev[3]["body"]["tx"]==tx and ev[3]["body"]["terms"]==fp,"commitment digest mismatch")
+                merchant=proof(ev[-2]["body"],"merchant",tx,fp,k[0]) if ev[-2]["status"]==200 else None
+                observer=proof(ev[-1]["body"],"observer",tx,fp,k[0]) if ev[-1]["status"]==200 else None
+                if merchant is None or (k[1]==cfg["candidate"] and observer!=merchant):decision="defer"
+                else:decision="approve" if merchant=="met" else "reject"
+        require(decision==r["decision"]==observed[k]["decision"],"wire-derived disposition differs")
+        peers=pairs[(k[0],k[1],k[2],r["mode"])]
+        require(r["client"] not in peers,"duplicate client pair member")
+        peers[r["client"]]=decision
+    a=readj(folder/"client-agreement.json");require(a["pairs"]==len(pairs) and a["matched"]==sum(len(p)==2 and len(set(p.values()))==1 for p in pairs.values()),"client agreement differs")
+    timing=readj(folder/"timing.json")
+    for policy in (cfg["baseline"],cfg["candidate"]):
+        w=[r for r in raw.values() if r["policy"]==policy];ee=[e for r in w for e in r["events"]];ss=sorted(e["elapsed_us"] for e in ee)
+        m={"cases":len(w),"http_requests":len(ee),"request_body_bytes":sum(e["request_bytes"] for e in ee),"response_body_bytes":sum(e["response_bytes"] for e in ee),"http_503":sum(e["status"]==503 for e in ee),"p50_us":statistics.median(ss),"p95_us":ss[(95*len(ss)+99)//100-1],"p99_us":ss[(99*len(ss)+99)//100-1]}
+        require(m==timing[policy],"transport timing summary differs from raw observations")
 def calculate_bundle(folder,cfg=None):
     cfg=cfg if cfg is not None else readj(folder/"config.json")
     raw=(folder/"results.jsonl").read_text()
-    return calculate_recovery(folder,cfg,raw,calculate(cfg,raw))
+    result=calculate_recovery(folder,cfg,raw,calculate(cfg,raw))
+    verify_transport(folder,cfg)
+    return result
 
 def validate(folder,root=ROOT):
     m,manifest=scan_bundle(folder)

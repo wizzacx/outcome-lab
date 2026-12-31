@@ -1,0 +1,32 @@
+# Outcome Commons local service profile — draft 0.1
+
+**Experimental, loopback only. No UCP or in-toto conformance claim.** This is a minimal executable interface using the upstream UCP negotiation function and the in-toto Statement v1 shape. It does not define a new public well-known URI or registered capability. Names and predicate URI use reserved example domains. Do not use the bundled public test keys for real services.
+
+## Actors and transport
+
+- Merchant process: local website and JSON service profile on `127.0.0.1`, independent SQLite commitment ledger.
+- Receiver process: separate local HTTP server and durable SQLite effect ledger, plus observer endpoint reading these effects. This is a distinct process, not a third-party organization or proof of independent physical observation.
+- Client: ordinary independently coded Python or JavaScript app. No model, cloud identity, real purchase, payments or credentials.
+- Test authority: harness creates public-fixture-key HMAC-scoped authorization; discovery never grants authority.
+
+| Operation | Input | Output |
+| --- | --- | --- |
+| GET / | none | HTML with read-only link to /profile |
+| GET /profile | none | UCP-shaped version and capability map, domain |
+| POST /negotiate | client profile | selected capability/version set, or unsupported version |
+| POST /commit | transaction, exact terms, scope grant and client profile | immutable terms digest, negotiated capabilities |
+| POST /execute | transaction, exact digest and same grant | signed merchant Statement or explicit failure |
+| POST /perform (receiver) | transaction, stable effect id, terms digest, grant | atomic effect record or refusal |
+| POST /observe (receiver) | transaction and synthetic failure mode | separately signed observation or missing evidence |
+
+Existing UCP intersection semantics: mutually declared names and highest shared version, orphan extensions removed. Code is vendored unmodified at a pinned commit. Deviations: profile is carried in the request body, not fetched through UCP-Agent; no general UCP schema generation/validation, no UCP commerce endpoints, no actual payments, no domain authority assertion. This proves neither discovery conformance nor a novel negotiation method.
+
+## Bindings and verification
+
+A test grant binds transaction, client, exact terms SHA-256 and expiry. Both merchant and receiver reject unauthorized effects. The canonical encoding is sorted JSON using only ASCII keys/values and integer quantities; this is **not** general RFC 8785 canonical JSON. The fixed fixture clock prevents claims about real-world expiry. The receiver generates a stable effect identity from transaction and terms and uses an atomic SQLite unique insertion. If a merchant loses a response it can retry that same effect.
+
+The merchant and observer provide a locally signed object shaped as an in-toto Statement v1: a subject with the immutable commitment digest, a reserved experimental predicate type, transaction, domain, status. HMAC keys are public test fixtures, not production identity or DSSE/RFC 9421 signatures. A valid merchant statement alone is an informed merchant-claim baseline, not independently assessed fulfillment. The candidate verifies both statements, including role, digest, transaction, domain and agreement; missing, incompatible, forged or conflicting observation is unknown/defer. A scope violation is rejected before effects.
+
+## Current limitations and next decisions
+
+No real merchant integration, separate trust administration, revocation, actual TLS or production auth, schema negotiation beyond the tested subset, true dropped connection (simulated HTTP 503 after receiver commit), payments, general execution engine, load or third-party conformance. The source must remain reproducible. Future tests should compare actual upstream transport/conformance, authenticate independently operated observers, implement real request failure and concurrency, add standards-compatible adapters, and measure merchant integration effort. Stop or narrow the profile if existing implementations already solve the objective.

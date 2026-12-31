@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-LABELS = {"concept":"Concept only","fixture":"Fixture-tested","local":"Local recovery tested",
+LABELS = {"loopback":"Loopback tested","concept":"Concept only","fixture":"Fixture-tested","local":"Local recovery tested",
           "open":"Not established","partial":"Partial evidence","next":"Next acceptance test"}
 def esc(value): return html.escape(str(value), quote=True)
 def load_map(root):

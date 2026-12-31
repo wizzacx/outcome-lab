@@ -1,0 +1,168 @@
+{
+  "domains": [
+    "digital-build",
+    "equipment-reservation"
+  ],
+  "cases": [
+    {
+      "id": "python-success",
+      "client": "python",
+      "mode": "success",
+      "truth": "met",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-lost-response",
+      "client": "python",
+      "mode": "lost-response",
+      "truth": "met",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-unsupported-version",
+      "client": "python",
+      "mode": "unsupported-version",
+      "truth": "not_met",
+      "expected_effects": 0,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-orphan-extension",
+      "client": "python",
+      "mode": "orphan-extension",
+      "truth": "not_met",
+      "expected_effects": 0,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-expired-auth",
+      "client": "python",
+      "mode": "expired-auth",
+      "truth": "not_met",
+      "expected_effects": 0,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-altered-terms",
+      "client": "python",
+      "mode": "altered-terms",
+      "truth": "not_met",
+      "expected_effects": 0,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-missing-observation",
+      "client": "python",
+      "mode": "missing-observation",
+      "truth": "unknown",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-bad-signature",
+      "client": "python",
+      "mode": "bad-signature",
+      "truth": "unknown",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-wrong-subject",
+      "client": "python",
+      "mode": "wrong-subject",
+      "truth": "unknown",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "python-conflicting-observation",
+      "client": "python",
+      "mode": "conflicting-observation",
+      "truth": "unknown",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-success",
+      "client": "node",
+      "mode": "success",
+      "truth": "met",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-lost-response",
+      "client": "node",
+      "mode": "lost-response",
+      "truth": "met",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-unsupported-version",
+      "client": "node",
+      "mode": "unsupported-version",
+      "truth": "not_met",
+      "expected_effects": 0,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-orphan-extension",
+      "client": "node",
+      "mode": "orphan-extension",
+      "truth": "not_met",
+      "expected_effects": 0,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-expired-auth",
+      "client": "node",
+      "mode": "expired-auth",
+      "truth": "not_met",
+      "expected_effects": 0,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-altered-terms",
+      "client": "node",
+      "mode": "altered-terms",
+      "truth": "not_met",
+      "expected_effects": 0,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-missing-observation",
+      "client": "node",
+      "mode": "missing-observation",
+      "truth": "unknown",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-bad-signature",
+      "client": "node",
+      "mode": "bad-signature",
+      "truth": "unknown",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-wrong-subject",
+      "client": "node",
+      "mode": "wrong-subject",
+      "truth": "unknown",
+      "expected_effects": 1,
+      "conflict_expected": false
+    },
+    {
+      "id": "node-conflicting-observation",
+      "client": "node",
+      "mode": "conflicting-observation",
+      "truth": "unknown",
+      "expected_effects": 1,
+      "conflict_expected": false
+    }
+  ]
+}

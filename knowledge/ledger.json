@@ -138,6 +138,32 @@
       "claim": "RIFL uses an execution identity and durable completion metadata associated with data so retried calls can recover the prior result; leasing controls completion-record reclamation.",
       "impact": "Use RIFL as recovery prior art and test bounded cleanup and retry behavior. Do not assert novelty for downstream deduplication.",
       "boundary": "Paper review, not reproduced performance; distributed data operations have different assumptions from physical service fulfillment."
+    },
+    {
+      "id": "ucp-negotiation-code",
+      "title": "UCP reference capability negotiation implementation",
+      "revision": "803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e",
+      "url": "https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/business/negotiation.py",
+      "sha256": "e2c48bab34312c5e049a3130d5b5e491130d6bc0e2f1697305de6012cdf8eec0",
+      "reviewed": "2026-12-30",
+      "depth": "source inspected and actual subset executed",
+      "locator": "negotiate and relevant functions, reference/business/negotiation.py",
+      "claim": "The unmodified function selects the highest mutually supported capability version and prunes orphaned extensions. The relevant function filters response capabilities. Both are executed by the reusable merchant adapter.",
+      "impact": "Promoted exact pinned source into infrastructure/ as an Apache-licensed vendored component. EXP-033 tests the actual function over loopback HTTP in both service domains and rejects unsupported versions/orphans. Do not design a replacement negotiation algorithm.",
+      "boundary": "Only these functions executed in our own local transport; upstream generated schemas, full reference server, transport and conformance tests not executed."
+    },
+    {
+      "id": "ucp-negotiation-checks",
+      "title": "UCP reference negotiation checks and regression examples",
+      "revision": "803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e",
+      "url": "https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/check/negotiation.py",
+      "sha256": "9300533a38d2833666a8638014c82e627f07c701e8265d5afcddbecb730d4ec5",
+      "reviewed": "2026-12-30",
+      "depth": "source test cases inspected",
+      "locator": "check_negotiation, hand-worked intersection cases and relevance checks",
+      "claim": "The upstream suite explicitly checks unsupported versions, orphan extensions, highest common versions and operation relevance.",
+      "impact": "Use upstream failure examples to derive actual architecture tests rather than inventing unsupported-version semantics. EXP-033 uses its own fixed cross-client cases for unsupported protocol and orphaned extension.",
+      "boundary": "Upstream tests inspected, not executed: complete harness depends on generated schema artifacts and unavailable ucp-schema toolchain."
     }
   ],
   "hypotheses": [
@@ -152,7 +178,8 @@
         "acp",
         "acp-webhook",
         "attestation",
-        "kudu"
+        "kudu",
+        "ucp-negotiation-code"
       ],
       "status": "unproved",
       "test": "Compare a capable existing transport and attestation composition against an explicit commitment-bound profile across service domains; count integration mappings, test errors and record effect counts."
@@ -162,7 +189,8 @@
       "statement": "The opt-in button might provide a reusable integration surface across service categories without requiring central AI.",
       "sources": [
         "ucp-reference",
-        "ucp-samples"
+        "ucp-samples",
+        "ucp-negotiation-code"
       ],
       "status": "unproved",
       "test": "Use two separately coded clients and merchant implementations, measure discovery, authorization and full lifecycle conformance, then test concurrency and integration effort."
@@ -238,6 +266,76 @@
         }
       ],
       "boundary": "Local SQLite sink and subprocess faults, not independent deployed merchants; known recovery mechanism."
+    },
+    {
+      "study": "EXP-033-v1",
+      "claim": "Each of six bound-observer groups correctly classified twenty of twenty HTTP cases; each of six merchant-signed groups classified twelve of twenty. Both policies recorded twelve expected receiver effects in every group; no extra, missing or unauthorized effect rows.",
+      "checks": [
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "bound-observer"
+          },
+          "count": 6,
+          "equals": {
+            "correct": 20,
+            "cases": 20,
+            "false_approvals": 0,
+            "deferrals": 8
+          }
+        },
+        {
+          "path": [
+            "groups"
+          ],
+          "where": {
+            "policy": "merchant-signed"
+          },
+          "count": 6,
+          "equals": {
+            "correct": 12,
+            "cases": 20,
+            "false_approvals": 8
+          }
+        },
+        {
+          "path": [
+            "recovery",
+            "groups"
+          ],
+          "where": {
+            "policy": "merchant-signed"
+          },
+          "count": 6,
+          "equals": {
+            "committed_effects": 12,
+            "expected_effects": 12,
+            "extra_effects": 0,
+            "missing_effects": 0,
+            "unauthorized_effects": 0
+          }
+        },
+        {
+          "path": [
+            "recovery",
+            "groups"
+          ],
+          "where": {
+            "policy": "bound-observer"
+          },
+          "count": 6,
+          "equals": {
+            "committed_effects": 12,
+            "expected_effects": 12,
+            "extra_effects": 0,
+            "missing_effects": 0,
+            "unauthorized_effects": 0
+          }
+        }
+      ],
+      "boundary": "Two local server domains, same-project independent Python and JS client programs, public fixture role keys and shared receiver observer, no full upstream conformance, independent organization, concurrency or production guarantee."
     }
   ]
 }

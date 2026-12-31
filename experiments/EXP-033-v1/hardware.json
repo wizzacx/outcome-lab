@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "Local sandbox process execution only; no paid API or real transaction",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 60711,
+  "log_provenance": "Runtime inspected by runner; sequential local HTTP payload latency; no host name, identity or private path.",
+  "memory": "10206448 kB",
+  "model": "None; deterministic Python and Node clients",
+  "os": "Linux 6.18.64",
+  "runtime": "Python 3.12.16; Node v24.24.0; SQLite 3.55.0; jsonschema 4.26.0"
+}

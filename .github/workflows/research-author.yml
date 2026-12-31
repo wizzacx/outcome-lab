@@ -25,6 +25,12 @@ jobs:
           python3 -m unittest discover -s tests -v
           node demo-test.cjs
           node landing-test.cjs
+      - name: Re-run the reusable loopback infrastructure
+        run: |
+          python3 -m venv "$RUNNER_TEMP/outcome-infra"
+          "$RUNNER_TEMP/outcome-infra/bin/python" -m pip install --disable-pip-version-check -r infrastructure/requirements.txt
+          "$RUNNER_TEMP/outcome-infra/bin/python" -B research-design/EXP-033-v1/run.py --implementation infrastructure --output "$RUNNER_TEMP/outcome-infra-results"
+          cmp "$RUNNER_TEMP/outcome-infra-results/metrics.json" experiments/EXP-033-v1/metrics.json
       - name: Validate historical and new research
         run: |
           python3 tools/author.py --check

@@ -1,0 +1,27 @@
+{
+  "baseline": "merchant-signed",
+  "candidate": "bound-observer",
+  "conditions": [
+    "digital-build",
+    "equipment-reservation"
+  ],
+  "deterministic": true,
+  "repeats": 3,
+  "seeds": [
+    33033,
+    33033,
+    33033
+  ],
+  "inputs": "Twenty matched cases per domain and repeat from ten fixed scenarios and two separate non-AI clients. Labels and expected actual effects are frozen in fixtures.json. No real services.",
+  "generator": "python3 -B run.py --implementation . --output output; runner loads adjacent fixtures and config by default.",
+  "model_settings": "None; independent Python and Node clients; actual pinned UCP negotiation subset; public fixture HMAC keys.",
+  "uncertainty_method": "Fixed constructed case grid and identical deterministic repeats, not independent random or field observations. Local request latency is descriptive only.",
+  "gate": {
+    "condition": "digital-build",
+    "policy": "bound-observer",
+    "min_correct": 20,
+    "max_false_approvals": 0,
+    "max_false_rejections": 0,
+    "max_deferrals": 8
+  }
+}

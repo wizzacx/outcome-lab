@@ -5,6 +5,8 @@
 
 > **Mission:** Investigate whether independent AI agents and software can understand each other's intentions, make clear commitments, complete work together, and provide trustworthy evidence that the promised outcome actually happened.
 
+**Living status:** the first reusable loopback service implementation is now in [infrastructure/](../infrastructure/) and [protocol/](../protocol/). See [EXP-033](../case-studies/EXP-033-v1/index.md) and the living [architecture](../ARCHITECTURE.md) for current progress. The earlier material below remains an introduction to the research history.
+
 **Status: exploratory research, not an approved internet standard, a production security system, or a demonstrated invention.** The original local experiment environment is called Outcome Lab. Outcome Commons is its public research programme and interactive publication.
 
 ---

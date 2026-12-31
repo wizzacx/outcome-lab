@@ -1,0 +1,11 @@
+{
+  "schema": "recovery-v1",
+  "conditions": [
+    "digital-build",
+    "equipment-reservation"
+  ],
+  "max_extra_effects": 0,
+  "max_missing_effects": 0,
+  "max_unauthorized_effects": 0,
+  "max_missed_conflicts": 0
+}

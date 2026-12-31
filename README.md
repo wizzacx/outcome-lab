@@ -12,7 +12,7 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 </div>
 
-> **Research status: component validation.** The lab contains real, bounded synthetic experiments and a browser illustration. It is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
+> **Research status: working loopback prototype.** The repository now contains reusable merchant/receiver HTTP processes and two ordinary clients, with actual pinned UCP capability negotiation and scoped synthetic commitments. The lab tests this infrastructure in bounded synthetic experiments. It is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
 
 ## The problem
 
@@ -30,17 +30,22 @@ flowchart LR
     V -->|Met / not met / unknown| U
 ```
 
-*Proposed architecture, not a running network. No central AI service is required.*
+*The intended architecture now has a loopback implementation. It is not a public network or independently operated services. No central AI service is required.*
 
 ## See what the research actually established
 
 | Measured result | What it tells us | Evidence |
 | --- | --- | --- |
+| 20/20 vs 12/20 | Two client implementations verified the bound-observation policy across actual loopback HTTP; both recorded all twelve expected effects per domain and repeat. | [EXP-033](case-studies/EXP-033-v1/index.md) |
 | 13/13 vs 4/13 | Commitment-bound verification outperformed receipt-only classification in each matched synthetic domain and repeat. | [EXP-031](case-studies/EXP-031-v1/index.md) |
 | 10 vs 14 actual mock effects | Local receiver-bound recovery avoided four extra effects per domain and repeat when responses were lost. | [EXP-032](case-studies/EXP-032-v1/index.md) |
 | 0.008% → 3.2% | Shared evidence can defeat apparent agreement under a specified model, not an observed real-world error rate. | [EXP-010](case-studies/EXP-010/index.md) |
 
 These results concern constructed cases, not capable industry baselines or production systems. They do not establish that we invented commitments, recovery or evidence-based verification. [See precisely what's missing and the next acceptance tests.](ARCHITECTURE.md)
+
+## Run the infrastructure
+
+The [implementation](infrastructure/) and [draft transport contract](protocol/CONTRACT.md) are separate from the research reports. The service reuses the actual pinned UCP negotiation function rather than implementing it again; it does not claim full UCP compliance. Use the instructions in [infrastructure/README.md](infrastructure/README.md) to reproduce the synthetic local run.
 
 ## Try it and check the evidence
 
@@ -82,6 +87,8 @@ The candidate gap is **independently assessed fulfillment tied to an exact accep
 
 | Location | Purpose |
 | --- | --- |
+| [infrastructure/](infrastructure/) | Reusable local merchant/receiver service and independent clients, including pinned upstream code |
+| [protocol/](protocol/) | Experimental transport contract and explicit deviations from existing standards |
 | [docs/](docs/) | Executive explanation and reading guide |
 | [knowledge/](knowledge/) | External sources and checked claim ledger |
 | [research-design/](research-design/) | Frozen plans, source and fixtures before experiments |
@@ -95,7 +102,7 @@ The candidate gap is **independently assessed fulfillment tied to an exact accep
 
 ## Research and contribution
 
-The next acceptance gate is a documented end-to-end exchange between separate sandbox merchants and independently implemented clients, compared against a competent existing implementation. Then: concurrency, privacy, authenticated independent evidence, and integration friction.
+The first documented loopback exchange now works. Next: compare against a complete compatible upstream transport and attestation implementation, strengthen authenticated delegation and observer separation, and test real interruptions/concurrent retry and integration effort.
 
 [Full executive guide](docs/EXECUTIVE_OVERVIEW.md) · [Research decisions](RESEARCH_DECISIONS.md) · [Research index](RESEARCH_INDEX.md) · [Contribution guide](CONTRIBUTING.md) · [Security boundaries](SECURITY.md) · [Download research record](research-archive.zip)
 

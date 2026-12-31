@@ -1,0 +1,42 @@
+{
+  "assumptions": "The merchant and receiver are trusted to apply the declared scope and persist SQLite rows atomically. The observer is a separate role on the receiver process rather than external physical truth. The fixed synthetic gold disposition captures the evidence policy rather than actual commercial fulfillment. A merchant signed outcome does not establish that an independent observer agrees. Each paired policy and repeat starts separate ledgers, and only test identities and terms are used.",
+  "date": "2026-12-30",
+  "design_commit": "276073bded1085207671f9d7eaf37c6532531550",
+  "hypothesis": "A bound observation policy retains correct dispositions in the constructed transport cases while the shared durable receiver prevents duplicate effects and scoped authorization rejects disallowed effects.",
+  "id": "EXP-033",
+  "input_file": "fixtures.json",
+  "limitations": "All business actions and grants are constructed; the public shared authentication keys and fixed clock are not production identity. The observer reads the receiver ledger and is not independently administered. The simulated acknowledgement failure is an HTTP error after insertion rather than a severed connection or process crash. The profiles and endpoints use a narrow project contract with no full commerce schema or header conformance, and the full upstream integration checks were not executed. Clients are independently coded within the same project. Actual loopback HTTP is not Internet scale, and sequential timing does not establish scalability. The fixed scenarios include no commit conflict, revocation or real service outcome.",
+  "method": "Run actual loopback HTTP service processes with separate merchant and receiver SQLite ledgers in the digital build and equipment reservation domains. Each case passes through a Python or JavaScript client. Both policies invoke the unmodified upstream negotiation and the same durable receiver. Compare a valid merchant signed statement against requiring a matching separately signed observation. Simulate an interrupted merchant acknowledgement after the receiver records the effect. Count actual sink rows independently and record HTTP statuses, response bodies and payload sizes. The publisher reconstructs decisions from the raw wire responses and checks client agreement and timing summaries.",
+  "next_hypothesis": "Replace fixture authority with a scoped authenticated delegation implementation and test real lost connections and concurrent retries across distinct merchant and observer processes. Compare an actual upstream conforming commerce transport and existing attestation predicate composition before introducing a broader protocol profile.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can a reusable merchant and receiver process exchange an authorized commitment using independently written ordinary clients and existing capability negotiation while distinguishing merchant claims from corroborating observations?",
+  "references": [
+    {
+      "title": "UCP Authors \u2014 reference negotiation source, pinned commit",
+      "url": "https://github.com/Universal-Commerce-Protocol/ucp/blob/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference/business/negotiation.py"
+    },
+    {
+      "title": "UCP Authors \u2014 reference implementation and checks",
+      "url": "https://github.com/Universal-Commerce-Protocol/ucp/tree/803afbb8013d7bd93a8312d2f55ebdb3a98c7e8e/reference"
+    },
+    {
+      "title": "in-toto Attestation Framework \u2014 Statement v1",
+      "url": "https://github.com/in-toto/attestation/blob/e3812a5945cb419e3829a416ea7fbed3e725bae2/spec/v1/statement.md"
+    },
+    {
+      "title": "Xing et al. \u2014 A Commitment-Based Approach for Business Process Interoperation",
+      "url": "https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf"
+    },
+    {
+      "title": "Lee et al. \u2014 Implementing Linearizability at Large Scale and Low Latency, SOSP 2015",
+      "url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf"
+    }
+  ],
+  "related_work": "The upstream commerce reference implements capability intersection, extension pruning, replay and payload conflicts. Existing attestation specifications define statements that bind typed predicates to immutable subjects. Durable retry and commitment models are established prior work. This integrates the actual pinned negotiation function and an experimental statement shape, not a complete commerce implementation or new recovery primitive. The narrower comparison isolates evidence policy in the same transport and persistence environment.",
+  "revision": 1,
+  "run_command": "python3 -m pip install -r requirements.txt; python3 -B run.py --implementation . --output output",
+  "source_commit": "276073bded1085207671f9d7eaf37c6532531550",
+  "source_file": "run.py",
+  "source_license": "Project-generated source publicly disclosed by authorization; unmodified UCP negotiation source under Apache-2.0 with copyright, license and attribution included. No project-wide license selected.",
+  "title": "Networked synthetic service lifecycle with reused capability negotiation"
+}

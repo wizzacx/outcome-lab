@@ -1,0 +1,22 @@
+{
+  "bound-observer": {
+    "cases": 120,
+    "http_503": 12,
+    "http_requests": 612,
+    "p50_us": 8109.5,
+    "p95_us": 38416,
+    "p99_us": 65220,
+    "request_body_bytes": 120276,
+    "response_body_bytes": 144420
+  },
+  "merchant-signed": {
+    "cases": 120,
+    "http_503": 12,
+    "http_requests": 612,
+    "p50_us": 7937.5,
+    "p95_us": 37985,
+    "p99_us": 58183,
+    "request_body_bytes": 120276,
+    "response_body_bytes": 144420
+  }
+}
