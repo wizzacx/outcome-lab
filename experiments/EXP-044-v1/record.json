@@ -1,0 +1,54 @@
+{
+  "assumptions": "Admin approved mapping versions and digests are pinned out of band. The fixture resource identifier maps to a numeric scheduler resource. All tokens and records are synthetic. Booking confirmation does not prove collection.",
+  "date": "2026-12-31",
+  "design_commit": "6b56e304a4fd2847df53fe8322284618dbf5903e",
+  "hypothesis": "A portable exact mapping profile should preserve semantic safety and reduce the marginal change required to support a revised vocabulary relative to direct and reusable existing transformations.",
+  "id": "EXP-044",
+  "input_file": "fixtures.json",
+  "limitations": "One test administrator and local loopback roles; separate source authors, runtime, key and storage do not establish independent firms. A bounded reservation only. Mutations principally target one peer in the initial matrix. Probes are not effect requests. The existing jq alternative runs as a subprocess, not the same HTTP transport; wall time is descriptive only. File changes exclude shared runner and operator setup, so do not establish economic savings. No pickup, payment, revocation, cancellation, internet scale, or novel mechanism established. The resource owner is not an external witness. The submitted profile tampering probe applies only to the profile arm; direct and jq ignore an irrelevant untrusted profile.",
+  "method": "Compare separately authored Python and Node HTTP services using incompatible local vocabularies. Use exact locally approved mapping versions and direct mapping; an existing jq transform with strict field validation is the third comparator. Freeze matched pair matrix and test distinct versions and unknown meanings. Bind agreed mappings to signed authority and merchant commitment; enforce exact mapping pin in the actual resource reservation receiver. Restart peer services and resource process; check retained private event counts and idempotent replay. Reconcile observations with signed resource proof and durable rows. Record source byte and line diffs rather than claiming human integration time.",
+  "next_hypothesis": "Use interoperable exact numeric representation and duplicate rejection at independently implemented ingress. Test symmetric faults and real operator onboarding, profile lifecycle governance, revocation and cancellation, production identity, and independent evidence across multiple service types.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Do independently implemented business mappings reduce integration friction relative to competent existing direct and declarative transformation approaches?",
+  "references": [
+    {
+      "title": "jq manual",
+      "url": "https://jqlang.org/manual/v1.7/"
+    },
+    {
+      "title": "JSON Schema numeric types",
+      "url": "https://json-schema.org/understanding-json-schema/reference/numeric"
+    },
+    {
+      "title": "JSON data interchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.html"
+    },
+    {
+      "title": "JSON Canonicalization Scheme",
+      "url": "https://www.rfc-editor.org/rfc/rfc8785.html"
+    },
+    {
+      "title": "Relational to RDF mappings",
+      "url": "https://www.w3.org/TR/r2rml/"
+    },
+    {
+      "title": "JSONata implementation",
+      "url": "https://github.com/jsonata-js/jsonata"
+    },
+    {
+      "title": "OpenAPI overlays",
+      "url": "https://learn.openapis.org/overlay/"
+    },
+    {
+      "title": "Rich Authorization Requests",
+      "url": "https://www.rfc-editor.org/rfc/rfc9396.html"
+    }
+  ],
+  "related_work": "Relational to RDF and existing JSON transform tooling support local schema adaptation. JSON Schema treats integral decimal values as integers, while strict lexical parsers can silently refuse valid meaning. Canonical JSON disallows duplicate names; rich authorization and durable commitment bind precise terms. None of these alone constitutes lawful business acceptance or actual fulfillment.",
+  "revision": 1,
+  "run_command": "python -m pip install -r research-design/EXP-043-v1/requirements.txt; python research-design/EXP-044-v1/run.py --output NEW_DIR; python tools/independent_mapping_evidence.py NEW_DIR/trace.json",
+  "source_commit": "6b56e304a4fd2847df53fe8322284618dbf5903e",
+  "source_file": "run.py",
+  "source_license": "Project Apache-2.0; jq under MIT upstream. Synthetic public keys and test tokens only.",
+  "title": "Independent mapping implementations and integration friction"
+}

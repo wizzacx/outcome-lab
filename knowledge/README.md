@@ -628,6 +628,78 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 **Limit:** No general SHACL conformance claim.
 
+### jq-1-7 · jq manual
+
+[Primary source](https://jqlang.org/manual/v1.7/) · published document · source documentation and bounded relevant sections · reviewed 2026-12-31
+
+**Location:** Object filters, keys, type, numeric functions
+
+**Source claim (paraphrased):** Existing declarative filters transform JSON values and can enforce closed record shape.
+
+**Research impact:** Actual jq 1.7 transforms used as strong mapping comparator.
+
+**Limit:** The precision fault was our input-conversion pipeline, not proof upstream jq is defective.
+
+### json-schema-integer · JSON Schema numeric types
+
+[Primary source](https://json-schema.org/understanding-json-schema/reference/numeric) · published document · source documentation and bounded relevant sections · reviewed 2026-12-31
+
+**Location:** Integer section
+
+**Source claim (paraphrased):** Mathematically integral values remain integers independent of decimal spelling.
+
+**Research impact:** Replace lexical-only rejection with exact representation normalization.
+
+**Limit:** Schema semantics alone do not prevent loss of precision in a naive parser.
+
+### rfc8259-json · JSON data interchange
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc8259.html) · published document · source documentation and bounded relevant sections · reviewed 2026-12-31
+
+**Location:** Sections 4 and 6
+
+**Source claim (paraphrased):** Duplicate names cause unpredictable interoperation and safe integer range supports exact cross-implementation agreement.
+
+**Research impact:** Refuse duplicates and exact-check safe integer bounds before mapping.
+
+**Limit:** Does not establish authority, contract semantics or business evidence.
+
+### r2rml · RDB to RDF Mapping Language
+
+[Primary source](https://www.w3.org/TR/r2rml/) · published document · source documentation and bounded relevant sections · reviewed 2026-12-31
+
+**Location:** Introduction and mapping concepts
+
+**Source claim (paraphrased):** Relational data can be mapped to RDF vocabulary without replacing the internal database.
+
+**Research impact:** Candidate existing mapping comparator; do not claim new mapping technology.
+
+**Limit:** Reviewed specification, not executed in EXP-044.
+
+### jsonata · JSONata reference implementation
+
+[Primary source](https://github.com/jsonata-js/jsonata) · published document · source documentation and bounded relevant sections · reviewed 2026-12-31
+
+**Location:** README and API
+
+**Source claim (paraphrased):** Existing transformation language supports reusable JSON expressions.
+
+**Research impact:** Candidate additional declarative comparator alongside actual jq.
+
+**Limit:** Repository documentation inspected; not executed in EXP-044.
+
+### openapi-overlays · OpenAPI Overlay specification overview
+
+[Primary source](https://learn.openapis.org/overlay/) · published document · source documentation and bounded relevant sections · reviewed 2026-12-31
+
+**Location:** Overview and use cases
+
+**Source claim (paraphrased):** Deterministic description updates may be separated from source descriptions.
+
+**Research impact:** Candidate for deployment metadata/profile maintenance.
+
+**Limit:** Transforms descriptions, not necessarily business semantics; not executed.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -761,6 +833,30 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-043-v1/metrics.json) · [Manifest](../experiments/EXP-043-v1/manifest.json) · [Case study](../case-studies/EXP-043-v1/index.md)
 
 Metrics SHA-256: `a24cebab642fd4f3ad22f797f73339b1fbf08dfd7d4c3da5d0e912a894d57069`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-044-v1
+
+**Claim:** All three arms agreed on four ordinary matched reservations and held seventy-six ordinary mismatches per arm. Six durable bookings and zero unauthorized bookings per arm; lexical decimal/exponent probes differed. Profile is not demonstrably better than existing jq.
+
+**Limit:** One administrator; no external business deployment, physical fulfillment or measured human integration effort.
+
+[Metrics](../experiments/EXP-044-v1/metrics.json) · [Manifest](../experiments/EXP-044-v1/manifest.json) · [Case study](../case-studies/EXP-044-v1/index.md)
+
+Metrics SHA-256: `8cd563f2995cf02f52598c05c094a45626609551dd030e7535538aaa3422117e`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-045-v1
+
+**Claim:** Raw direct and profile each had sixteen false holds; raw jq conversion pipeline gave eight false agreements from the precision trap. Corrected ingress achieved all one-hundred-forty-four matched cases with zero false holds or agreements in each arm.
+
+**Limit:** Local symmetric representation study, no effect requests. The correction works with established mapping tooling and is not proof of a novel protocol or independently operated firms.
+
+[Metrics](../experiments/EXP-045-v1/metrics.json) · [Manifest](../experiments/EXP-045-v1/manifest.json) · [Case study](../case-studies/EXP-045-v1/index.md)
+
+Metrics SHA-256: `6019685054aeee635f960d36b5216052fdb6a6da8f8dcc1d8997adb408df5158`
 
 Structured checks are in [ledger.json](ledger.json).
 

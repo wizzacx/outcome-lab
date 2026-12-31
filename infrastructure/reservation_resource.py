@@ -71,7 +71,15 @@ def run(a):
                 from canonical_contract import parse
                 n=int(self.headers["Content-Length"])
                 if not 0<n<=100000:raise ValueError()
-                return self.respond(reserve(parse(self.rfile.read(n))))
+                raw=self.rfile.read(n)
+                if approved is not None:
+                    # New approved mapping profile only: reject precision loss
+                    # and ambiguous input before JCS, authority or writes.
+                    from exact_ingress import normalize_request
+                    value=normalize_request(raw)
+                    if value is None:raise ValueError("invalid exact ingress")
+                else:value=parse(raw)
+                return self.respond(reserve(value))
             except (ValueError,KeyError,TypeError):return self.respond({"state":"blocked","reason":"malformed"})
         def do_GET(self):
             tx=self.path.removeprefix("/booking/")

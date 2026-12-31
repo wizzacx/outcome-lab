@@ -1,14 +1,14 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 116,
+    "exact_url_spellings": 122,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 49,
-    "studies": 43,
-    "unique_references": 116,
-    "versioned_experiment_records": 11
+    "reviewed_ledger_entries": 55,
+    "studies": 45,
+    "unique_references": 122,
+    "versioned_experiment_records": 13
   },
   "historical_source_records": [
     {
@@ -2079,7 +2079,7 @@
           "context": "- The [IETF Agentic Overlay Network architecture draft](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) investigates discovery, identity, policy and auditability across agent networks. It is a draft, not an established internet standard.",
           "experiment": null,
           "label": "IETF Agentic Overlay Network architecture draft",
-          "location": "line 78",
+          "location": "line 80",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         }
@@ -2297,7 +2297,7 @@
           "context": "- [Agent2Agent (A2A)](https://a2a-protocol.org/) addresses communication between agents.",
           "experiment": null,
           "label": "Agent2Agent (A2A)",
-          "location": "line 76",
+          "location": "line 78",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         }
@@ -3221,6 +3221,136 @@
       ]
     },
     {
+      "experiments": [
+        "EXP-044-v1",
+        "EXP-045-v1"
+      ],
+      "id": "REF-c21e53dcd807",
+      "key": "https://jqlang.org/manual/v1.7",
+      "kind": "documentation / guidance",
+      "labels": [
+        "jq manual"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "The precision fault was our input-conversion pipeline, not proof upstream jq is defective.",
+          "bytes": null,
+          "claim": "Existing declarative filters transform JSON values and can enforce closed record shape.",
+          "depth": "source documentation and bounded relevant sections",
+          "id": "jq-1-7",
+          "impact": "Actual jq 1.7 transforms used as strong mapping comparator.",
+          "locator": "Object filters, keys, type, numeric functions",
+          "reviewed": "2026-12-31",
+          "revision": "published document",
+          "sha256": null,
+          "title": "jq manual"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://jqlang.org/manual/v1.7/",
+          "experiment": "EXP-044-v1",
+          "generated_report": "case-studies/EXP-044-v1/index.md",
+          "label": "jq manual",
+          "location": "/references/0",
+          "path": "experiments/EXP-044-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://jqlang.org/manual/v1.7/",
+          "experiment": "EXP-045-v1",
+          "generated_report": "case-studies/EXP-045-v1/index.md",
+          "label": "jq manual",
+          "location": "/references/3",
+          "path": "experiments/EXP-045-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://jqlang.org/manual/v1.7/",
+          "experiment": null,
+          "label": "jq manual",
+          "location": "/sources/49",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "jq manual",
+      "urls": [
+        "https://jqlang.org/manual/v1.7/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-044-v1",
+        "EXP-045-v1"
+      ],
+      "id": "REF-c6710f5bcfec",
+      "key": "https://json-schema.org/understanding-json-schema/reference/numeric",
+      "kind": "documentation / guidance",
+      "labels": [
+        "JSON Schema numeric types"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Schema semantics alone do not prevent loss of precision in a naive parser.",
+          "bytes": null,
+          "claim": "Mathematically integral values remain integers independent of decimal spelling.",
+          "depth": "source documentation and bounded relevant sections",
+          "id": "json-schema-integer",
+          "impact": "Replace lexical-only rejection with exact representation normalization.",
+          "locator": "Integer section",
+          "reviewed": "2026-12-31",
+          "revision": "published document",
+          "sha256": null,
+          "title": "JSON Schema numeric types"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://json-schema.org/understanding-json-schema/reference/numeric",
+          "experiment": "EXP-044-v1",
+          "generated_report": "case-studies/EXP-044-v1/index.md",
+          "label": "JSON Schema numeric types",
+          "location": "/references/1",
+          "path": "experiments/EXP-044-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://json-schema.org/understanding-json-schema/reference/numeric",
+          "experiment": "EXP-045-v1",
+          "generated_report": "case-studies/EXP-045-v1/index.md",
+          "label": "JSON Schema numeric types",
+          "location": "/references/0",
+          "path": "experiments/EXP-045-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://json-schema.org/understanding-json-schema/reference/numeric",
+          "experiment": null,
+          "label": "JSON Schema numeric types",
+          "location": "/sources/50",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "JSON Schema numeric types",
+      "urls": [
+        "https://json-schema.org/understanding-json-schema/reference/numeric"
+      ]
+    },
+    {
       "experiments": [],
       "id": "REF-72fed915dfe3",
       "key": "https://www.cs.mcgill.ca/~jpineau/ReproducibilityChecklist.pdf",
@@ -3266,7 +3396,7 @@
           "context": "- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) standardizes how AI applications connect to tools and context.",
           "experiment": null,
           "label": "Model Context Protocol (MCP)",
-          "location": "line 75",
+          "location": "line 77",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         }
@@ -3501,6 +3631,62 @@
       "title": "Ollama structured responses",
       "urls": [
         "https://docs.ollama.com/capabilities/structured-outputs"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-044-v1"
+      ],
+      "id": "REF-ade957b7b51a",
+      "key": "https://learn.openapis.org/overlay",
+      "kind": "documentation / guidance",
+      "labels": [
+        "OpenAPI Overlay specification overview",
+        "OpenAPI overlays"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Transforms descriptions, not necessarily business semantics; not executed.",
+          "bytes": null,
+          "claim": "Deterministic description updates may be separated from source descriptions.",
+          "depth": "source documentation and bounded relevant sections",
+          "id": "openapi-overlays",
+          "impact": "Candidate for deployment metadata/profile maintenance.",
+          "locator": "Overview and use cases",
+          "reviewed": "2026-12-31",
+          "revision": "published document",
+          "sha256": null,
+          "title": "OpenAPI Overlay specification overview"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://learn.openapis.org/overlay/",
+          "experiment": "EXP-044-v1",
+          "generated_report": "case-studies/EXP-044-v1/index.md",
+          "label": "OpenAPI overlays",
+          "location": "/references/6",
+          "path": "experiments/EXP-044-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://learn.openapis.org/overlay/",
+          "experiment": null,
+          "label": "OpenAPI Overlay specification overview",
+          "location": "/sources/54",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "OpenAPI Overlay specification overview",
+      "urls": [
+        "https://learn.openapis.org/overlay/"
       ]
     },
     {
@@ -4101,7 +4287,7 @@
           "context": "- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.",
           "experiment": null,
           "label": "A2A protocol and SDK",
-          "location": "line 141",
+          "location": "line 147",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -4255,7 +4441,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "ACP",
-          "location": "line 140",
+          "location": "line 146",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -4592,7 +4778,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "in-toto attestation",
-          "location": "line 142",
+          "location": "line 148",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -4734,6 +4920,62 @@
       "title": "JavaScript canonicalize",
       "urls": [
         "https://github.com/erdtman/canonicalize"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-044-v1"
+      ],
+      "id": "REF-5fd227af5939",
+      "key": "https://github.com/jsonata-js/jsonata",
+      "kind": "repository / source",
+      "labels": [
+        "JSONata implementation",
+        "JSONata reference implementation"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Repository documentation inspected; not executed in EXP-044.",
+          "bytes": null,
+          "claim": "Existing transformation language supports reusable JSON expressions.",
+          "depth": "source documentation and bounded relevant sections",
+          "id": "jsonata",
+          "impact": "Candidate additional declarative comparator alongside actual jq.",
+          "locator": "README and API",
+          "reviewed": "2026-12-31",
+          "revision": "published document",
+          "sha256": null,
+          "title": "JSONata reference implementation"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/jsonata-js/jsonata",
+          "experiment": "EXP-044-v1",
+          "generated_report": "case-studies/EXP-044-v1/index.md",
+          "label": "JSONata implementation",
+          "location": "/references/5",
+          "path": "experiments/EXP-044-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://github.com/jsonata-js/jsonata",
+          "experiment": null,
+          "label": "JSONata reference implementation",
+          "location": "/sources/53",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "JSONata reference implementation",
+      "urls": [
+        "https://github.com/jsonata-js/jsonata"
       ]
     },
     {
@@ -5835,7 +6077,7 @@
           "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "UCP reference implementation",
-          "location": "line 140",
+          "location": "line 146",
           "path": "README.md",
           "role": "documentation reference"
         }
@@ -6193,7 +6435,7 @@
           "context": "- [Data-fusion research](https://arxiv.org/abs/1503.00310) already studies how to reconcile competing and dependent sources.",
           "experiment": null,
           "label": "Data-fusion research",
-          "location": "line 79",
+          "location": "line 81",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         }
@@ -6244,7 +6486,7 @@
           "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "RIFL",
-          "location": "line 142",
+          "location": "line 148",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -6402,7 +6644,7 @@
           "context": "- [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.",
           "experiment": null,
           "label": "Xing et al. (2001)",
-          "location": "line 139",
+          "location": "line 145",
           "path": "README.md",
           "role": "documentation reference"
         },
@@ -6666,12 +6908,15 @@
     {
       "experiments": [
         "EXP-042-v1",
-        "EXP-043-v1"
+        "EXP-043-v1",
+        "EXP-044-v1",
+        "EXP-045-v1"
       ],
       "id": "REF-953dba0851e1",
       "key": "https://www.rfc-editor.org/rfc/rfc8785.html",
       "kind": "standard / recommendation",
       "labels": [
+        "JCS canonicalization",
         "JSON Canonicalization Scheme"
       ],
       "ledger_records": [
@@ -6711,6 +6956,24 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc8785.html",
+          "experiment": "EXP-044-v1",
+          "generated_report": "case-studies/EXP-044-v1/index.md",
+          "label": "JSON Canonicalization Scheme",
+          "location": "/references/3",
+          "path": "experiments/EXP-044-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8785.html",
+          "experiment": "EXP-045-v1",
+          "generated_report": "case-studies/EXP-045-v1/index.md",
+          "label": "JCS canonicalization",
+          "location": "/references/2",
+          "path": "experiments/EXP-045-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8785.html",
           "experiment": null,
           "label": "JSON Canonicalization Scheme",
           "location": "/sources/27",
@@ -6726,6 +6989,71 @@
       "title": "JSON Canonicalization Scheme",
       "urls": [
         "https://www.rfc-editor.org/rfc/rfc8785.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-044-v1",
+        "EXP-045-v1"
+      ],
+      "id": "REF-fe4dd298229f",
+      "key": "https://www.rfc-editor.org/rfc/rfc8259.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "JSON data interchange"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Does not establish authority, contract semantics or business evidence.",
+          "bytes": null,
+          "claim": "Duplicate names cause unpredictable interoperation and safe integer range supports exact cross-implementation agreement.",
+          "depth": "source documentation and bounded relevant sections",
+          "id": "rfc8259-json",
+          "impact": "Refuse duplicates and exact-check safe integer bounds before mapping.",
+          "locator": "Sections 4 and 6",
+          "reviewed": "2026-12-31",
+          "revision": "published document",
+          "sha256": null,
+          "title": "JSON data interchange"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+          "experiment": "EXP-044-v1",
+          "generated_report": "case-studies/EXP-044-v1/index.md",
+          "label": "JSON data interchange",
+          "location": "/references/2",
+          "path": "experiments/EXP-044-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+          "experiment": "EXP-045-v1",
+          "generated_report": "case-studies/EXP-045-v1/index.md",
+          "label": "JSON data interchange",
+          "location": "/references/1",
+          "path": "experiments/EXP-045-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+          "experiment": null,
+          "label": "JSON data interchange",
+          "location": "/sources/51",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "JSON data interchange",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc8259.html"
       ]
     },
     {
@@ -6797,7 +7125,8 @@
       "experiments": [
         "EXP-038-v1",
         "EXP-042-v1",
-        "EXP-043-v1"
+        "EXP-043-v1",
+        "EXP-044-v1"
       ],
       "id": "REF-91994435c327",
       "key": "https://www.rfc-editor.org/rfc/rfc9396.html",
@@ -6848,6 +7177,15 @@
           "label": "Rich Authorization Requests",
           "location": "/references/6",
           "path": "experiments/EXP-043-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc9396.html",
+          "experiment": "EXP-044-v1",
+          "generated_report": "case-studies/EXP-044-v1/index.md",
+          "label": "Rich Authorization Requests",
+          "location": "/references/7",
+          "path": "experiments/EXP-044-v1/record.json",
           "role": "versioned experiment citation"
         },
         {
@@ -7321,7 +7659,7 @@
           "context": "- [W3C PROV](https://www.w3.org/TR/prov-dm/) describes provenance: how information was produced, by whom and from which sources.",
           "experiment": null,
           "label": "W3C PROV",
-          "location": "line 77",
+          "location": "line 79",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         },
@@ -7345,6 +7683,62 @@
       "title": "PROV-DM: The PROV Data Model",
       "urls": [
         "https://www.w3.org/TR/prov-dm/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-044-v1"
+      ],
+      "id": "REF-f048348d928c",
+      "key": "https://www.w3.org/TR/r2rml",
+      "kind": "standard / recommendation",
+      "labels": [
+        "RDB to RDF Mapping Language",
+        "Relational to RDF mappings"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Reviewed specification, not executed in EXP-044.",
+          "bytes": null,
+          "claim": "Relational data can be mapped to RDF vocabulary without replacing the internal database.",
+          "depth": "source documentation and bounded relevant sections",
+          "id": "r2rml",
+          "impact": "Candidate existing mapping comparator; do not claim new mapping technology.",
+          "locator": "Introduction and mapping concepts",
+          "reviewed": "2026-12-31",
+          "revision": "published document",
+          "sha256": null,
+          "title": "RDB to RDF Mapping Language"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/TR/r2rml/",
+          "experiment": "EXP-044-v1",
+          "generated_report": "case-studies/EXP-044-v1/index.md",
+          "label": "Relational to RDF mappings",
+          "location": "/references/4",
+          "path": "experiments/EXP-044-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://www.w3.org/TR/r2rml/",
+          "experiment": null,
+          "label": "RDB to RDF Mapping Language",
+          "location": "/sources/52",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "RDB to RDF Mapping Language",
+      "urls": [
+        "https://www.w3.org/TR/r2rml/"
       ]
     },
     {
@@ -8121,6 +8515,30 @@
         "REF-d74b01f88951",
         "REF-fa334aea9ba1",
         "REF-ff40d4d876c8"
+      ],
+      "status": "recorded versioned study sources; check per-source review depth"
+    },
+    {
+      "experiment": "EXP-044-v1",
+      "references": [
+        "REF-5fd227af5939",
+        "REF-91994435c327",
+        "REF-953dba0851e1",
+        "REF-ade957b7b51a",
+        "REF-c21e53dcd807",
+        "REF-c6710f5bcfec",
+        "REF-f048348d928c",
+        "REF-fe4dd298229f"
+      ],
+      "status": "recorded versioned study sources; check per-source review depth"
+    },
+    {
+      "experiment": "EXP-045-v1",
+      "references": [
+        "REF-953dba0851e1",
+        "REF-c21e53dcd807",
+        "REF-c6710f5bcfec",
+        "REF-fe4dd298229f"
       ],
       "status": "recorded versioned study sources; check per-source review depth"
     }

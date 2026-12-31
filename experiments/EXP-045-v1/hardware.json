@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "No real payment or metered API",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 41361,
+  "log_provenance": "Actual raw trace runtime and host readout after run.",
+  "memory": "10206448 kB",
+  "model": "No model; deterministic input normalization",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "runtime": "3.12.16; v24.24.0; jq-1.7"
+}

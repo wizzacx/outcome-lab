@@ -430,5 +430,29 @@
     "source_release": "EXP-043-v1",
     "summary": "Primary candidate correct decisions: 22–22/22 per repeat. Gate: passed-under-model.",
     "title": "Cross-vocabulary semantic agreement and resource reservation"
+  },
+  {
+    "html": "EXP-044-v1.html",
+    "id": "EXP-044",
+    "limitations": "One test administrator and local loopback roles; separate source authors, runtime, key and storage do not establish independent firms. A bounded reservation only. Mutations principally target one peer in the initial matrix. Probes are not effect requests. The existing jq alternative runs as a subprocess, not the same HTTP transport; wall time is descriptive only. File changes exclude shared runner and operator setup, so do not establish economic savings. No pickup, payment, revocation, cancellation, internet scale, or novel mechanism established. The resource owner is not an external witness. The submitted profile tampering probe applies only to the profile arm; direct and jq ignore an irrelevant untrusted profile.",
+    "next": "Use interoperable exact numeric representation and duplicate rejection at independently implemented ingress. Test symmetric faults and real operator onboarding, profile lifecycle governance, revocation and cancellation, production identity, and independent evidence across multiple service types.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-044-v1/",
+    "revision": 1,
+    "source_release": "EXP-044-v1",
+    "summary": "Primary candidate correct decisions: 20–20/20 per repeat. Gate: passed-under-model.",
+    "title": "Independent mapping implementations and integration friction"
+  },
+  {
+    "html": "EXP-045-v1.html",
+    "id": "EXP-045",
+    "limitations": "Synthetic bounded integer-priced reservation meaning only. Local HTTP services and CLI normalizers share one administrator. The jq comparator uses a subprocess and validator; the precision issue belongs to its naive input conversion path, not necessarily upstream jq itself. No effect requests, actual independent operators, human integration timing, external fulfillment or universal ontology coverage. Cannot infer novelty or production security.",
+    "next": "Test the corrected ingress during independently administered onboarding with different transactional service types and independently governed mappings. Compare with existing validators and transformations; measure real operator time, failure recovery, cancellation and revocation.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-045-v1/",
+    "revision": 1,
+    "source_release": "EXP-045-v1",
+    "summary": "Primary candidate correct decisions: 18–18/18 per repeat. Gate: passed-under-model.",
+    "title": "Exact numeric ingress and symmetric cross-runtime conformance"
   }
 ]

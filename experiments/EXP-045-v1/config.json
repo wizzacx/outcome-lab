@@ -1,0 +1,31 @@
+{
+  "baseline": "raw",
+  "candidate": "corrected",
+  "conditions": [
+    "v1-v1-python",
+    "v1-v1-node",
+    "v1-v2-python",
+    "v1-v2-node",
+    "v2-v1-python",
+    "v2-v1-node",
+    "v2-v2-python",
+    "v2-v2-node"
+  ],
+  "deterministic": true,
+  "gate": {
+    "condition": "v2-v2-node",
+    "max_deferrals": 15,
+    "max_false_approvals": 0,
+    "max_false_rejections": 0,
+    "min_correct": 18,
+    "policy": "corrected"
+  },
+  "generator": "python research-design/EXP-045-v1/run.py --output NEW_DIR",
+  "inputs": "Eighteen scenarios times four version pairs times two independently faulted sides. Raw and corrected direct, profile and jq comparison, no effect requests.",
+  "model_settings": "No model; Python 3.12 Decimal and independent Node 24 coefficient arithmetic, prior HTTP peers and jq 1.7.",
+  "repeats": 1,
+  "seeds": [
+    4501
+  ],
+  "uncertainty_method": "Matched deterministic scenarios, not a sampled reliability estimate; no externally operated business or real effect."
+}

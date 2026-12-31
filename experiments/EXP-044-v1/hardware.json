@@ -1,0 +1,11 @@
+{
+  "architecture": "x86_64",
+  "compute_cost": "No real payment or metered API",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "elapsed_ms": 11652,
+  "log_provenance": "Raw trace runtime plus host CPU and memory readout after actual run.",
+  "memory": "10206448 kB",
+  "model": "No AI inference; constructed cases",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "runtime": "3.12.16; v24.24.0; jq-1.7; PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit"
+}

@@ -1,6 +1,6 @@
 # Research reference index
 
-**116 distinct external references** (116 URL spellings), 49 reviewed ledger entries, 3 additional bibliographic checks, 43 study records.
+**122 distinct external references** (122 URL spellings), 55 reviewed ledger entries, 3 additional bibliographic checks, 45 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -53,7 +53,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 71, reference 5)
 - [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 71, reference 5)
 - [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 70, reference 5)
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 78)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 80)
 
 ### REF-09598b97ef72 — IETF Internet-Draft — Idempotency-Key HTTP header field revision 09
 
@@ -124,7 +124,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 76)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 78)
 
 ### REF-e63c7e4f8890 — AP2 agent authorization
 
@@ -422,6 +422,38 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/2)
 
+### REF-c21e53dcd807 — jq manual
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://jqlang.org/manual/v1.7/](https://jqlang.org/manual/v1.7/)
+
+**Ledger [jq-1-7](README.md#jq-1-7):** source documentation and bounded relevant sections · published document. The precision fault was our input-conversion pipeline, not proof upstream jq is defective.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-044-v1, EXP-045-v1
+
+**Recorded at:**
+- [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/0)
+- [experiments/EXP-045-v1/record.json](../experiments/EXP-045-v1/record.json) (versioned experiment citation; /references/3)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/49)
+
+### REF-c6710f5bcfec — JSON Schema numeric types
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://json-schema.org/understanding-json-schema/reference/numeric](https://json-schema.org/understanding-json-schema/reference/numeric)
+
+**Ledger [json-schema-integer](README.md#json-schema-integer):** source documentation and bounded relevant sections · published document. Schema semantics alone do not prevent loss of precision in a naive parser.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-044-v1, EXP-045-v1
+
+**Recorded at:**
+- [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/1)
+- [experiments/EXP-045-v1/record.json](../experiments/EXP-045-v1/record.json) (versioned experiment citation; /references/0)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/50)
+
 ### REF-72fed915dfe3 — Machine Learning Reproducibility Checklist v2.0 (2020)
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -442,7 +474,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 75)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 77)
 
 ### REF-920caecd56af — Model Context Protocol — tools specification
 
@@ -502,6 +534,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [infrastructure/agency_blind.py](../infrastructure/agency_blind.py) (implementation source mention; line 7)
 - [infrastructure/agency_pilot.py](../infrastructure/agency_pilot.py) (implementation source mention; line 7)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/20)
+
+### REF-ade957b7b51a — OpenAPI Overlay specification overview
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://learn.openapis.org/overlay/](https://learn.openapis.org/overlay/)
+
+**Ledger [openapi-overlays](README.md#openapi-overlays):** source documentation and bounded relevant sections · published document. Transforms descriptions, not necessarily business semantics; not executed.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-044-v1
+
+**Recorded at:**
+- [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/6)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/54)
 
 ### REF-947b52a88c6b — order REST
 
@@ -700,7 +747,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-042-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 141)
+- [README.md](../README.md) (documentation reference; line 147)
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/3)
 
 ### REF-3b7b3ffa0ed2 — A2A Python SDK 1.4.1
@@ -749,7 +796,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 140)
+- [README.md](../README.md) (documentation reference; line 146)
 
 ### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
 
@@ -845,7 +892,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 142)
+- [README.md](../README.md) (documentation reference; line 148)
 
 ### REF-89013046099c — in-toto Attestation Framework — Statement v1
 
@@ -886,6 +933,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/29)
+
+### REF-5fd227af5939 — JSONata reference implementation
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/jsonata-js/jsonata](https://github.com/jsonata-js/jsonata)
+
+**Ledger [jsonata](README.md#jsonata):** source documentation and bounded relevant sections · published document. Repository documentation inspected; not executed in EXP-044.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-044-v1
+
+**Recorded at:**
+- [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/5)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/53)
 
 ### REF-f02dfe6701f6 — Machine Payments Protocol
 
@@ -1203,7 +1265,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 140)
+- [README.md](../README.md) (documentation reference; line 146)
 
 ### REF-4fd048848f57 — UCP reference negotiation checks and regression examples
 
@@ -1260,7 +1322,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 70, reference 4)
 - [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 70, reference 4)
 - [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 69, reference 4)
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 79)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 81)
 
 ### REF-44b49dad0115 — Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency
 
@@ -1274,7 +1336,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-032-v1, EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 142)
+- [README.md](../README.md) (documentation reference; line 148)
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 40)
 - [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/2)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/4)
@@ -1316,7 +1378,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Study references:** EXP-033-v1
 
 **Recorded at:**
-- [README.md](../README.md) (documentation reference; line 139)
+- [README.md](../README.md) (documentation reference; line 145)
 - [experiments/EXP-033-v1/record.json](../experiments/EXP-033-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/7)
 
@@ -1408,12 +1470,30 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Ledger [jcs](README.md#jcs):** primary source or installed upstream implementation inspected and exercised in preliminary checks · RFC 8785. Only generated inputs and strict local validation subset tested.
 
 **Role(s):** reviewed ledger source, versioned experiment citation
-**Study references:** EXP-042-v1, EXP-043-v1
+**Study references:** EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1
 
 **Recorded at:**
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/1)
 - [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/7)
+- [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/3)
+- [experiments/EXP-045-v1/record.json](../experiments/EXP-045-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/27)
+
+### REF-fe4dd298229f — JSON data interchange
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc8259.html](https://www.rfc-editor.org/rfc/rfc8259.html)
+
+**Ledger [rfc8259-json](README.md#rfc8259-json):** source documentation and bounded relevant sections · published document. Does not establish authority, contract semantics or business evidence.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-044-v1, EXP-045-v1
+
+**Recorded at:**
+- [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/2)
+- [experiments/EXP-045-v1/record.json](../experiments/EXP-045-v1/record.json) (versioned experiment citation; /references/1)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/51)
 
 ### REF-1c6a1cf4e259 — JWT Best Current Practices
 
@@ -1440,12 +1520,13 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Ledger [rar](README.md#rar):** primary specification or documentation reviewed; bounded method exercised · RFC 9396. No full conformance, production deployment or cross-organization trust claim.
 
 **Role(s):** reviewed ledger source, versioned experiment citation
-**Study references:** EXP-038-v1, EXP-042-v1, EXP-043-v1
+**Study references:** EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1
 
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/1)
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/0)
 - [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/6)
+- [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/7)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/23)
 
 ### REF-35323998a0a9 — ODRL Information Model
@@ -1532,8 +1613,23 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 69, reference 3)
 - [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 69, reference 3)
 - [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 68, reference 3)
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 77)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 79)
 - [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/4)
+
+### REF-f048348d928c — RDB to RDF Mapping Language
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.w3.org/TR/r2rml/](https://www.w3.org/TR/r2rml/)
+
+**Ledger [r2rml](README.md#r2rml):** source documentation and bounded relevant sections · published document. Reviewed specification, not executed in EXP-044.
+
+**Role(s):** reviewed ledger source, versioned experiment citation
+**Study references:** EXP-044-v1
+
+**Recorded at:**
+- [experiments/EXP-044-v1/record.json](../experiments/EXP-044-v1/record.json) (versioned experiment citation; /references/4)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/52)
 
 ### REF-350f2ec9bf60 — RDF Dataset Canonicalization
 
@@ -1941,6 +2037,24 @@ Versioned studies point to their structured record citations plus other authored
 - [Web of Things Thing Description 1.1](https://www.w3.org/TR/wot-thing-description11/) · REF-d74b01f88951
 - [iCalendar](https://www.rfc-editor.org/rfc/rfc5545.html) · REF-fa334aea9ba1
 - [http://www.w3.org/2001/XMLSchema#](http://www.w3.org/2001/XMLSchema#) · REF-ff40d4d876c8
+
+### EXP-044-v1
+
+- [JSONata reference implementation](https://github.com/jsonata-js/jsonata) · REF-5fd227af5939
+- [OAuth Rich Authorization Requests](https://www.rfc-editor.org/rfc/rfc9396.html) · REF-91994435c327
+- [JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785.html) · REF-953dba0851e1
+- [OpenAPI Overlay specification overview](https://learn.openapis.org/overlay/) · REF-ade957b7b51a
+- [jq manual](https://jqlang.org/manual/v1.7/) · REF-c21e53dcd807
+- [JSON Schema numeric types](https://json-schema.org/understanding-json-schema/reference/numeric) · REF-c6710f5bcfec
+- [RDB to RDF Mapping Language](https://www.w3.org/TR/r2rml/) · REF-f048348d928c
+- [JSON data interchange](https://www.rfc-editor.org/rfc/rfc8259.html) · REF-fe4dd298229f
+
+### EXP-045-v1
+
+- [JSON Canonicalization Scheme](https://www.rfc-editor.org/rfc/rfc8785.html) · REF-953dba0851e1
+- [jq manual](https://jqlang.org/manual/v1.7/) · REF-c21e53dcd807
+- [JSON Schema numeric types](https://json-schema.org/understanding-json-schema/reference/numeric) · REF-c6710f5bcfec
+- [JSON data interchange](https://www.rfc-editor.org/rfc/rfc8259.html) · REF-fe4dd298229f
 
 ## Historical citations without public URLs
 60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.

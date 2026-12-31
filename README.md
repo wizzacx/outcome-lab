@@ -14,13 +14,19 @@ Researching a provider-neutral way for software to discover what businesses offe
 
 </div>
 
-> **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. A real local merchant website button and two separately implemented official SDK clients now exercise the same invoice service. The two local model roles now also drive that SDK path; their over-budget mistakes show why independent authorization is necessary. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
+> **Research status: working loopback prototype.** Reusable local merchant and receiver services support UCP capability negotiation, signed scoped commitments and official A2A/MCP SDK exchanges. A separate experiment demonstrates two Ollama-backed agency roles. A real local merchant website button and two separately implemented official SDK clients exercise the same invoice service; later tests integrate the hardened kernel, full in-toto verifier, real PostgreSQL reservation, and independent local mappings. The two local model roles now also drive that SDK path; their over-budget mistakes show why independent authorization is necessary. This is not a deployed commerce network, certified protocol, independent replication, or proof of novelty.
 
 [**Research update: what changed, how and why**](https://wizzacx.github.io/outcome-lab/update-2026-12-31.html) · [Runnable standards-backed follow-up](research-design/EXP-040-v1/README.md)
 
 [**Prior-art fit-gap findings**](https://wizzacx.github.io/outcome-lab/update-standards-2026-12-31.html) · [Independent operator test kit](research-design/EXP-041-v1/README.md)
 
 [**Research update: independent ontologies, shared transaction meaning**](https://wizzacx.github.io/outcome-lab/update-semantics-2026-12-31.html)
+
+## Independent implementations and friction (EXP-044/045)
+
+Two separately authored Python and Node services use incompatible internal vocabularies. The direct and versioned mapping profile achieve the same ordinary decisions as an existing jq comparator. The profile has **no demonstrated integration-friction advantage**. Both custom mapping paths initially refused equivalent number spellings; the naive existing-tool conversion rounded a fractional precision trap. Exact lossless ingress corrected both; all three arms achieved 144/144 in the symmetric test. The current approved-map resource receiver uses exact ingress and durable signed commitment. Independent business operators, actual human onboarding effort, and external fulfillment are not yet established.
+
+[What changed, how and why](https://wizzacx.github.io/outcome-lab/update-integration-2026-12-31.html) · [EXP-044 case](case-studies/EXP-044-v1/index.md) · [EXP-045 case](case-studies/EXP-045-v1/index.md) · [Independent operator kit](research-design/EXP-044-v1/OPERATOR-TRIAL.md) · **[Study-wide acceptance map](STUDY_SCOPE.md)**.
 
 ## Cross-vocabulary reservation (EXP-043)
 
@@ -96,7 +102,7 @@ flowchart LR
 | 10 vs 14 actual mock effects | Local receiver-bound recovery avoided four extra effects per domain and repeat when responses were lost. | [EXP-032](case-studies/EXP-032-v1/index.md) |
 | 0.008% → 3.2% | Shared evidence can defeat apparent agreement under a specified model, not an observed real-world error rate. | [EXP-010](case-studies/EXP-010/index.md) |
 
-These results concern constructed cases, not capable industry baselines or production systems. They do not establish that we invented commitments, recovery or evidence-based verification. [See precisely what's missing and the next acceptance tests.](ARCHITECTURE.md)
+Historical comparison rows above use constructed cases and weaker baselines; later EXP-039 and EXP-042–045 compare capable existing tools directly. None is a production deployment. They do not establish that we invented commitments, recovery or evidence-based verification. [See precisely what's missing and the next acceptance tests.](ARCHITECTURE.md)
 
 ## Run the infrastructure
 

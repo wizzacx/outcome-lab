@@ -1,0 +1,95 @@
+# Study-wide coverage and acceptance map
+
+One opt-in business button, any compatible client, independently accountable transaction evidence, no mandatory AI provider or private ontology.
+
+Never replace evidence from an earlier experiment. Fixture studies remain historical; controls tested in later studies supersede their evidentiary strength, not their archived bytes. Formal reports link immutable manifests; preliminary designs remain labeled separately.
+
+**Inventory:** 30 frozen historical reports; 13 versioned evidence bundles; 3 supplemental design directories. These counts are not a progress score.
+
+| Scope | Status | Evidence groups | Next acceptance test |
+|---|---|---|---|
+| Can any compatible software find a participating merchant and discover versioned offers? | bounded-local | EXP-001, EXP-002, EXP-003, EXP-004, EXP-033-v1, EXP-035-v1, EXP-036-v1 | Real independently governed HTTPS origins; standard discovery relation, capability negotiation changes, unsupported versions and malicious endpoint metadata. |
+| Can different internal vocabularies agree on exact transaction meaning? | bounded-local | EXP-001, EXP-002, EXP-003, EXP-004, EXP-031-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1 | Independent operators author vocabularies and approve mappings; nonlinear unit/currency conversions, changing policy and multi-domain contract compatibility. |
+| Does authority bind user, business, action, price, expiration and terms? | bounded-local | EXP-005, EXP-037-v1, EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-041-v1 | Actual OAuth identity and restricted delegation; revocation during work, key rotation, replay across origins, consent and trust federation. |
+| Can either side bypass or change signed merchant acceptance or mapping? | bounded-local | EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-040-v1 | Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version. |
+| Can conflicting, repeated and interrupted effects remain safe? | bounded-local | EXP-029, EXP-030, EXP-032-v1, EXP-038-v1, EXP-043-v1, EXP-044-v1, EXP-040-v1 | Kill before/after durable write, drop acknowledgment before client sees it, partition, cancel/revoke while effect is pending, run concurrent sustained production-like load. |
+| Is the promised work actually verified rather than merely completed? | bounded-local | EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-039-v1, EXP-042-v1, EXP-043-v1, EXP-041-v1 | Independent external observer controlled by different organization; counterparty dispute, missing/late evidence, contract-specific physical delivery. |
+| Can ordinary software and different AI providers use the same transaction controls? | bounded-local | EXP-034-v1, EXP-035-v1, EXP-036-v1, EXP-037-v1, EXP-042-v1, agency-pilot | Independent non-AI implementations and different models/providers, no model-specific privilege or hidden prewritten answer key. |
+| Does this architecture reduce integration and maintenance work beyond current standards? | not-demonstrated | EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1, EXP-041-v1 | Blinded independent operators randomize order of direct vs standards profile setup, measure real time, errors, changes and regressions, compare strong existing tooling. |
+| Can independently administered businesses transact without common custody? | open | EXP-036-v1, EXP-044-v1, EXP-041-v1 | Consenting external business operators provision separate domains, credentials, infrastructure and independently verifiable evidence; publish redacted trial. |
+| Can commerce records, cancellation, settlement and dispute reconcile safely? | open | EXP-005, EXP-042-v1, EXP-041-v1 | Actual UBL/Peppol business rule validation and end-to-end cross-document references, settlement in sandbox, refunds, cancellation and dispute; no payment implies fulfillment. |
+| Can parties validate evidence without disclosing unnecessary private data? | open | EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-039-v1, EXP-041-v1 | External receipt transparency, data minimization/redaction, retention and selective disclosure, independent audit and disputes. |
+| Does performance hold at realistic scale without a central AI service? | open | EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-033-v1, EXP-038-v1, EXP-043-v1, EXP-040-v1 | Measured throughput and p50/p95/p99, CPU/memory/storage, contention, multi-host partitions and resource constraints; avoid population inference from synthetic grid. |
+
+## Runnable test registry
+
+### Can any compatible software find a participating merchant and discover versioned offers?
+
+- [research-design/EXP-036-v1/run.py](research-design/EXP-036-v1/run.py)
+- [tests/test_portal_evidence.py](tests/test_portal_evidence.py)
+
+### Can different internal vocabularies agree on exact transaction meaning?
+
+- [research-design/EXP-043-v1/run.py](research-design/EXP-043-v1/run.py)
+- [research-design/EXP-044-v1/run.py](research-design/EXP-044-v1/run.py)
+- [research-design/EXP-045-v1/run.py](research-design/EXP-045-v1/run.py)
+
+### Does authority bind user, business, action, price, expiration and terms?
+
+- [research-design/EXP-038-v1/run.py](research-design/EXP-038-v1/run.py)
+- [research-design/EXP-042-v1/run.py](research-design/EXP-042-v1/run.py)
+- [research-design/EXP-044-v1/run.py](research-design/EXP-044-v1/run.py)
+
+### Can either side bypass or change signed merchant acceptance or mapping?
+
+- [research-design/EXP-038-v1/run.py](research-design/EXP-038-v1/run.py)
+- [research-design/EXP-043-v1/run.py](research-design/EXP-043-v1/run.py)
+- [research-design/EXP-044-v1/run.py](research-design/EXP-044-v1/run.py)
+
+### Can conflicting, repeated and interrupted effects remain safe?
+
+- [research-design/EXP-038-v1/run.py](research-design/EXP-038-v1/run.py)
+- [research-design/EXP-043-v1/run.py](research-design/EXP-043-v1/run.py)
+- [research-design/EXP-044-v1/run.py](research-design/EXP-044-v1/run.py)
+
+### Is the promised work actually verified rather than merely completed?
+
+- [research-design/EXP-039-v1/run.py](research-design/EXP-039-v1/run.py)
+- [research-design/EXP-042-v1/run.py](research-design/EXP-042-v1/run.py)
+- [research-design/EXP-043-v1/run.py](research-design/EXP-043-v1/run.py)
+
+### Can ordinary software and different AI providers use the same transaction controls?
+
+- [research-design/EXP-036-v1/run.py](research-design/EXP-036-v1/run.py)
+- [research-design/EXP-037-v1/run.py](research-design/EXP-037-v1/run.py)
+- [research-design/EXP-042-v1/run.py](research-design/EXP-042-v1/run.py)
+
+### Does this architecture reduce integration and maintenance work beyond current standards?
+
+- [research-design/EXP-044-v1/run.py](research-design/EXP-044-v1/run.py)
+- [research-design/EXP-045-v1/run.py](research-design/EXP-045-v1/run.py)
+
+### Can independently administered businesses transact without common custody?
+
+- [research-design/EXP-044-v1/OPERATOR-TRIAL.md](research-design/EXP-044-v1/OPERATOR-TRIAL.md)
+
+### Can commerce records, cancellation, settlement and dispute reconcile safely?
+
+- [research-design/EXP-041-v1/README.md](research-design/EXP-041-v1/README.md)
+
+### Can parties validate evidence without disclosing unnecessary private data?
+
+- [tools/author.py](tools/author.py)
+- [tools/knowledge.py](tools/knowledge.py)
+- [research-design/EXP-039-v1/run.py](research-design/EXP-039-v1/run.py)
+
+### Does performance hold at realistic scale without a central AI service?
+
+- [research-design/EXP-038-v1/run.py](research-design/EXP-038-v1/run.py)
+- [research-design/EXP-043-v1/run.py](research-design/EXP-043-v1/run.py)
+
+## Supplemental records (not formal claims)
+
+- [EXP-040-v1](research-design/EXP-040-v1): Actual Porcupine histories, finite TLC model, RFC 8785 cross-runtime canonicalization and Hypothesis stateful checks; preliminary.
+- [EXP-041-v1](research-design/EXP-041-v1): Actual standards fit-gap probes of RAR, ODRL, UBL and SCITT; operator trial kit, preliminary.
+- [agency-pilot](research-design/agency-pilot): Historical local model agency development kit, not an independent business trial.

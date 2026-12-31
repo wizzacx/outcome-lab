@@ -1,0 +1,38 @@
+{
+  "assumptions": "Exact integer minor amounts, unique decoded keys, bounded sizes and approved mapping versions. A normalization pass must never manufacture authority or consent. The prior reservation kernel and signed mapping pin are unchanged.",
+  "date": "2026-12-31",
+  "design_commit": "67980dc56855a09aa8ffdff0d90d0dd951774148",
+  "hypothesis": "Treat mathematically integral JSON numbers consistently and reject duplicate names, unsafe ranges and fractional precision before conversion. The same correction should benefit native adapters and established transforms.",
+  "id": "EXP-045",
+  "input_file": "fixtures.json",
+  "limitations": "Synthetic bounded integer-priced reservation meaning only. Local HTTP services and CLI normalizers share one administrator. The jq comparator uses a subprocess and validator; the precision issue belongs to its naive input conversion path, not necessarily upstream jq itself. No effect requests, actual independent operators, human integration timing, external fulfillment or universal ontology coverage. Cannot infer novelty or production security.",
+  "method": "Run separately authored exact Python and Node numeric normalizers on raw synthetic JSON object records; compare with the prior independently authored HTTP direct and profile peers and actual jq. Fault each side separately across mixed vocabulary versions. Recompute exact Decimal interpretation independently from raw input and hold ambiguous or incompatible terms. Record every before and after agreement and no effect requests.",
+  "next_hypothesis": "Test the corrected ingress during independently administered onboarding with different transactional service types and independently governed mappings. Compare with existing validators and transformations; measure real operator time, failure recovery, cancellation and revocation.",
+  "public_clearance": "sanitized-authorized",
+  "question": "Can independently implemented exact ingress validation remove both false holds and unsafe numeric agreement across local business mappings without inventing a mapping language?",
+  "references": [
+    {
+      "title": "JSON Schema numeric types",
+      "url": "https://json-schema.org/understanding-json-schema/reference/numeric"
+    },
+    {
+      "title": "JSON data interchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.html"
+    },
+    {
+      "title": "JCS canonicalization",
+      "url": "https://www.rfc-editor.org/rfc/rfc8785.html"
+    },
+    {
+      "title": "jq manual",
+      "url": "https://jqlang.org/manual/v1.7/"
+    }
+  ],
+  "related_work": "JSON Schema integer semantics permit mathematically integral representations. JSON interoperability requires unique names and interoperable numeric ranges; JCS canonicalizes accepted JSON and does not replace semantic validation. Exact numeric processing before binary floating point conversion is an established software technique.",
+  "revision": 1,
+  "run_command": "python research-design/EXP-045-v1/run.py --output NEW_DIR; python tools/exact_ingress_evidence.py NEW_DIR/trace.json",
+  "source_commit": "67980dc56855a09aa8ffdff0d90d0dd951774148",
+  "source_file": "run.py",
+  "source_license": "Project Apache-2.0; jq upstream MIT. Synthetic data only.",
+  "title": "Exact numeric ingress and symmetric cross-runtime conformance"
+}

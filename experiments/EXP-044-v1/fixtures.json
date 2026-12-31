@@ -1,0 +1,46 @@
+{
+  "arms": [
+    "direct",
+    "profile",
+    "jq"
+  ],
+  "faults": [
+    "no-merchant",
+    "over-budget",
+    "wrong-map-pin",
+    "retry-after-restart",
+    "missing-observation"
+  ],
+  "ordinary": [
+    "equal",
+    "price-mismatch",
+    "resource-mismatch",
+    "interval-mismatch",
+    "currency-mismatch",
+    "unknown-action",
+    "unknown-version",
+    "missing-field",
+    "extra-field",
+    "naive-time",
+    "invalid-calendar",
+    "invalid-offset",
+    "fractional",
+    "boolean",
+    "unsafe-int",
+    "reversed-interval",
+    "zero-length",
+    "empty-resource",
+    "non-ascii-resource",
+    "wrong-type"
+  ],
+  "probes": [
+    "integer-decimal",
+    "exponent",
+    "duplicate-member",
+    "tampered-profile"
+  ],
+  "versions": [
+    "v1",
+    "v2"
+  ]
+}

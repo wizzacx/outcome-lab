@@ -1,0 +1,35 @@
+{
+  "cases": [
+    "equal",
+    "integer-decimal",
+    "exponent",
+    "precision-trap",
+    "fractional",
+    "unsafe-int",
+    "boolean",
+    "duplicate-member",
+    "escaped-duplicate",
+    "unknown-action",
+    "currency",
+    "price-mismatch",
+    "resource-mismatch",
+    "invalid-calendar",
+    "invalid-offset",
+    "naive-time",
+    "missing-field",
+    "extra-field"
+  ],
+  "sides": [
+    "python",
+    "node"
+  ],
+  "valid": [
+    "equal",
+    "exponent",
+    "integer-decimal"
+  ],
+  "versions": [
+    "v1",
+    "v2"
+  ]
+}

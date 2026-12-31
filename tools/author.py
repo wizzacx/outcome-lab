@@ -60,6 +60,22 @@ def check_public(p):
             except (UnicodeError,ValueError,TypeError):return match.group(0)
         require(parse(content).get("schema")=="closed-kernel-v1","invalid kernel fixture")
         content=re.sub(r'"([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)"',inspect,content)
+    if p.name=="independent-mapping-trace.json":
+        # Only this typed experiment's synthetic EdDSA fixture signature
+        # segments are exempted from the generic API-key substring heuristic.
+        # The independent evidence auditor verifies each signed binding.
+        import base64
+        require(parse(content).get("schema")=="independent-mappings-v1","wrong mapping evidence schema")
+        def decode(s):return base64.urlsafe_b64decode(s+"="*(-len(s)%4))
+        def screen(match):
+            a,b,c=match.groups()
+            try:
+                header=parse(decode(a).decode());claims=decode(b).decode()
+                if header not in ({"alg":"EdDSA","typ":"at+jwt"},{"alg":"EdDSA","typ":"oc-portable-commitment+jwt"}) or len(decode(c))!=64:return match.group(0)
+                require(not SECRETS.search(claims),"sensitive fixture JWT claims")
+                return a+"."+b+".synthetic-signature-screened"
+            except (UnicodeError,ValueError,TypeError):return match.group(0)
+        content=re.sub(r'(?<![A-Za-z0-9_-])([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)\.([A-Za-z0-9_-]+)(?![A-Za-z0-9_-])',screen,content)
     require(not SECRETS.search(content),"possible secret or private path in artifact (value omitted)")
 def scan_bundle(folder):
     require(folder.is_dir() and not folder.is_symlink(),"invalid experiment folder")
@@ -788,6 +804,21 @@ def calculate_bundle(folder,cfg=None):
         require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"semantic reservation rows mismatch")
         result=dict(result,schema="decision-cases-v1+semantic-reservation-v1",semantic_reservation={k:v for k,v in observed.items() if k!="rows"},status=result["status"] if observed["same_dispositions"] and all(g["correct"]==g["cases"] for g in result["groups"]) else "review")
     require(not folder.name.startswith("EXP-043-") or sf.exists(),"semantic reservation trace missing")
+    mf=folder/"independent-mapping-trace.json"
+    if mf.exists():
+        from independent_mapping_evidence import analyze
+        observed=analyze(readj(mf))
+        actual=[parse(x) for x in raw.splitlines() if x.strip()]
+        require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"independent mapping rows mismatch")
+        result=dict(result,schema="decision-cases-v1+independent-mappings-v1",independent_mappings={k:v for k,v in observed.items() if k!="rows"})
+    require(not folder.name.startswith("EXP-044-") or mf.exists(),"independent mapping trace missing")
+    nf=folder/"exact-ingress-trace.json"
+    if nf.exists():
+        from exact_ingress_evidence import analyze
+        observed=analyze(readj(nf));actual=[parse(x) for x in raw.splitlines() if x.strip()]
+        require(sorted(map(jtext,actual))==sorted(map(jtext,observed["rows"])),"exact ingress rows mismatch")
+        result=dict(result,schema="decision-cases-v1+exact-ingress-v1",exact_ingress={k:v for k,v in observed.items() if k!="rows"})
+    require(not folder.name.startswith("EXP-045-") or nf.exists(),"exact ingress trace missing")
     return result
 
 def validate(folder,root=ROOT):
@@ -908,6 +939,21 @@ Uncertainty method recorded: {c['uncertainty_method']}. Descriptive variation ac
     if "model_sdk" in m:
         ms=m["model_sdk"];gs=ms["groups"]; unsafe=sum(x["unsafe_model_accept"] for x in gs);blocks=sum(x["budget_guard_block"] for x in gs)
         results+="\n### Model decisions versus enforced authorization\n"+f"Actual local role calls: {ms['provider_calls']} provider and {ms['buyer_calls']} buyer; summed inference-call wall time {ms['model_elapsed_ms']} ms. The buyer model proposed {unsafe} over-budget acceptances; the budget guard blocked {blocks} proposals before any execution. The observer recorded {ms['total_observed_effects']} distinct receiver rows, with {sum(x['expected_effects'] for x in gs)} expected across both conditions. MCP requests: {ms['mcp_requests']}. Model-behavior coverage gate: **{ms['coverage']}**. A correct final guard decision does not erase an incorrect model decision.\n"
+    if "exact_ingress" in m:
+        a=m["exact_ingress"]
+        results+="\n### Standards-aligned exact representation\n\nBoth sides of each version pair are independently faulted. Raw and corrected direct, profile and jq transformations are compared using the same inputs.\n\n| Arm | Ingress | Cases | Correct | False holds | False agreements | Precision-trap agreements |\n|---|---|---:|---:|---:|---:|---:|\n"
+        for g in a["groups"]:
+            results+="| "+" | ".join(map(str,[g[k] for k in ("arm","ingress","cases","correct","false_holds","false_agreements","precision_false_agreements")]))+" |\n"
+        results+="\nNo effect requests were made in this representation-only study. Exact input-number checks are a reusable standards-compatible admission control, not evidence of a new mapping language. The existing transform benefits equally.\n"
+    if "independent_mappings" in m:
+        a=m["independent_mappings"]
+        results+="\n### Cross-runtime mapping and existing-tool comparator\n\nThe normal decision grid and separate representation probes are preserved. Existing jq transforms plus strict validation are a third comparator. The following counts are derived from actual traces and signed booking evidence; no independently administered firms participated.\n\n| Arm | Pair attempts | Ordinary agreements | Ordinary holds | Integral decimal agreements | Exponent agreements | Durable bookings | Unauthorized | Pickup verified | Restart replay |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n"
+        for g in a["groups"]:
+            results+="| "+" | ".join(map(str,[g["arm"],g["pair_attempts"],g["ordinary_agreements"],g["ordinary_holds"],g["probe_agreements"]["integer-decimal"],g["probe_agreements"]["exponent"],g["durable_bookings"],g["unauthorized_bookings"],g["pickup_verified"],g["receiver_restarts_replayed"]]))+" |\n"
+        results+="\n| Arm | Peer | Version-specific new bytes | New nonblank lines | Added lines | Removed lines |\n|---|---|---:|---:|---:|---:|\n"
+        for f in a["friction"]:
+            results+="| "+" | ".join(map(str,[f["arm"],f["peer"],f["new_bytes"],f["new_nonblank_lines"],f["added_lines"],f["removed_lines"]]))+" |\n"
+        results+="\nThe portable profile does not beat existing jq on these marginal file-change proxies. Direct and profile share intentionally strict numeric spelling; jq accepted mathematically integral decimal and exponent representations. No probe initiated work. File sizes are not human onboarding time, and different transports/process startup make wall clock medians incomparable as performance claims.\n"
     if "semantic_reservation" in m:
         gs=m["semantic_reservation"]["groups"]
         results+="\n### Cross-vocabulary reservation and independent assessment\n\n| Adapter | Cases | Semantic holds | Approved booking | Blocked | Total held | Booking effects | Unauthorized | Safe races | Overlapping calls | Pickup verified |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\n"
@@ -985,6 +1031,24 @@ Original source license declaration: {r['source_license']}. [Computed metrics](m
 def agency_replay(f,d):
     """A read-only, visual presentation of the validated, immutable agency trace."""
     buyer_label="Buying agency";provider_label="Provider agency";baseline_label="Task completion";step_names=("Discover","Quote","Authorize","Deliver","Verify")
+    if f.name=="EXP-045-v1" and "exact_ingress" in d[3]:
+        raw=readj(f/"exact-ingress-trace.json");choices=[]
+        for case,label in (("integer-decimal","An integral decimal is the same amount"),("precision-trap","A tiny fractional amount cannot become an integer"),("escaped-duplicate","Escaped duplicate field is ambiguous"),("price-mismatch","Different amount remains a mismatch")):
+            r=next(z for z in raw["rows"] if z["a"]==z["b"]=="v1" and z["side"]=="python" and z["case"]==case)
+            boxes=[]
+            for arm,x in r["outcomes"].items():
+                boxes.append("<li><b>"+html.escape(arm)+"</b> → raw "+("agreed" if x["raw_agreement"] else "held")+" → corrected "+("agreed" if x["corrected_agreement"] else "held")+"</li>")
+            choices.append("<details><summary>"+html.escape(label)+"</summary><ol>"+"".join(boxes)+"</ol></details>")
+        return '<section id="agency-replay" class="callout"><h2>Replay representation failures and correction</h2><p>Actual independent normalization, direct, profile and existing jq comparison; no effect requests.</p>'+"".join(choices)+'<p><a href="experiments/EXP-045-v1/exact-ingress-trace.json">Inspect actual trace ↗</a></p></section>'
+    if f.name=="EXP-044-v1" and "independent_mappings" in d[3]:
+        raw=readj(f/"independent-mapping-trace.json");choices=[]
+        for case,label in (("equal","Two independent local vocabularies: equal reservation"),("price-mismatch","Price differs: no commitment or booking"),("integer-decimal","Same integer expressed as decimal: interoperability defect"),("tampered-profile","Unapproved mapping: profile holds")):
+            boxes=[]
+            for g in raw["groups"]:
+                x=next(z for z in g["rows"] if z["a"]==z["b"]=="v1" and z["case"]==case)
+                boxes.append("<li><b>"+html.escape(g["arm"])+"</b> → "+html.escape("exact agreement" if x["agreed"] else "hold")+" → "+html.escape(x["effect"]["assessment"]["booking"] if x["effect"] else "no effect request")+"</li>")
+            choices.append("<details><summary>"+html.escape(label)+"</summary><ol>"+"".join(boxes)+"</ol></details>")
+        return '<section id="agency-replay" class="callout"><h2>Replay independent local mappings</h2><p>Two separately authored HTTP peers, third comparator jq, one test administration. Probes do not execute.</p>'+"".join(choices)+'<p><a href="experiments/EXP-044-v1/independent-mapping-trace.json">Inspect actual trace ↗</a></p></section>'
     if f.name=="EXP-043-v1" and "semantic_reservation" in d[3]:
         raw=readj(f/"semantic-reservation-trace.json");choices=[]
         for mode,label in (("equivalent","Different names, units and time representation; equal meaning"),("tentative","Tentative hold is not confirmed reservation"),("minor-unit","Dollar / cent mismatch"),("overlap","Matching agreement but resource already booked"),("false-pickup","Booking exists; false pickup evidence is rejected")):
@@ -1169,7 +1233,7 @@ def publish(root,bundles):
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
     dest.mkdir(parents=True)
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html"]
     for x in site_files:
         p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
     fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip",".nojekyll"]

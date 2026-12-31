@@ -15,3 +15,5 @@ Historical EXP-001–030 are retrospective records with partial artifact evidenc
 - [EXP-039-v1 — Contract derived digital fulfillment with the existing in toto verifier](case-studies/EXP-039-v1/index.md): passed-under-model
 - [EXP-042-v1 — Integrated digital lifecycle using existing standards and a portable envelope](case-studies/EXP-042-v1/index.md): passed-under-model
 - [EXP-043-v1 — Cross-vocabulary semantic agreement and resource reservation](case-studies/EXP-043-v1/index.md): passed-under-model
+- [EXP-044-v1 — Independent mapping implementations and integration friction](case-studies/EXP-044-v1/index.md): passed-under-model
+- [EXP-045-v1 — Exact numeric ingress and symmetric cross-runtime conformance](case-studies/EXP-045-v1/index.md): passed-under-model

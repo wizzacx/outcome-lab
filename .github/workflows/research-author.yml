@@ -99,14 +99,55 @@ jobs:
           "$RUNNER_TEMP/outcome-semantics/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r research-design/EXP-043-v1/requirements.txt
           "$RUNNER_TEMP/outcome-semantics/bin/python" research-design/EXP-043-v1/run.py --output "$RUNNER_TEMP/semantic-results"
           "$RUNNER_TEMP/outcome-semantics/bin/python" research-design/EXP-043-v1/audit.py "$RUNNER_TEMP/semantic-results/trace.json"
+      - name: Independent local mapping and symmetric exact ingress comparison
+        run: |
+          jq --version
+          "$RUNNER_TEMP/outcome-semantics/bin/python" research-design/EXP-044-v1/run.py --output "$RUNNER_TEMP/independent-mappings"
+          "$RUNNER_TEMP/outcome-semantics/bin/python" tools/independent_mapping_evidence.py "$RUNNER_TEMP/independent-mappings/trace.json"
+          python research-design/EXP-045-v1/run.py --output "$RUNNER_TEMP/exact-ingress"
+          python tools/exact_ingress_evidence.py "$RUNNER_TEMP/exact-ingress/trace.json"
+          "$RUNNER_TEMP/outcome-semantics/bin/python" tools/ingress_receiver_regression.py "$RUNNER_TEMP/exact-receiver.json"
+          "$RUNNER_TEMP/outcome-semantics/bin/python" tools/ingress_receiver_regression.py --audit "$RUNNER_TEMP/exact-receiver.json"
+          "$RUNNER_TEMP/outcome-semantics/bin/python" tools/ingress_receiver_regression.py --audit research-design/EXP-045-v1/post-score/receiver-regression.json
+          python tools/study_scope.py --check
+          python tools/integration_update.py --check
       - name: Validate historical and new research
         run: |
           "$RUNNER_TEMP/outcome-sdk/bin/python" tools/author.py --check
           python3 tools/architecture.py --check
           python3 tools/knowledge.py --check
           python3 tools/references.py --check
+  peer-isolation:
+    # Separate CI runners, not independent organizations. Each peer creates its
+    # own local keys and persistence; no shared test database/credential.
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        peer: [python, node]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        if: matrix.peer == 'python'
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v6
+        if: matrix.peer == 'node'
+        with:
+          node-version: '24'
+      - name: Independently run Python peer and exact ingress
+        if: matrix.peer == 'python'
+        run: |
+          python research-design/EXP-044-v1/python/smoke.py
+          python research-design/EXP-045-v1/python/test_normalize.py
+      - name: Independently run Node peer and exact ingress
+        if: matrix.peer == 'node'
+        run: |
+          node --test research-design/EXP-044-v1/node/smoke.test.mjs
+          node --test research-design/EXP-045-v1/node/smoke.test.mjs
   build:
-    needs: validate
+    needs: [validate, peer-isolation]
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 8
@@ -128,6 +169,8 @@ jobs:
           python3 tools/knowledge.py --publish
           python3 tools/references.py --publish
           python3 tools/references.py --check-generated
+          python3 tools/study_scope.py --check
+          python3 tools/integration_update.py --check
       - name: Commit versioned generated case studies
         run: |
           git add -- case-studies catalog.json site research-archive.zip RESEARCH_INDEX.md ARCHITECTURE.md knowledge/README.md knowledge/REFERENCES.md knowledge/references.json

@@ -26,6 +26,8 @@ WebMCP, UCP, ACP and AP2 already cover substantial pieces of this vision. Our ca
 
 **Component validation, not deployed infrastructure.** The living [architecture and evidence map](../ARCHITECTURE.md) connects every published experiment to an engineering decision, the proposed component it informs, what is missing, and the acceptance test needed to move forward. [Open the visual map](https://wizzacx.github.io/outcome-lab/architecture.html). Progress is assessed by demonstrated capabilities, not experiment count.
 
+**Current finding:** independent local Python/Node implementations with different vocabularies match existing jq transformations. A versioned profile has not demonstrated lower integration friction. The exact numeric ingress correction improves both custom and existing mechanisms; the gap remains unestablished until independent operators measure onboarding and real fulfillment. [Study coverage and acceptance tests](../STUDY_SCOPE.md) · [Latest results](UPDATE-2026-12-31-INTEGRATION.md).
+
 ## 1. The big idea, explained simply
 
 Imagine you ask a group of digital assistants to arrange a shipment of 100 kilograms of goods to Germany, deliver it within five days, and spend less than US$500.

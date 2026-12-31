@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-31",
-  "maturity": "Working loopback prototype",
-  "summary": "Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review. The contract-derived evidence experiment demonstrates that the full existing in-toto verifier suffices for two bounded digital service predicates; it uses a separately fetched artifact and independent local inspection rather than a prewritten result. The hardened local HTTP kernel now independently enforces merchant commitment and exact delegated authority before receiver effects; the adversarial tests use the immutable historical fixture as regression comparator. Preliminary follow-up applied real Porcupine history checking, TLC model checking and independent RFC 8785 canonicalizers; generated stateful tests exercised the kernel. These are not external interoperability or organizational evidence. Preliminary actual fit-gap comparisons of RAR, ODRL, UBL and SCITT now delimit existing authorization, policy, procurement and transparency primitives; a separate assessment adapter distinguishes disposition, binding and fulfillment. Integrated local digital lifecycle now composes the hardened commitment, authority, and complete evidence gate over actual SDK transport. Direct strong composition and the envelope agree; no correctness advantage was observed. Two independently represented local vocabularies now exercise actual RDF/SHACL validation, explicit/pinned semantic mapping and real PostgreSQL resource contention. Manual standards composition and generic profile agree on tested dispositions; no novel ontology mechanism is established.",
-  "next": "Test actual independently administered business implementations and independently authored mapping versions, wider domain vocabularies, unsupported meanings, revocation, real interruption, UBL/Peppol and SCITT receipts. Measure integration effort and external truth; do not infer pickup from reservation.",
+  "maturity": "Working locally composed prototype; independent implementation tested, independent administration open",
+  "summary": "Working modular loopback infrastructure now spans ordinary clients, local model-backed agency tests, and actual official A2A and MCP SDKs. A separate schema validation receiver enforces signed scoped grants and persists idempotent effects; a separate read-only observer signs the resulting records. Deployment identity, external trust, revocation and internet-scale load remain unproved. A real local merchant webpage now lets a visitor review and authorize an invoice test, and both the actual Python and independently implemented TypeScript A2A SDKs discover the same page and service. Local Ollama roles now drive the actual official SDK merchant path. The model failed to respect the synthetic budget in all over-budget trials; an explicit independent guard prevented execution. Model behavior remains under review. The contract-derived evidence experiment demonstrates that the full existing in-toto verifier suffices for two bounded digital service predicates; it uses a separately fetched artifact and independent local inspection rather than a prewritten result. The hardened local HTTP kernel now independently enforces merchant commitment and exact delegated authority before receiver effects; the adversarial tests use the immutable historical fixture as regression comparator. Preliminary follow-up applied real Porcupine history checking, TLC model checking and independent RFC 8785 canonicalizers; generated stateful tests exercised the kernel. These are not external interoperability or organizational evidence. Preliminary actual fit-gap comparisons of RAR, ODRL, UBL and SCITT now delimit existing authorization, policy, procurement and transparency primitives; a separate assessment adapter distinguishes disposition, binding and fulfillment. Integrated local digital lifecycle now composes the hardened commitment, authority, and complete evidence gate over actual SDK transport. Direct strong composition and the envelope agree; no correctness advantage was observed. Two independently represented local vocabularies now exercise actual RDF/SHACL validation, explicit/pinned semantic mapping and real PostgreSQL resource contention. Manual standards composition and generic profile agree on tested dispositions; no novel ontology mechanism is established. EXP-044 compares independently authored Python and Node mapping services, actual jq and an explicit profile pin, with separate local stores, role keys, and resource process restart. All three map the ordinary grid equivalently; neither portable wrapper nor mapping profile demonstrates a gap over competent existing approaches. EXP-045 symmetrically faults both peers and shows exact numeric representation is necessary: the existing tools and both local approaches benefit equally. New approved mapping receiver ingress integrates the exact numeric check; booking still is not physical fulfillment.",
+  "next": "Recruit consenting independent business operators to implement and administer their own services and mappings. Compare blinded human onboarding effort with direct standards composition; test production identity, mapping review/rotation/revocation, actual interrupted response, cancellation, multiple service categories, settlement and truly external evidence. No novelty claim.",
   "stages": [
     {
       "id": "discover",
@@ -11,8 +11,8 @@
       "status": "loopback",
       "input": "Opt-in service description; capability and version",
       "output": "Machine-readable offer",
-      "established": "Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid. A local model-backed client also requested a known provider's A2A-style agent card and inspected the advertised normalization skill. Actual official A2A server card resolution and MCP discovery/tool listing now work through their pinned HTTP SDKs. A real local merchant website links the same-origin official Agent Card; independent Python and TypeScript SDK implementations discovered and used it. Actual model-derived provider decisions now control quotes on the official SDK merchant path. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup.",
-      "gap": "Real local demo only; no production adoption, full UCP profile/header conformance, externally operated merchant or standardized HTML link relation.",
+      "established": "Loopback website links to a machine-readable local service description; both clients used actual pinned UCP capability negotiation. Unsupported versions and orphan capabilities were rejected in the grid. A local model-backed client also requested a known provider's A2A-style agent card and inspected the advertised normalization skill. Actual official A2A server card resolution and MCP discovery/tool listing now work through their pinned HTTP SDKs. A real local merchant website links the same-origin official Agent Card; independent Python and TypeScript SDK implementations discovered and used it. Actual model-derived provider decisions now control quotes on the official SDK merchant path. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 separates independently authored mappings and vocabulary versions; direct/profile/jq have equivalent ordinary pair decisions. EXP-045 fixed representation incompatibility at ingress.",
+      "gap": "No production adoption, complete UCP/HTML link discovery profile conformance or independently administered merchant. Local mapping implementations have distinct runtimes; external governance and trusted discovery remain open.",
       "acceptance": "Two separate mock business origins expose a documented service profile. Both clients discover the same capabilities and reject unsupported versions.",
       "groups": [
         "meaning",
@@ -21,7 +21,9 @@
         "sdk",
         "portal",
         "model-sdk",
-        "semantic-reservation"
+        "semantic-reservation",
+        "independent-mapping",
+        "exact-ingress"
       ]
     },
     {
@@ -31,8 +33,8 @@
       "status": "loopback",
       "input": "Bounded permission, identity, terms, expiry",
       "output": "Scoped authorization or refusal",
-      "established": "Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution. Ephemeral asymmetric signed grants scoped to exact offer, audience, expiry and maximum synthetic cost; 18 expired, forged or altered input requests caused no effect. Actual Chromium opened a quote and submitted a local synthetic consent form; the separate fixture issuer returned exact scoped grants to each peer. In EXP-037 the buyer model accepted all three unaffordable quotes. A deterministic budget guard refused all three before grant issuance and receiver execution. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. Tested actual upstream RAR parser/assignment and separate portable signed authority adapter; not yet a deployed OAuth integration. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup.",
-      "gap": "The budget guard is in the supervising buyer harness, not yet independently enforced from a user delegation claim at the receiver; synthetic fixture issuer lacks production identity, revocation and real consent. Official SDK path, externally administered trust and real-world fulfillment remain unintegrated.",
+      "established": "Bound test grants were checked by merchant and receiver over HTTP; expired and altered terms cases produced no effect in either domain or policy. Three synthetic over-budget quotes were declined without any execution. Ephemeral asymmetric signed grants scoped to exact offer, audience, expiry and maximum synthetic cost; 18 expired, forged or altered input requests caused no effect. Actual Chromium opened a quote and submitted a local synthetic consent form; the separate fixture issuer returned exact scoped grants to each peer. In EXP-037 the buyer model accepted all three unaffordable quotes. A deterministic budget guard refused all three before grant issuance and receiver execution. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. Tested actual upstream RAR parser/assignment and separate portable signed authority adapter; not yet a deployed OAuth integration. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names.",
+      "gap": "Legacy model-role budget guard was supervising-harness only. Current integrated local receiver independently verifies exact scoped grants, approved-map pin and merchant proof. Production identity, externally administered trust, real consent, revocation and actual commerce remain open.",
       "acceptance": "Verify a scoped authorization from a separate client; stale, revoked, replayed and altered authorizations must not trigger effects.",
       "groups": [
         "commitment",
@@ -44,7 +46,9 @@
         "model-sdk",
         "closed-kernel",
         "integrated-portable",
-        "semantic-reservation"
+        "semantic-reservation",
+        "independent-mapping",
+        "exact-ingress"
       ]
     },
     {
@@ -54,8 +58,8 @@
       "status": "loopback",
       "input": "Offer + approved exact terms",
       "output": "Stable commitment ID and accepted conditions",
-      "established": "Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact. SDK-backed provider returns exact schema validation quote and digest bound to the actual document and authorized execution. Both SDKs extracted the precise same service/domain/cost/input-digest terms from official task artifacts. Actual SDK quote artifacts were sent back to the separate buyer model on the Mac before authorization; both controls and model roles share the same exact terms. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup.",
-      "gap": "No production canonical form, independent organization, general contract language, or negotiated third-party profile. Official SDK path, externally administered trust and real-world fulfillment remain unintegrated.",
+      "established": "Two separately coded clients received the same exact commitment digest and scoped negotiation state from the merchant in the synthetic cases. The agency pilot bound the exact offered price, input digest and service rule to the execution and returned artifact. SDK-backed provider returns exact schema validation quote and digest bound to the actual document and authorized execution. Both SDKs extracted the precise same service/domain/cost/input-digest terms from official task artifacts. Actual SDK quote artifacts were sent back to the separate buyer model on the Mac before authorization; both controls and model roles share the same exact terms. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names.",
+      "gap": "Current bounded new profile uses actual RFC 8785 and signed durable commitment; legacy paths are not equivalent. Negotiated third-party profile governance, expiry/revocation, independent organization and production trust remain open.",
       "acceptance": "Clients and merchants using only a versioned contract agree on identical canonical terms, refuse changes and bind authorized effects to the commitment.",
       "groups": [
         "meaning",
@@ -69,7 +73,9 @@
         "contract-verifier",
         "closed-kernel",
         "integrated-portable",
-        "semantic-reservation"
+        "semantic-reservation",
+        "independent-mapping",
+        "exact-ingress"
       ]
     },
     {
@@ -79,8 +85,8 @@
       "status": "loopback",
       "input": "Authorized commitment + stable effect identity",
       "output": "Durable effect or explicit unresolved state",
-      "established": "Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated. Separate MCP receiver atomically committed 30 expected rows; six injected failed task retries and six paired concurrent retries each replayed one existing record. Eighteen peer transactions plus three browser interactions persisted exactly twenty-one distinct fixture effects through the MCP receiver. Twelve expected receiver effects across both model and ordinary controls; no over-budget effect. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup.",
-      "gap": "Previous HTTP/task errors were injected, not real network/process loss; narrow duplicate concurrency, not sustained load or noncooperative guarantees. Official SDK path, externally administered trust and real-world fulfillment remain unintegrated.",
+      "established": "Local HTTP call to a separate receiver used durable SQLite unique insertion; lost acknowledgement retries yielded exactly twelve desired effects and no extras per domain/repeat in both policies. Six real list-normalization executions created structured task artifacts; three outputs were intentionally truncated. Separate MCP receiver atomically committed 30 expected rows; six injected failed task retries and six paired concurrent retries each replayed one existing record. Eighteen peer transactions plus three browser interactions persisted exactly twenty-one distinct fixture effects through the MCP receiver. Twelve expected receiver effects across both model and ordinary controls; no over-budget effect. EXP-038 separately validates authority and merchant acceptance before receiver writes and rejects losing grants under concurrency. EXP-042 composes actual official SDK transport with JCS, RAR-shaped signed authority, durable separate merchant proof, effect and independent local in-toto appraisal. EXP-043 locally tested two distinct business representations and approved exact mapping before authority; actual PostgreSQL rejected overlapping timed reservations; booking observation is separate from pickup. EXP-044 independently implemented local Python/Node mapping and approved exact map pairing before signed booking; actual resource restart and retry retained one effect. EXP-045 corrected exact integer admission and tested symmetric faults; new approved-map receiver gate rejects loss of precision and duplicate names.",
+      "gap": "Current local tests terminate and restart peer/resource processes and replay one booked effect; prior injected acknowledgment faults and real contention are bounded. Lose response before client observes it, isolate networks and independent administration, cancel/revoke pending work and measure sustained load.",
       "acceptance": "Separate services recover after lost acknowledgments and reject conflicting or duplicate effects; noncooperative uncertainty must remain unresolved, not silently repeat work.",
       "groups": [
         "recovery",
@@ -91,7 +97,9 @@
         "model-sdk",
         "closed-kernel",
         "integrated-portable",
-        "semantic-reservation"
+        "semantic-reservation",
+        "independent-mapping",
+        "exact-ingress"
       ]
     },
     {
@@ -347,13 +355,33 @@
       "finding": "Actual relational/JSON and RDF/SHACL representations mapped to consistent timed reservations under both explicit manual and pinned declarative adapters. Ambiguous or incompatible terms stopped before work; real PostgreSQL exclusion enforced resource contention.",
       "decision": "Keep a narrow shared transaction contract and optional versioned mappings, not a universal enterprise ontology. Reuse standards for shape validation and storage constraints; pin meaning before any authority or commitment.",
       "boundary": "Both adapters share one scheduler and test administration. Readback is signed resource booking confirmation, never evidence of physical pickup. No proof of arbitrary ontology alignment or independent operators."
+    },
+    {
+      "id": "independent-mapping",
+      "title": "Independent implementation, integration friction and approved mapping pins",
+      "refs": [
+        "EXP-044-v1"
+      ],
+      "finding": "Independently authored Python and Node mapping HTTP processes and actual jq comparison agree on ordinary paired cases. The versioned profile is not more correct or smaller to revise than competent existing jq. Real local PostgreSQL confirms durable signed bookings; process restart replays the exact effect.",
+      "decision": "Use existing declarative transformations or handwritten mappings as appropriate, enforce operator-approved mapping digest at merchant and resource receiver. Measure operator maintenance time rather than treating source lines as human effort.",
+      "boundary": "One administrator, synthetic resource, one domain, mapping mutation principally one-sided in this first matrix. No independently administered business, proof of reduced human integration friction, or pickup."
+    },
+    {
+      "id": "exact-ingress",
+      "title": "Exact numeric meaning before mapping or authority",
+      "refs": [
+        "EXP-045-v1"
+      ],
+      "finding": "Symmetric cross-runtime input faults exposed false holds from strict lexical number checking and false agreement in a naive jq conversion pipeline after rounding mathematically fractional values. Two independent exact normalization implementations corrected both across all arms.",
+      "decision": "Adopt JSON Schema integer semantics with lossless safe-integer validation and fail-closed duplicate-key checking before mapping or canonical signature binding. Current approved-map receiver integrates the reusable exact ingress gate; preserve historical versions.",
+      "boundary": "Representation-only formal experiment has no effect requests. Separate post-score receiver regression exercises booking and retry; this is local, not independent firms or proof of novel technology."
     }
   ],
   "gates": [
     {
       "title": "Problem and differentiation",
       "status": "open",
-      "evidence": "Existing full in-toto verifier is sufficient for the tested digital fulfillment predicates. Adopt it; no claimed new verifier. Compare the remaining cross-service commitment and portable trust profile with existing protocols.",
+      "evidence": "Existing full in-toto sufficient for tested digital predicates. Strong direct composition and existing jq equal candidate on ordinary mappings; profile not superior on version change proxies. Exact representation correction helps all. No foundational technology gap shown.",
       "done_when": "A concrete, reproducible comparison distinguishes a useful remaining gap or standards-compatible implementation opportunity."
     },
     {
@@ -366,24 +394,24 @@
       "title": "End-to-end interoperability",
       "status": "partial",
       "evidence": "Actual official Python and TypeScript A2A peer SDKs discovered the same merchant page and traded scoped service messages through MCP; all 18 transactions completed and were verified or deferred/rejected as expected. Separate service categories tested earlier, not independent merchant origins or full conformance.",
-      "done_when": "Two separate clients and two mock merchants exchange identical semantics using a versioned contract; all negative cases are measured."
+      "done_when": "Separate independently administered merchants and clients exchange exact meanings, authority, commitment and independent fulfillment evidence under a documented profile across multiple services."
     },
     {
       "title": "Independent evidence and security",
       "status": "next",
-      "evidence": "Contract-derived actual signed in-toto policies passed the bounded digital test grid with separately obtained witness inputs and local inspection. Independent organizations remain untested. Earlier direct receiver bypass and conflicting commitment race still await verified public release.",
+      "evidence": "EXP-038 tested direct receiver bypass and conflicting commitment races; EXP-039 and EXP-042 use actual in-toto and separate local artifact retrieval. EXP-044 pins approved maps, tests process restart, signed booking; external independent evidence is still absent.",
       "done_when": "Separate verifier/observer and realistic trust boundaries, authenticated evidence, scoped authority, adversarial tests and independent reproduction."
     },
     {
       "title": "Scalable implementation",
       "status": "open",
-      "evidence": "Measured sequential loopback request timings and payload sizes, but no concurrency or throughput evidence. Six pairs of concurrent duplicate requests each produced one committed receiver row; not sustained load or measured throughput.",
+      "evidence": "Actual concurrent kernel and resource contention tests and local process restarts now exist. Sequential timing, not sustained load, production throughput or reliability.",
       "done_when": "Measured correctness, throughput, latency, CPU, memory, storage and recovery under controlled concurrent load; no central AI dependency."
     },
     {
       "title": "Merchant adoption and SDK",
       "status": "partial",
-      "evidence": "Runnable local merchant website with discoverable card, review and authorization button; three genuine browser journeys passed. No merchant deployment, integration effort comparison or real adoption.",
+      "evidence": "Local website and SDKs verified; EXP-044 compares actual independent mapping source change proxies. Existing jq more compact by change lines. No blinded human onboarding or merchant deployment.",
       "done_when": "A reusable opt-in integration is compared with a competent existing baseline for integration effort and compatibility; independent users can reproduce the setup."
     }
   ],
@@ -432,6 +460,11 @@
       "area": "Transparency",
       "standards": "IETF SCITT, Scittles",
       "treatment": "Tested signed receipts; logging conflicting statements and false claims does not establish lawful authority or truthful service delivery."
+    },
+    {
+      "area": "Semantic mapping and strict numeric representation",
+      "standards": "R2RML, SHACL, JSON Schema, jq, JSONata, RFC 8259, RFC 8785",
+      "treatment": "Reuse semantic tools; no mandatory private ontology or new mapping language. Require exact parse, safe integral minor units, no duplicate keys, independently approved mapping versions; JSONata/R2RML are candidate stronger alternative implementations, not yet executed in this study."
     }
   ]
 }

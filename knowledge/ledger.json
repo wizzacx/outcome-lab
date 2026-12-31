@@ -682,6 +682,84 @@
       "claim": "Actual upstream validator checked controlled graph shapes.",
       "impact": "Reuse tested shape validator before semantic agreement.",
       "boundary": "No general SHACL conformance claim."
+    },
+    {
+      "id": "jq-1-7",
+      "title": "jq manual",
+      "url": "https://jqlang.org/manual/v1.7/",
+      "revision": "published document",
+      "reviewed": "2026-12-31",
+      "depth": "source documentation and bounded relevant sections",
+      "locator": "Object filters, keys, type, numeric functions",
+      "claim": "Existing declarative filters transform JSON values and can enforce closed record shape.",
+      "impact": "Actual jq 1.7 transforms used as strong mapping comparator.",
+      "boundary": "The precision fault was our input-conversion pipeline, not proof upstream jq is defective.",
+      "sha256": null
+    },
+    {
+      "id": "json-schema-integer",
+      "title": "JSON Schema numeric types",
+      "url": "https://json-schema.org/understanding-json-schema/reference/numeric",
+      "revision": "published document",
+      "reviewed": "2026-12-31",
+      "depth": "source documentation and bounded relevant sections",
+      "locator": "Integer section",
+      "claim": "Mathematically integral values remain integers independent of decimal spelling.",
+      "impact": "Replace lexical-only rejection with exact representation normalization.",
+      "boundary": "Schema semantics alone do not prevent loss of precision in a naive parser.",
+      "sha256": null
+    },
+    {
+      "id": "rfc8259-json",
+      "title": "JSON data interchange",
+      "url": "https://www.rfc-editor.org/rfc/rfc8259.html",
+      "revision": "published document",
+      "reviewed": "2026-12-31",
+      "depth": "source documentation and bounded relevant sections",
+      "locator": "Sections 4 and 6",
+      "claim": "Duplicate names cause unpredictable interoperation and safe integer range supports exact cross-implementation agreement.",
+      "impact": "Refuse duplicates and exact-check safe integer bounds before mapping.",
+      "boundary": "Does not establish authority, contract semantics or business evidence.",
+      "sha256": null
+    },
+    {
+      "id": "r2rml",
+      "title": "RDB to RDF Mapping Language",
+      "url": "https://www.w3.org/TR/r2rml/",
+      "revision": "published document",
+      "reviewed": "2026-12-31",
+      "depth": "source documentation and bounded relevant sections",
+      "locator": "Introduction and mapping concepts",
+      "claim": "Relational data can be mapped to RDF vocabulary without replacing the internal database.",
+      "impact": "Candidate existing mapping comparator; do not claim new mapping technology.",
+      "boundary": "Reviewed specification, not executed in EXP-044.",
+      "sha256": null
+    },
+    {
+      "id": "jsonata",
+      "title": "JSONata reference implementation",
+      "url": "https://github.com/jsonata-js/jsonata",
+      "revision": "published document",
+      "reviewed": "2026-12-31",
+      "depth": "source documentation and bounded relevant sections",
+      "locator": "README and API",
+      "claim": "Existing transformation language supports reusable JSON expressions.",
+      "impact": "Candidate additional declarative comparator alongside actual jq.",
+      "boundary": "Repository documentation inspected; not executed in EXP-044.",
+      "sha256": null
+    },
+    {
+      "id": "openapi-overlays",
+      "title": "OpenAPI Overlay specification overview",
+      "url": "https://learn.openapis.org/overlay/",
+      "revision": "published document",
+      "reviewed": "2026-12-31",
+      "depth": "source documentation and bounded relevant sections",
+      "locator": "Overview and use cases",
+      "claim": "Deterministic description updates may be separated from source descriptions.",
+      "impact": "Candidate for deployment metadata/profile maintenance.",
+      "boundary": "Transforms descriptions, not necessarily business semantics; not executed.",
+      "sha256": null
     }
   ],
   "hypotheses": [
@@ -1528,6 +1606,182 @@
         }
       ],
       "boundary": "One local scheduler and common administrator. Actual RDF/SHACL and relational representations; pinned mappings, not universal semantic inference. Resource booking readback, not physical evidence."
+    },
+    {
+      "study": "EXP-044-v1",
+      "claim": "All three arms agreed on four ordinary matched reservations and held seventy-six ordinary mismatches per arm. Six durable bookings and zero unauthorized bookings per arm; lexical decimal/exponent probes differed. Profile is not demonstrably better than existing jq.",
+      "checks": [
+        {
+          "path": [
+            "independent_mappings",
+            "groups"
+          ],
+          "where": {
+            "arm": "direct"
+          },
+          "count": 1,
+          "equals": {
+            "pair_attempts": 96,
+            "ordinary_cases": 80,
+            "ordinary_agreements": 4,
+            "ordinary_holds": 76,
+            "durable_bookings": 6,
+            "unauthorized_bookings": 0,
+            "pickup_verified": 0,
+            "receiver_restarts_replayed": 1
+          }
+        },
+        {
+          "path": [
+            "independent_mappings",
+            "groups"
+          ],
+          "where": {
+            "arm": "profile"
+          },
+          "count": 1,
+          "equals": {
+            "pair_attempts": 96,
+            "ordinary_cases": 80,
+            "ordinary_agreements": 4,
+            "ordinary_holds": 76,
+            "durable_bookings": 6,
+            "unauthorized_bookings": 0,
+            "pickup_verified": 0,
+            "receiver_restarts_replayed": 1
+          }
+        },
+        {
+          "path": [
+            "independent_mappings",
+            "groups"
+          ],
+          "where": {
+            "arm": "jq"
+          },
+          "count": 1,
+          "equals": {
+            "pair_attempts": 96,
+            "ordinary_cases": 80,
+            "ordinary_agreements": 4,
+            "ordinary_holds": 76,
+            "durable_bookings": 6,
+            "unauthorized_bookings": 0,
+            "pickup_verified": 0,
+            "receiver_restarts_replayed": 1
+          }
+        }
+      ],
+      "boundary": "One administrator; no external business deployment, physical fulfillment or measured human integration effort."
+    },
+    {
+      "study": "EXP-045-v1",
+      "claim": "Raw direct and profile each had sixteen false holds; raw jq conversion pipeline gave eight false agreements from the precision trap. Corrected ingress achieved all one-hundred-forty-four matched cases with zero false holds or agreements in each arm.",
+      "checks": [
+        {
+          "path": [
+            "exact_ingress",
+            "groups"
+          ],
+          "where": {
+            "arm": "direct",
+            "ingress": "raw"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 144,
+            "correct": 128,
+            "false_holds": 16,
+            "false_agreements": 0
+          }
+        },
+        {
+          "path": [
+            "exact_ingress",
+            "groups"
+          ],
+          "where": {
+            "arm": "profile",
+            "ingress": "raw"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 144,
+            "correct": 128,
+            "false_holds": 16,
+            "false_agreements": 0
+          }
+        },
+        {
+          "path": [
+            "exact_ingress",
+            "groups"
+          ],
+          "where": {
+            "arm": "jq",
+            "ingress": "raw"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 144,
+            "correct": 136,
+            "false_holds": 0,
+            "false_agreements": 8
+          }
+        },
+        {
+          "path": [
+            "exact_ingress",
+            "groups"
+          ],
+          "where": {
+            "arm": "direct",
+            "ingress": "corrected"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 144,
+            "correct": 144,
+            "false_holds": 0,
+            "false_agreements": 0
+          }
+        },
+        {
+          "path": [
+            "exact_ingress",
+            "groups"
+          ],
+          "where": {
+            "arm": "profile",
+            "ingress": "corrected"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 144,
+            "correct": 144,
+            "false_holds": 0,
+            "false_agreements": 0
+          }
+        },
+        {
+          "path": [
+            "exact_ingress",
+            "groups"
+          ],
+          "where": {
+            "arm": "jq",
+            "ingress": "corrected"
+          },
+          "count": 1,
+          "equals": {
+            "cases": 144,
+            "correct": 144,
+            "false_holds": 0,
+            "false_agreements": 0
+          }
+        }
+      ],
+      "boundary": "Local symmetric representation study, no effect requests. The correction works with established mapping tooling and is not proof of a novel protocol or independently operated firms."
     }
   ]
 }

@@ -1,0 +1,27 @@
+{
+  "baseline": "direct",
+  "candidate": "profile",
+  "conditions": [
+    "v1-v1",
+    "v1-v2",
+    "v2-v1",
+    "v2-v2"
+  ],
+  "deterministic": true,
+  "gate": {
+    "condition": "v2-v2",
+    "max_deferrals": 19,
+    "max_false_approvals": 0,
+    "max_false_rejections": 0,
+    "min_correct": 20,
+    "policy": "profile"
+  },
+  "generator": "python research-design/EXP-044-v1/run.py --output NEW_DIR",
+  "inputs": "Four version pairs, twenty ordinary cases and four separate representation probes per pair and arm; five lifecycle controls per arm. Mutations of ordinary faults target the Node side. Actual loopback HTTP and PostgreSQL resource owner; jq runs as a process comparator.",
+  "model_settings": "No model; two separately authored Python 3.12 and Node 24 adapters; jq 1.7, PostgreSQL 16.2, JCS and signed RAR-shaped authority and commitment.",
+  "repeats": 1,
+  "seeds": [
+    4401
+  ],
+  "uncertainty_method": "Constructed deterministic matrix; descriptive source diff proxies rather than human integration time. Timing has differing transport and startup overhead. No population reliability estimate or independent operator replication."
+}

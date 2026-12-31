@@ -1,0 +1,3 @@
+0a83563ceac6ef4538da04bb31fd7e00cc6f0a512cb9ffc4ac9a999d81b595ff  research-design/EXP-045-v1/post-score/receiver-regression.json
+c055dc40fa70de943174cd438ec9ab5bc460e57f0be2376e46eab4ffebfbed72  infrastructure/exact_ingress.py
+77ddf2786bc812dcb35fafda10b4cacbfe9d47c2b7b4a018c81e50349fc8d2e1  infrastructure/reservation_resource.py
