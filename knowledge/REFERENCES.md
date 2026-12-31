@@ -53,7 +53,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 71, reference 5)
 - [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 71, reference 5)
 - [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 70, reference 5)
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 80)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 82)
 
 ### REF-09598b97ef72 — IETF Internet-Draft — Idempotency-Key HTTP header field revision 09
 
@@ -124,7 +124,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 78)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 80)
 
 ### REF-e63c7e4f8890 — AP2 agent authorization
 
@@ -474,7 +474,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Role(s):** documentation reference
 
 **Recorded at:**
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 77)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 79)
 
 ### REF-920caecd56af — Model Context Protocol — tools specification
 
@@ -1385,7 +1385,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 70, reference 4)
 - [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 70, reference 4)
 - [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 69, reference 4)
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 81)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 83)
 
 ### REF-44b49dad0115 — Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency
 
@@ -1706,7 +1706,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [case-studies/EXP-028/index.md](../case-studies/EXP-028/index.md) (retrospective citation; line 69, reference 3)
 - [case-studies/EXP-029/index.md](../case-studies/EXP-029/index.md) (retrospective citation; line 69, reference 3)
 - [case-studies/EXP-030/index.md](../case-studies/EXP-030/index.md) (retrospective citation; line 68, reference 3)
-- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 79)
+- [docs/EXECUTIVE_OVERVIEW.md](../docs/EXECUTIVE_OVERVIEW.md) (documentation reference; line 81)
 - [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/4)
 
 ### REF-f048348d928c — RDB to RDF Mapping Language

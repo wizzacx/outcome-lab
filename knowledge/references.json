@@ -2079,7 +2079,7 @@
           "context": "- The [IETF Agentic Overlay Network architecture draft](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) investigates discovery, identity, policy and auditability across agent networks. It is a draft, not an established internet standard.",
           "experiment": null,
           "label": "IETF Agentic Overlay Network architecture draft",
-          "location": "line 80",
+          "location": "line 82",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         }
@@ -2297,7 +2297,7 @@
           "context": "- [Agent2Agent (A2A)](https://a2a-protocol.org/) addresses communication between agents.",
           "experiment": null,
           "label": "Agent2Agent (A2A)",
-          "location": "line 78",
+          "location": "line 80",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         }
@@ -3396,7 +3396,7 @@
           "context": "- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) standardizes how AI applications connect to tools and context.",
           "experiment": null,
           "label": "Model Context Protocol (MCP)",
-          "location": "line 77",
+          "location": "line 79",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         }
@@ -6686,7 +6686,7 @@
           "context": "- [Data-fusion research](https://arxiv.org/abs/1503.00310) already studies how to reconcile competing and dependent sources.",
           "experiment": null,
           "label": "Data-fusion research",
-          "location": "line 81",
+          "location": "line 83",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         }
@@ -8020,7 +8020,7 @@
           "context": "- [W3C PROV](https://www.w3.org/TR/prov-dm/) describes provenance: how information was produced, by whom and from which sources.",
           "experiment": null,
           "label": "W3C PROV",
-          "location": "line 79",
+          "location": "line 81",
           "path": "docs/EXECUTIVE_OVERVIEW.md",
           "role": "documentation reference"
         },
