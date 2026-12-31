@@ -346,5 +346,17 @@
     "source_release": "EXP-034-v1",
     "summary": "Primary candidate correct decisions: 3–3/3 per repeat. Gate: passed-under-model.",
     "title": "Model backed agencies transact a bounded data service"
+  },
+  {
+    "html": "EXP-035-v1.html",
+    "id": "EXP-035",
+    "limitations": "A deterministic client and provider, synthetic service requirements and one host are used; no local model was available during this run. Signatures prove possession of generated fixture keys, not real business identity or human consent. The separate observer reads the receiver ledger under the same test administration, rather than externally verified fulfillment. The failed task after execution is a deliberate injected terminal failure, not an actual severed network or process crash; the paired concurrent calls are a narrow exercise, not a load benchmark. The payload byte counters are captured by client hooks and the stored JSON is a parsed representation, not exact network bytes. No full protocol conformance harness, portable trust registry, revocation, payment, independent reproduction, adoption or general scalability is demonstrated.",
+    "next": "Bind production style delegated consent and revocation to the existing signed evidence profile, implement a portable verifier and trust anchor discovery, and test process interruption and sustained concurrent load. Use actual independent agent clients and tool servers rather than adding a new orchestration protocol.",
+    "original_status": "passed-under-model",
+    "path": "case-studies/EXP-035-v1/",
+    "revision": 1,
+    "source_release": "EXP-035-v1",
+    "summary": "Primary candidate correct decisions: 8–8/8 per repeat. Gate: passed-under-model.",
+    "title": "Official agent and tool SDKs with signed scoped service evidence"
   }
 ]

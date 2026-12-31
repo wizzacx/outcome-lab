@@ -194,6 +194,62 @@ SHA-256 of inspected file: `ce35a9f331ef3e679bc7834c98149d42129ab0b87d552bcb7446
 
 SHA-256 of inspected file: `f3c8bde1f66c70d1f0cd0e9d95b1bee1515dbfd6e3b537b983d5b7ccb496298c`
 
+### a2a-sdk-v141 · Official A2A SDK v1.4.1
+
+[Primary source](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/README.md) · 30c76b0d25a1f49bdc548466ebcc42ab9f740c11 · pinned documentation, installed release and actual HTTP client/server executed · reviewed 2026-12-30
+
+**Location:** Compatibility and HTTP server extras, lines 25–72
+
+**Source claim (paraphrased):** The SDK offers current Agent2Agent JSON-RPC, REST and other transports including compatibility for earlier protocol versions.
+
+**Research impact:** Replace the handwritten transport with actual SDK client, AgentCard and task lifecycles; preserve domain verification as application semantics.
+
+**Limit:** Installed a2a-sdk 1.4.1 and exercised A2A 1.0 JSON-RPC over local HTTP; no full upstream conformance suite or independent third-party client.
+
+SHA-256 of inspected file: `4f504a88a4c169c26cfa6bc2a25acbff8799f1adb3d8847a6b6b66e3343b6dc8`
+
+### a2a-sdk-route · A2A SDK JSON-RPC route implementation
+
+[Primary source](https://github.com/a2aproject/a2a-python/blob/30c76b0d25a1f49bdc548466ebcc42ab9f740c11/src/a2a/server/routes/jsonrpc_routes.py) · 30c76b0d25a1f49bdc548466ebcc42ab9f740c11 · source inspected and installed route factory executed · reviewed 2026-12-30
+
+**Location:** create_jsonrpc_routes implementation, imports and dispatcher registration
+
+**Source claim (paraphrased):** The SDK route factory delegates requests to JsonRpcDispatcher and constructs a Starlette POST route.
+
+**Research impact:** Use the actual route factory with SDK executor and task store. Smoke work showed a submitted Task must be enqueued before update events and protobuf numeric values need explicitly scoped handling.
+
+**Limit:** Pinned released package and source inspected. The experiment uses a narrow application service, not the complete SDK contract or transport conformance benchmark.
+
+SHA-256 of inspected file: `6de8528c98b49e5ea81a2037c055491d9c040678e97405ad3f335823f0a6c00f`
+
+### mcp-sdk-v241 · Official MCP Python SDK v2.4.1
+
+[Primary source](https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/README.md) · 8472c8a24364fe3015cae5948de5f58904edd708 · pinned docs and installed SDK server/client executed · reviewed 2026-12-30
+
+**Location:** Schemas from types lines 25–37; MCPServer and Client examples lines 58–117; MIT license
+
+**Source claim (paraphrased):** The tool SDK exposes type-derived tool schemas, transport support and public clients; HTTP client and server examples are provided.
+
+**Research impact:** Use the SDK for actual schema validation receiver, discovery, tool listing and invocation instead of homemade tool calls. The tested generic dict return was a text JSON result requiring explicit parsing.
+
+**Limit:** Installed 2.4.1, actual HTTP SDK version negotiated 2026-07-28. No extension/authorization conformance claim; application grant verified by receiver.
+
+SHA-256 of inspected file: `00a07234db37f4ddb51ae976a3d23e3b98c6509befcaca75f2aee327912edd09`
+
+### mcp-sdk-v2-protocol · MCP v2 protocol changes
+
+[Primary source](https://github.com/modelcontextprotocol/python-sdk/blob/8472c8a24364fe3015cae5948de5f58904edd708/docs/whats-new.md) · 8472c8a24364fe3015cae5948de5f58904edd708 · primary SDK documentation read and specified exchange observed · reviewed 2026-12-30
+
+**Location:** First-class client around line 44; protocol change lines 162–170
+
+**Source claim (paraphrased):** The new protocol version passes version and client capability metadata per request; server/discover replaces the older initialization handshake for current clients.
+
+**Research impact:** Archive actual server/discover, tools/list and tools/call records with per-request protocol metadata; avoid conflating the older handshake with the current one.
+
+**Limit:** Observed actual 2026-07-28 interactions in EXP-035; did not test old client fallback.
+
+SHA-256 of inspected file: `81e22d776d1c80dac66220eaa169ca8a435b66e1f65281d84cf8ff3b3b4d2a67`
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
@@ -243,6 +299,18 @@ Structured checks are in [ledger.json](ledger.json).
 [Metrics](../experiments/EXP-034-v1/metrics.json) · [Manifest](../experiments/EXP-034-v1/manifest.json) · [Case study](../case-studies/EXP-034-v1/index.md)
 
 Metrics SHA-256: `892e62bb7d33d2ed7a50d670d8d2307a5cf208264544325009b37b37f2279be0`
+
+Structured checks are in [ledger.json](ledger.json).
+
+### EXP-035-v1
+
+**Claim:** All six candidate groups classified eight of eight; all six SDK-task groups classified six of eight with two false approvals. Five authorized scenarios per domain and repeat recorded one receiver row each; three invalid-scope scenarios recorded zero. The failed-task and concurrent retry cases each recorded one durable effect and one replay, across six repeats/domains each.
+
+**Limit:** Actual SDKs and separate local processes with synthetic keys and fixed validation oracle. Both policies share receiver, grants and retry logic. No full upstream conformance, organizational independence, real transactions or sustained throughput.
+
+[Metrics](../experiments/EXP-035-v1/metrics.json) · [Manifest](../experiments/EXP-035-v1/manifest.json) · [Case study](../case-studies/EXP-035-v1/index.md)
+
+Metrics SHA-256: `31d050ab6e1cf1dd953ff4e4a19a161d680e4c3a72892668e9c9d9b544a3f664`
 
 Structured checks are in [ledger.json](ledger.json).
 
