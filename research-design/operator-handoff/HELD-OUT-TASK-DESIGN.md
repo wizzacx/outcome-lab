@@ -1,0 +1,23 @@
+# Held-out vocabulary revision: operator trial preparation
+
+**Status: design only, no operator enrolled, no comparative human work measured.** Do not score the stock two-domain quickstart as integration effort. The current executable handoff accepts two built-in synthetic domains and both layout builders are already implemented. A bounded extension bench is required before running this comparison with volunteers.
+
+## Goal and controls
+
+Test whether a typed service profile reduces genuinely new integration and revision effort relative to a capable direct UBL 2.5 and in-toto composition. Both arms use the same trusted role identities, private mutually authenticated HTTPS exchange, contract binding, independent observation, XML schema checks and evidence appraiser. Supply comparable starter components (including the same working transport and signature libraries); do not make one arm reimplement TLS or signing. Supply documentation equally. Assign an operator pair to each equivalent unseen variant in counterbalanced order: manual A / compiled B or compiled A / manual B. With one pair these are descriptive feasibility observations, not a population estimate.
+
+## Task packet to prepare before enrollment
+
+- Separate buyer and merchant catalog inputs in each variant. Express identical synthetic equipment reservation semantics using different asset identifiers, time zones/window encodings, fields and labels. Use non-sensitive invented records. Include a versioned correspondence reference sufficient to resolve matches; include one genuine ambiguous mapping that the operators must explicitly clarify or hold.
+- Each private role receives only its own catalog, the customer goal, and shared service acceptance requirements. Prepare equivalent fixture variants and a reviewer-only decision matrix before exposing the tasks. The tester must not know injected failure labels during appraisal. Stock handoff smoke runs are unscored and may precede both arms.
+- Round 1: negotiate the exact asset identity, window semantics (time zone, interval bounds), service terms and expected independent receipt; implement the mapping and verify a real synthetic reservation exchange. An ambiguous reference must not be guessed. Record inability to complete safely.
+- Round 2: issue a held-out source-schema revision (rename or change representation of a field without changing meaning) and one substantive term revision (the actual reservation window changes). Preserve old signed agreements and evidence; require fresh bilateral acceptance for modified terms. Re-run valid, conflicting, ambiguous and missing-witness cases. Do not accept a new mapping solely because XSD validation succeeds.
+- Reviewer appraises all cases using the same independently derived contract predicates and same evidence gate in both arms; distinguish demonstration of a digital reservation from actual physical handover. Freeze fixture hashes, task order assignment, budget, and case labels before scoring; publish only consented sanitized materials after completion.
+
+## Measure actual work
+
+Use each role's own time log and freeze the common task timebox before exposing fixtures. Start the comparative clock when the held-out catalog is delivered, stop at the first independently accepted result (or timebox/withdrawal); record the revision interval separately. Pause the active clock on breaks or waiting for the peer, review or CI. Record waiting and total elapsed separately; capture active minutes by environment setup, semantic negotiation, mapping, deployment/revision and verification. Record helps/assists with the stage, changed files, attempted exchanges, ambiguous mappings, unsafe outcomes, holds, failed/uncompleted trials and independent review disposition. Do not infer human time from automated CLI duration. Keep all incomplete pairs, report both roles and per-pair differences, do not average away missing outcomes. The original [record template](trial-record-template.json) is a starting point; add separate smoke, initial and revision records before scoring.
+
+## Readiness gate
+
+Build and test an extension bench with shared evidence gates, equivalent starter materials, two unseen domain variants and documented reviewer adjudication before asking volunteers to implement. Do not use the existing prebuilt flags as a proxy for measured effort. The actual study begins only after operator consent, independent administration and a mutually pinned release are verified. If outcomes and recorded effort match the established approach, retain that negative result; no new technology claim follows from equivalence.

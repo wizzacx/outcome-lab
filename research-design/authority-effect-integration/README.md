@@ -59,3 +59,13 @@ python research-design/authority-effect-integration/run.py /tmp/hydra-2.3.0/hydr
 python research-design/authority-effect-integration/audit.py /tmp/oc-authority-effect
 cmp /tmp/oc-authority-effect/metrics.json research-design/authority-effect-integration/results/metrics.json
 ```
+
+### CI reproduction harness amendment (2027-01-01)
+
+The [14:25 UTC workflow attempt](https://github.com/wizzacx/outcome-lab/actions/runs/53151043621) stopped before scoring any authority-effect case: the first unscored public token request returned no HTTP status. The two earlier workflow attempts passed this step. The cause of that transport failure is not established.
+
+The original frozen runner, plan, implementation, recorded results and manifest are unchanged. For CI reproduction, `run-ci.py` now requires both listeners to report ready, registers the test client, permits bounded retries of only the unscored token request on transport/5xx errors, and requires JWKS readiness. The status/exit/log-size diagnostics omit credential and response bodies. It also ensures the two selected listener ports differ. The scored token requests still fail immediately on an unexpected result, and the original case matrix, operation ordering, audit and exact metric comparison remain unchanged. `ci-reproduction.sha256` identifies the amended runner. This is a harness reliability change, not a new experiment or guarantee.
+
+The operator-handoff reproduction now runs as a separate CI job, with the same pinned standards and checks. Publication still requires that job **and** full validation and both isolated peers to succeed. No failed run is counted as scored evidence.
+
+A local CI-style reproduction using the amended runner completed all 52 scored cases with byte-identical audited metrics (SHA-256 `12b381e0b6608cd7a4a37e320d984bf2592be1b782f00b6fbb73d882d9b41048`). Startup observed both listeners ready, client registration 201, warm token 200 and JWKS 200. This did not reproduce the earlier transport error and does not establish its cause. The scored source following JWKS readiness is byte-identical to the frozen runner. GitHub CI and Pages deployment remain separate checks.
