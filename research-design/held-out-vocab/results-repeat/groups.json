@@ -1,0 +1,98 @@
+[
+  {
+    "arm": "manual",
+    "initialization": [
+      {
+        "command": "init",
+        "elapsed_us": 392676,
+        "exit": 0,
+        "result": {
+          "fingerprint": "4cccf5fab8951b111b427fa8633615f8dd520d5c3ee20c2a13c6ba6ca9467bce",
+          "role": "buyer"
+        }
+      },
+      {
+        "command": "init",
+        "elapsed_us": 342982,
+        "exit": 0,
+        "result": {
+          "fingerprint": "2b195c87fc83998c713d789420328977e7bfb5aa4e7cb291e17427ce3f3ee18f",
+          "role": "merchant"
+        }
+      }
+    ],
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "initialization": [
+      {
+        "command": "init",
+        "elapsed_us": 242385,
+        "exit": 0,
+        "result": {
+          "fingerprint": "27c958c7d58bf0b360f9b7119b492fe0749c6c6276cd953c939bdc04073aa8a1",
+          "role": "buyer"
+        }
+      },
+      {
+        "command": "init",
+        "elapsed_us": 322430,
+        "exit": 0,
+        "result": {
+          "fingerprint": "104d952ae6cb225e6d6eb3dee86ca3322d43e1d68732fa623834f3542622c0dc",
+          "role": "merchant"
+        }
+      }
+    ],
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "initialization": [
+      {
+        "command": "init",
+        "elapsed_us": 267784,
+        "exit": 0,
+        "result": {
+          "fingerprint": "3aedf01885582c0e7e25b02b9d2b78d786a8e8f1e8491954af275b824a17d9b6",
+          "role": "buyer"
+        }
+      },
+      {
+        "command": "init",
+        "elapsed_us": 240774,
+        "exit": 0,
+        "result": {
+          "fingerprint": "c798aa866cce7572683e91f95ee490d45e257e540408d4f16743c6b49063ff8c",
+          "role": "merchant"
+        }
+      }
+    ],
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "initialization": [
+      {
+        "command": "init",
+        "elapsed_us": 228626,
+        "exit": 0,
+        "result": {
+          "fingerprint": "c27be19a77bd9e54ffdf092c5f271e29db820ed7c0a043f8371487e83898fa08",
+          "role": "buyer"
+        }
+      },
+      {
+        "command": "init",
+        "elapsed_us": 208949,
+        "exit": 0,
+        "result": {
+          "fingerprint": "d9a07eaf0550d1c917b68bbec7336d6eb6e25e54e13425245b48275050148160",
+          "role": "merchant"
+        }
+      }
+    ],
+    "variant": "B"
+  }
+]

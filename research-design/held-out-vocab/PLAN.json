@@ -1,0 +1,25 @@
+{
+  "question":"Can the operator handoff carry two genuinely different catalog vocabularies through initial agreement, source-schema revision, substantive term revision and adversarial evidence, with identical safety gates in two competent implementations?",
+  "scope":"Synthetic bench preparation; no participants, human integration effort, real reservations, custody, production security or protocol novelty. Both reference mappings are authored before testing, not held-out from the benchmark author; the eventual operator task withholds implementations and labels.",
+  "hypothesis":"Both direct Python manual mapping and an RFC 6901 pointer profile can support the same agreement and verification, refusing ambiguous or missing meaning rather than guessing.",
+  "variants":["A","B"],
+  "arms":["manual","compiled"],
+  "runs":2,
+  "cases":{
+    "initial":"confirmed",
+    "schema-revision":"confirmed",
+    "term-revision":"confirmed",
+    "ambiguous-buyer":"held",
+    "missing-merchant":"held",
+    "invalid-time":"held",
+    "window-mismatch":"held",
+    "stale-mapping":"held",
+    "wrong-parent":"trust-refused",
+    "signed-wrong-window":"invalid",
+    "provider-only":"unknown",
+    "missing-delivery":"not-observed"
+  },
+  "matrix":"48 cases per complete run: 2 variants x 2 arms x 12 labeled cases; 2 fresh complete runs; use distinct fresh role keys per variant+arm per run, one administrator, real mTLS for deliverable cases, official UBL 2.5 XSD and actual upstream in-toto DSSE. Both arms use identical exact contract/acceptance/observation/evidence gates. Three sequential cases preserve and bind parent agreements, without claiming globally enforced latest revision.",
+  "metrics":["correct disposition by arm", "false confirmations", "holds before signing", "signed-but-semantically-wrong rejected", "actual HTTP 200/404 and TLS version", "source schema and term revision parent binding", "public-only evidence replay", "actual machine wall time, not human time"],
+  "stop":"Two complete runs, all labels retained, no automatic score retry; failure documented and any source correction frozen before rerun. Report parity if results match, no claim of reduction in human effort."
+}

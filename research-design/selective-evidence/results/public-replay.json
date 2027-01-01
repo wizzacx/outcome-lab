@@ -1,0 +1,506 @@
+[
+  {
+    "arm": "full",
+    "case": "valid",
+    "decision": "confirmed",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "valid",
+    "decision": "confirmed",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "valid",
+    "decision": "confirmed",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-value",
+    "decision": "invalid",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-value",
+    "decision": "invalid",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-value",
+    "decision": "invalid",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "missing-critical",
+    "decision": "held",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "missing-critical",
+    "decision": "held",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "missing-critical",
+    "decision": "held",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-contract",
+    "decision": "invalid",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-contract",
+    "decision": "invalid",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-contract",
+    "decision": "invalid",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "tampered-issuer-signature",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "tampered-issuer-signature",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "tampered-issuer-signature",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-audience",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-audience",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-audience",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-nonce",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-nonce",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-nonce",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-holder",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-holder",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-holder",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "missing-key-binding",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "missing-key-binding",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "missing-key-binding",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "stale-key-binding",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "stale-key-binding",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "stale-key-binding",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "expired-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "expired-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "expired-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "future-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "future-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "future-issuer",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "replay",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "projected",
+    "case": "replay",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "sd",
+    "case": "replay",
+    "decision": "rejected",
+    "domain": "reservation"
+  },
+  {
+    "arm": "full",
+    "case": "valid",
+    "decision": "confirmed",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "valid",
+    "decision": "confirmed",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "valid",
+    "decision": "confirmed",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-value",
+    "decision": "invalid",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-value",
+    "decision": "invalid",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-value",
+    "decision": "invalid",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "missing-critical",
+    "decision": "held",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "missing-critical",
+    "decision": "held",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "missing-critical",
+    "decision": "held",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-contract",
+    "decision": "invalid",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-contract",
+    "decision": "invalid",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-contract",
+    "decision": "invalid",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "tampered-issuer-signature",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "tampered-issuer-signature",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "tampered-issuer-signature",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-audience",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-audience",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-audience",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-nonce",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-nonce",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-nonce",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "wrong-holder",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "wrong-holder",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "wrong-holder",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "missing-key-binding",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "missing-key-binding",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "missing-key-binding",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "stale-key-binding",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "stale-key-binding",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "stale-key-binding",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "expired-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "expired-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "expired-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "future-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "future-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "future-issuer",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "full",
+    "case": "replay",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "projected",
+    "case": "replay",
+    "decision": "rejected",
+    "domain": "invoice"
+  },
+  {
+    "arm": "sd",
+    "case": "replay",
+    "decision": "rejected",
+    "domain": "invoice"
+  }
+]

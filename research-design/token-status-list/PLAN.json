@@ -1,0 +1,27 @@
+{
+ "question":"What freshness and request-observability tradeoffs does an existing Token Status List offer relative to a per-credential online status check?",
+ "scope":"Actual @owf/token-status-list 0.12.0, JWT signed list and fetch/verify APIs, pinned npm lock; local synthetic referenced JWTs and separate HTTP issuer process; no real authority or business. Logical captured clock offsets, actual HTTP and signed bytes, not elapsed revocation latency. Baseline authenticated signed per-token status response from same ground truth, not OAuth introspection conformance.",
+ "arms":["direct","live-list","fetch-ttl","iat-ttl"],
+ "cases":{
+  "valid":["allow","allow","allow","allow"],
+  "revoked-unpublished":["deny","allow","allow","allow"],
+  "revoked-published-before-fetch-ttl":["deny","deny","allow","deny"],
+  "revoked-after-ttl":["deny","deny","deny","deny"],
+  "suspended":["deny","deny","deny","deny"],
+  "unknown-code":["hold","hold","hold","hold"],
+  "outage-within-cache":["hold","hold","allow","allow"],
+  "outage-after-ttl":["hold","hold","hold","hold"],
+  "expired-list":["allow","hold","hold","hold"],
+  "wrong-list-key":["allow","hold","hold","hold"],
+  "wrong-list-uri":["allow","hold","hold","hold"],
+  "wrong-list-media":["allow","hold","hold","hold"],
+  "expired-credential":["reject","reject","reject","reject"],
+  "wrong-credential-signature":["reject","reject","reject","reject"],
+  "out-of-range":["hold","hold","hold","hold"],
+  "stale-snapshot-replayed":["deny","hold","hold","hold"]
+ },
+ "runs":2,
+ "timing":"virtual epoch fixed 2030-01-01, initial list iat 0/ttl 5/exp 20 fetched at +2 for cache arms; check at +4,+6,+8,+12 depending case. Strict 10-second list max age, zero clock skew; min(exp, local age, fetch+ttl or iat+ttl). Actual server 503 outage; no fallback beyond cache deadline; no credential status query on invalid credential. Record known staleness as distinct from unexpected errors.",
+ "matrix":"16 cases × 4 arms = 64 final decisions per run; 2 fresh runs. Separate workload 128 valid credentials allocated 64 per each of two lists (8192 entries each with deterministic 1/8 decoy nonvalid background), compare requests, body bytes, identifiers revealed, with all checked statuses valid. Per-token direct vs live list vs cache, all at same logical time. Count actual authenticated response sizes, not HTTP transport overhead.",
+ "stopping":"All matched expected dispositions, explicit stale allows and holds, public-key-only replay against recorded times/response tokens and cached retrieval timestamps after child exits. Preserve all failed runs/corrections. Do not infer physical latency, real anonymity, global revocation, conformity or durable commit safety."
+}

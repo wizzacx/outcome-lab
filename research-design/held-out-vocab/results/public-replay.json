@@ -1,0 +1,146 @@
+[
+  {
+    "arm": "manual",
+    "case": "initial",
+    "outcome": "confirmed",
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "schema-revision",
+    "outcome": "confirmed",
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "term-revision",
+    "outcome": "confirmed",
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "signed-wrong-window",
+    "outcome": "invalid",
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "provider-only",
+    "outcome": "unknown",
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "missing-delivery",
+    "outcome": "not-observed",
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "initial",
+    "outcome": "confirmed",
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "schema-revision",
+    "outcome": "confirmed",
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "term-revision",
+    "outcome": "confirmed",
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "signed-wrong-window",
+    "outcome": "invalid",
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "provider-only",
+    "outcome": "unknown",
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "missing-delivery",
+    "outcome": "not-observed",
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "initial",
+    "outcome": "confirmed",
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "schema-revision",
+    "outcome": "confirmed",
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "term-revision",
+    "outcome": "confirmed",
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "signed-wrong-window",
+    "outcome": "invalid",
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "provider-only",
+    "outcome": "unknown",
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "missing-delivery",
+    "outcome": "not-observed",
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "initial",
+    "outcome": "confirmed",
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "schema-revision",
+    "outcome": "confirmed",
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "term-revision",
+    "outcome": "confirmed",
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "signed-wrong-window",
+    "outcome": "invalid",
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "provider-only",
+    "outcome": "unknown",
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "missing-delivery",
+    "outcome": "not-observed",
+    "variant": "B"
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "cases": 64,
+  "arms": {
+    "direct": {
+      "correct": 16,
+      "decisions": 16,
+      "allowed_when_revoked": 0,
+      "holds": 4,
+      "precheck_rejects": 2,
+      "final_requests": 14
+    },
+    "live-list": {
+      "correct": 16,
+      "decisions": 16,
+      "allowed_when_revoked": 1,
+      "holds": 9,
+      "precheck_rejects": 2,
+      "final_requests": 14
+    },
+    "fetch-ttl": {
+      "correct": 16,
+      "decisions": 16,
+      "allowed_when_revoked": 2,
+      "holds": 8,
+      "precheck_rejects": 2,
+      "final_requests": 10
+    },
+    "iat-ttl": {
+      "correct": 16,
+      "decisions": 16,
+      "allowed_when_revoked": 1,
+      "holds": 8,
+      "precheck_rejects": 2,
+      "final_requests": 11
+    }
+  },
+  "batch": {
+    "direct": {
+      "decisions": 128,
+      "allows": 128,
+      "requests": 128,
+      "body_bytes": 47212,
+      "unique_credential_ids_visible": 128,
+      "unique_list_paths": 0
+    },
+    "live-list": {
+      "decisions": 128,
+      "allows": 128,
+      "requests": 128,
+      "body_bytes": 47232,
+      "unique_credential_ids_visible": 0,
+      "unique_list_paths": 2
+    },
+    "fetch-ttl": {
+      "decisions": 128,
+      "allows": 128,
+      "requests": 2,
+      "body_bytes": 738,
+      "unique_credential_ids_visible": 0,
+      "unique_list_paths": 2
+    },
+    "iat-ttl": {
+      "decisions": 128,
+      "allows": 128,
+      "requests": 2,
+      "body_bytes": 738,
+      "unique_credential_ids_visible": 0,
+      "unique_list_paths": 2
+    }
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "controls": [
+    {
+      "actual_observed_sha256": "59357487e966a7a4a6f3fe80a21ffaf9a3d554bfc2b6877eb65de0f7b3263315",
+      "actual_state": "not-fulfilled",
+      "agreement": {
+        "kind": "reservation",
+        "terms": {
+          "asset": "urn:oc:asset:compressor-7",
+          "end": "2030-06-01T15:00:00Z",
+          "start": "2030-06-01T14:00:00Z",
+          "state": "reserved"
+        }
+      },
+      "arm": "full",
+      "context": {
+        "aud": "urn:outcome:synthetic-reviewer",
+        "nonce": "8b753a1e98641e76a395bea5ecf9b274",
+        "now": 1798819788
+      },
+      "decision": "confirmed",
+      "domain": "reservation",
+      "false_relative_to_actual_observation": true,
+      "holder_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "Zv3f6IwQCIiwnMu8j23JDOEX1wk4GyjturgcVA5zmVc",
+        "y": "yOV3z28CuIGuHpwqWdKS-dABstvak1fISJNFe3ZFcyc"
+      },
+      "issuer_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "0S0c8OqJuZGyvyv7MbJi0zSg90Xm0iGSKLzV44Ac5dc",
+        "y": "Z3rCW7a3dMQs8fZC9mS3stymcObsZL8N1fOjOmf55AY"
+      },
+      "presentation": "eyJ0eXAiOiAib3V0Y29tZS1ldmlkZW5jZStqd3QiLCAiYWxnIjogIkVTMjU2In0.eyJhc3NldCI6InVybjpvYzphc3NldDpjb21wcmVzc29yLTciLCJiaW5fY29kZSI6IjA0MjciLCJjbmYiOnsiandrIjp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiWnYzZjZJd1FDSWl3bk11OGoyM0pET0VYMXdrNEd5anR1cmdjVkE1em1WYyIsInkiOiJ5T1YzejI4Q3VJR3VIcHdxV2RLUy1kQUJzdHZhazFmSVNKTkZlM1pGY3ljIn19LCJjb250YWN0Ijoic3ludGhldGljLWNvbnRhY3QtMTciLCJjb250cmFjdF9zaGEyNTYiOiIzNDZjMzliMTkwMTg1MjExMDBlM2NlZDA1Mjk4OTlmMjZjMjk1ZjMwODlkYzdkMmJmZjgxNDc3Y2U5Y2NmZDkxIiwiY29zdF9taW5vciI6OTk5LCJjdXN0b21lcl9jb2RlIjoic3ludGhldGljLWN1c3RvbWVyLTMiLCJlbmQiOiIyMDMwLTA2LTAxVDE1OjAwOjAwWiIsImV4cCI6MTc5ODgyMDA4OCwiaWF0IjoxNzk4ODE5Nzg4LCJpbnRlcm5hbF9ub3RlIjoic3ludGhldGljIHJlc3RyaWN0ZWQgbWVtbyIsImlzcyI6InVybjpvdXRjb21lOnN5bnRoZXRpYy13aXRuZXNzIiwia2luZCI6InJlc2VydmF0aW9uIiwibmJmIjoxNzk4ODE5Nzg3LCJzdGFydCI6IjIwMzAtMDYtMDFUMTQ6MDA6MDBaIiwic3RhdGUiOiJyZXNlcnZlZCJ9.4XU-zW6-CNOYqIZ7yH1RnOaur3bZyl8eyJ3oFbEACm5kM0K_XR7H4Xo36e0zU7-cbL3OH2UD0k4RTCcC9dYM6w~eyJ0eXAiOiAia2Irand0IiwgImFsZyI6ICJFUzI1NiJ9.eyJhdWQiOiJ1cm46b3V0Y29tZTpzeW50aGV0aWMtcmV2aWV3ZXIiLCJpYXQiOjE3OTg4MTk3ODgsIm5vbmNlIjoiOGI3NTNhMWU5ODY0MWU3NmEzOTViZWE1ZWNmOWIyNzQiLCJzZF9oYXNoIjoiQjRKMjFFaUhvT0t2YU9FYTB0a1hpak5EMFZDMFdWNG9aVEZMRjBQWmtXTSJ9.Z1Ek6tY6SgDkezJrARyo5sLo1F4LGSWlqVJChhh6eH1R55miOtBRZcd6tRhd_-Dj2f97G3jPlAviJ3YIy8eGOw",
+      "signed_state": "reserved"
+    },
+    {
+      "actual_observed_sha256": "59357487e966a7a4a6f3fe80a21ffaf9a3d554bfc2b6877eb65de0f7b3263315",
+      "actual_state": "not-fulfilled",
+      "agreement": {
+        "kind": "reservation",
+        "terms": {
+          "asset": "urn:oc:asset:compressor-7",
+          "end": "2030-06-01T15:00:00Z",
+          "start": "2030-06-01T14:00:00Z",
+          "state": "reserved"
+        }
+      },
+      "arm": "projected",
+      "context": {
+        "aud": "urn:outcome:synthetic-reviewer",
+        "nonce": "3da9b3da604ca7ad9f728a54cb99bc0c",
+        "now": 1798819788
+      },
+      "decision": "confirmed",
+      "domain": "reservation",
+      "false_relative_to_actual_observation": true,
+      "holder_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "YS3n_4a__CZdh8nc9r6Hv3Pe3U_lSZ5iTw4EZ0fXmf0",
+        "y": "yICbzaJUhej2txafCI4L8jZFEJZGuk01lMDVH9NlhA8"
+      },
+      "issuer_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "cIgz8Ch7UvXFWbJ8Z6aEsWi2DddTUdDqpk-RMOydCTw",
+        "y": "3xv_LdeM0c8jLRb4e1nJ1SqoBcnU3Jjslyi7o-qjJv0"
+      },
+      "presentation": "eyJ0eXAiOiAib3V0Y29tZS1ldmlkZW5jZStqd3QiLCAiYWxnIjogIkVTMjU2In0.eyJhc3NldCI6InVybjpvYzphc3NldDpjb21wcmVzc29yLTciLCJjbmYiOnsiandrIjp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiWVMzbl80YV9fQ1pkaDhuYzlyNkh2M1BlM1VfbFNaNWlUdzRFWjBmWG1mMCIsInkiOiJ5SUNiemFKVWhlajJ0eGFmQ0k0TDhqWkZFSlpHdWswMWxNRFZIOU5saEE4In19LCJjb250cmFjdF9zaGEyNTYiOiIzNDZjMzliMTkwMTg1MjExMDBlM2NlZDA1Mjk4OTlmMjZjMjk1ZjMwODlkYzdkMmJmZjgxNDc3Y2U5Y2NmZDkxIiwiZW5kIjoiMjAzMC0wNi0wMVQxNTowMDowMFoiLCJleHAiOjE3OTg4MjAwODgsImlhdCI6MTc5ODgxOTc4OCwiaXNzIjoidXJuOm91dGNvbWU6c3ludGhldGljLXdpdG5lc3MiLCJraW5kIjoicmVzZXJ2YXRpb24iLCJuYmYiOjE3OTg4MTk3ODcsInN0YXJ0IjoiMjAzMC0wNi0wMVQxNDowMDowMFoiLCJzdGF0ZSI6InJlc2VydmVkIn0.Y-zWjviB-Ppllwviz2wfl_jt8jzvK4Y-ZmBgmVFLWZzIJfDa7EjkpUngQ8VnfkHl-fOpHHqz2CW1QUHJFQ1Oxw~eyJ0eXAiOiAia2Irand0IiwgImFsZyI6ICJFUzI1NiJ9.eyJhdWQiOiJ1cm46b3V0Y29tZTpzeW50aGV0aWMtcmV2aWV3ZXIiLCJpYXQiOjE3OTg4MTk3ODgsIm5vbmNlIjoiM2RhOWIzZGE2MDRjYTdhZDlmNzI4YTU0Y2I5OWJjMGMiLCJzZF9oYXNoIjoiN1BBLTROX3BVMy1rcF9SUTNfVG9TM1otVTRLSFJCc3hrUXptNDVoUElrbyJ9.zHiMXNTozw21nbcXjTfwlD4DthmcsHcvkZB50GmYTYfDN8BnknJhYMSdGDLGQ0PKynQAPeQdfalI3rgKvnQDNw",
+      "signed_state": "reserved"
+    },
+    {
+      "actual_observed_sha256": "59357487e966a7a4a6f3fe80a21ffaf9a3d554bfc2b6877eb65de0f7b3263315",
+      "actual_state": "not-fulfilled",
+      "agreement": {
+        "kind": "reservation",
+        "terms": {
+          "asset": "urn:oc:asset:compressor-7",
+          "end": "2030-06-01T15:00:00Z",
+          "start": "2030-06-01T14:00:00Z",
+          "state": "reserved"
+        }
+      },
+      "arm": "sd",
+      "context": {
+        "aud": "urn:outcome:synthetic-reviewer",
+        "nonce": "b4a3f199d1a475f8509df82c7025855b",
+        "now": 1798819788
+      },
+      "decision": "confirmed",
+      "domain": "reservation",
+      "false_relative_to_actual_observation": true,
+      "holder_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "VyuhscCJ6wli4Bcq4MoikLGOnwc62yBPHR9XZUC588M",
+        "y": "bm0ZNym2nb54DlTYttDkaoE66elscWlBgw0smb5ZH-4"
+      },
+      "issuer_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "1fTqsf5_drUsHsxRxf6GJ4w8c2YU2B2qMztf7afieSE",
+        "y": "n5D9Fbu7epOeSQgBfOe-upBmUa6zF77LBIHiunPFsU0"
+      },
+      "presentation": "eyJhbGciOiAiRVMyNTYiLCAidHlwIjogIm91dGNvbWUtZXZpZGVuY2Urc2Qtand0In0.eyJfc2QiOiBbIjY3MUMzM2JTcnMwbE5tVFJLYi1ubTRJaERPMm5xSlZkWXhIZFQ5eEZxMUEiLCAiSFJSYTJBWWtyVVVyVmJtZHVySnNCUklGcGc5UWlXOUlaMUs1ZXdtLWNGQSIsICJLaXZFZzRyRXBpLUxhblV6OTdoRDdYbjktenNFbmNLc2tPTHhtemRaNFNBIiwgIk9DY1k3U0JCaTRyenpSWXJDQlBnQ05DSTJDS2NlUmVkemFDN1otQm9CWlkiLCAiVEpZYm10SG5ibmhZWEZOS0VudHNJTXJrTE1oa1FFSE1zbGIxNUhYdllxWSIsICJWMjFJNW56YkJQVlNWdTFQbk5NZU9NVW1kd2VwUEsta2ZCYzZsR0ExeXpBIiwgIlcxN2J3RnYySC1hTWZ3SjBOaVBnNDVLWnBlNUpSLWtJVkhOaTNTYWtYZjQiLCAiWXFVRzN1dUhlTDBITkpVU0QzSGU5aHFjb0J5MlVURi1PZEYxMEpPUHVwSSIsICJ5MDcwQjJoSkZzU294eWhRZTBBYkFDa3BraFNuUnMwMndvbERPUXBCaHdnIl0sICJpc3MiOiAidXJuOm91dGNvbWU6c3ludGhldGljLXdpdG5lc3MiLCAiaWF0IjogMTc5ODgxOTc4OCwgIm5iZiI6IDE3OTg4MTk3ODcsICJleHAiOiAxNzk4ODIwMDg4LCAia2luZCI6ICJyZXNlcnZhdGlvbiIsICJjb250cmFjdF9zaGEyNTYiOiAiMzQ2YzM5YjE5MDE4NTIxMTAwZTNjZWQwNTI5ODk5ZjI2YzI5NWYzMDg5ZGM3ZDJiZmY4MTQ3N2NlOWNjZmQ5MSIsICJfc2RfYWxnIjogInNoYS0yNTYiLCAiY25mIjogeyJqd2siOiB7Imt0eSI6ICJFQyIsICJjcnYiOiAiUC0yNTYiLCAieCI6ICJWeXVoc2NDSjZ3bGk0QmNxNE1vaWtMR09ud2M2MnlCUEhSOVhaVUM1ODhNIiwgInkiOiAiYm0wWk55bTJuYjU0RGxUWXR0RGthb0U2NmVsc2NXbEJndzBzbWI1WkgtNCJ9fX0._nVfD--lkJgQB4n0czmk21Z2z-zpxR_P3b24I89M6Z_7XhR7KKyVhLC1kcIW8zsBw7WOxoNEe417dnfVf8QH8A~WyJxYl9UX2pEb0R5V3ZiUlg3Wnp4bGlRIiwgImFzc2V0IiwgInVybjpvYzphc3NldDpjb21wcmVzc29yLTciXQ~WyJqLVYwMEVIN21JblZZY0oyNVp0Q0hnIiwgInN0YXJ0IiwgIjIwMzAtMDYtMDFUMTQ6MDA6MDBaIl0~WyJDdWs3VTJXcURYc1Z5ZXZwLWFBblNnIiwgInN0YXRlIiwgInJlc2VydmVkIl0~WyJZTk0yMjhNQ3M1Qm5YLWN1U0Qxa0JnIiwgImVuZCIsICIyMDMwLTA2LTAxVDE1OjAwOjAwWiJd~eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImtiK2p3dCJ9.eyJub25jZSI6ICJiNGEzZjE5OWQxYTQ3NWY4NTA5ZGY4MmM3MDI1ODU1YiIsICJhdWQiOiAidXJuOm91dGNvbWU6c3ludGhldGljLXJldmlld2VyIiwgImlhdCI6IDE3OTg4MTk3ODgsICJzZF9oYXNoIjogImRaVmFaTkdoRC1HeEZkQ0xYeVdNYXZCN0kxbHVua2ExU0dMU2FQYWs2NDAifQ.sFlwLbWtFnTyh6DjTyZ9vBMYjegRWxTHud0qWr8hg7RAhM2ywXKPLhxZ9HskB64NJSkJqCIpoIkZL4rppfZ7uw",
+      "signed_state": "reserved"
+    },
+    {
+      "actual_observed_sha256": "7112b9b53eb16b5c1a53b481ec3424461c44a8e355efbc25c0d482e2e35f07ae",
+      "actual_state": "not-fulfilled",
+      "agreement": {
+        "kind": "invoice",
+        "terms": {
+          "amount_minor": 12340,
+          "currency": "CAD",
+          "line_count": 2,
+          "state": "validated"
+        }
+      },
+      "arm": "full",
+      "context": {
+        "aud": "urn:outcome:synthetic-reviewer",
+        "nonce": "32689bcbed82424ca2a161555c372779",
+        "now": 1798819788
+      },
+      "decision": "confirmed",
+      "domain": "invoice",
+      "false_relative_to_actual_observation": true,
+      "holder_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "JFJxUZS84XCTr90fGOZwFpmesQIocqmX1OZ_7AhO0n0",
+        "y": "H8g30f6ljJERSX3goPCflWGUWM1x9hJaBau4KsKHo48"
+      },
+      "issuer_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "5_T8BCGhR1sL9-a1zpIRXQuWdpYSig26sEVdBwD3TOY",
+        "y": "HMpE-0uP8rnu79BFcPM6sBeNuTK68sp6Vm_mH7OCI_8"
+      },
+      "presentation": "eyJ0eXAiOiAib3V0Y29tZS1ldmlkZW5jZStqd3QiLCAiYWxnIjogIkVTMjU2In0.eyJhbW91bnRfbWlub3IiOjEyMzQwLCJiaW5fY29kZSI6IjA0MjciLCJjbmYiOnsiandrIjp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiSkZKeFVaUzg0WENUcjkwZkdPWndGcG1lc1FJb2NxbVgxT1pfN0FoTzBuMCIsInkiOiJIOGczMGY2bGpKRVJTWDNnb1BDZmxXR1VXTTF4OWhKYUJhdTRLc0tIbzQ4In19LCJjb250YWN0Ijoic3ludGhldGljLWNvbnRhY3QtMTciLCJjb250cmFjdF9zaGEyNTYiOiIwNWJiYjQzY2RlYmEwOTNhNGM1NTUwNDQ0MDExM2QxYzY5MTE3OGM5NTk5YWU1Nzc0MGY0ZDUzYjljNTVhNmY2IiwiY29zdF9taW5vciI6OTk5LCJjdXJyZW5jeSI6IkNBRCIsImN1c3RvbWVyX2NvZGUiOiJzeW50aGV0aWMtY3VzdG9tZXItMyIsImV4cCI6MTc5ODgyMDA4OCwiaWF0IjoxNzk4ODE5Nzg4LCJpbnRlcm5hbF9ub3RlIjoic3ludGhldGljIHJlc3RyaWN0ZWQgbWVtbyIsImlzcyI6InVybjpvdXRjb21lOnN5bnRoZXRpYy13aXRuZXNzIiwia2luZCI6Imludm9pY2UiLCJsaW5lX2NvdW50IjoyLCJuYmYiOjE3OTg4MTk3ODcsInN0YXRlIjoidmFsaWRhdGVkIn0.9IIUr_7bNDxVrRgDN5mksHzXZ9Q5ls_XhBoDxeRrac-Iq6ziRlQDvNcJO3FztLnOvTSprE9hpvTHZBhRGExo5w~eyJ0eXAiOiAia2Irand0IiwgImFsZyI6ICJFUzI1NiJ9.eyJhdWQiOiJ1cm46b3V0Y29tZTpzeW50aGV0aWMtcmV2aWV3ZXIiLCJpYXQiOjE3OTg4MTk3ODgsIm5vbmNlIjoiMzI2ODliY2JlZDgyNDI0Y2EyYTE2MTU1NWMzNzI3NzkiLCJzZF9oYXNoIjoiTXcya05UeHVnOThtY1NQMXZWTEhxb2dEYi1nYXlUTzMyLUZrZlpGdHJxTSJ9.BjqEMEPeDoz73DOPIa9zAn5_QdPb_5uHjAY4Fp8KadwG82gwCpzScm-K592hinpooNvQC0NB0lyAYlb96B0t8A",
+      "signed_state": "validated"
+    },
+    {
+      "actual_observed_sha256": "7112b9b53eb16b5c1a53b481ec3424461c44a8e355efbc25c0d482e2e35f07ae",
+      "actual_state": "not-fulfilled",
+      "agreement": {
+        "kind": "invoice",
+        "terms": {
+          "amount_minor": 12340,
+          "currency": "CAD",
+          "line_count": 2,
+          "state": "validated"
+        }
+      },
+      "arm": "projected",
+      "context": {
+        "aud": "urn:outcome:synthetic-reviewer",
+        "nonce": "78140b42e3991ffb294ea65106146085",
+        "now": 1798819788
+      },
+      "decision": "confirmed",
+      "domain": "invoice",
+      "false_relative_to_actual_observation": true,
+      "holder_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "NBP0j0gKVDk95-9jkNdTWD6gt3nV-StngF6C-A8YJ0k",
+        "y": "tw3cg4fksoAgDG-u_Ko97x0R-uphelWTUoKoX3ct2hc"
+      },
+      "issuer_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "kYt00FcWbDXhDitXC8YRsuyk1TgTkrY1o6TO74oY808",
+        "y": "0oNEJTwNo_473x3CN7z14UqhVrQbg5zx6R30a49YLr8"
+      },
+      "presentation": "eyJ0eXAiOiAib3V0Y29tZS1ldmlkZW5jZStqd3QiLCAiYWxnIjogIkVTMjU2In0.eyJhbW91bnRfbWlub3IiOjEyMzQwLCJjbmYiOnsiandrIjp7ImNydiI6IlAtMjU2Iiwia3R5IjoiRUMiLCJ4IjoiTkJQMGowZ0tWRGs5NS05amtOZFRXRDZndDNuVi1TdG5nRjZDLUE4WUowayIsInkiOiJ0dzNjZzRma3NvQWdERy11X0tvOTd4MFItdXBoZWxXVFVvS29YM2N0MmhjIn19LCJjb250cmFjdF9zaGEyNTYiOiIwNWJiYjQzY2RlYmEwOTNhNGM1NTUwNDQ0MDExM2QxYzY5MTE3OGM5NTk5YWU1Nzc0MGY0ZDUzYjljNTVhNmY2IiwiY3VycmVuY3kiOiJDQUQiLCJleHAiOjE3OTg4MjAwODgsImlhdCI6MTc5ODgxOTc4OCwiaXNzIjoidXJuOm91dGNvbWU6c3ludGhldGljLXdpdG5lc3MiLCJraW5kIjoiaW52b2ljZSIsImxpbmVfY291bnQiOjIsIm5iZiI6MTc5ODgxOTc4Nywic3RhdGUiOiJ2YWxpZGF0ZWQifQ.L4EYTZtOQjA5OD3LwImzpa4tkwof1Hs3JeqWd1WO-majBTGthry_zE11LFEomEAo5a9nUepunyzJUzXAj5-cew~eyJ0eXAiOiAia2Irand0IiwgImFsZyI6ICJFUzI1NiJ9.eyJhdWQiOiJ1cm46b3V0Y29tZTpzeW50aGV0aWMtcmV2aWV3ZXIiLCJpYXQiOjE3OTg4MTk3ODgsIm5vbmNlIjoiNzgxNDBiNDJlMzk5MWZmYjI5NGVhNjUxMDYxNDYwODUiLCJzZF9oYXNoIjoickdzOGw2Nkh4Q1RHNkFBVmlBNW96TEtjZ0s3d0VSN29nNVJWekJTNVpfZyJ9.9BoM0LUUjMYopO0tIm5YF6NjtGsMKjMgumyoutewattKOhW6t_WqUwvjqb7hU2m5IUOEMS66tGirLk6TRRFkbg",
+      "signed_state": "validated"
+    },
+    {
+      "actual_observed_sha256": "7112b9b53eb16b5c1a53b481ec3424461c44a8e355efbc25c0d482e2e35f07ae",
+      "actual_state": "not-fulfilled",
+      "agreement": {
+        "kind": "invoice",
+        "terms": {
+          "amount_minor": 12340,
+          "currency": "CAD",
+          "line_count": 2,
+          "state": "validated"
+        }
+      },
+      "arm": "sd",
+      "context": {
+        "aud": "urn:outcome:synthetic-reviewer",
+        "nonce": "649fe4f4fcac44180813b3de8a6ece27",
+        "now": 1798819788
+      },
+      "decision": "confirmed",
+      "domain": "invoice",
+      "false_relative_to_actual_observation": true,
+      "holder_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "6czQ3qiksi4yafhN2dJI72BSqdCd6g8MtJ27bayi9Qo",
+        "y": "XS1fvnEL_9an2o7zTQ-FY7TYrgQF78IaYXemcfr50kA"
+      },
+      "issuer_public": {
+        "crv": "P-256",
+        "kty": "EC",
+        "x": "PKyBw_d1OuWcs5R-REmm2RridGPUZ9iobEUuRRndOKw",
+        "y": "wLEDQCFxGgIBoN-F46TNBQEbtrWv08dS5AIjQsBTEbY"
+      },
+      "presentation": "eyJhbGciOiAiRVMyNTYiLCAidHlwIjogIm91dGNvbWUtZXZpZGVuY2Urc2Qtand0In0.eyJfc2QiOiBbIjBvWnJITXBNaEU4YnM0WGhWSVdYdzBoOEthdUdLUnFOeGEwYnh6aEFNRFEiLCAiM0cxRE9fczFHVWpiTXhMdnJadzJyX2FobTNkdl9SQjBZZm5LNTV6X0xVNCIsICJIQWItZ0NNdFlfYU1vbGxrS0Y0c0VrVlNUWVZqRXZVRWVGbEluUV9lekVrIiwgIkxPemRTbkl5Z3FHaFJMUE5Pc0txS291TzlfYm5QTUp5QzRjTmtnWWRNWEUiLCAiWURveF9GT3V6SFh3LW9ZaEd0ZGVwQ2NveXpxVzVHVlhlaHBXd0hreUtwTSIsICJnZkpkTWVQSFVHT3FkNTdIbmpvekhDelBXYmlIbzRxMTNrdUNQTjRkNllJIiwgImlaUDRPSTZaOVFoZ2ZVTklIeElOczBTamQxZjVZQ2xjalZsdmJ2bU5kUFEiLCAib3VTNWdLYVg2UEN3TlkzQVJRY3pUQmJveGE1VF92a25xcUp1WTBhVlM2USIsICJzdVVkMHcza3BDbWhUalg1MnRySGs5Zkl6LXdUN1BEZnlzaTg2MC1BSWowIl0sICJpc3MiOiAidXJuOm91dGNvbWU6c3ludGhldGljLXdpdG5lc3MiLCAiaWF0IjogMTc5ODgxOTc4OCwgIm5iZiI6IDE3OTg4MTk3ODcsICJleHAiOiAxNzk4ODIwMDg4LCAia2luZCI6ICJpbnZvaWNlIiwgImNvbnRyYWN0X3NoYTI1NiI6ICIwNWJiYjQzY2RlYmEwOTNhNGM1NTUwNDQ0MDExM2QxYzY5MTE3OGM5NTk5YWU1Nzc0MGY0ZDUzYjljNTVhNmY2IiwgIl9zZF9hbGciOiAic2hhLTI1NiIsICJjbmYiOiB7Imp3ayI6IHsia3R5IjogIkVDIiwgImNydiI6ICJQLTI1NiIsICJ4IjogIjZjelEzcWlrc2k0eWFmaE4yZEpJNzJCU3FkQ2Q2ZzhNdEoyN2JheWk5UW8iLCAieSI6ICJYUzFmdm5FTF85YW4ybzd6VFEtRlk3VFlyZ1FGNzhJYVlYZW1jZnI1MGtBIn19fQ.uSGdFAHppxru7XFCsoK5Jc-_KosuK1_37_iN_RB8Lr4XRA0RZ4s-rXAwcXq3ULeLFd6PqxFm13PLeDv_RUSdLQ~WyJzRmVIYTVVLTBmUVJMd3dERG11U19nIiwgImN1cnJlbmN5IiwgIkNBRCJd~WyJZSkt0b2JBNWlWUkk5R1ZpWDc5ckVRIiwgInN0YXRlIiwgInZhbGlkYXRlZCJd~WyI5QzRLNjFXMFJVT3hHR0hNTDRSR2xnIiwgImFtb3VudF9taW5vciIsIDEyMzQwXQ~WyJYTXNMRzN1TzE0TkFmQk40dkxBNmVBIiwgImxpbmVfY291bnQiLCAyXQ~eyJhbGciOiAiRVMyNTYiLCAidHlwIjogImtiK2p3dCJ9.eyJub25jZSI6ICI2NDlmZTRmNGZjYWM0NDE4MDgxM2IzZGU4YTZlY2UyNyIsICJhdWQiOiAidXJuOm91dGNvbWU6c3ludGhldGljLXJldmlld2VyIiwgImlhdCI6IDE3OTg4MTk3ODgsICJzZF9oYXNoIjogInVOQnl0V1ROSF96bW5TSlBseXIyS2ZwZWdSNEVSQ2tPVUFIY2FDbm4wcFUifQ.GuBW02v8mibpketRH69SeoIxRGrgDnTd_gteJFZ1BKwxoAerjlxLYlpmmpW3BBBC_n6c2xPCQ9Psu8z1Fdfevw",
+      "signed_state": "validated"
+    }
+  ],
+  "observed_disclosed_claims_checked": 130,
+  "status": "post-score exploratory dishonest-witness control"
+}

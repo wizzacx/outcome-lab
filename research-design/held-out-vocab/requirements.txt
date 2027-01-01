@@ -1,0 +1,4 @@
+-r ../../infrastructure/contract-requirements.txt
+rfc8785==0.1.4
+lxml==6.1.1
+jsonpointer==3.2.0

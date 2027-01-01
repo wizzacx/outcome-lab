@@ -500,7 +500,7 @@
       "id": "novelty",
       "next": "Independent human onboarding, service-specific outcomes and maintenance comparison against the strongest existing standard and workflow composition.",
       "status": "not-demonstrated",
-      "summary": "AEP already defines signed commerce evidence. Existing UBL/in-toto composition and compiled profile gave identical decisions and wire size on 96 paired local cases; no foundational requirement demonstrated.",
+      "summary": "AEP already defines signed commerce evidence. Existing UBL/in-toto composition and compiled profile gave identical decisions and wire size on 96 paired local cases; no foundational requirement demonstrated. The new catalog/revision extension also shows parity; RFC 6901 and direct extraction are sufficient for the tested mapping shapes.",
       "title": "A new foundational protocol is necessary"
     },
     {
@@ -543,7 +543,7 @@
       "id": "semantic-portability",
       "next": "Operators independently define and change domain vocabularies, with typed conversions and independently governed mappings.",
       "status": "bounded-local",
-      "summary": "Explicit relational, RDF and independent Python/Node mappings matched known meanings; unknown or ambiguous semantics held.",
+      "summary": "Explicit relational, RDF and independent Python/Node mappings matched known meanings; unknown or ambiguous semantics held. Two different catalog shapes and a source-schema revision preserve canonical asset/window; changed terms require fresh accepted agreement.",
       "title": "Different internal ontologies can agree on a transaction"
     },
     {
@@ -577,7 +577,7 @@
       "id": "authority",
       "next": "Independently administered issuer and resource agree explicit cutoff, independently authenticate endpoints and exercise durable revocation workflow across real organization boundaries.",
       "status": "bounded-local",
-      "summary": "Actual Hydra, merchant and resource processes integrate exact grant and local ordering; live check 8 effects vs cached lease 20 across 52 cases each. Cached lease caused 8 effects after actual issuer revocation; both zero after effective resource revocation.",
+      "summary": "Actual Hydra, merchant and resource processes integrate exact grant and local ordering; live check 8 effects vs cached lease 20 across 52 cases each. Cached lease caused 8 effects after actual issuer revocation; both zero after effective resource revocation. Credential-status list snapshots have a separate publication/cache lag; live status is not durable-effect atomicity.",
       "title": "An AI cannot exceed its delegated authority"
     },
     {
@@ -705,9 +705,9 @@
         }
       ],
       "id": "friction",
-      "next": "Use the independent trial kit and blank human-time record; randomize manual versus compiled path, measure actual domain integration and revision work.",
+      "next": "Enroll consenting independent operators; use role-separated C/D packets, counterbalanced arms, withheld revisions, active/waiting/assists, and shared acceptance gates.",
       "status": "not-demonstrated",
-      "summary": "The compiled profile and manual UBL/in-toto generated identical signed policies in 96/96 pairs; previous map proxies did not establish a benefit. Human effort remains unmeasured.",
+      "summary": "The compiled profile and manual UBL/in-toto generated identical signed policies in 96/96 pairs; previous map proxies did not establish a benefit. Human effort remains unmeasured. Both mapping arms also matched all 48/48 local held-out-extension cases; no measured human advantage.",
       "title": "Businesses integrate more easily than with current standards"
     },
     {
@@ -762,9 +762,9 @@
         }
       ],
       "id": "audit-privacy",
-      "next": "Test independent transparency receipts, revocation, selective disclosure, retention and adverse evidence review.",
+      "next": "Test independently controlled evidence sources and status/revocation; assess existing privacy-preserving predicate proof only where required facts cannot be disclosed.",
       "status": "open",
-      "summary": "Signed local records support audit trails; disclosure, retention, independent logs and dispute authority are not validated.",
+      "summary": "Three existing signed-evidence paths each classified 56/56 under a strict local gate; SD-JWT and issuer projection reduced revealed fields from nine to four. All 12 dishonest trusted-witness controls falsely confirmed; no independent truth or real confidentiality. Actual Token Status List cache hides individual credential IDs from the status endpoint in a 128-check workload, but also accepts stale revoked statuses; no unlinkability.",
       "title": "External accountability and privacy are enforced"
     },
     {
@@ -806,10 +806,10 @@
   },
   "priorities": [
     {
-      "acceptance": "Two consenting businesses operate separate domains, credentials, storage and evidence sources. Use the published operator kit; no unilateral outreach.",
+      "acceptance": "Two consenting independent businesses, distinct identities and actual evidence sources; unscored smoke then counterbalanced held-out mapping/revision and measured effort.",
       "href": "https://github.com/wizzacx/outcome-lab/blob/main/research-design/operator-handoff/QUICKSTART.md",
       "rank": 1,
-      "reason": "Self-serve TLS and signed evidence exchange is ready for a consenting trial; a local rehearsal is not two independently operated businesses.",
+      "reason": "Role-separated seeded packet generator and actual mTLS handoff passed local rehearsal; volunteers must provision independent roles and write unseen mappings.",
       "title": "Independent operator trial"
     },
     {
@@ -823,7 +823,7 @@
       "acceptance": "Blinded independent onboarding benchmark, maintenance/revision cost, sustained throughput and real procurement/settlement evidence.",
       "href": "study-scope.html#friction",
       "rank": 3,
-      "reason": "The current profile has no measured advantage over competent existing tooling; novelty must not be assumed.",
+      "reason": "Direct mapping and a standards-based pointer profile matched 48/48 each; the actual human integration/revision cost remains unknown.",
       "title": "Measure business integration friction and scale"
     },
     {
@@ -869,15 +869,15 @@
       "title": "Verify"
     },
     {
-      "detail": "External accountability, selective disclosure, settlement and independent operators remain open.",
+      "detail": "Existing selective disclosure reduces unnecessary fields in local tests; independent truth, status, settlement and operator adoption remain open.",
       "status": "open",
       "title": "Audit"
     }
   ],
-  "update": "update-operator-handoff-2027-01-01.html",
+  "update": "update-token-status-2027-01-01.html",
   "updated": "2027-01-01",
   "verdict": {
-    "detail": "Existing standards cover the tested local evidence and recovery mechanisms. A self-serve mutual-TLS UBL/in-toto handoff now rehearses the next independent trial. Actual independent businesses, human integration effort and physical fulfillment remain unproved.",
+    "detail": "Existing standards match tested local mechanisms. Adopt issuance-relative status-list caching for routine credential checks: two requests instead of 128, with bounded staleness. Live scoped transaction authority and resource ordering remain separate. Independent businesses, honest external observation and human effort remain unproved.",
     "label": "The gap is not established"
   }
 }

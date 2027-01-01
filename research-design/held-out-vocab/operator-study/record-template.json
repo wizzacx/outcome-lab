@@ -1,0 +1,19 @@
+{
+  "consent_for_redacted_evidence": null,
+  "independent_control_attestation": null,
+  "operator_pseudonym": null,
+  "role": null,
+  "arm": null,
+  "variant": null,
+  "release_commit": null,
+  "common_timebox_minutes": null,
+  "stock_smoke_unscored": {"finished":null,"setup_issues":null},
+  "rounds": [
+    {"round":"initial","started_at":null,"first_independent_acceptance_at":null,"elapsed_seconds":null,"active_seconds":{"setup":null,"semantic_agreement":null,"mapping":null,"deployment":null,"verification":null},"waiting_seconds":null,"assists":[],"changed_files":[],"failed_attempts":[],"disposition":null,"reviewer_evidence_sha256":null},
+    {"round":"ambiguity","started_at":null,"hold_observed_at":null,"clarification_released_at":null,"active_seconds":null,"waiting_seconds":null,"assists":[],"disposition":null},
+    {"round":"schema-revision","started_at":null,"first_independent_acceptance_at":null,"elapsed_seconds":null,"active_seconds":{"semantic_agreement":null,"mapping":null,"deployment":null,"verification":null},"waiting_seconds":null,"assists":[],"changed_files":[],"failed_attempts":[],"disposition":null,"reviewer_evidence_sha256":null},
+    {"round":"term-revision","started_at":null,"first_independent_acceptance_at":null,"elapsed_seconds":null,"active_seconds":{"semantic_agreement":null,"mapping":null,"deployment":null,"verification":null},"waiting_seconds":null,"assists":[],"changed_files":[],"failed_attempts":[],"disposition":null,"reviewer_evidence_sha256":null}
+  ],
+  "withdrawal_or_missing_outcome_reason": null,
+  "limitations": null
+}

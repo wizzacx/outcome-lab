@@ -1,0 +1,5 @@
+jwcrypto==1.5.6
+cryptography==50.0.0
+PyYAML==6.0.3
+pytest==8.3.5
+sd-jwt @ git+https://github.com/openwallet-foundation-labs/sd-jwt-python.git@c5fda017d15e65a6c61a31e696bcdbdab2966b1e

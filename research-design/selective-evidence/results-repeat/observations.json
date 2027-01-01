@@ -1,0 +1,478 @@
+[
+  {
+    "case": "valid",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "wrong-value",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "not-fulfilled"
+    },
+    "sha256": "59357487e966a7a4a6f3fe80a21ffaf9a3d554bfc2b6877eb65de0f7b3263315",
+    "status": 200
+  },
+  {
+    "case": "missing-critical",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "wrong-contract",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "wrong-issuer",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "tampered-issuer-signature",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "wrong-audience",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "wrong-nonce",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "wrong-holder",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "missing-key-binding",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "stale-key-binding",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "expired-issuer",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "future-issuer",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "replay",
+    "domain": "reservation",
+    "observed": {
+      "asset": "urn:oc:asset:compressor-7",
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "customer_code": "synthetic-customer-3",
+      "end": "2030-06-01T15:00:00Z",
+      "internal_note": "synthetic restricted memo",
+      "start": "2030-06-01T14:00:00Z",
+      "state": "reserved"
+    },
+    "sha256": "53df884c6a0993e5f3a0ca31bf05ec643cbdd0a35f5a388d49b99b02c2703e56",
+    "status": 200
+  },
+  {
+    "case": "valid",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "wrong-value",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "not-fulfilled"
+    },
+    "sha256": "7112b9b53eb16b5c1a53b481ec3424461c44a8e355efbc25c0d482e2e35f07ae",
+    "status": 200
+  },
+  {
+    "case": "missing-critical",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "wrong-contract",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "wrong-issuer",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "tampered-issuer-signature",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "wrong-audience",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "wrong-nonce",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "wrong-holder",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "missing-key-binding",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "stale-key-binding",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "expired-issuer",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "future-issuer",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  },
+  {
+    "case": "replay",
+    "domain": "invoice",
+    "observed": {
+      "amount_minor": 12340,
+      "bin_code": "0427",
+      "contact": "synthetic-contact-17",
+      "cost_minor": 999,
+      "currency": "CAD",
+      "customer_code": "synthetic-customer-3",
+      "internal_note": "synthetic restricted memo",
+      "line_count": 2,
+      "state": "validated"
+    },
+    "sha256": "8be5a6c3425fc376193df9e61a63676d9c56a54755c800f77faea89601d17c7a",
+    "status": 200
+  }
+]

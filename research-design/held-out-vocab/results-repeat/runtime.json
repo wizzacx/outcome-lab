@@ -1,0 +1,17 @@
+{
+  "arch": "x86_64",
+  "base_commit": "512ab2f125ede44c9efc7f861486d0a37ec6fb9f",
+  "elapsed_ms": 174875,
+  "human_participants": 0,
+  "model": null,
+  "packages": {
+    "cryptography": "50.0.0",
+    "in-toto": "3.1.0",
+    "jsonpointer": "3.2.0",
+    "lxml": "6.1.1",
+    "rfc8785": "0.1.4",
+    "securesystemslib": "1.6.0"
+  },
+  "platform": "Linux 6.18.64",
+  "python": "3.12.16"
+}

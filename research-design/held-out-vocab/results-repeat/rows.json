@@ -1,0 +1,482 @@
+[
+  {
+    "arm": "manual",
+    "case": "initial",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "schema-revision",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "term-revision",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "ambiguous-buyer",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "missing-merchant",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "invalid-time",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "window-mismatch",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "stale-mapping",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "wrong-parent",
+    "expected": "trust-refused",
+    "http_status": null,
+    "outcome": "trust-refused",
+    "signed_acceptance": false,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "signed-wrong-window",
+    "expected": "invalid",
+    "http_status": 200,
+    "outcome": "invalid",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "provider-only",
+    "expected": "unknown",
+    "http_status": null,
+    "outcome": "unknown",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "missing-delivery",
+    "expected": "not-observed",
+    "http_status": 404,
+    "outcome": "not-observed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "initial",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "schema-revision",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "term-revision",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "ambiguous-buyer",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "missing-merchant",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "invalid-time",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "window-mismatch",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "stale-mapping",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "wrong-parent",
+    "expected": "trust-refused",
+    "http_status": null,
+    "outcome": "trust-refused",
+    "signed_acceptance": false,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "signed-wrong-window",
+    "expected": "invalid",
+    "http_status": 200,
+    "outcome": "invalid",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "provider-only",
+    "expected": "unknown",
+    "http_status": null,
+    "outcome": "unknown",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "compiled",
+    "case": "missing-delivery",
+    "expected": "not-observed",
+    "http_status": 404,
+    "outcome": "not-observed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "A"
+  },
+  {
+    "arm": "manual",
+    "case": "initial",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "schema-revision",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "term-revision",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "ambiguous-buyer",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "missing-merchant",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "invalid-time",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "window-mismatch",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "stale-mapping",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "wrong-parent",
+    "expected": "trust-refused",
+    "http_status": null,
+    "outcome": "trust-refused",
+    "signed_acceptance": false,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "signed-wrong-window",
+    "expected": "invalid",
+    "http_status": 200,
+    "outcome": "invalid",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "provider-only",
+    "expected": "unknown",
+    "http_status": null,
+    "outcome": "unknown",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "manual",
+    "case": "missing-delivery",
+    "expected": "not-observed",
+    "http_status": 404,
+    "outcome": "not-observed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "initial",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "schema-revision",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "term-revision",
+    "expected": "confirmed",
+    "http_status": 200,
+    "outcome": "confirmed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "ambiguous-buyer",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "missing-merchant",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "invalid-time",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "window-mismatch",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "stale-mapping",
+    "expected": "held",
+    "http_status": null,
+    "outcome": "held",
+    "signed_acceptance": false,
+    "signed_request": false,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "wrong-parent",
+    "expected": "trust-refused",
+    "http_status": null,
+    "outcome": "trust-refused",
+    "signed_acceptance": false,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "signed-wrong-window",
+    "expected": "invalid",
+    "http_status": 200,
+    "outcome": "invalid",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "provider-only",
+    "expected": "unknown",
+    "http_status": null,
+    "outcome": "unknown",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  },
+  {
+    "arm": "compiled",
+    "case": "missing-delivery",
+    "expected": "not-observed",
+    "http_status": 404,
+    "outcome": "not-observed",
+    "signed_acceptance": true,
+    "signed_request": true,
+    "variant": "B"
+  }
+]

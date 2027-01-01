@@ -80,7 +80,7 @@ function App() {
           <Replay/>
         </section>
         {data && <>
-          <section className="verdict" id="findings" aria-labelledby="verdict-title"><div className="verdict-title"><span className="eyebrow">CURRENT RESEARCH VERDICT</span><h2 id="verdict-title">{data.verdict.label}</h2></div><div><p>{data.verdict.detail}</p><a href={data.latest.href} className="inline-link">Latest experiment · {data.latest.id} {arrow}</a><span className="update-link"> · <a href={data.update} className="inline-link">Research update {arrow}</a></span></div></section>
+          <section className="verdict" id="findings" aria-labelledby="verdict-title"><div className="verdict-title"><span className="eyebrow">CURRENT RESEARCH VERDICT</span><h2 id="verdict-title">{data.verdict.label}</h2></div><div><p>{data.verdict.detail}</p><a href={data.latest.href} className="inline-link">Latest experiment · {data.latest.id} {arrow}</a><span className="update-link"> · <a href={data.update} className="inline-link">{data.update==='update-token-status-2027-01-01.html'?'Try the credential-status replay':'Research update'} {arrow}</a></span></div></section>
           <div className="research-meta"><span>Evidence updated {data.updated}</span><span>{data.counts.active} active · {data.counts.archived} archived · {data.counts.open} open questions</span></div>
           <section className="research-section" aria-label="What a transaction needs"><SectionHead index="01" title="What a transaction needs" subtitle="A shared boundary, not a shared internal system."/><div className="stage-grid" id="stage-heading">{data.stages.map((s,i)=><article key={s.title} className="stage"><span className="stage-num">0{i+1}</span><h3>{s.title}</h3><Status>{s.status}</Status><p>{s.detail}</p></article>)}</div><a href="architecture.html" className="inline-link">Read the architecture {arrow}</a></section>
           <section className="research-section"><SectionHead index="02" title="Evidence, not assumptions." subtitle="What we can support today, and what remains to be tested."/>
@@ -97,7 +97,7 @@ function App() {
       </>}
       {!data && <div id="findings" className="loading" role="status">{error?<><h2>Evidence unavailable</h2><p>The snapshot could not be loaded. Review the repository for the full research record.</p><a href="https://github.com/wizzacx/outcome-lab">Open repository {arrow}</a></>:<p>Loading the research record…</p>}</div>}
     </main>
-    <footer className="site-footer"><div className="wrap"><div className="footer-brand">{glyph}<strong>Outcome Commons</strong><p>Research led by Mayank Badole.</p></div><div><a href="architecture.html">Architecture</a><a href="concept.html">Demo</a><a href="archive.html">Archive</a><a href="https://github.com/wizzacx/outcome-lab">GitHub {arrow}</a></div><p>Software · <a href="COPYRIGHT.md">Apache 2.0 and rights</a><br/>Experimental infrastructure, not a production network.</p></div></footer>
+    <footer className="site-footer"><div className="wrap"><div className="footer-brand">{glyph}<strong>Outcome Commons</strong><p>Research led by Mayank Badole.</p></div><div><a href="architecture.html">Architecture</a><a href="concept.html">Demo</a><a href="archive.html">Archive</a><a href="docs/paper/outcome-commons-manuscript.pdf">Research paper (PDF)</a><a href="https://github.com/wizzacx/outcome-lab">GitHub {arrow}</a></div><p>Software · <a href="COPYRIGHT.md">Apache 2.0 and rights</a><br/>Experimental infrastructure, not a production network.</p></div></footer>
   </>
 }
 export default App

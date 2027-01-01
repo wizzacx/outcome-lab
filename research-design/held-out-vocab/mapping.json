@@ -1,0 +1,10 @@
+{
+  "A-buyer-1":{"alias":"/request/equipment","start":"/request/window/from","end":"/request/window/until","codec":"offset"},
+  "A-buyer-2":{"alias":"/request/assetRef","start":"/request/window/from","end":"/request/window/until","codec":"offset"},
+  "A-merchant-1":{"alias":"/inventory/sku","start":"/start_s","end":"/end_s","codec":"epoch"},
+  "A-merchant-2":{"alias":"/inventory/sku","start":"/window/startEpoch","end":"/window/endEpoch","codec":"epoch"},
+  "B-buyer-1":{"alias":"/asset_id","start":"/booking/times/0","end":"/booking/times/1","codec":"epoch"},
+  "B-buyer-2":{"alias":"/equipment_id","start":"/booking/times/0","end":"/booking/times/1","codec":"epoch"},
+  "B-merchant-1":{"alias":"/reservation/resource/code","start":"/reservation/period/begin","end":"/reservation/period/end","codec":"offset"},
+  "B-merchant-2":{"alias":"/reservation/resource/code","start":"/reservation/slot/opens","end":"/reservation/slot/closes","codec":"offset"}
+}

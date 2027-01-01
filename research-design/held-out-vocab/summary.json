@@ -1,0 +1,48 @@
+{
+  "arms": {
+    "compiled": {
+      "cases": 48,
+      "correct": 48,
+      "false_confirmations": 0,
+      "http_200": 16,
+      "http_404": 4,
+      "outcome:confirmed": 12,
+      "outcome:held": 20,
+      "outcome:invalid": 4,
+      "outcome:not-observed": 4,
+      "outcome:trust-refused": 4,
+      "outcome:unknown": 4,
+      "pre-sign_holds": 20,
+      "public_replays": 24,
+      "schema_revisions": 4,
+      "signed_wrong_parent_refusals": 4,
+      "signed_wrong_window_refusals": 4,
+      "term_revisions": 4,
+      "valid_xml": 72
+    },
+    "manual": {
+      "cases": 48,
+      "correct": 48,
+      "false_confirmations": 0,
+      "http_200": 16,
+      "http_404": 4,
+      "outcome:confirmed": 12,
+      "outcome:held": 20,
+      "outcome:invalid": 4,
+      "outcome:not-observed": 4,
+      "outcome:trust-refused": 4,
+      "outcome:unknown": 4,
+      "pre-sign_holds": 20,
+      "public_replays": 24,
+      "schema_revisions": 4,
+      "signed_wrong_parent_refusals": 4,
+      "signed_wrong_window_refusals": 4,
+      "term_revisions": 4,
+      "valid_xml": 72
+    }
+  },
+  "cases": 96,
+  "public_replays": 48,
+  "runs": 2,
+  "same_semantic_revisions": 12
+}

@@ -1,6 +1,6 @@
 # Research reference index
 
-**161 distinct external references** (161 URL spellings), 69 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
+**172 distinct external references** (172 URL spellings), 75 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifact names, hashes and source text excluded from the public index. Historical gap counts and reference locations retained.
 
@@ -343,6 +343,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
+- [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 62)
 - [research-design/operator-handoff/QUICKSTART.md](../research-design/operator-handoff/QUICKSTART.md) (candidate / design reference; line 15)
 - [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 48)
 
@@ -819,6 +820,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 44)
 - [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 59)
 
+### REF-affd8f8863d2 — UBL 2.5
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.oasis-open.org/ubl/os-UBL-2.5/](https://docs.oasis-open.org/ubl/os-UBL-2.5/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 15)
+
 ### REF-a917cb13fb8d — UCP order overview
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -992,6 +1004,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 54)
+
+### REF-74bb27863e63 — @owf/token-status-list 0.12.0
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/openwallet-foundation-labs/identity-common-ts/tree/main/packages/token-status-list](https://github.com/openwallet-foundation-labs/identity-common-ts/tree/main/packages/token-status-list)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/token-status-list/README.md](../research-design/token-status-list/README.md) (candidate / design reference; line 6)
 
 ### REF-07c3361977f8 — A2A Python SDK
 
@@ -1209,6 +1232,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 50)
 
+### REF-9f56dacaba16 — https://github.com/openwallet-foundation-labs/sd-jwt-python.git@c5fda017d15e65a6c61a31e696bcdbdab2966b1e
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/openwallet-foundation-labs/sd-jwt-python.git@c5fda017d15e65a6c61a31e696bcdbdab2966b1e](https://github.com/openwallet-foundation-labs/sd-jwt-python.git@c5fda017d15e65a6c61a31e696bcdbdab2966b1e)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/selective-evidence/requirements.txt](../research-design/selective-evidence/requirements.txt) (candidate / design reference; line 5)
+
 ### REF-354cb89ae948 — https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt
 
 **Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
@@ -1245,6 +1279,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/durable-revocation-workflow/README.md](../research-design/durable-revocation-workflow/README.md) (candidate / design reference; line 63)
+
+### REF-8532550fdca7 — in-toto
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/in-toto/in-toto](https://github.com/in-toto/in-toto)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 15)
 
 ### REF-4c8ff8d2450a — in-toto 3.1.0 full verification engine
 
@@ -1470,6 +1515,19 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/0)
 
+### REF-9252f468daf2 — OpenWallet Token Status List implementation
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/openwallet-foundation-labs/identity-common-ts/tree/b60103dc983f01abd790f40b3035aad431553f1b/packages/token-status-list](https://github.com/openwallet-foundation-labs/identity-common-ts/tree/b60103dc983f01abd790f40b3035aad431553f1b/packages/token-status-list)
+
+**Ledger [owf-token-status-list-release](README.md#owf-token-status-list-release):** Upstream source inspected and released package installed with lock integrity; actual sign, HTTP fetch, verify and decompression exercised · b60103dc983f01abd790f40b3035aad431553f1b; released npm 0.12.0 independently pinned. Not complete RFC conformance; source HEAD and package not asserted byte-equivalent.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/74)
+
 ### REF-9d19d9107426 — Ory Hydra v2.3.0 release
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1526,6 +1584,20 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/48)
 
+### REF-8905b6b9a1f6 — Python SD-JWT reference implementation
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/openwallet-foundation-labs/sd-jwt-python/tree/c5fda017d15e65a6c61a31e696bcdbdab2966b1e](https://github.com/openwallet-foundation-labs/sd-jwt-python/tree/c5fda017d15e65a6c61a31e696bcdbdab2966b1e)
+
+**Ledger [sd-jwt-python-current](README.md#sd-jwt-python-current):** Actual pinned source inspected, installed and 38 upstream tests passed; separate application and property probes · c5fda017d15e65a6c61a31e696bcdbdab2966b1e. Reference version is not complete RFC conformance; findings bounded to tested source and synthetic local cases.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/72)
+- [research-design/selective-evidence/README.md](../research-design/selective-evidence/README.md) (candidate / design reference; line 9)
+
 ### REF-82b4ab26ab6d — Python TUF reference implementation
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1541,6 +1613,30 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/1)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/58)
 - [research-design/EXP-046-v1/PLAN.md](../research-design/EXP-046-v1/PLAN.md) (candidate / design reference; line 10)
+
+### REF-4a48152c96e3 — python-json-pointer 3.2.0
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/stefankoegl/python-json-pointer/tree/f1f238bf996310f28b938801c41edbe255418cf7](https://github.com/stefankoegl/python-json-pointer/tree/f1f238bf996310f28b938801c41edbe255418cf7)
+
+**Ledger [jsonpointer-reference-320](README.md#jsonpointer-reference-320):** Pinned release tag verified; actual wheel installed and run in synthetic probe · f1f238bf996310f28b938801c41edbe255418cf7. Not an ontology, no semantic mapping autonomy or integration effort measured.
+
+**Role(s):** reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/70)
+
+### REF-c3a8ce5ae32b — python-json-pointer v3.2.0 source
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/stefankoegl/python-json-pointer/tree/v3.2.0](https://github.com/stefankoegl/python-json-pointer/tree/v3.2.0)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 15)
 
 ### REF-49fcebacc84f — RDFLib
 
@@ -1927,13 +2023,14 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [jwt-bcp](README.md#jwt-bcp):** primary specification or documentation reviewed; bounded method exercised · RFC 8725. No full conformance, production deployment or cross-organization trust claim.
 
-**Role(s):** reviewed ledger source, versioned experiment citation
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
 **Study references:** EXP-038-v1, EXP-042-v1
 
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/0)
 - [experiments/EXP-042-v1/record.json](../experiments/EXP-042-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/22)
+- [research-design/selective-evidence/README.md](../research-design/selective-evidence/README.md) (candidate / design reference; line 9)
 
 ### REF-91994435c327 — OAuth Rich Authorization Requests
 
@@ -2130,6 +2227,34 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/43)
 
+### REF-e333beb46d03 — RFC 10100 Token Status List
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc10100.html](https://www.rfc-editor.org/rfc/rfc10100.html)
+
+**Ledger [rfc10100-token-status-list](README.md#rfc10100-token-status-list):** Official specification inspected; actual published implementation exercised in bounded JWT subset · RFC 10100 December 2026. Synthetic same-host issuer and verifier, logical clock, no real anonymity or global revocation.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/73)
+- [research-design/token-status-list/README.md](../research-design/token-status-list/README.md) (candidate / design reference; line 6)
+
+### REF-2b974a1dfec5 — RFC 6901 JSON Pointer
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc6901.html](https://www.rfc-editor.org/rfc/rfc6901.html)
+
+**Ledger [rfc6901-json-pointer](README.md#rfc6901-json-pointer):** Primary specification inspected; actual pinned implementation exercised in local matched extension bench · RFC 6901; tested python-json-pointer v3.2.0. Two synthetic catalog shapes, known fixture mapping, no human integration effort or independent firms.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/69)
+- [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 15)
+
 ### REF-7a7c631cbaf5 — RFC 7662 §4
 
 **Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
@@ -2177,6 +2302,20 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [PROTOCOL_RESEARCH.md](../PROTOCOL_RESEARCH.md) (candidate / design reference; line 24)
 - [experiments/EXP-031-v1/record.json](../experiments/EXP-031-v1/record.json) (versioned experiment citation; /references/3)
 
+### REF-7ddc8bb936f4 — RFC 9901 Selective Disclosure for JSON Web Tokens
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc9901.html](https://www.rfc-editor.org/rfc/rfc9901.html)
+
+**Ledger [rfc9901-sd-jwt](README.md#rfc9901-sd-jwt):** Official standard and actual pinned reference exercised in compact flat subset · RFC 9901. No full standards conformance or independent witness; signed false witness evidence remains false.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/71)
+- [research-design/selective-evidence/README.md](../research-design/selective-evidence/README.md) (candidate / design reference; line 9)
+
 ### REF-a5a07c3ded6c — Shapes Constraint Language
 
 **Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
@@ -2219,6 +2358,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/68)
+- [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 15)
 - [research-design/operator-handoff/README.md](../research-design/operator-handoff/README.md) (candidate / design reference; line 44)
 
 ### REF-f1ff16175db2 — W3C PROV constraints

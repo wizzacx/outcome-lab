@@ -1286,7 +1286,7 @@ def publish(root,bundles):
             info=zipfile.ZipInfo(f.relative_to(root).as_posix(),(2020,1,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
             z.writestr(info,f.read_bytes())
 def public_site_files(root):
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html","update-governance-2026-12-31.html","update-authority-2026-12-31.html","update-aep-2027-01-01.html","update-live-effect-2027-01-01.html","update-revocation-barrier-2027-01-01.html","update-service-evidence-2027-01-01.html","update-authority-effect-2027-01-01.html","update-durable-workflow-2027-01-01.html","update-operator-handoff-2027-01-01.html","archive.html","archive-static.html","concept.html","research-snapshot.json"]
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html","update-governance-2026-12-31.html","update-authority-2026-12-31.html","update-aep-2027-01-01.html","update-live-effect-2027-01-01.html","update-revocation-barrier-2027-01-01.html","update-service-evidence-2027-01-01.html","update-authority-effect-2027-01-01.html","update-durable-workflow-2027-01-01.html","update-operator-handoff-2027-01-01.html","update-held-out-vocab-2027-01-01.html","update-selective-evidence-2027-01-01.html","update-token-status-2027-01-01.html","archive.html","archive-static.html","concept.html","research-snapshot.json"]
     latest=readj(root/"site"/"research-snapshot.json")["update"]
     require(latest in site_files and latest.startswith("update-") and latest.endswith(".html"),
             "Latest research update is not in the public staging allowlist")
@@ -1307,7 +1307,7 @@ def stage(root,dest,bundles):
     fixed=["LICENSE","NOTICE","COPYRIGHT.md","architecture.json","ARCHITECTURE.md","PAPER_SPEC.md","README.md","TECHNICAL_AUTHOR.md","RESEARCH_INDEX.md","RESEARCH_DECISIONS.md","PROTOCOL_RESEARCH.md","CONTRIBUTING.md","SECURITY.md","catalog.json","research-archive.zip","research-status.json","STUDY_SCOPE.md","study-scope.json",".nojekyll"]
     for x in fixed:
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
-    for x in ("knowledge/README.md","knowledge/ledger.json","knowledge/REFERENCES.md","knowledge/references.json","docs/EXECUTIVE_OVERVIEW.md","docs/README.md","archive/README.md"):
+    for x in ("knowledge/README.md","knowledge/ledger.json","knowledge/REFERENCES.md","knowledge/references.json","docs/EXECUTIVE_OVERVIEW.md","docs/README.md","archive/README.md","docs/figures/transaction-boundaries.svg","docs/paper/outcome-commons-manuscript.md","docs/paper/outcome-commons-manuscript.pdf"):
         p=root/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");target=dest/x;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(p,target)
     for i in range(1,31):
         e=f"EXP-{i:03d}";shutil.copy2(root/"site"/(e+".html"),dest/(e+".html"))

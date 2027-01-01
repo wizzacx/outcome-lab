@@ -1,0 +1,1 @@
+Unscored initial current source test invocation: 36 passed, 2 failed because CLI sd-jwt-generate not installed. Installing exact current source into venv and adding venv bin to PATH produced 38 passed. Old release tag source-only test: 34 passed, 2 CLI-missing failures; no tag conformance claim.

@@ -1,0 +1,76 @@
+{
+  "arms": {
+    "full": {
+      "cases": 28,
+      "correct": 28,
+      "dispositions": {
+        "confirmed": 2,
+        "held": 2,
+        "invalid": 4,
+        "rejected": 20
+      },
+      "false_confirmations": 0,
+      "valid_business_claims": [
+        9,
+        9
+      ],
+      "valid_extraneous_claims": [
+        5,
+        5
+      ],
+      "valid_wire_bytes": [
+        1296,
+        1235
+      ]
+    },
+    "projected": {
+      "cases": 28,
+      "correct": 28,
+      "dispositions": {
+        "confirmed": 2,
+        "held": 2,
+        "invalid": 4,
+        "rejected": 20
+      },
+      "false_confirmations": 0,
+      "valid_business_claims": [
+        4,
+        4
+      ],
+      "valid_extraneous_claims": [
+        0,
+        0
+      ],
+      "valid_wire_bytes": [
+        1095,
+        1034
+      ]
+    },
+    "sd": {
+      "cases": 28,
+      "correct": 28,
+      "dispositions": {
+        "confirmed": 2,
+        "held": 2,
+        "invalid": 4,
+        "rejected": 20
+      },
+      "false_confirmations": 0,
+      "valid_business_claims": [
+        4,
+        4
+      ],
+      "valid_extraneous_claims": [
+        0,
+        0
+      ],
+      "valid_wire_bytes": [
+        1897,
+        1836
+      ]
+    }
+  },
+  "cases": 84,
+  "http_observations": 28,
+  "public_replays": 84
+}

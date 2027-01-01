@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "arm": "manual",
+      "http": 200,
+      "outcome": "confirmed",
+      "round": 1,
+      "tls": "TLSv1.3",
+      "variant": "C"
+    },
+    {
+      "arm": "manual",
+      "http": 200,
+      "outcome": "confirmed",
+      "round": 2,
+      "tls": "TLSv1.3",
+      "variant": "C"
+    },
+    {
+      "arm": "manual",
+      "http": 200,
+      "outcome": "confirmed",
+      "round": 3,
+      "tls": "TLSv1.3",
+      "variant": "C"
+    },
+    {
+      "arm": "compiled",
+      "http": 200,
+      "outcome": "confirmed",
+      "round": 1,
+      "tls": "TLSv1.3",
+      "variant": "D"
+    },
+    {
+      "arm": "compiled",
+      "http": 200,
+      "outcome": "confirmed",
+      "round": 2,
+      "tls": "TLSv1.3",
+      "variant": "D"
+    },
+    {
+      "arm": "compiled",
+      "http": 200,
+      "outcome": "confirmed",
+      "round": 3,
+      "tls": "TLSv1.3",
+      "variant": "D"
+    }
+  ],
+  "human_participants": 0,
+  "unscored": true
+}

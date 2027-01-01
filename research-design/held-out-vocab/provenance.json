@@ -1,0 +1,19 @@
+{
+  "base_commit": "512ab2f125ede44c9efc7f861486d0a37ec6fb9f",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "design_manifest": "research-design/held-out-vocab/design.sha256",
+  "in_toto_upstream": "https://github.com/in-toto/in-toto",
+  "jsonpointer_release": "3.2.0",
+  "jsonpointer_release_commit": "f1f238bf996310f28b938801c41edbe255418cf7",
+  "jsonpointer_upstream": "https://github.com/stefankoegl/python-json-pointer/tree/v3.2.0",
+  "jsonpointer_wheel_sha256": "3e25c9bcadf5ae20c3420922234eaba1ae36ab9bef64cd72454aeaceb0b29aad",
+  "local_frozen_design_commit": "cb05ba2c2a4bd13fc44151e49185e0abf8ddee73",
+  "memory": "10206448 kB",
+  "rfc6901": "https://www.rfc-editor.org/rfc/rfc6901.html",
+  "scope": "Two local 48-case runs; case controls selected before scoring. No independent operator or human timing.",
+  "scored_source_frozen_before_execution": true,
+  "status": "Local frozen source; no external publication or independent participants. The two run processes overlapped on one host.",
+  "ubl_archive_sha256": "5c90bbd9380cb9a3acf7aa357722c13fc61c1fff63cbf3f3b9649b91bef53f5d",
+  "ubl_release": "2.5",
+  "ubl_upstream": "https://docs.oasis-open.org/ubl/os-UBL-2.5/"
+}

@@ -1,0 +1,16 @@
+{
+  "architecture": "x86_64",
+  "base_commit": "512ab2f125ede44c9efc7f861486d0a37ec6fb9f",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "human_participants": 0,
+  "local_frozen_design_commit": "688fb23f91ae966b04aa3381f6c737b70d3dbd83",
+  "memory": "10206448 kB",
+  "no_model": true,
+  "platform": "Linux 6.18.64",
+  "python": "3.12.16",
+  "scope": "Local synthetic records only; separate HTTP process, one administrator. Both fresh runs overlap. Raw presentation tokens are synthetic disposable evidence, never real access tokens.",
+  "upstream_current_commit": "c5fda017d15e65a6c61a31e696bcdbdab2966b1e",
+  "upstream_current_test_count": 38,
+  "upstream_old_tag_commit": "9181a0a4514b7de2cc30a84d320b509e9fc5cb59",
+  "upstream_reference_not_full_conformance": true
+}

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="1100" viewBox="0 0 880 1100" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">Outcome Commons: credential status, transaction authority and evidence are distinct boundaries</title>
+  <desc id="figure-description">Proposed transaction path. An agent discovers a business service, negotiates an exact agreement, and checks routine credential status against a signed RFC 10100 list cached relative to its issuance. A valid cached status permits only continuation to separate transaction gates: live scoped authority, exact merchant commitment, and resource-local ordering. Failed gates deny or hold. A durable effect creates evidence that must be independently verified against the agreement; independent business administration and truthful external evidence are not established. In the local status-list experiments, per 128 valid checks, two list requests transferred 738 response-body bytes and no individual identifiers to the status endpoint, versus 128 direct requests, 47,212 bytes and 128 identifiers. Across 32 scenarios per arm, issuance-relative cache allowed two stale revoked statuses, versus zero direct. These are bounded local results, not proof of production safety or anonymity.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#32584b"/>
+    </marker>
+    <marker id="arrow-open" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#805d18"/>
+    </marker>
+    <style>
+      text{font-family:Arial,Helvetica,sans-serif;fill:#172823}
+      .kicker{font-size:15px;font-weight:700;letter-spacing:2px;fill:#195841}
+      .title{font-size:35px;font-weight:700;letter-spacing:-1px}
+      .subtitle{font-size:19px;fill:#425c50}
+      .heading{font-size:24px;font-weight:700}
+      .body{font-size:19px;fill:#294238}
+      .note{font-size:17px;fill:#425c50}
+      .micro{font-size:15px;font-weight:700;letter-spacing:.8px;fill:#195841}
+      .strong{font-size:20px;font-weight:700}
+      .warm{fill:#785512}
+      .flow{stroke:#32584b;stroke-width:2.5;fill:none;marker-end:url(#arrow)}
+      .openflow{stroke:#805d18;stroke-width:2.5;stroke-dasharray:7 5;fill:none;marker-end:url(#arrow-open)}
+      .box{fill:#fff;stroke:#cad7ce;stroke-width:1.5}
+      .cap{fill:#e8f1eb;stroke:#a7c1af;stroke-width:1.5}
+      .open{fill:#fffaf0;stroke:#a17d35;stroke-width:1.8;stroke-dasharray:7 5}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="880" height="1100" fill="#f7f8f6"/>
+  <text x="40" y="40" class="kicker">OUTCOME COMMONS · SCIENTIFIC MODEL</text>
+  <text x="40" y="82" class="title">From discovery to verifiable outcome</text>
+  <text x="40" y="112" class="subtitle">Proposed system boundary; components tested separately and locally.</text>
+
+  <!-- Stage 1 -->
+  <rect x="40" y="142" width="800" height="91" rx="10" class="box"/>
+  <text x="60" y="168" class="micro">01  DISCOVER + AGREE</text>
+  <text x="60" y="196" class="heading">Any agent ↔ business service</text>
+  <text x="60" y="218" class="note">Machine-readable capability • exact terms • agreed evidence predicate</text>
+  <path d="M 440 233 L 440 258" class="flow"/>
+
+  <!-- Routine status side and data -->
+  <rect x="40" y="265" width="800" height="226" rx="10" class="cap"/>
+  <text x="60" y="293" class="micro">02  ROUTINE CREDENTIAL STATUS  ·  ADOPTED DESIGN CHOICE</text>
+  <text x="60" y="325" class="heading">Signed RFC 10100 status list</text>
+  <text x="60" y="352" class="body">Verify credential, list binding, signature and expiry.</text>
+  <text x="60" y="378" class="body">Refresh at the earliest of:</text>
+  <text x="60" y="403" class="strong">issued + TTL, expiry, or issued + maximum age.</text>
+  <line x1="60" y1="419" x2="820" y2="419" stroke="#a7c1af" stroke-width="1.5"/>
+  <text x="60" y="444" class="strong">128 valid checks</text>
+  <text x="60" y="470" class="note">direct: 128 requests · cache: 2 requests</text>
+  <text x="472" y="444" class="strong warm">2 stale allows / 32 cases</text>
+  <text x="472" y="470" class="note">issuance cache; direct: 0 / 32</text>
+
+  <path d="M 440 491 L 440 527" class="flow"/>
+  <rect x="285" y="501" width="310" height="24" rx="4" fill="#f7f8f6"/>
+  <text x="440" y="519" class="note" text-anchor="middle">status valid ≠ permission to commit</text>
+
+  <!-- Effect gate -->
+  <rect x="40" y="535" width="800" height="267" rx="10" fill="#fff" stroke="#195841" stroke-width="2.2"/>
+  <text x="60" y="563" class="micro">03  TRANSACTION EFFECT GATE  ·  ALL THREE REQUIRED</text>
+  <rect x="60" y="580" width="760" height="53" rx="7" class="box"/>
+  <text x="78" y="602" class="strong">A. Live scoped authority</text>
+  <text x="78" y="623" class="note">Exact permission, scope, expiry and current revocation check</text>
+  <rect x="60" y="644" width="760" height="53" rx="7" class="box"/>
+  <text x="78" y="666" class="strong">B. Merchant commitment</text>
+  <text x="78" y="687" class="note">Accepted exact agreement must bind the intended operation</text>
+  <rect x="60" y="708" width="760" height="53" rx="7" class="box"/>
+  <text x="78" y="730" class="strong">C. Resource-local ordering</text>
+  <text x="78" y="751" class="note">Serialize effect and effective revocation; idempotent retries</text>
+  <text x="60" y="786" class="note warm">Invalid → deny; uncertain, unavailable or stale beyond deadline → hold.</text>
+  <path d="M 440 802 L 440 831" class="flow"/>
+  <text x="458" y="821" class="note">all pass</text>
+
+  <!-- Effect / verification -->
+  <rect x="40" y="839" width="800" height="73" rx="10" class="box"/>
+  <text x="60" y="865" class="micro">04  DURABLE EFFECT + EVIDENCE</text>
+  <text x="60" y="893" class="body">Execute agreed operation → signed receipt + artifact / observation</text>
+  <path d="M 440 912 L 440 944" class="openflow"/>
+
+  <rect x="40" y="951" width="800" height="92" rx="10" class="open"/>
+  <text x="60" y="978" class="micro warm">05  EXTERNAL VERIFICATION  ·  OPEN ACCEPTANCE GATE</text>
+  <text x="60" y="1006" class="heading">Independent verifier checks the agreement</text>
+  <text x="60" y="1028" class="note">Truthful external observations, separate administration and dispute handling</text>
+  <text x="40" y="1073" class="note">Solid: components exercised locally  ·  Dashed: independent acceptance unproved</text>
+  <text x="40" y="1093" class="note">Sources: EXP-036–047; authority-effect integration; token-status-list study.</text>
+</svg>

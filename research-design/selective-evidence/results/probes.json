@@ -1,0 +1,49 @@
+{
+  "expired_issuer": {
+    "bare_upstream_accepts": true,
+    "strict": "rejected"
+  },
+  "low_entropy": {
+    "guesses": 10000,
+    "salt_length_bytes": 16,
+    "salted_commitment": "FXIb5HVDEs1P3p0lo-4oD1ockl7ogEFAJGYxUm2CWeg",
+    "salted_fixed_guessed_salt_matches": [],
+    "unsalted_hash": "e4782cfc2b471cd4e24686f692188416d8a313cccb62679dc08c348447c2507b",
+    "unsalted_matches": [
+      "0427"
+    ]
+  },
+  "missing_binding": {
+    "bare_without_expected_context_accepts": true,
+    "strict": "rejected"
+  },
+  "one_issuance_two_presentations": {
+    "a_business_claims": [
+      "asset",
+      "end",
+      "start",
+      "state"
+    ],
+    "audiences_distinct": true,
+    "b_business_claims": [
+      "bin_code"
+    ],
+    "issuer_jws_equal": true,
+    "issuer_jws_sha256": "da7fd674f2a7914716f324bfd6c3a9fda7c2323a8eb2bd81d3a52115ac5918f2",
+    "projected_distinct_issuer_signatures": true
+  },
+  "same_nonce_replay": {
+    "bare_upstream_accepts": [
+      true,
+      true
+    ],
+    "strict": [
+      "confirmed",
+      "rejected"
+    ]
+  },
+  "unmatched_disclosure": {
+    "bare_upstream_accepts": true,
+    "strict": "rejected"
+  }
+}

@@ -874,6 +874,78 @@ SHA-256 of inspected file: `8f17fa9c56aacce62a2aa231b94bfce3e2f2e5644191353f542a
 
 **Limit:** Local self-signed trust anchors and explicit fingerprint pins, no real independently controlled PKI, full standards conformance or production hardening.
 
+### rfc6901-json-pointer · RFC 6901 JSON Pointer
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc6901.html) · RFC 6901; tested python-json-pointer v3.2.0 · Primary specification inspected; actual pinned implementation exercised in local matched extension bench · reviewed 2027-01-01
+
+**Location:** Section 4 evaluation and Section 7 error handling
+
+**Source claim (paraphrased):** A pointer identifies a JSON value; missing or invalid references are errors. Field extraction does not establish business meaning.
+
+**Research impact:** Reuse established field selection; direct mapping and the pointer-profile arm scored 48/48 each with shared semantic and validity gates.
+
+**Limit:** Two synthetic catalog shapes, known fixture mapping, no human integration effort or independent firms.
+
+### jsonpointer-reference-320 · python-json-pointer 3.2.0
+
+[Primary source](https://github.com/stefankoegl/python-json-pointer/tree/f1f238bf996310f28b938801c41edbe255418cf7) · f1f238bf996310f28b938801c41edbe255418cf7 · Pinned release tag verified; actual wheel installed and run in synthetic probe · reviewed 2027-01-01
+
+**Location:** resolve_pointer; wheel sha256 recorded in provenance
+
+**Source claim (paraphrased):** Implements RFC 6901 field resolution.
+
+**Research impact:** No proprietary mapping API needed for the tested field extraction.
+
+**Limit:** Not an ontology, no semantic mapping autonomy or integration effort measured.
+
+### rfc9901-sd-jwt · RFC 9901 Selective Disclosure for JSON Web Tokens
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc9901.html) · RFC 9901 · Official standard and actual pinned reference exercised in compact flat subset · reviewed 2027-01-01
+
+**Location:** Sections 4, 7 and security/privacy considerations
+
+**Source claim (paraphrased):** Salted disclosures allow a holder to reveal signed claims selectively. Application validity claims, issuer and key-binding checks must be enforced.
+
+**Research impact:** Use existing disclosure and capable issuer projection; all three tested arms matched disposition correctness, selective disclosure hides unnecessary fields.
+
+**Limit:** No full standards conformance or independent witness; signed false witness evidence remains false.
+
+### sd-jwt-python-current · Python SD-JWT reference implementation
+
+[Primary source](https://github.com/openwallet-foundation-labs/sd-jwt-python/tree/c5fda017d15e65a6c61a31e696bcdbdab2966b1e) · c5fda017d15e65a6c61a31e696bcdbdab2966b1e · Actual pinned source inspected, installed and 38 upstream tests passed; separate application and property probes · reviewed 2027-01-01
+
+**Location:** issuer.py, holder.py, verifier.py, test_e2e_testcases.py
+
+**Source claim (paraphrased):** Reference provides compact issuance/presentation, disclosure extraction and optional expected audience/nonce binding; issuer validity and application challenge state require extra checks.
+
+**Research impact:** Strict flat profile checked unmatched disclosures, times and nonce consumption before confirming agreed predicate.
+
+**Limit:** Reference version is not complete RFC conformance; findings bounded to tested source and synthetic local cases.
+
+### rfc10100-token-status-list · RFC 10100 Token Status List
+
+[Primary source](https://www.rfc-editor.org/rfc/rfc10100.html) · RFC 10100 December 2026 · Official specification inspected; actual published implementation exercised in bounded JWT subset · reviewed 2027-01-01
+
+**Location:** Sections 8.3, 12.1–12.5, 13.7
+
+**Source claim (paraphrased):** Signed compressed status lists allow relying parties to cache shared statuses; publication and refresh constrain freshness. URI/index can be correlatable.
+
+**Research impact:** Actual cache reduced 128 queries to 2; direct status detected revocation before list publication. Use established list mechanism where stale status acceptable.
+
+**Limit:** Synthetic same-host issuer and verifier, logical clock, no real anonymity or global revocation.
+
+### owf-token-status-list-release · OpenWallet Token Status List implementation
+
+[Primary source](https://github.com/openwallet-foundation-labs/identity-common-ts/tree/b60103dc983f01abd790f40b3035aad431553f1b/packages/token-status-list) · b60103dc983f01abd790f40b3035aad431553f1b; released npm 0.12.0 independently pinned · Upstream source inspected and released package installed with lock integrity; actual sign, HTTP fetch, verify and decompression exercised · reviewed 2027-01-01
+
+**Location:** status-list-jwt.ts, fetch-status-list.ts and README caching policy
+
+**Source claim (paraphrased):** Library supports signing/verifying/decompressing status list tokens. Application manages cache deadlines and trust.
+
+**Research impact:** No custom compressed status list format required for tested use case.
+
+**Limit:** Not complete RFC conformance; source HEAD and package not asserted byte-equivalent.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.

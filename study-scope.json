@@ -12,7 +12,10 @@
     "service-evidence": "Actual official UBL 2.5 XSD, separate HTTP witness and upstream in-toto 3.1; 96 paired revised cases, identical manual and compiled signed policy, no independent operators.",
     "authority-effect-integration": "Actual Hydra machine authority, separate merchant/resource/authority processes, local permit and outbox, two 52-case revised runs live vs bounded cached lease; no independent operators.",
     "durable-revocation-workflow": "Actual Temporal 1.11.0 dev server, SDK 1.38.0, compared with durable SQLite intent before first issuer call. 28/28 each across two local runs, 4/4 legacy unrecovered. Independent operator trial design; no external enrollment.",
-    "operator-handoff": "Actual mutual TLS 1.3, pinned role identities, UBL/in-toto CLI and public portable evidence; two fresh 40-case local rehearsals, no independent operators enrolled."
+    "operator-handoff": "Actual mutual TLS 1.3, pinned role identities, UBL/in-toto CLI and public portable evidence; two fresh 40-case local rehearsals, no independent operators enrolled.",
+    "held-out-vocab": "Actual RFC 6901 pointer implementation vs direct Python mapping, same real UBL/in-toto/mTLS evidence and parent-linked revisions. 48/48 each, 48 fresh public reappraisals, no human or independent firm. Operator task packet scaffolding separately smoke-tested.",
+    "selective-evidence": "Actual pinned SD-JWT reference vs full and projected JWS, three arms 56/56 each, 168 public reappraisals; 12/12 separate dishonest trusted-witness controls falsely confirmed. Synthetic records only.",
+    "token-status-list": "Actual @owf/token-status-list 0.12.0 signed list and HTTP APIs, direct online vs live list vs two TTL policies: 128 matrix and 1024 workload decisions, privacy/request tradeoff and stale allowed status distinguished; no actual transaction."
   },
   "dimensions": [
     {
@@ -46,12 +49,16 @@
         "exact-ingress",
         "governed-profile"
       ],
-      "supplements": [],
+      "supplements": [
+        "held-out-vocab"
+      ],
       "tests": [
         "research-design/EXP-043-v1/run.py",
         "research-design/EXP-044-v1/run.py",
         "research-design/EXP-045-v1/run.py",
-        "research-design/EXP-046-v1/run.py"
+        "research-design/EXP-046-v1/run.py",
+        "research-design/held-out-vocab/run.py",
+        "research-design/held-out-vocab/audit.py"
       ],
       "next": "Independent operators author vocabularies and approve mappings; nonlinear unit/currency conversions, changing policy and multi-domain contract compatibility."
     },
@@ -74,7 +81,8 @@
         "live-effect-boundary",
         "revocation-barrier",
         "authority-effect-integration",
-        "durable-revocation-workflow"
+        "durable-revocation-workflow",
+        "token-status-list"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
@@ -89,7 +97,9 @@
         "research-design/authority-effect-integration/run.py",
         "research-design/authority-effect-integration/audit.py",
         "research-design/durable-revocation-workflow/run.py",
-        "research-design/durable-revocation-workflow/audit.py"
+        "research-design/durable-revocation-workflow/audit.py",
+        "research-design/token-status-list/run.mjs",
+        "research-design/token-status-list/audit.mjs"
       ],
       "next": "Independent authority and merchant/resource operators agree cutoff; test authenticated endpoints, issuer-to-outbox crash interval and actual irreversible effects. Cached lease is not immediate revoke."
     },
@@ -109,7 +119,8 @@
         "EXP-040-v1",
         "live-effect-boundary",
         "revocation-barrier",
-        "authority-effect-integration"
+        "authority-effect-integration",
+        "held-out-vocab"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
@@ -122,7 +133,9 @@
         "research-design/revocation-barrier/run.py",
         "research-design/revocation-barrier/audit.py",
         "research-design/authority-effect-integration/run.py",
-        "research-design/authority-effect-integration/audit.py"
+        "research-design/authority-effect-integration/audit.py",
+        "research-design/held-out-vocab/run.py",
+        "research-design/held-out-vocab/audit.py"
       ],
       "next": "Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version."
     },
@@ -182,7 +195,9 @@
         "EXP-041-v1",
         "aep-fit-gap",
         "service-evidence",
-        "operator-handoff"
+        "operator-handoff",
+        "held-out-vocab",
+        "selective-evidence"
       ],
       "tests": [
         "research-design/EXP-039-v1/run.py",
@@ -193,7 +208,11 @@
         "research-design/service-evidence/run.py",
         "research-design/service-evidence/audit.py",
         "research-design/operator-handoff/run.py",
-        "research-design/operator-handoff/audit.py"
+        "research-design/operator-handoff/audit.py",
+        "research-design/held-out-vocab/run.py",
+        "research-design/held-out-vocab/audit.py",
+        "research-design/selective-evidence/run.py",
+        "research-design/selective-evidence/postscore.py"
       ],
       "next": "Independent businesses supply actual digital and physical evidence, compare strong existing stack and forthcoming AEP service format; local token transfer is not physical pickup."
     },
@@ -232,7 +251,9 @@
         "EXP-041-v1",
         "aep-fit-gap",
         "service-evidence",
-        "operator-handoff"
+        "operator-handoff",
+        "held-out-vocab",
+        "selective-evidence"
       ],
       "tests": [
         "research-design/EXP-044-v1/run.py",
@@ -242,9 +263,13 @@
         "research-design/service-evidence/run.py",
         "research-design/service-evidence/audit.py",
         "research-design/operator-handoff/run.py",
-        "research-design/operator-handoff/audit.py"
+        "research-design/operator-handoff/audit.py",
+        "research-design/held-out-vocab/run.py",
+        "research-design/held-out-vocab/audit.py",
+        "research-design/selective-evidence/run.py",
+        "research-design/selective-evidence/postscore.py"
       ],
-      "next": "Measure consenting independent operators\u2019 human integration and revision time, errors and assists. Local policy equality does not quantify adoption effort."
+      "next": "Measure actual consenting independent operators’ active and elapsed integration/revision work with role-separated C/D task packets, same evidence gate, counterbalanced arms, errors and assists. No local correctness gap."
     },
     {
       "id": "administration",
@@ -257,14 +282,17 @@
       "supplements": [
         "EXP-041-v1",
         "durable-revocation-workflow",
-        "operator-handoff"
+        "operator-handoff",
+        "held-out-vocab"
       ],
       "tests": [
         "research-design/EXP-044-v1/OPERATOR-TRIAL.md",
         "research-design/durable-revocation-workflow/run.py",
         "research-design/durable-revocation-workflow/audit.py",
         "research-design/operator-handoff/run.py",
-        "research-design/operator-handoff/audit.py"
+        "research-design/operator-handoff/audit.py",
+        "research-design/held-out-vocab/run.py",
+        "research-design/held-out-vocab/audit.py"
       ],
       "next": "Consenting independent operators run the self-serve handoff on separately controlled machines, authenticate public fingerprints independently, then exchange actual service evidence."
     },
@@ -300,7 +328,9 @@
       "supplements": [
         "EXP-041-v1",
         "aep-fit-gap",
-        "operator-handoff"
+        "operator-handoff",
+        "selective-evidence",
+        "token-status-list"
       ],
       "tests": [
         "tools/author.py",
@@ -310,9 +340,13 @@
         "research-design/aep-fit-gap/run.py",
         "research-design/aep-fit-gap/fit.py",
         "research-design/operator-handoff/run.py",
-        "research-design/operator-handoff/audit.py"
+        "research-design/operator-handoff/audit.py",
+        "research-design/selective-evidence/run.py",
+        "research-design/selective-evidence/postscore.py",
+        "research-design/token-status-list/run.mjs",
+        "research-design/token-status-list/audit.mjs"
       ],
-      "next": "Test minimum evidence disclosure and independently authenticated role evidence; current public synthetic package contains full contract and artifact, not private business data."
+      "next": "Independent observation and shared trust policy; status/revocation and durable nonce lifecycle, and existing proofs for necessary hidden predicates. Projection and SD-JWT both minimize tested plaintext; neither ensures witness truth."
     },
     {
       "id": "scalability",
@@ -325,11 +359,14 @@
         "semantic-reservation"
       ],
       "supplements": [
-        "EXP-040-v1"
+        "EXP-040-v1",
+        "token-status-list"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
-        "research-design/EXP-043-v1/run.py"
+        "research-design/EXP-043-v1/run.py",
+        "research-design/token-status-list/run.mjs",
+        "research-design/token-status-list/audit.mjs"
       ],
       "next": "Measured throughput and p50/p95/p99, CPU/memory/storage, contention, multi-host partitions and resource constraints; avoid population inference from synthetic grid."
     }

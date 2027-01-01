@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 161,
+    "exact_url_spellings": 172,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 69,
+    "reviewed_ledger_entries": 75,
     "studies": 47,
-    "unique_references": 161,
+    "unique_references": 172,
     "versioned_experiment_records": 15
   },
   "historical_source_records": [
@@ -2954,6 +2954,13 @@
         {
           "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
           "experiment": null,
+          "location": "line 62",
+          "path": "research-design/held-out-vocab/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+          "experiment": null,
           "location": "line 15",
           "path": "research-design/operator-handoff/QUICKSTART.md",
           "role": "candidate / design reference"
@@ -4598,6 +4605,35 @@
     },
     {
       "experiments": [],
+      "id": "REF-affd8f8863d2",
+      "key": "https://docs.oasis-open.org/ubl/os-UBL-2.5",
+      "kind": "documentation / guidance",
+      "labels": [
+        "UBL 2.5"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/",
+          "experiment": null,
+          "label": "UBL 2.5",
+          "location": "line 15",
+          "path": "research-design/held-out-vocab/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "UBL 2.5",
+      "urls": [
+        "https://docs.oasis-open.org/ubl/os-UBL-2.5/"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-a917cb13fb8d",
       "key": "https://ucp.dev/specification/order",
       "kind": "documentation / guidance",
@@ -5086,6 +5122,35 @@
       "title": "98b3a9d…/plugin/skills/impeccable/SKILL.md",
       "urls": [
         "https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-74bb27863e63",
+      "key": "https://github.com/openwallet-foundation-labs/identity-common-ts/tree/main/packages/token-status-list",
+      "kind": "repository / source",
+      "labels": [
+        "@owf/token-status-list 0.12.0"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/openwallet-foundation-labs/identity-common-ts/tree/main/packages/token-status-list",
+          "experiment": null,
+          "label": "@owf/token-status-list 0.12.0",
+          "location": "line 6",
+          "path": "research-design/token-status-list/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "@owf/token-status-list 0.12.0",
+      "urls": [
+        "https://github.com/openwallet-foundation-labs/identity-common-ts/tree/main/packages/token-status-list"
       ]
     },
     {
@@ -5785,6 +5850,32 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-9f56dacaba16",
+      "key": "https://github.com/openwallet-foundation-labs/sd-jwt-python.git@c5fda017d15e65a6c61a31e696bcdbdab2966b1e",
+      "kind": "repository / source",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/openwallet-foundation-labs/sd-jwt-python.git@c5fda017d15e65a6c61a31e696bcdbdab2966b1e",
+          "experiment": null,
+          "location": "line 5",
+          "path": "research-design/selective-evidence/requirements.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://github.com/openwallet-foundation-labs/sd-jwt-python.git@c5fda017d15e65a6c61a31e696bcdbdab2966b1e",
+      "urls": [
+        "https://github.com/openwallet-foundation-labs/sd-jwt-python.git@c5fda017d15e65a6c61a31e696bcdbdab2966b1e"
+      ]
+    },
+    {
       "experiments": [
         "EXP-047-v1"
       ],
@@ -5878,6 +5969,35 @@
       "title": "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz",
       "urls": [
         "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-8532550fdca7",
+      "key": "https://github.com/in-toto/in-toto",
+      "kind": "repository / source",
+      "labels": [
+        "in-toto"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/in-toto/in-toto",
+          "experiment": null,
+          "label": "in-toto",
+          "location": "line 15",
+          "path": "research-design/held-out-vocab/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "in-toto",
+      "urls": [
+        "https://github.com/in-toto/in-toto"
       ]
     },
     {
@@ -6684,6 +6804,49 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-9252f468daf2",
+      "key": "https://github.com/openwallet-foundation-labs/identity-common-ts/tree/b60103dc983f01abd790f40b3035aad431553f1b/packages/token-status-list",
+      "kind": "repository / source",
+      "labels": [
+        "OpenWallet Token Status List implementation"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Not complete RFC conformance; source HEAD and package not asserted byte-equivalent.",
+          "bytes": null,
+          "claim": "Library supports signing/verifying/decompressing status list tokens. Application manages cache deadlines and trust.",
+          "depth": "Upstream source inspected and released package installed with lock integrity; actual sign, HTTP fetch, verify and decompression exercised",
+          "id": "owf-token-status-list-release",
+          "impact": "No custom compressed status list format required for tested use case.",
+          "locator": "status-list-jwt.ts, fetch-status-list.ts and README caching policy",
+          "reviewed": "2027-01-01",
+          "revision": "b60103dc983f01abd790f40b3035aad431553f1b; released npm 0.12.0 independently pinned",
+          "sha256": null,
+          "title": "OpenWallet Token Status List implementation"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/openwallet-foundation-labs/identity-common-ts/tree/b60103dc983f01abd790f40b3035aad431553f1b/packages/token-status-list",
+          "experiment": null,
+          "label": "OpenWallet Token Status List implementation",
+          "location": "/sources/74",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "OpenWallet Token Status List implementation",
+      "urls": [
+        "https://github.com/openwallet-foundation-labs/identity-common-ts/tree/b60103dc983f01abd790f40b3035aad431553f1b/packages/token-status-list"
+      ]
+    },
+    {
       "experiments": [
         "EXP-047-v1"
       ],
@@ -6883,6 +7046,59 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-8905b6b9a1f6",
+      "key": "https://github.com/openwallet-foundation-labs/sd-jwt-python/tree/c5fda017d15e65a6c61a31e696bcdbdab2966b1e",
+      "kind": "repository / source",
+      "labels": [
+        "Python SD-JWT reference implementation",
+        "pinned Python reference implementation"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Reference version is not complete RFC conformance; findings bounded to tested source and synthetic local cases.",
+          "bytes": null,
+          "claim": "Reference provides compact issuance/presentation, disclosure extraction and optional expected audience/nonce binding; issuer validity and application challenge state require extra checks.",
+          "depth": "Actual pinned source inspected, installed and 38 upstream tests passed; separate application and property probes",
+          "id": "sd-jwt-python-current",
+          "impact": "Strict flat profile checked unmatched disclosures, times and nonce consumption before confirming agreed predicate.",
+          "locator": "issuer.py, holder.py, verifier.py, test_e2e_testcases.py",
+          "reviewed": "2027-01-01",
+          "revision": "c5fda017d15e65a6c61a31e696bcdbdab2966b1e",
+          "sha256": null,
+          "title": "Python SD-JWT reference implementation"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/openwallet-foundation-labs/sd-jwt-python/tree/c5fda017d15e65a6c61a31e696bcdbdab2966b1e",
+          "experiment": null,
+          "label": "Python SD-JWT reference implementation",
+          "location": "/sources/72",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/openwallet-foundation-labs/sd-jwt-python/tree/c5fda017d15e65a6c61a31e696bcdbdab2966b1e",
+          "experiment": null,
+          "label": "pinned Python reference implementation",
+          "location": "line 9",
+          "path": "research-design/selective-evidence/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "Python SD-JWT reference implementation",
+      "urls": [
+        "https://github.com/openwallet-foundation-labs/sd-jwt-python/tree/c5fda017d15e65a6c61a31e696bcdbdab2966b1e"
+      ]
+    },
+    {
       "experiments": [
         "EXP-046-v1"
       ],
@@ -6943,6 +7159,78 @@
       "title": "Python TUF reference implementation",
       "urls": [
         "https://github.com/theupdateframework/python-tuf"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-4a48152c96e3",
+      "key": "https://github.com/stefankoegl/python-json-pointer/tree/f1f238bf996310f28b938801c41edbe255418cf7",
+      "kind": "repository / source",
+      "labels": [
+        "python-json-pointer 3.2.0"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Not an ontology, no semantic mapping autonomy or integration effort measured.",
+          "bytes": null,
+          "claim": "Implements RFC 6901 field resolution.",
+          "depth": "Pinned release tag verified; actual wheel installed and run in synthetic probe",
+          "id": "jsonpointer-reference-320",
+          "impact": "No proprietary mapping API needed for the tested field extraction.",
+          "locator": "resolve_pointer; wheel sha256 recorded in provenance",
+          "reviewed": "2027-01-01",
+          "revision": "f1f238bf996310f28b938801c41edbe255418cf7",
+          "sha256": null,
+          "title": "python-json-pointer 3.2.0"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/stefankoegl/python-json-pointer/tree/f1f238bf996310f28b938801c41edbe255418cf7",
+          "experiment": null,
+          "label": "python-json-pointer 3.2.0",
+          "location": "/sources/70",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "reviewed ledger source"
+      ],
+      "title": "python-json-pointer 3.2.0",
+      "urls": [
+        "https://github.com/stefankoegl/python-json-pointer/tree/f1f238bf996310f28b938801c41edbe255418cf7"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-c3a8ce5ae32b",
+      "key": "https://github.com/stefankoegl/python-json-pointer/tree/v3.2.0",
+      "kind": "repository / source",
+      "labels": [
+        "python-json-pointer v3.2.0 source"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/stefankoegl/python-json-pointer/tree/v3.2.0",
+          "experiment": null,
+          "label": "python-json-pointer v3.2.0 source",
+          "location": "line 15",
+          "path": "research-design/held-out-vocab/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "python-json-pointer v3.2.0 source",
+      "urls": [
+        "https://github.com/stefankoegl/python-json-pointer/tree/v3.2.0"
       ]
     },
     {
@@ -8415,7 +8703,8 @@
       "key": "https://www.rfc-editor.org/rfc/rfc8725.html",
       "kind": "standard / recommendation",
       "labels": [
-        "JWT Best Current Practices"
+        "JWT Best Current Practices",
+        "RFC 8725"
       ],
       "ledger_records": [
         {
@@ -8459,10 +8748,19 @@
           "location": "/sources/22",
           "path": "knowledge/ledger.json",
           "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc8725.html",
+          "experiment": null,
+          "label": "RFC 8725",
+          "location": "line 9",
+          "path": "research-design/selective-evidence/README.md",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "ledger-reviewed (see depth and boundary)",
       "roles": [
+        "candidate / design reference",
         "reviewed ledger source",
         "versioned experiment citation"
       ],
@@ -9382,6 +9680,112 @@
     },
     {
       "experiments": [],
+      "id": "REF-e333beb46d03",
+      "key": "https://www.rfc-editor.org/rfc/rfc10100.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "RFC 10100",
+        "RFC 10100 Token Status List"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Synthetic same-host issuer and verifier, logical clock, no real anonymity or global revocation.",
+          "bytes": null,
+          "claim": "Signed compressed status lists allow relying parties to cache shared statuses; publication and refresh constrain freshness. URI/index can be correlatable.",
+          "depth": "Official specification inspected; actual published implementation exercised in bounded JWT subset",
+          "id": "rfc10100-token-status-list",
+          "impact": "Actual cache reduced 128 queries to 2; direct status detected revocation before list publication. Use established list mechanism where stale status acceptable.",
+          "locator": "Sections 8.3, 12.1–12.5, 13.7",
+          "reviewed": "2027-01-01",
+          "revision": "RFC 10100 December 2026",
+          "sha256": null,
+          "title": "RFC 10100 Token Status List"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc10100.html",
+          "experiment": null,
+          "label": "RFC 10100 Token Status List",
+          "location": "/sources/73",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc10100.html",
+          "experiment": null,
+          "label": "RFC 10100",
+          "location": "line 6",
+          "path": "research-design/token-status-list/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "RFC 10100 Token Status List",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc10100.html"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-2b974a1dfec5",
+      "key": "https://www.rfc-editor.org/rfc/rfc6901.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "RFC 6901",
+        "RFC 6901 JSON Pointer"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Two synthetic catalog shapes, known fixture mapping, no human integration effort or independent firms.",
+          "bytes": null,
+          "claim": "A pointer identifies a JSON value; missing or invalid references are errors. Field extraction does not establish business meaning.",
+          "depth": "Primary specification inspected; actual pinned implementation exercised in local matched extension bench",
+          "id": "rfc6901-json-pointer",
+          "impact": "Reuse established field selection; direct mapping and the pointer-profile arm scored 48/48 each with shared semantic and validity gates.",
+          "locator": "Section 4 evaluation and Section 7 error handling",
+          "reviewed": "2027-01-01",
+          "revision": "RFC 6901; tested python-json-pointer v3.2.0",
+          "sha256": null,
+          "title": "RFC 6901 JSON Pointer"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc6901.html",
+          "experiment": null,
+          "label": "RFC 6901 JSON Pointer",
+          "location": "/sources/69",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc6901.html",
+          "experiment": null,
+          "label": "RFC 6901",
+          "location": "line 15",
+          "path": "research-design/held-out-vocab/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "RFC 6901 JSON Pointer",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc6901.html"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-7a7c631cbaf5",
       "key": "https://www.rfc-editor.org/rfc/rfc7662.html#section-4",
       "kind": "standard / recommendation",
@@ -9513,6 +9917,59 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-7ddc8bb936f4",
+      "key": "https://www.rfc-editor.org/rfc/rfc9901.html",
+      "kind": "standard / recommendation",
+      "labels": [
+        "RFC 9901",
+        "RFC 9901 Selective Disclosure for JSON Web Tokens"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No full standards conformance or independent witness; signed false witness evidence remains false.",
+          "bytes": null,
+          "claim": "Salted disclosures allow a holder to reveal signed claims selectively. Application validity claims, issuer and key-binding checks must be enforced.",
+          "depth": "Official standard and actual pinned reference exercised in compact flat subset",
+          "id": "rfc9901-sd-jwt",
+          "impact": "Use existing disclosure and capable issuer projection; all three tested arms matched disposition correctness, selective disclosure hides unnecessary fields.",
+          "locator": "Sections 4, 7 and security/privacy considerations",
+          "reviewed": "2027-01-01",
+          "revision": "RFC 9901",
+          "sha256": null,
+          "title": "RFC 9901 Selective Disclosure for JSON Web Tokens"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc9901.html",
+          "experiment": null,
+          "label": "RFC 9901 Selective Disclosure for JSON Web Tokens",
+          "location": "/sources/71",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc9901.html",
+          "experiment": null,
+          "label": "RFC 9901",
+          "location": "line 9",
+          "path": "research-design/selective-evidence/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "RFC 9901 Selective Disclosure for JSON Web Tokens",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc9901.html"
+      ]
+    },
+    {
       "experiments": [
         "EXP-043-v1"
       ],
@@ -9631,6 +10088,7 @@
       "kind": "standard / recommendation",
       "labels": [
         "RFC 9846",
+        "TLS 1.3",
         "TLS 1.3 mutual authentication"
       ],
       "ledger_records": [
@@ -9657,6 +10115,14 @@
           "location": "/sources/68",
           "path": "knowledge/ledger.json",
           "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/info/rfc9846/",
+          "experiment": null,
+          "label": "TLS 1.3",
+          "location": "line 15",
+          "path": "research-design/held-out-vocab/README.md",
+          "role": "candidate / design reference"
         },
         {
           "cited_url": "https://www.rfc-editor.org/info/rfc9846/",
