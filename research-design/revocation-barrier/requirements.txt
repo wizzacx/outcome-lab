@@ -1,0 +1,5 @@
+cryptography==50.0.0
+rfc8785==0.1.4
+psycopg==3.3.11
+psycopg-binary==3.3.11
+pgserver==0.1.4

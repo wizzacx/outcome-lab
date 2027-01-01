@@ -1,0 +1,37 @@
+[
+  {
+    "arm": "accepted",
+    "operation": "accept",
+    "n": 21,
+    "median_ms": 3.867,
+    "max_ms": 6.83
+  },
+  {
+    "arm": "accepted",
+    "operation": "delivery",
+    "n": 18,
+    "median_ms": 14.521,
+    "max_ms": 35.983
+  },
+  {
+    "arm": "accepted",
+    "operation": "reconcile",
+    "n": 9,
+    "median_ms": 19.25,
+    "max_ms": 48.965
+  },
+  {
+    "arm": "confirmed",
+    "operation": "confirmation",
+    "n": 18,
+    "median_ms": 14.505,
+    "max_ms": 31.46
+  },
+  {
+    "arm": "confirmed",
+    "operation": "reconcile",
+    "n": 9,
+    "median_ms": 19.178,
+    "max_ms": 35.54
+  }
+]

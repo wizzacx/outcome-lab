@@ -1,0 +1,1 @@
+Initial unscored bootstrap failed at PostgreSQL DDL: "grant" is a reserved SQL keyword. No test transaction or scored effect executed. Retain initial source and design checksum. Correct only the column name to grant_digest before first scored execution.

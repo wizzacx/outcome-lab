@@ -7,7 +7,8 @@
     "EXP-041-v1": "Actual standards fit-gap probes of RAR, ODRL, UBL and SCITT; operator trial kit, preliminary.",
     "agency-pilot": "Historical local model agency development kit, not an independent business trial.",
     "aep-fit-gap": "Actual pinned AEP v1.0.3 published vector checks, paired cryptographic/consistency probe, and retrospective reservation-format fit audit; no full AEP conformance.",
-    "live-effect-boundary": "Two actual local Hydra/PostgreSQL runs with exact signed grant and merchant commitment; live check avoids pre-check revoked effects but not the after-check/before-write race."
+    "live-effect-boundary": "Two actual local Hydra/PostgreSQL runs with exact signed grant and merchant commitment; live check avoids pre-check revoked effects but not the after-check/before-write race.",
+    "revocation-barrier": "Actual separated authority SQLite outbox and PostgreSQL permit transaction, signed resource confirmation, interrupted HTTP and authority restart. 120 local measured cases."
   },
   "dimensions": [
     {
@@ -66,7 +67,8 @@
       ],
       "supplements": [
         "EXP-041-v1",
-        "live-effect-boundary"
+        "live-effect-boundary",
+        "revocation-barrier"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
@@ -75,9 +77,11 @@
         "research-design/EXP-046-v1/run.py",
         "research-design/EXP-047-v1/run.py",
         "research-design/live-effect-boundary/run.py",
-        "research-design/live-effect-boundary/audit.py"
+        "research-design/live-effect-boundary/audit.py",
+        "research-design/revocation-barrier/run.py",
+        "research-design/revocation-barrier/audit.py"
       ],
-      "next": "Specify revocation/effect order and compare established transactional lease/consumption, fencing or revocation barrier at resource; actual partitions and independently operated authorities. Live check alone leaves a demonstrated check-to-write race."
+      "next": "Integrate actual external live authority and exact merchant commitment with resource-local atomic permit transitions; compare distributed lease/fencing under partition and independent custody. Specify accepted, pending, effective and already consumed, no cutoff from a remote OAuth revocation alone."
     },
     {
       "id": "commitment-integrity",
@@ -93,7 +97,8 @@
       ],
       "supplements": [
         "EXP-040-v1",
-        "live-effect-boundary"
+        "live-effect-boundary",
+        "revocation-barrier"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
@@ -102,7 +107,9 @@
         "research-design/EXP-046-v1/run.py",
         "research-design/EXP-047-v1/run.py",
         "research-design/live-effect-boundary/run.py",
-        "research-design/live-effect-boundary/audit.py"
+        "research-design/live-effect-boundary/audit.py",
+        "research-design/revocation-barrier/run.py",
+        "research-design/revocation-barrier/audit.py"
       ],
       "next": "Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version."
     },
@@ -121,7 +128,8 @@
       ],
       "supplements": [
         "EXP-040-v1",
-        "live-effect-boundary"
+        "live-effect-boundary",
+        "revocation-barrier"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
@@ -132,7 +140,9 @@
         "tools/cancellation_expiry_regression.py",
         "research-design/EXP-047-v1/run.py",
         "research-design/live-effect-boundary/run.py",
-        "research-design/live-effect-boundary/audit.py"
+        "research-design/live-effect-boundary/audit.py",
+        "research-design/revocation-barrier/run.py",
+        "research-design/revocation-barrier/audit.py"
       ],
       "next": "Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load."
     },

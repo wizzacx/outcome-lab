@@ -155,6 +155,13 @@ jobs:
           "$RUNNER_TEMP/outcome-047/bin/python" research-design/live-effect-boundary/audit.py research-design/live-effect-boundary/results-repeat
           cmp "$RUNNER_TEMP/live-effect-results/metrics.json" research-design/live-effect-boundary/results-repeat/metrics.json
           python tools/live_effect_update.py --check
+      - name: Re-run actual atomic permit and revocation acknowledgement comparison
+        run: |
+          (cd research-design/revocation-barrier && sha256sum -c design.sha256 && sha256sum -c audit-source.sha256 && sha256sum -c artifacts.sha256)
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/revocation-barrier/run.py "$RUNNER_TEMP/revocation-barrier-results"
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/revocation-barrier/audit.py "$RUNNER_TEMP/revocation-barrier-results"
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/revocation-barrier/compare.py research-design/revocation-barrier/results "$RUNNER_TEMP/revocation-barrier-results"
+          python tools/revocation_barrier_update.py --check
       - name: Verify the design and research publication loop
         run: |
           python tools/research_portal.py --check

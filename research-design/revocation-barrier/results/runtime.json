@@ -1,0 +1,16 @@
+{
+  "keys": {
+    "authority": "cf33e318066f9d30c36f6364746993898ac147db5d11afa707cd0ad5e09bbbdc",
+    "merchant": "4e3e14f955bbb3dd14b0f04f500b6bc8b26fd64cb03dc591e3780271f3be71e2",
+    "resource": "779c140a62aa4fa1694f098099139beb767ca72164a629395b637901ee742b34"
+  },
+  "packages": {
+    "cryptography": "50.0.0",
+    "pgserver": "0.1.4",
+    "psycopg": "3.3.11",
+    "rfc8785": "0.1.4"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "postgres": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]"
+}

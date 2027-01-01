@@ -5,7 +5,7 @@
     "label": "The gap is not established",
     "detail": "AEP already covers signed lifecycle evidence; existing standards match our strongest tested mechanisms. Its retail format does not represent onsite service fulfillment. AEP documents that limitation. Independent business adoption, lower integration effort and physical fulfillment remain unproved."
   },
-  "latest_update": "update-live-effect-2027-01-01.html",
+  "latest_update": "update-revocation-barrier-2027-01-01.html",
   "stages": [
     {
       "title": "Discover",
@@ -15,7 +15,7 @@
     {
       "title": "Authorize",
       "status": "bounded-local",
-      "detail": "Signed exact scope and budget enforced locally; live OAuth introspection blocks revocation before check, but a remote revocation after check can still precede durable resource write."
+      "detail": "Exact signed grants and resource-local atomic consumption/revocation ordering work locally. Remote effective acknowledgement can be unavailable during interruption; OAuth-to-resource atomics and independent authority remain open."
     },
     {
       "title": "Commit",
@@ -213,7 +213,7 @@
       "id": "authority",
       "title": "An AI cannot exceed its delegated authority",
       "status": "bounded-local",
-      "summary": "Live OAuth checks block revoked grants before and during resource-lock wait, but in two reproduced runs four live-arm grants revoked after check still created durable effects.",
+      "summary": "Live introspection alone left a race. Two actual local transactional gate runs demonstrate zero effect after effective revocation, but requests accepted before confirmation can still precede a permitted effect.",
       "evidence": [
         "EXP-037",
         "EXP-038",
@@ -221,7 +221,7 @@
         "EXP-046",
         "EXP-047"
       ],
-      "next": "Require defined revocation/effect ordering; test existing transaction or fencing mechanisms, failure and partition semantics."
+      "next": "Integrate actual issuer and exact contract authority; test lease/fencing and independent operator partition semantics without implying an OAuth revocation atomically changes resource state."
     },
     {
       "id": "commitment-integrity",
@@ -334,9 +334,9 @@
   "priorities": [
     {
       "rank": 1,
-      "title": "Order revocation and durable execution",
-      "reason": "Actual Hydra plus PostgreSQL experiment reproduced a post-introspection revocation preceding a durable booking; remote authorization and resource write are not atomic.",
-      "acceptance": "Benchmark agreed linearization point, resource-local atomic consumption or revocation barrier against existing systems; test independent authority, outage, replay and partitions.",
+      "title": "Integrate explicit authority ordering",
+      "reason": "Existing local database transactions order consumption and revocation; acknowledgement alone cannot enforce a cutoff at an independent remote issuer.",
+      "acceptance": "Bind real issuer, exact merchant commitment and the resource transaction; compare existing lease/coordination approaches and quantify failures, unavailable authority and recovery.",
       "href": "study-scope.html#authority"
     },
     {

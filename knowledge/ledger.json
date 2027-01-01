@@ -906,6 +906,20 @@
       "claim": "Editors confirm the mandatory shipment fields cannot truthfully express certain non-parcel services. Service fulfillment proposal deferred to v1.0.4.",
       "impact": "Treat this as a known release-specific gap, compare the forthcoming service artifact and strong existing baselines.",
       "boundary": "No deployment, external operator, or implementation of proposed schema examined."
+    },
+    {
+      "id": "transactional-outbox",
+      "revision": "accessed 2027-01-01",
+      "url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+      "sha256": null,
+      "bytes": null,
+      "title": "Transactional outbox pattern \u2014 AWS Prescriptive Guidance",
+      "reviewed": "2027-01-01",
+      "depth": "primary design documentation inspected",
+      "locator": "Intent; motivation; issues and considerations",
+      "claim": "Persisting intent before delivering an event addresses the dual-write boundary; replay and idempotence must be handled by the consumer. It does not make remote effects part of the local database transaction.",
+      "impact": "Compare resource-effective confirmation with ordinary durable request acceptance while both use the same outbox and local transaction.",
+      "boundary": "Minimal local implementation of the pattern tested, not a deployed AWS product. No independent operator or throughput claim."
     }
   ],
   "hypotheses": [

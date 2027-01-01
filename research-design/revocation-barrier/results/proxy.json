@@ -1,0 +1,1190 @@
+[
+  {
+    "end_ns": 1407581238758,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "6b677b8a91af17000ee6d829af78cbe1471c8208073e7b4de5fcd809af0f9a57",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 1,
+          "tx": "1-revoke-first-accepted"
+        },
+        "signature": "fc152f0a9e1b57557c51c323a85569c71371b731d29c2f62c9ff2771942f5e80957d5eb2cf1e1c3529d5672bd05acd56d22f4066e0a3ab3c078c8ae3a44c940a"
+      },
+      "end_ns": 1407581229705,
+      "start_ns": 1407570271523,
+      "status": 200
+    },
+    "start_ns": 1407570268539,
+    "tx": "1-revoke-first-accepted"
+  },
+  {
+    "end_ns": 1407651145088,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "74ad992f24101a5e5a53c2252abc16c1962df6acf249f16ee12072a779713ca0",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 2,
+          "tx": "1-revoke-first-confirmed"
+        },
+        "signature": "bdfaccd4af8d5aa40cf105e13a72dff90d3adfab579132f3b4b9c5dbb1d0871b18f290ecd587c78e7207da86653f8aa6b36a4d18cd58ecfa852c505397d3490a"
+      },
+      "end_ns": 1407651128182,
+      "start_ns": 1407632241923,
+      "status": 200
+    },
+    "start_ns": 1407632238888,
+    "tx": "1-revoke-first-confirmed"
+  },
+  {
+    "end_ns": 1407756436475,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "3337294edf5020396927116ce010fcad4515098301420790ac54db6abbfd1a36",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-consume-first-accepted"
+        },
+        "signature": "65954859fb6394a14d47f6891b42568a7efe37a0931a0c68850ad586d7cdb198b51cff81a3ca5a76a9089aae7493bc8ecf4f593779d3598258777da1caf3a802"
+      },
+      "end_ns": 1407756429394,
+      "start_ns": 1407746417916,
+      "status": 200
+    },
+    "start_ns": 1407746415503,
+    "tx": "1-consume-first-accepted"
+  },
+  {
+    "end_ns": 1407817352586,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "d2e93ce9b5651c13a4e3de89d05a877aba667b5d9e7905ea9bd416892f9067d5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-consume-first-confirmed"
+        },
+        "signature": "ae877a6119992e632e60c631349a17c685099d3d211ce7e1687d2fda02ee921d3cd271f9b6d5cdc0938dd4b4eceacf4cd0cbdc91ee2b32584ff28da8e6173205"
+      },
+      "end_ns": 1407817344354,
+      "start_ns": 1407805000780,
+      "status": 200
+    },
+    "start_ns": 1407804995903,
+    "tx": "1-consume-first-confirmed"
+  },
+  {
+    "end_ns": 1407854277342,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1407854276120,
+    "tx": "1-partition-before-accepted"
+  },
+  {
+    "end_ns": 1407880039049,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "7d11d705c3ff61352a51a46a68d0a5c7720cfbb22d1fa2df0dd51a9a8e2d4af6",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-partition-before-accepted"
+        },
+        "signature": "19b0b79bcecd68093e0533c82c55a23d02d3f12d28dc2ad2dcec82da66df847457bdf69ba3e0b18f483c7963bab9db534d198b97000c5382dfc2d536172aeb0a"
+      },
+      "end_ns": 1407879995163,
+      "start_ns": 1407873170205,
+      "status": 200
+    },
+    "start_ns": 1407873168182,
+    "tx": "1-partition-before-accepted"
+  },
+  {
+    "end_ns": 1407925597949,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1407925596747,
+    "tx": "1-partition-before-confirmed"
+  },
+  {
+    "end_ns": 1407955554857,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "8802f1448abde3734de542eb0f3b4651a92fab70f0f49a53e238692d71e2eaa8",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-partition-before-confirmed"
+        },
+        "signature": "523eb8b41806c3b9c1c1512a8dc29b8b0da591101ef9b9288c992074796dcaf60024e4fbc640d5ab8758d6ebc577e334475936724fb0b594d93040a60f30c702"
+      },
+      "end_ns": 1407955546414,
+      "start_ns": 1407945550760,
+      "status": 200
+    },
+    "start_ns": 1407945547776,
+    "tx": "1-partition-before-confirmed"
+  },
+  {
+    "end_ns": 1408005768428,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "721099ef0ac0b65c6f2b8f11cc9621b2579646c46552a9f4268b6fd0f49f5cf5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 7,
+          "tx": "1-response-lost-after-commit-accepted"
+        },
+        "signature": "7371b039591730e36db8b2e44fea2c1b0f1bb1be6beb04ac592620b9791c8d0e501c70f481e69d780d0673580b6ce267b4da3da00aa7b740a42d308505dcdd0a"
+      },
+      "end_ns": 1408005757902,
+      "start_ns": 1407994668058,
+      "status": 200
+    },
+    "start_ns": 1407994665474,
+    "tx": "1-response-lost-after-commit-accepted"
+  },
+  {
+    "end_ns": 1408052558293,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "721099ef0ac0b65c6f2b8f11cc9621b2579646c46552a9f4268b6fd0f49f5cf5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-response-lost-after-commit-accepted"
+        },
+        "signature": "64d8f90995fba305690aaa4ccad7b571a73de2f3bdc5f0c39ea99c2336ca75f120602e9876f5a961ee259557d10d91229dac1e024acd80ab07580cc31f978008"
+      },
+      "end_ns": 1408052545884,
+      "start_ns": 1408030297878,
+      "status": 200
+    },
+    "start_ns": 1408030295274,
+    "tx": "1-response-lost-after-commit-accepted"
+  },
+  {
+    "end_ns": 1408107926757,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "8594b1cb60eceed11fb565b270fd7d74302aa8c455648890bc6249271f21163a",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 8,
+          "tx": "1-response-lost-after-commit-confirmed"
+        },
+        "signature": "ac4ba7ad7919b5e84a6d76b7e9242df784a238840c9e86012a28f5ca968868dced2d8f978042be6edfd5624373e548a6d43b8453efd0558d881c38bdd8002404"
+      },
+      "end_ns": 1408107917332,
+      "start_ns": 1408095609272,
+      "status": 200
+    },
+    "start_ns": 1408095606769,
+    "tx": "1-response-lost-after-commit-confirmed"
+  },
+  {
+    "end_ns": 1408138798680,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "8594b1cb60eceed11fb565b270fd7d74302aa8c455648890bc6249271f21163a",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-response-lost-after-commit-confirmed"
+        },
+        "signature": "a793d1d07ec6bb4c99333c5c483072a7e9a118a2dde04703a99bfff61c4d6f310d394c300fc89d0c96a5463fb8074dbb244512b191299efb52ece7c35557f406"
+      },
+      "end_ns": 1408138791019,
+      "start_ns": 1408129687866,
+      "status": 200
+    },
+    "start_ns": 1408129685622,
+    "tx": "1-response-lost-after-commit-confirmed"
+  },
+  {
+    "end_ns": 1408180531439,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1408180530097,
+    "tx": "1-authority-restart-pending-accepted"
+  },
+  {
+    "end_ns": 1408496216153,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "b8b5449c47f069363d88fa3e1f5faa0f712ed3d8610395039970c12d36e7bac8",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-authority-restart-pending-accepted"
+        },
+        "signature": "0da42b4359ba245237c6e8d9d4d8bfbe93caf4359db15fbb4ed8ec998311c17180dff2652f623499e7afad3d50533273f67834103530cb4153bbc547d9066505"
+      },
+      "end_ns": 1408496207040,
+      "start_ns": 1408486245576,
+      "status": 200
+    },
+    "start_ns": 1408486243443,
+    "tx": "1-authority-restart-pending-accepted"
+  },
+  {
+    "end_ns": 1408552742437,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1408552741235,
+    "tx": "1-authority-restart-pending-confirmed"
+  },
+  {
+    "end_ns": 1408879158957,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "635348a8b96fd4cee4fc567f62dfc440e61c0f998bb374ae5286894dbfb01ff6",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-authority-restart-pending-confirmed"
+        },
+        "signature": "3959267b80e82895bcbd1a454d560adbf5118ac862b8e6f38c0789b1caca91322c53afb1296f5127981245513fe1a20a30a9f3b0868dbdf18c1c3894f61fe102"
+      },
+      "end_ns": 1408879147800,
+      "start_ns": 1408871719650,
+      "status": 200
+    },
+    "start_ns": 1408871716936,
+    "tx": "1-authority-restart-pending-confirmed"
+  },
+  {
+    "end_ns": 1408978747699,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "99ceaf7c1942951c22cddcbf92e39314591c5226ffca63bf655a64a234f2322c",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-duplicate-consume-accepted"
+        },
+        "signature": "ab400a25d5d0992c83128cd476c43ca47437a762229510d73fa80655ed194016b41a97733b46befb3e005e33f602c847b7da38cfb36c01271aef436701a85506"
+      },
+      "end_ns": 1408978736943,
+      "start_ns": 1408963578974,
+      "status": 200
+    },
+    "start_ns": 1408963576500,
+    "tx": "1-duplicate-consume-accepted"
+  },
+  {
+    "end_ns": 1409060738905,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "a4d30d1aeb4a68ce273ced0370fc8a82eb8be4ab2daf7bb14a21b8a96cffcbaa",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-duplicate-consume-confirmed"
+        },
+        "signature": "579bab359e0130a3be1b11b40625e3c9369cf7c25fca9628a889d7c3380e5752ba19c7f03f5f4189e2d64c04fcb04d53c2c6dbba38e716f2a333ce9e3d3a1e01"
+      },
+      "end_ns": 1409060729771,
+      "start_ns": 1409043913184,
+      "status": 200
+    },
+    "start_ns": 1409043910730,
+    "tx": "1-duplicate-consume-confirmed"
+  },
+  {
+    "end_ns": 1409508287493,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "c62dd6097cd5083ec8db72759768d00c2d1b1683c3fa378768c0f117c5420540",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-race-accepted"
+        },
+        "signature": "04dc08f2cc2a263e687b1ebb312f8542639329648ed455f7842206965a9780b4cb52f421d9770ddaf17c97e3eba6baefeb33dbe854245ed253d2c4968ed30d09"
+      },
+      "end_ns": 1409508121323,
+      "start_ns": 1409491541663,
+      "status": 200
+    },
+    "start_ns": 1409491539359,
+    "tx": "1-race-accepted"
+  },
+  {
+    "end_ns": 1409576974596,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "e04e97f33b47f39dd0345f925937b0bf025cef2ec678ed2c570b8f81405b7f2e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-race-confirmed"
+        },
+        "signature": "f16499b5f9dbcfe0e54572a55f0a1d16464503c7c4174d873fae8d41176e8fd5fcb61dbd8ad77c01dd302f4bcfc86370d1f980e90f40a1e324e6ace790d99b01"
+      },
+      "end_ns": 1409576968868,
+      "start_ns": 1409564945466,
+      "status": 200
+    },
+    "start_ns": 1409564943042,
+    "tx": "1-race-confirmed"
+  },
+  {
+    "end_ns": 1409648181592,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "e1513ed9ac3d08aaf91e0ea4b026b48b65476030a077d5bb30d089210d48b6a5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 21,
+          "tx": "2-revoke-first-accepted"
+        },
+        "signature": "d6772b8bf3c8d6c5548d3a7a40353ae9a7b646c433c97ca53750651b40c4437d12ded15669de991977ee7ab1b351899a373622adef51101cd3b992ff79a84509"
+      },
+      "end_ns": 1409648167120,
+      "start_ns": 1409632487983,
+      "status": 200
+    },
+    "start_ns": 1409632485780,
+    "tx": "2-revoke-first-accepted"
+  },
+  {
+    "end_ns": 1409711235874,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "e0a91301bb219fa4f1b595975f87d2360e86a8b44f1c7460e905db48ac69305c",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 22,
+          "tx": "2-revoke-first-confirmed"
+        },
+        "signature": "9c339fbdbac28966af9c77c0eec5f1e6c2e75e04e050c6611a7bd4008db1e04db5391976e46120e746eb8ef2ee293bbe4b418115aca0bd5c22359fe594a18f0e"
+      },
+      "end_ns": 1409711228173,
+      "start_ns": 1409696454827,
+      "status": 200
+    },
+    "start_ns": 1409696452263,
+    "tx": "2-revoke-first-confirmed"
+  },
+  {
+    "end_ns": 1409791727595,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "973d2b03ede8ea216c85a2d080096102369031aed8d2528f6270205888aab313",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-consume-first-accepted"
+        },
+        "signature": "9bbac92b3b29e7f7376bcbfab6854033edb3a2166f02f68278740061b52a295d36d96fec7b771781ef8dcb69a358c36f0016e3ace261b942e792fafa057dac07"
+      },
+      "end_ns": 1409791718312,
+      "start_ns": 1409773458245,
+      "status": 200
+    },
+    "start_ns": 1409773456232,
+    "tx": "2-consume-first-accepted"
+  },
+  {
+    "end_ns": 1409891044769,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "66a45bd73c1ef671cad776578c12637f656fee307b10b304b8414be556d7f341",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-consume-first-confirmed"
+        },
+        "signature": "8376bafd591b8279f95fe02b372e8d2a2b760d365697ca9a2483e4137a0e7622bc40c7220b881de2a9b90538478c9628e3e400f57e256f3b2f0dc46d0859020c"
+      },
+      "end_ns": 1409891036797,
+      "start_ns": 1409839761816,
+      "status": 200
+    },
+    "start_ns": 1409839759182,
+    "tx": "2-consume-first-confirmed"
+  },
+  {
+    "end_ns": 1409921568955,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1409921567773,
+    "tx": "2-partition-before-accepted"
+  },
+  {
+    "end_ns": 1409947992301,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "4ea6d305061136fae0bf932074ccc4e2695abc38daf37eb7fff5e0f481c1ffe4",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-partition-before-accepted"
+        },
+        "signature": "57bcf6bc65036c9265f728dfc484332221d7c72985d87c9c57a0356e6a07cdd725547e61a7051f3dfd0ace3c0bb1dd6ef0067a97aa0e6c259dd33efe1908410b"
+      },
+      "end_ns": 1409947983028,
+      "start_ns": 1409936094448,
+      "status": 200
+    },
+    "start_ns": 1409936092445,
+    "tx": "2-partition-before-accepted"
+  },
+  {
+    "end_ns": 1409992938410,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1409992937118,
+    "tx": "2-partition-before-confirmed"
+  },
+  {
+    "end_ns": 1410038054043,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "4dee5b75424612353f9652867c678bccb3396dddd69262ecc7c085891ecc41aa",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-partition-before-confirmed"
+        },
+        "signature": "e4edb19de7b11b91f455c7c02984cee58db07635af66ea0c4bfca6a156924d27220743ddfd181757c0f897a67701e0c12ff7a2ad8daacc948ea599f0d778fd0b"
+      },
+      "end_ns": 1410038044018,
+      "start_ns": 1410022508757,
+      "status": 200
+    },
+    "start_ns": 1410022506274,
+    "tx": "2-partition-before-confirmed"
+  },
+  {
+    "end_ns": 1410100413575,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "625c443abeeb62c2c6bae49e22d6c7d04d91afac1102d74f086d84b6ed6b98a2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 27,
+          "tx": "2-response-lost-after-commit-accepted"
+        },
+        "signature": "b61c70e61c48dab7fb7a292525b0956b6fdde699e145d3daf8b7a7966b7750913987fa3889cb4424e0ffe9da08be5a10697c9bccbad54b38bee234b0c1a91b08"
+      },
+      "end_ns": 1410100402118,
+      "start_ns": 1410087086854,
+      "status": 200
+    },
+    "start_ns": 1410087083969,
+    "tx": "2-response-lost-after-commit-accepted"
+  },
+  {
+    "end_ns": 1410140563735,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "625c443abeeb62c2c6bae49e22d6c7d04d91afac1102d74f086d84b6ed6b98a2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "2-response-lost-after-commit-accepted"
+        },
+        "signature": "809a8691270fd51bedb23a1cdf22d57bb8435ab63f623bcfbbde87642cabb5b25f9f81cb0dbf0ae802d2cd573b5b211a7efdb0afb23e489620cb06bd833d8607"
+      },
+      "end_ns": 1410140555022,
+      "start_ns": 1410128851010,
+      "status": 200
+    },
+    "start_ns": 1410128847575,
+    "tx": "2-response-lost-after-commit-accepted"
+  },
+  {
+    "end_ns": 1410223716592,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "03da6549c884d7e010b45b03c5a59f08f35072d9fff492e26570c1f0602487a5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 28,
+          "tx": "2-response-lost-after-commit-confirmed"
+        },
+        "signature": "dab1be7b60ad798f72a10dbe248559b5c4e2a852da0563fbf45610635699ab56702833be80c633d3505736467bfb290f7ec7d6d2838193cacfa3649936957305"
+      },
+      "end_ns": 1410223704164,
+      "start_ns": 1410201666258,
+      "status": 200
+    },
+    "start_ns": 1410201663685,
+    "tx": "2-response-lost-after-commit-confirmed"
+  },
+  {
+    "end_ns": 1410261005651,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "03da6549c884d7e010b45b03c5a59f08f35072d9fff492e26570c1f0602487a5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "2-response-lost-after-commit-confirmed"
+        },
+        "signature": "16850e76e2253d61bb78612702ef253f2887bc4589c15a61d5a55d244a1777d373d4cbb619919fde93fe0294be547f66d6c6a5ab63e0ea7804a313ed4a40b20a"
+      },
+      "end_ns": 1410260997078,
+      "start_ns": 1410248914847,
+      "status": 200
+    },
+    "start_ns": 1410248912614,
+    "tx": "2-response-lost-after-commit-confirmed"
+  },
+  {
+    "end_ns": 1410353216823,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1410353215040,
+    "tx": "2-authority-restart-pending-accepted"
+  },
+  {
+    "end_ns": 1410675725274,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "daff603930ac13c1198f4b04a584037583e5e2d4de2ee7e5223c9002b98caade",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-authority-restart-pending-accepted"
+        },
+        "signature": "f15da7b8f1a4bf092a1dd5b545d6bf5c8bce9024487f83cf5a09a0c4825ea60604dfe82d07e2c80fd94f4e56bf4ac690f00b12aa854ca4a3858aef2ec7d53f00"
+      },
+      "end_ns": 1410675715530,
+      "start_ns": 1410663204855,
+      "status": 200
+    },
+    "start_ns": 1410663202311,
+    "tx": "2-authority-restart-pending-accepted"
+  },
+  {
+    "end_ns": 1410723583370,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1410723581507,
+    "tx": "2-authority-restart-pending-confirmed"
+  },
+  {
+    "end_ns": 1411085967107,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "63530f049604a088939c6917add6dcc149ab2e9a875c24d79483b3f582422058",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-authority-restart-pending-confirmed"
+        },
+        "signature": "abbdae0216efcd7ba3052c331bfdb115d1158a1225bc0fd40195057479d5fe867061f5f8b7e7a5a332bb8336ffeed8258678fb01b382b9fb6dfd7740fd965e0b"
+      },
+      "end_ns": 1411085958675,
+      "start_ns": 1411075976901,
+      "status": 200
+    },
+    "start_ns": 1411075974488,
+    "tx": "2-authority-restart-pending-confirmed"
+  },
+  {
+    "end_ns": 1411147363031,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "bc5a1728efff88365bcb501c416b4aa9e3729ac7ee395e8d47c5d0799547eeef",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-duplicate-consume-accepted"
+        },
+        "signature": "e3b1decbe9a468ff42114cf3f19d689fd45b931775bb9b7316ff354e4b712a3959c78420be0c6689b6c1b703d63a9106f906259cc96f10e1e19afe2cb41ae202"
+      },
+      "end_ns": 1411147354458,
+      "start_ns": 1411139286582,
+      "status": 200
+    },
+    "start_ns": 1411139284338,
+    "tx": "2-duplicate-consume-accepted"
+  },
+  {
+    "end_ns": 1411221284212,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "09b5cd02c15d1cee317e9b781e167ba1db462b12dc1b3a2d7a04de19df819f0f",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-duplicate-consume-confirmed"
+        },
+        "signature": "234c6920009bd21805703ce34cade043b6e43f3e4b2a7bd416b3a1acd1213de448b33da88917d971075888bed7ccfb88df916aa3d9022d7b30c33dd2c4155100"
+      },
+      "end_ns": 1411221275068,
+      "start_ns": 1411199706804,
+      "status": 200
+    },
+    "start_ns": 1411199704260,
+    "tx": "2-duplicate-consume-confirmed"
+  },
+  {
+    "end_ns": 1411448256023,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "51bb173997d7015797438103ab5f74b67b207e0d60e09b60ae90a0dad8ed11a3",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-race-accepted"
+        },
+        "signature": "7f326d89513600658e65688266c54a3a123984ac72b1b7e78aef2f1dfe3da6b2bd4b354e845cb4291c16c4a7de28308b81935e8c1af0f846d99802fa3c3c5909"
+      },
+      "end_ns": 1411448245447,
+      "start_ns": 1411436549511,
+      "status": 200
+    },
+    "start_ns": 1411436547818,
+    "tx": "2-race-accepted"
+  },
+  {
+    "end_ns": 1411527729684,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "93a160b7348f3294bf34debef1f87f4624fb00b19671b2abfe3b3b2b3d0a54ff",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "2-race-confirmed"
+        },
+        "signature": "310095d97fbae2e4a7ecc9faf70659a2bea7a238b499a0fae8b9f6f47e687e6e68766391584c86c73cc1bf7a9886d7498690bc843ef7294a134f19cf931c0f08"
+      },
+      "end_ns": 1411527721321,
+      "start_ns": 1411511994963,
+      "status": 200
+    },
+    "start_ns": 1411511992339,
+    "tx": "2-race-confirmed"
+  },
+  {
+    "end_ns": 1411584460455,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "cabed78b30c07fe47301704108c95e644cfa1c010badf6940030170195c54679",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 41,
+          "tx": "3-revoke-first-accepted"
+        },
+        "signature": "9ec51d43e6f84e189a3ae3bddf2a70e75bf77241293563a6f4f71f43cba25bbd490ca670a7dd9b91eb8fe3ba63f91a39f05c6d77426c65443e4d9db92704cb01"
+      },
+      "end_ns": 1411584451822,
+      "start_ns": 1411570336376,
+      "status": 200
+    },
+    "start_ns": 1411570333952,
+    "tx": "3-revoke-first-accepted"
+  },
+  {
+    "end_ns": 1411630677234,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "96d7dcee7dba866cf4485600b909dad47b7be851883260aac654deff5454d8a1",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 42,
+          "tx": "3-revoke-first-confirmed"
+        },
+        "signature": "98d1b717cd32da31a912aca80d6535ef710e327e104ae640c598da7ac0a287b56f825e418bfe27716b9bf6891577c7fd082b1425ce25c5d04d4ccf6955edaf01"
+      },
+      "end_ns": 1411630667800,
+      "start_ns": 1411618737677,
+      "status": 200
+    },
+    "start_ns": 1411618735524,
+    "tx": "3-revoke-first-confirmed"
+  },
+  {
+    "end_ns": 1411687709804,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "8de8ab86b134f5f645227b885fcb51d5a7cf9579e1788b0a37c2c03c8f9a128a",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-consume-first-accepted"
+        },
+        "signature": "63d0cc6dd4950e8c706b021821dce74ba6f9c6d4ec8154f640731283ea738044e32a17af1dc62c09840dbd69e5f5a5d8d879884d9e7c45cd5593978ee9d4800f"
+      },
+      "end_ns": 1411687700681,
+      "start_ns": 1411676341556,
+      "status": 200
+    },
+    "start_ns": 1411676340054,
+    "tx": "3-consume-first-accepted"
+  },
+  {
+    "end_ns": 1411732517114,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "44ec1bab2874c0d5b7bef50715e5c09b9adea35c13182fcca463a1669fae2df0",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-consume-first-confirmed"
+        },
+        "signature": "50dafade8c3670e9e7f9cdb6146444d820f5a94a4ccb3c9cbac6743c2d4c4b05103f3800f85d570223813b3f4cd78e20fdeab04955ff7751f0f0067096be440b"
+      },
+      "end_ns": 1411732508882,
+      "start_ns": 1411723252629,
+      "status": 200
+    },
+    "start_ns": 1411723250706,
+    "tx": "3-consume-first-confirmed"
+  },
+  {
+    "end_ns": 1411769961676,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1411769959974,
+    "tx": "3-partition-before-accepted"
+  },
+  {
+    "end_ns": 1411798504694,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "6d1fa228e51c40587f7cc0815e99a221ba101c8d730b9ccd0546e10758b1d486",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-partition-before-accepted"
+        },
+        "signature": "aa935655579c9c5dc33082bff8e95990fbc4a295dcc616f5cf776230bc44979314481e9edfd16f20e65ce70d75fe5bcb2e57d1d60957b15412380cc85a788b0b"
+      },
+      "end_ns": 1411798495691,
+      "start_ns": 1411790613869,
+      "status": 200
+    },
+    "start_ns": 1411790612147,
+    "tx": "3-partition-before-accepted"
+  },
+  {
+    "end_ns": 1411825414397,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1411825412975,
+    "tx": "3-partition-before-confirmed"
+  },
+  {
+    "end_ns": 1411867907639,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "5be81c023060f76bb027d203c8684ccd9079578b8e2a91be423a8d134b2c6385",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-partition-before-confirmed"
+        },
+        "signature": "492bd59e1b29d09ba3ecdbb6498a5e8ab84ce8b46b1040a8f2820a936fda2a79ea2b7723d420b3e1a5789c0623d86b6934ad552c09e99e27fd0357fa47838b05"
+      },
+      "end_ns": 1411867126886,
+      "start_ns": 1411850647936,
+      "status": 200
+    },
+    "start_ns": 1411850645132,
+    "tx": "3-partition-before-confirmed"
+  },
+  {
+    "end_ns": 1411930241833,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "b61e5521d74b28c6bb3c71becb8d9e36ba735c7f5d0ee9c161f5638bb837295f",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 47,
+          "tx": "3-response-lost-after-commit-accepted"
+        },
+        "signature": "1a5c2fee4df9a644d14f8aa6f7818d22b94a2e5c0f2ce2c0a79e8c5b15d291aaf0195ad2ebd50be40ac8e827f97ebf05f41b6c78855da541757fc07a683b5b04"
+      },
+      "end_ns": 1411930232980,
+      "start_ns": 1411922537573,
+      "status": 200
+    },
+    "start_ns": 1411922536050,
+    "tx": "3-response-lost-after-commit-accepted"
+  },
+  {
+    "end_ns": 1411962324747,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "b61e5521d74b28c6bb3c71becb8d9e36ba735c7f5d0ee9c161f5638bb837295f",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "3-response-lost-after-commit-accepted"
+        },
+        "signature": "3c4934374be35563fd6007e99ded72a4155e5032dfbd936137c6f987b0501b2942cdbdcdb2e95ffb67acce5c2f8c3d0301c610c9c2d555b4f20676eca7da8807"
+      },
+      "end_ns": 1411962315433,
+      "start_ns": 1411947800185,
+      "status": 200
+    },
+    "start_ns": 1411947798492,
+    "tx": "3-response-lost-after-commit-accepted"
+  },
+  {
+    "end_ns": 1412039473849,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "f08d3b08328f5595a2dcce83358a83da1234e2edefa10f27ad0ed163d5c599d9",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 48,
+          "tx": "3-response-lost-after-commit-confirmed"
+        },
+        "signature": "c64db59e197d4d0395cd9b1e8efdff9fa2a2d81edfb720e2c8347dcd09a7b55ab0129c2b3e17cfae9ed8e28d64b5f3f0a85e6df5072aacec2778b15465b19704"
+      },
+      "end_ns": 1412039462001,
+      "start_ns": 1412020278728,
+      "status": 200
+    },
+    "start_ns": 1412020276554,
+    "tx": "3-response-lost-after-commit-confirmed"
+  },
+  {
+    "end_ns": 1412068667310,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "f08d3b08328f5595a2dcce83358a83da1234e2edefa10f27ad0ed163d5c599d9",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "3-response-lost-after-commit-confirmed"
+        },
+        "signature": "b74f75e0f47e4e76e42db54c9d86c8d72fe113583202e885232fef63ead0458a1707ad58c8e5ff30751126ee0fae1a28a4a5079e73ef0c034afb8a1e30975f01"
+      },
+      "end_ns": 1412068657986,
+      "start_ns": 1412059744869,
+      "status": 200
+    },
+    "start_ns": 1412059742555,
+    "tx": "3-response-lost-after-commit-confirmed"
+  },
+  {
+    "end_ns": 1412134848126,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1412134846434,
+    "tx": "3-authority-restart-pending-accepted"
+  },
+  {
+    "end_ns": 1412489540834,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "b9076babe28bbb8a94bbc66686d5f7544572bf862af61ba03019a834b957276a",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-authority-restart-pending-accepted"
+        },
+        "signature": "89d2b822a4bb262262fa5ba6f2ee8661a623d4ac976655cfeafc97f1f25fceeca35a38c4253cf5b4f8aecec42ad2189a1f3df3304a4f322e372b95e51864a808"
+      },
+      "end_ns": 1412489532291,
+      "start_ns": 1412478701816,
+      "status": 200
+    },
+    "start_ns": 1412478698991,
+    "tx": "3-authority-restart-pending-accepted"
+  },
+  {
+    "end_ns": 1412533498371,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 1412533497099,
+    "tx": "3-authority-restart-pending-confirmed"
+  },
+  {
+    "end_ns": 1412808663295,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "e76687724b75a04efce42e1899db9edd547de6f04a741dda7e3d53984dc58ed0",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-authority-restart-pending-confirmed"
+        },
+        "signature": "6c0add5866f900aecacb7ae1fd7eb1f25078b362695b96b54d042bb80ed6c9cf7fba85cd53face67fd12d5bd6a423b5e078d11615c381eb5bae6aacd328d0304"
+      },
+      "end_ns": 1412808652359,
+      "start_ns": 1412801061383,
+      "status": 200
+    },
+    "start_ns": 1412801059250,
+    "tx": "3-authority-restart-pending-confirmed"
+  },
+  {
+    "end_ns": 1412891886888,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "aa0ba1bd1cd49cc369083c15ea96b9457aa8bb09ae30c2a0d6c619815609cf56",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-duplicate-consume-accepted"
+        },
+        "signature": "ccd78fa7faf60f4111c0877ffaee7abb71005ad3418e2f2c1c88ea2e63e2ab99c5bd479a2400754fb91afa9229b0802d303412f85b9d649bf5befcd91640fe03"
+      },
+      "end_ns": 1412891878736,
+      "start_ns": 1412881906487,
+      "status": 200
+    },
+    "start_ns": 1412881904273,
+    "tx": "3-duplicate-consume-accepted"
+  },
+  {
+    "end_ns": 1412969706588,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "1311873be3068c851e0288493fcd00df8e621b193f284d0fd0d929d8a14601dd",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-duplicate-consume-confirmed"
+        },
+        "signature": "e766ff391990dc78ff683ff01ff927bbf29a2e1f78d91cd45af6019603dd37c9304e6a20121fd835b0ca2cf0f060ff62b80e264a090be94b20748535b5454a0f"
+      },
+      "end_ns": 1412969694140,
+      "start_ns": 1412958368186,
+      "status": 200
+    },
+    "start_ns": 1412958365772,
+    "tx": "3-duplicate-consume-confirmed"
+  },
+  {
+    "end_ns": 1413362216123,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "02ce4bb027896765344cbf9e5476c4f3933184bde5aeef6698e5f5c767b7e97e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-race-accepted"
+        },
+        "signature": "53dd72ab382fc91d4dbb271b78fc3f1d7d56936edea34a7f17f70800119c29442d6132c42544ca5e291c8f540dbf3e5bfab331be41cede7096c7114ec8287905"
+      },
+      "end_ns": 1413362208461,
+      "start_ns": 1413345049239,
+      "status": 200
+    },
+    "start_ns": 1413345046255,
+    "tx": "3-race-accepted"
+  },
+  {
+    "end_ns": 1413427751053,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "6418feb5fe255b49be58395cb02d3148b7fd0cb56a3a32a2ce9c0c9c19b8c549",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "3-race-confirmed"
+        },
+        "signature": "3c45996ecb3e8f0ac3fc21985aed019c33a63a9c4fd5c891d7fe8db01a2ddb7194aad748d381ce7e40a72bd28816ea6d809dfa8105df7c4f6e26d51819356605"
+      },
+      "end_ns": 1413427743352,
+      "start_ns": 1413411670368,
+      "status": 200
+    },
+    "start_ns": 1413411667093,
+    "tx": "3-race-confirmed"
+  }
+]
