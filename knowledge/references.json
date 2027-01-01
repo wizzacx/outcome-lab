@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 151,
+    "exact_url_spellings": 152,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 66,
+    "reviewed_ledger_entries": 67,
     "studies": 47,
-    "unique_references": 151,
+    "unique_references": 152,
     "versioned_experiment_records": 15
   },
   "historical_source_records": [
@@ -2403,49 +2403,6 @@
     },
     {
       "experiments": [
-        "EXP-032-v1"
-      ],
-      "id": "REF-9299941ca0b0",
-      "key": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
-      "kind": "documentation / guidance",
-      "labels": [
-        "AWS Prescriptive Guidance — transactional outbox pattern",
-        "transactional outbox pattern"
-      ],
-      "ledger_records": [],
-      "metadata": null,
-      "occurrences": [
-        {
-          "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
-          "context": "| Recovery | [HTTP Idempotency-Key Internet-Draft, revision 09](https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09), [transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) | Use durable deduplication, atomic local operations, retry reconciliation, and idempotent consumers. A local key does not magically atomically cover a remote side effect. |",
-          "experiment": null,
-          "label": "transactional outbox pattern",
-          "location": "line 13",
-          "path": "RESEARCH_DECISIONS.md",
-          "role": "candidate / design reference"
-        },
-        {
-          "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
-          "experiment": "EXP-032-v1",
-          "generated_report": "case-studies/EXP-032-v1/index.md",
-          "label": "AWS Prescriptive Guidance — transactional outbox pattern",
-          "location": "/references/3",
-          "path": "experiments/EXP-032-v1/record.json",
-          "role": "versioned experiment citation"
-        }
-      ],
-      "review_status": "indexed citation only; not independently checked in this index",
-      "roles": [
-        "candidate / design reference",
-        "versioned experiment citation"
-      ],
-      "title": "AWS Prescriptive Guidance — transactional outbox pattern",
-      "urls": [
-        "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html"
-      ]
-    },
-    {
-      "experiments": [
         "EXP-031-v1"
       ],
       "id": "REF-2a8a81c979f7",
@@ -3909,6 +3866,7 @@
       "key": "https://www.postgresql.org/docs/16/explicit-locking.html",
       "kind": "documentation / guidance",
       "labels": [
+        "PostgreSQL 16 explicit row-level locking",
         "PostgreSQL explicit locking",
         "PostgreSQL locking",
         "explicit locking"
@@ -3963,6 +3921,15 @@
           "label": "PostgreSQL locking",
           "location": "line 45",
           "path": "research-design/live-effect-boundary/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
+          "context": "- [PostgreSQL 16 explicit row-level locking](https://www.postgresql.org/docs/16/explicit-locking.html) and [transaction isolation](https://www.postgresql.org/docs/16/transaction-iso.html): the resource transition is a conventional local transaction.",
+          "experiment": null,
+          "label": "PostgreSQL 16 explicit row-level locking",
+          "location": "line 58",
+          "path": "research-design/revocation-barrier/README.md",
           "role": "candidate / design reference"
         }
       ],
@@ -4341,6 +4308,113 @@
       "title": "Tips for Writing Technical Papers",
       "urls": [
         "https://cs.stanford.edu/people/widom/paper-writing.html"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-68c6620a22bd",
+      "key": "https://www.postgresql.org/docs/16/transaction-iso.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "transaction isolation"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/transaction-iso.html",
+          "context": "- [PostgreSQL 16 explicit row-level locking](https://www.postgresql.org/docs/16/explicit-locking.html) and [transaction isolation](https://www.postgresql.org/docs/16/transaction-iso.html): the resource transition is a conventional local transaction.",
+          "experiment": null,
+          "label": "transaction isolation",
+          "location": "line 58",
+          "path": "research-design/revocation-barrier/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "transaction isolation",
+      "urls": [
+        "https://www.postgresql.org/docs/16/transaction-iso.html"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-032-v1"
+      ],
+      "id": "REF-9299941ca0b0",
+      "key": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "AWS Prescriptive Guidance — transactional outbox pattern",
+        "Transactional outbox guidance",
+        "Transactional outbox pattern — AWS Prescriptive Guidance",
+        "transactional outbox pattern"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Minimal local implementation of the pattern tested, not a deployed AWS product. No independent operator or throughput claim.",
+          "bytes": null,
+          "claim": "Persisting intent before delivering an event addresses the dual-write boundary; replay and idempotence must be handled by the consumer. It does not make remote effects part of the local database transaction.",
+          "depth": "primary design documentation inspected",
+          "id": "transactional-outbox",
+          "impact": "Compare resource-effective confirmation with ordinary durable request acceptance while both use the same outbox and local transaction.",
+          "locator": "Intent; motivation; issues and considerations",
+          "reviewed": "2027-01-01",
+          "revision": "accessed 2027-01-01",
+          "sha256": null,
+          "title": "Transactional outbox pattern — AWS Prescriptive Guidance"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+          "context": "| Recovery | [HTTP Idempotency-Key Internet-Draft, revision 09](https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09), [transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) | Use durable deduplication, atomic local operations, retry reconciliation, and idempotent consumers. A local key does not magically atomically cover a remote side effect. |",
+          "experiment": null,
+          "label": "transactional outbox pattern",
+          "location": "line 13",
+          "path": "RESEARCH_DECISIONS.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+          "experiment": "EXP-032-v1",
+          "generated_report": "case-studies/EXP-032-v1/index.md",
+          "label": "AWS Prescriptive Guidance — transactional outbox pattern",
+          "location": "/references/3",
+          "path": "experiments/EXP-032-v1/record.json",
+          "role": "versioned experiment citation"
+        },
+        {
+          "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+          "experiment": null,
+          "label": "Transactional outbox pattern — AWS Prescriptive Guidance",
+          "location": "/sources/66",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+          "context": "- [Transactional outbox guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html): durable request before delivery and idempotent reconciliation, not an assertion of remote-side effect. The test is a minimal implementation of the pattern, not the AWS service.",
+          "experiment": null,
+          "label": "Transactional outbox guidance",
+          "location": "line 59",
+          "path": "research-design/revocation-barrier/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source",
+        "versioned experiment citation"
+      ],
+      "title": "Transactional outbox pattern — AWS Prescriptive Guidance",
+      "urls": [
+        "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html"
       ]
     },
     {
@@ -8299,7 +8373,8 @@
       "kind": "standard / recommendation",
       "labels": [
         "OAuth token introspection",
-        "RFC 7662"
+        "RFC 7662",
+        "RFC 7662 introspection"
       ],
       "ledger_records": [
         {
@@ -8342,6 +8417,15 @@
           "label": "RFC 7662",
           "location": "line 45",
           "path": "research-design/live-effect-boundary/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+          "context": "- [RFC 7009 OAuth token revocation](https://www.rfc-editor.org/rfc/rfc7009.html) and [RFC 7662 introspection](https://www.rfc-editor.org/rfc/rfc7662.html): earlier actual Hydra probe, separate from this synthetic grant state machine.",
+          "experiment": null,
+          "label": "RFC 7662 introspection",
+          "location": "line 60",
+          "path": "research-design/revocation-barrier/README.md",
           "role": "candidate / design reference"
         }
       ],
@@ -8408,7 +8492,8 @@
       "kind": "standard / recommendation",
       "labels": [
         "OAuth token revocation",
-        "RFC 7009"
+        "RFC 7009",
+        "RFC 7009 OAuth token revocation"
       ],
       "ledger_records": [
         {
@@ -8451,6 +8536,15 @@
           "label": "RFC 7009",
           "location": "line 45",
           "path": "research-design/live-effect-boundary/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
+          "context": "- [RFC 7009 OAuth token revocation](https://www.rfc-editor.org/rfc/rfc7009.html) and [RFC 7662 introspection](https://www.rfc-editor.org/rfc/rfc7662.html): earlier actual Hydra probe, separate from this synthetic grant state machine.",
+          "experiment": null,
+          "label": "RFC 7009 OAuth token revocation",
+          "location": "line 60",
+          "path": "research-design/revocation-barrier/README.md",
           "role": "candidate / design reference"
         }
       ],

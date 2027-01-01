@@ -1,6 +1,6 @@
 # Research reference index
 
-**151 distinct external references** (151 URL spellings), 66 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
+**152 distinct external references** (152 URL spellings), 67 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -158,19 +158,6 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 52)
-
-### REF-9299941ca0b0 — AWS Prescriptive Guidance — transactional outbox pattern
-
-**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
-
-**URL:** [https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html)
-
-**Role(s):** candidate / design reference, versioned experiment citation
-**Study references:** EXP-032-v1
-
-**Recorded at:**
-- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 13)
-- [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/3)
 
 ### REF-2a8a81c979f7 — Chrome for Developers — WebMCP modern web guidance
 
@@ -630,6 +617,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/56)
 - [research-design/EXP-043-v1/ci-contention/README.md](../research-design/EXP-043-v1/ci-contention/README.md) (candidate / design reference; line 27)
 - [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
+- [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 58)
 
 ### REF-4a465202223a — PostgreSQL Range Types
 
@@ -738,6 +726,34 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 59)
+
+### REF-68c6620a22bd — transaction isolation
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.postgresql.org/docs/16/transaction-iso.html](https://www.postgresql.org/docs/16/transaction-iso.html)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 58)
+
+### REF-9299941ca0b0 — Transactional outbox pattern — AWS Prescriptive Guidance
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html)
+
+**Ledger [transactional-outbox](README.md#transactional-outbox):** primary design documentation inspected · accessed 2027-01-01. Minimal local implementation of the pattern tested, not a deployed AWS product. No independent operator or throughput claim.
+
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Study references:** EXP-032-v1
+
+**Recorded at:**
+- [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 13)
+- [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/3)
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/66)
+- [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 59)
 
 ### REF-a917cb13fb8d — UCP order overview
 
@@ -1874,6 +1890,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/60)
 - [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
+- [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 60)
 
 ### REF-fb809888a902 — OAuth token revocation
 
@@ -1903,6 +1920,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/59)
 - [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
+- [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 60)
 
 ### REF-35323998a0a9 — ODRL Information Model
 
@@ -2309,7 +2327,7 @@ Versioned studies point to their structured record citations plus other authored
 - [IETF Internet-Draft — Idempotency-Key HTTP header field revision 09](https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09) · REF-09598b97ef72
 - [Lee, Park, Kejriwal, Matsushita & Ousterhout — Implementing Linearizability at Large Scale and Low Latency](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf) · REF-44b49dad0115
 - [Model Context Protocol — tools specification](https://modelcontextprotocol.io/specification/2026-07-28/server/tools) · REF-920caecd56af
-- [AWS Prescriptive Guidance — transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) · REF-9299941ca0b0
+- [Transactional outbox pattern — AWS Prescriptive Guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) · REF-9299941ca0b0
 - [Universal Commerce Protocol — signatures and idempotency](https://ucp.dev/specification/signatures/) · REF-d699bd0d6ac2
 
 ### EXP-033-v1

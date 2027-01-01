@@ -838,6 +838,18 @@ SHA-256 of inspected file: `80803115dd8b2c2a56e23ba36d9e1058d307550d3d3a7eab26e1
 
 SHA-256 of inspected file: `8f17fa9c56aacce62a2aa231b94bfce3e2f2e5644191353f542a083cce20478d`
 
+### transactional-outbox · Transactional outbox pattern — AWS Prescriptive Guidance
+
+[Primary source](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) · accessed 2027-01-01 · primary design documentation inspected · reviewed 2027-01-01
+
+**Location:** Intent; motivation; issues and considerations
+
+**Source claim (paraphrased):** Persisting intent before delivering an event addresses the dual-write boundary; replay and idempotence must be handled by the consumer. It does not make remote effects part of the local database transaction.
+
+**Research impact:** Compare resource-effective confirmation with ordinary durable request acceptance while both use the same outbox and local transaction.
+
+**Limit:** Minimal local implementation of the pattern tested, not a deployed AWS product. No independent operator or throughput claim.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.
