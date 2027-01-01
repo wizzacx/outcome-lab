@@ -3,9 +3,9 @@
   "updated": "2027-01-01",
   "verdict": {
     "label": "The gap is not established",
-    "detail": "AEP already covers signed lifecycle evidence; existing standards match our strongest tested mechanisms. Its retail format does not represent onsite service fulfillment. AEP documents that limitation. Independent business adoption, lower integration effort and physical fulfillment remain unproved."
+    "detail": "AEP already covers portable signed lifecycle evidence. Existing UBL and in-toto with domain predicates gave identical manual and compiled outcomes in 96 paired local service cases. Independent business adoption, integration effort and physical fulfillment remain unproved."
   },
-  "latest_update": "update-revocation-barrier-2027-01-01.html",
+  "latest_update": "update-service-evidence-2027-01-01.html",
   "stages": [
     {
       "title": "Discover",
@@ -30,7 +30,7 @@
     {
       "title": "Verify",
       "status": "bounded-local",
-      "detail": "Contract-derived digital evidence and resource readback are distinct from physical delivery."
+      "detail": "Actual UBL and in-toto policies classified 96/96 local cases per arm, including missing and contradictory evidence. No physical delivery or independent organizations."
     },
     {
       "title": "Audit",
@@ -176,7 +176,7 @@
       "id": "novelty",
       "title": "A new foundational protocol is necessary",
       "status": "not-demonstrated",
-      "summary": "Existing standards address our tested mechanisms. AEP additionally defines portable commerce evidence; its documented service-format limitation is not evidence of novel Outcome Commons technology.",
+      "summary": "AEP already defines signed commerce evidence. Existing UBL/in-toto composition and compiled profile gave identical decisions and wire size on 96 paired local cases; no foundational requirement demonstrated.",
       "evidence": [
         "EXP-039",
         "EXP-042",
@@ -184,7 +184,7 @@
         "EXP-046",
         "EXP-047"
       ],
-      "next": "Test a real service lifecycle against the strongest existing evidence/authority stack; if equal, adopt the standards-compatible design."
+      "next": "Test independent operator interoperability and human integration costs, including forthcoming AEP service support."
     },
     {
       "id": "discovery",
@@ -251,14 +251,14 @@
       "id": "fulfillment",
       "title": "The promised service, not just completion, is verified",
       "status": "bounded-local",
-      "summary": "Existing in-toto verifies two digital predicates; signed booking confirms only booking. AEP 1.0.3's shipment fields do not truthfully fit the recorded non-shipping reservations.",
+      "summary": "Manual and compiled UBL/in-toto both classified 96/96 local service cases. Digital result and synthetic token receipt are observable; neither establishes physical handover.",
       "evidence": [
         "EXP-039",
         "EXP-042",
         "EXP-043",
         "EXP-046"
       ],
-      "next": "Independent organization supplies evidence for two service domains, including disputed, missing and physical outcomes."
+      "next": "Independent operators supply domain evidence for two real services including disputed, missing and physical outcomes."
     },
     {
       "id": "model-neutrality",
@@ -277,7 +277,7 @@
       "id": "friction",
       "title": "Businesses integrate more easily than with current standards",
       "status": "not-demonstrated",
-      "summary": "Versioned mapping did not beat the stronger existing-tool comparator on measured source revision proxies; actual human effort remains unmeasured.",
+      "summary": "The compiled profile and manual UBL/in-toto generated identical signed policies in 96/96 pairs; previous map proxies did not establish a benefit. Human effort remains unmeasured.",
       "evidence": [
         "EXP-042",
         "EXP-044",
@@ -356,8 +356,8 @@
     {
       "rank": 4,
       "title": "Verify actual service outcomes",
-      "reason": "AEP already standardizes cryptographic evidence; its v1.0.3 parcel-shaped format and our local reservation traces expose the service handover question.",
-      "acceptance": "Compare existing AEP, UBL and in-toto composition with contract-to-observation binding; test cancellation, no-show, seller-only claim, explicit handover and missing evidence under independent control.",
+      "reason": "Actual local UBL/in-toto composition reached equal outcomes for both policies. Independent custody and portable business agreement remain unproved.",
+      "acceptance": "Independent operators compare the existing composition and forthcoming AEP service format; test genuine domain handover, cancellation, no-show, contradiction and missing evidence.",
       "href": "study-scope.html#fulfillment"
     },
     {

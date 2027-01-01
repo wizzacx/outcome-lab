@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 152,
+    "exact_url_spellings": 153,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
     "reviewed_ledger_entries": 67,
     "studies": 47,
-    "unique_references": 152,
+    "unique_references": 153,
     "versioned_experiment_records": 15
   },
   "historical_source_records": [
@@ -2939,6 +2939,14 @@
           "location": "line 10",
           "path": "research-design/EXP-041-v1/README.md",
           "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+          "context": "curl -fL https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip -o /tmp/ubl-25.zip",
+          "experiment": null,
+          "location": "line 48",
+          "path": "research-design/service-evidence/README.md",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
@@ -3454,10 +3462,10 @@
         {
           "boundary": "No Peppol conformance or commercial/legal fulfillment.",
           "bytes": null,
-          "claim": "Actual official schema validates structures including mismatched references.",
+          "claim": "Actual official schema validates structures including mismatched references. Two expanded service evidence runs validate 264/264 documents but semantic evidence gate refuses invalid signed claims.",
           "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
           "id": "ubl-25",
-          "impact": "Adopt procurement references, check exact accepted contract and evidence across messages separately.",
+          "impact": "Adopt procurement references, check exact accepted contract and evidence across messages separately. Compose with signed in-toto and separately obtained domain observations; schema validity does not imply truthful fulfillment.",
           "locator": "Order, OrderResponse, ReceiptAdvice XSD",
           "reviewed": "2026-12-31",
           "revision": "2.5 OASIS Standard",
@@ -3481,6 +3489,14 @@
           "label": "OASIS UBL 2.5",
           "location": "line 10",
           "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html",
+          "experiment": null,
+          "label": "OASIS UBL 2.5",
+          "location": "line 58",
+          "path": "research-design/service-evidence/README.md",
           "role": "candidate / design reference"
         }
       ],
@@ -4637,6 +4653,84 @@
     },
     {
       "experiments": [],
+      "id": "REF-d2c279a1b897",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20",
+      "kind": "repository / source",
+      "labels": [
+        "#20",
+        "rental issue #20"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20",
+          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
+          "experiment": null,
+          "label": "rental issue #20",
+          "location": "line 65",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20",
+          "experiment": null,
+          "label": "#20",
+          "location": "line 58",
+          "path": "research-design/service-evidence/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "#20",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-efd7ae70c68a",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65",
+      "kind": "repository / source",
+      "labels": [
+        "#65",
+        "in-person services issue #65"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65",
+          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
+          "experiment": null,
+          "label": "in-person services issue #65",
+          "location": "line 65",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65",
+          "experiment": null,
+          "label": "#65",
+          "location": "line 58",
+          "path": "research-design/service-evidence/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "#65",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-3a0dcac1c04d",
       "key": "https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md",
       "kind": "repository / source",
@@ -5030,6 +5124,35 @@
       "title": "ACP",
       "urls": [
         "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-54e13b9a9a26",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/tree/5b2c29beaa5a76e252554a6115319c19526a1cc6",
+      "kind": "repository / source",
+      "labels": [
+        "AEP 1.0.3"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/tree/5b2c29beaa5a76e252554a6115319c19526a1cc6",
+          "experiment": null,
+          "label": "AEP 1.0.3",
+          "location": "line 58",
+          "path": "research-design/service-evidence/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "AEP 1.0.3",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/tree/5b2c29beaa5a76e252554a6115319c19526a1cc6"
       ]
     },
     {
@@ -5580,36 +5703,6 @@
       ]
     },
     {
-      "experiments": [],
-      "id": "REF-efd7ae70c68a",
-      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65",
-      "kind": "repository / source",
-      "labels": [
-        "in-person services issue #65"
-      ],
-      "ledger_records": [],
-      "metadata": null,
-      "occurrences": [
-        {
-          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65",
-          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
-          "experiment": null,
-          "label": "in-person services issue #65",
-          "location": "line 65",
-          "path": "research-design/aep-fit-gap/README.md",
-          "role": "candidate / design reference"
-        }
-      ],
-      "review_status": "indexed citation only; not independently checked in this index",
-      "roles": [
-        "candidate / design reference"
-      ],
-      "title": "in-person services issue #65",
-      "urls": [
-        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65"
-      ]
-    },
-    {
       "experiments": [
         "EXP-039-v1"
       ],
@@ -5619,6 +5712,7 @@
       "labels": [
         "in-toto 3.1.0 full verification engine",
         "in-toto 3.1.0 verification implementation",
+        "in-toto 3.1.0 verification source",
         "in-toto 3.1.0 verifier exact source"
       ],
       "ledger_records": [
@@ -5628,7 +5722,7 @@
           "claim": "Full verification authenticates owner layout and functionaries, enforces artifact rules, and executes trusted inspection; reported command alignment is a warning, not a hard safety check.",
           "depth": "pinned source inspected and installed file byte matched; actual library exercised",
           "id": "intoto-full-verifier-v31",
-          "impact": "Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism.",
+          "impact": "Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism. Actual UBL evidence composition and manual/compiled signed policies reach identical local results in 96 pairs; use existing link mechanism.",
           "locator": "in_toto_verify workflow: verify layout, link signatures and threshold, artifact rules, local inspection",
           "reviewed": "2026-12-31",
           "revision": "c82fe5d21aaa61c7f1a213db20a46f10bb3f411a",
@@ -5663,10 +5757,19 @@
           "location": "/sources/21",
           "path": "knowledge/ledger.json",
           "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py",
+          "experiment": null,
+          "label": "in-toto 3.1.0 verification source",
+          "location": "line 58",
+          "path": "research-design/service-evidence/README.md",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "ledger-reviewed (see depth and boundary)",
       "roles": [
+        "candidate / design reference",
         "implementation attribution",
         "reviewed ledger source",
         "versioned experiment citation"
@@ -6714,36 +6817,6 @@
       "title": "RDFLib",
       "urls": [
         "https://github.com/RDFLib/rdflib"
-      ]
-    },
-    {
-      "experiments": [],
-      "id": "REF-d2c279a1b897",
-      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20",
-      "kind": "repository / source",
-      "labels": [
-        "rental issue #20"
-      ],
-      "ledger_records": [],
-      "metadata": null,
-      "occurrences": [
-        {
-          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20",
-          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
-          "experiment": null,
-          "label": "rental issue #20",
-          "location": "line 65",
-          "path": "research-design/aep-fit-gap/README.md",
-          "role": "candidate / design reference"
-        }
-      ],
-      "review_status": "indexed citation only; not independently checked in this index",
-      "roles": [
-        "candidate / design reference"
-      ],
-      "title": "rental issue #20",
-      "urls": [
-        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20"
       ]
     },
     {

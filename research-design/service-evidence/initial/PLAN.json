@@ -1,0 +1,13 @@
+{
+ "question":"Does a typed service profile improve outcome decisions over a competent manually authored UBL plus in-toto composition?",
+ "hypothesis":"Both can correctly distinguish receipt claims, observed local delivery, missing or invalid evidence; the profile may remove repetitive policy construction without a measured human-time benefit.",
+ "domains":["digital-normalization","local-custody-token"],
+ "cases":{"delivered":"confirmed","not-due":"not-due","canceled":"canceled","no-show":"not-observed","provider-only":"unknown","tampered":"invalid","wrong-order":"invalid","contradictory":"invalid","wrong-witness":"invalid","wrong-artifact":"invalid"},
+ "repetitions_per_case_domain":2,
+ "arms":["manual","compiled"],
+ "unit":"case with same real local evidence artifacts shared by two signed policies",
+ "primary":["correct disposition by case","false confirmations","unknowns","invalid evidence","schema validation"],
+ "secondary":["signed policy bytes","bundle bytes","verification elapsed microseconds"],
+ "stop":"Run all 40 paired cases once; fresh repeat of complete matrix; exact stable metrics must agree. Preserve errors and any corrections before scoring.",
+ "scope":"Sandbox order/response and receipt claims with official UBL 2.5 schemas, actual upstream in-toto signed layouts and links, separately obtained HTTP artifact bytes. Local token is not physical handover, no independently administered operator, cancellation is synthetic agreed contract state. Both arms use same trusted semantic appraiser and roles, no human effort measurement. Not AEP conformance or novelty. Wrong witness, signed contradictory receipt, missing observation, post-signature tamper and wrong reference explicitly tested."
+}

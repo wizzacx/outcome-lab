@@ -298,7 +298,7 @@ SHA-256 of inspected file: `04d4d7385da6e041288db36407fab9340447b1ec67a9633c06d8
 
 **Source claim (paraphrased):** Full verification authenticates owner layout and functionaries, enforces artifact rules, and executes trusted inspection; reported command alignment is a warning, not a hard safety check.
 
-**Research impact:** Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism.
+**Research impact:** Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism. Actual UBL evidence composition and manual/compiled signed policies reach identical local results in 96 pairs; use existing link mechanism.
 
 **Limit:** One installed upstream implementation under local trust; no full organizational or general service interoperability.
 
@@ -454,9 +454,9 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 **Location:** Order, OrderResponse, ReceiptAdvice XSD
 
-**Source claim (paraphrased):** Actual official schema validates structures including mismatched references.
+**Source claim (paraphrased):** Actual official schema validates structures including mismatched references. Two expanded service evidence runs validate 264/264 documents but semantic evidence gate refuses invalid signed claims.
 
-**Research impact:** Adopt procurement references, check exact accepted contract and evidence across messages separately.
+**Research impact:** Adopt procurement references, check exact accepted contract and evidence across messages separately. Compose with signed in-toto and separately obtained domain observations; schema validity does not imply truthful fulfillment.
 
 **Limit:** No Peppol conformance or commercial/legal fulfillment.
 

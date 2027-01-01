@@ -1,0 +1,1 @@
+{"arms":{"compiled":{"correct":40,"counts":{"canceled":4,"confirmed":4,"invalid":20,"not-due":4,"not-observed":4,"unknown":4},"decisions":40,"false_confirmations":0},"manual":{"correct":40,"counts":{"canceled":4,"confirmed":4,"invalid":20,"not-due":4,"not-observed":4,"unknown":4},"decisions":40,"false_confirmations":0}},"cases":40,"schema_total":108,"schema_valid":108}

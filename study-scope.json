@@ -8,7 +8,8 @@
     "agency-pilot": "Historical local model agency development kit, not an independent business trial.",
     "aep-fit-gap": "Actual pinned AEP v1.0.3 published vector checks, paired cryptographic/consistency probe, and retrospective reservation-format fit audit; no full AEP conformance.",
     "live-effect-boundary": "Two actual local Hydra/PostgreSQL runs with exact signed grant and merchant commitment; live check avoids pre-check revoked effects but not the after-check/before-write race.",
-    "revocation-barrier": "Actual separated authority SQLite outbox and PostgreSQL permit transaction, signed resource confirmation, interrupted HTTP and authority restart. 120 local measured cases."
+    "revocation-barrier": "Actual separated authority SQLite outbox and PostgreSQL permit transaction, signed resource confirmation, interrupted HTTP and authority restart. 120 local measured cases.",
+    "service-evidence": "Actual official UBL 2.5 XSD, separate HTTP witness and upstream in-toto 3.1; 96 paired revised cases, identical manual and compiled signed policy, no independent operators."
   },
   "dimensions": [
     {
@@ -161,16 +162,19 @@
       ],
       "supplements": [
         "EXP-041-v1",
-        "aep-fit-gap"
+        "aep-fit-gap",
+        "service-evidence"
       ],
       "tests": [
         "research-design/EXP-039-v1/run.py",
         "research-design/EXP-042-v1/run.py",
         "research-design/EXP-043-v1/run.py",
         "research-design/aep-fit-gap/run.py",
-        "research-design/aep-fit-gap/fit.py"
+        "research-design/aep-fit-gap/fit.py",
+        "research-design/service-evidence/run.py",
+        "research-design/service-evidence/audit.py"
       ],
-      "next": "Compare released AEP and its future service artifact with a capable UBL + domain handover + in-toto baseline; contract-derived independently controlled observations distinguish booking, actual handover, cancellation and unknown."
+      "next": "Independent businesses supply actual digital and physical evidence, compare strong existing stack and forthcoming AEP service format; local token transfer is not physical pickup."
     },
     {
       "id": "model-neutrality",
@@ -205,15 +209,18 @@
       ],
       "supplements": [
         "EXP-041-v1",
-        "aep-fit-gap"
+        "aep-fit-gap",
+        "service-evidence"
       ],
       "tests": [
         "research-design/EXP-044-v1/run.py",
         "research-design/EXP-045-v1/run.py",
         "research-design/aep-fit-gap/run.py",
-        "research-design/aep-fit-gap/fit.py"
+        "research-design/aep-fit-gap/fit.py",
+        "research-design/service-evidence/run.py",
+        "research-design/service-evidence/audit.py"
       ],
-      "next": "Blinded independent operators randomize order of direct vs standards profile setup, measure real time, errors, changes and regressions, compare strong existing tooling."
+      "next": "Measure consenting independent operators\u2019 human integration and revision time, errors and assists. Local policy equality does not quantify adoption effort."
     },
     {
       "id": "administration",

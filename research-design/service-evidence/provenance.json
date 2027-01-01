@@ -1,0 +1,22 @@
+{
+  "base_commit": "24cda40aa9f7732246132f04365138ef2da5ba6a",
+  "schema_archive_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+  "schema_archive_sha256": "5c90bbd9380cb9a3acf7aa357722c13fc61c1fff63cbf3f3b9649b91bef53f5d",
+  "aep_release": "5b2c29beaa5a76e252554a6115319c19526a1cc6",
+  "aep_observed_main": "7a054435b846d25f7ad6c10acae0f908ddcda03f",
+  "aep_tag_check": "2027-01-01, v1.0.3 remains latest enumerated release tag",
+  "frozen_initial_git_blobs": {
+    "plan": "2cb8c14e076a409ba8d7e8e41340ca00a0d5c048",
+    "runner": "4546667240382392734a71b10f2481b4550a5f8c",
+    "adapter": "dc9578d95e251d5962ce42b05141defd0864382b"
+  },
+  "frozen_revised_git_blobs": {
+    "plan": "922f5122b064fbd5f10f946e0365b737aefce29c",
+    "runner": "27843b321900cfa452d83c25205b2bef2172b65d",
+    "adapter": "4e35ad4e24680636d54a7380faf3b4cc8fd6b33e"
+  },
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "memory": "10206448 kB",
+  "model": "none",
+  "notes": "Initial and expanded designs content-hashed before respective runs, not externally preregistered. Actual separately executed role commands, artifact keys and HTTP events, single administrator. No human onboarding, physical custody, money, external credentials or AEP full-conformance test."
+}

@@ -162,6 +162,19 @@ jobs:
           "$RUNNER_TEMP/outcome-047/bin/python" research-design/revocation-barrier/audit.py "$RUNNER_TEMP/revocation-barrier-results"
           "$RUNNER_TEMP/outcome-047/bin/python" research-design/revocation-barrier/compare.py research-design/revocation-barrier/results "$RUNNER_TEMP/revocation-barrier-results"
           python tools/revocation_barrier_update.py --check
+      - name: Re-run official UBL and in-toto service evidence comparison
+        run: |
+          "$RUNNER_TEMP/outcome-contract/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: lxml==6.1.1
+          curl -fsSL https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip -o "$RUNNER_TEMP/ubl-25.zip"
+          echo "5c90bbd9380cb9a3acf7aa357722c13fc61c1fff63cbf3b9649b91bef53f5d  $RUNNER_TEMP/ubl-25.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/ubl-25.zip" 'os-UBL-2.5/xsd/*' -d "$RUNNER_TEMP/ubl-25"
+          sha256sum -c research-design/service-evidence/design.sha256
+          sha256sum -c research-design/service-evidence/artifacts.sha256
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/service-evidence/run.py --schemas "$RUNNER_TEMP/ubl-25/os-UBL-2.5/xsd/maindoc" --output "$RUNNER_TEMP/service-evidence"
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/service-evidence/audit.py "$RUNNER_TEMP/service-evidence" --schemas "$RUNNER_TEMP/ubl-25/os-UBL-2.5/xsd/maindoc"
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/service-evidence/audit.py research-design/service-evidence/results --schemas "$RUNNER_TEMP/ubl-25/os-UBL-2.5/xsd/maindoc"
+          cmp "$RUNNER_TEMP/service-evidence/metrics.json" research-design/service-evidence/results/metrics.json
+          python tools/service_evidence_update.py --check
       - name: Verify the design and research publication loop
         run: |
           python tools/research_portal.py --check

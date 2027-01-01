@@ -1,6 +1,6 @@
 # Research reference index
 
-**152 distinct external references** (152 URL spellings), 67 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
+**153 distinct external references** (153 URL spellings), 67 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -332,6 +332,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
+- [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 48)
 
 ### REF-c0e4a53eb164 — https://pypi.org/project/pgserver/
 
@@ -501,6 +502,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/34)
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
+- [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 58)
 
 ### REF-bf102fe8a697 — official component documentation
 
@@ -828,6 +830,30 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-033-v1/client.py](../experiments/EXP-033-v1/client.py) (protocol identifier in implementation; line 11)
 - [experiments/EXP-033-v1/service.py](../experiments/EXP-033-v1/service.py) (protocol identifier in implementation; line 31)
 
+### REF-d2c279a1b897 — #20
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 65)
+- [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 58)
+
+### REF-efd7ae70c68a — #65
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 65)
+- [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 58)
+
 ### REF-3a0dcac1c04d — 033b4aa…/skills/taste-skill/SKILL.md
 
 **Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
@@ -965,6 +991,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [docs/HISTORICAL_OVERVIEW_2026-12-31.md](../docs/HISTORICAL_OVERVIEW_2026-12-31.md) (documentation reference; line 156)
+
+### REF-54e13b9a9a26 — AEP 1.0.3
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/tree/5b2c29beaa5a76e252554a6115319c19526a1cc6](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/tree/5b2c29beaa5a76e252554a6115319c19526a1cc6)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 58)
 
 ### REF-672a1d23ecf5 — AEP final v1.0.3 release
 
@@ -1134,17 +1171,6 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [research-design/EXP-047-v1/README.md](../research-design/EXP-047-v1/README.md) (candidate / design reference; line 14)
 
-### REF-efd7ae70c68a — in-person services issue #65
-
-**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
-
-**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65)
-
-**Role(s):** candidate / design reference
-
-**Recorded at:**
-- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 65)
-
 ### REF-4c8ff8d2450a — in-toto 3.1.0 full verification engine
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1153,13 +1179,14 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [intoto-full-verifier-v31](README.md#intoto-full-verifier-v31):** pinned source inspected and installed file byte matched; actual library exercised · c82fe5d21aaa61c7f1a213db20a46f10bb3f411a. One installed upstream implementation under local trust; no full organizational or general service interoperability.
 
-**Role(s):** implementation attribution, reviewed ledger source, versioned experiment citation
+**Role(s):** candidate / design reference, implementation attribution, reviewed ledger source, versioned experiment citation
 **Study references:** EXP-039-v1
 
 **Recorded at:**
 - [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/1)
 - [infrastructure/THIRD_PARTY.md](../infrastructure/THIRD_PARTY.md) (implementation attribution; line 9)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/21)
+- [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 58)
 
 ### REF-f058dfb82995 — in-toto attestation
 
@@ -1452,17 +1479,6 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/47)
-
-### REF-d2c279a1b897 — rental issue #20
-
-**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
-
-**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20)
-
-**Role(s):** candidate / design reference
-
-**Recorded at:**
-- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 65)
 
 ### REF-2875eeb1545c — Scittles transparency service
 

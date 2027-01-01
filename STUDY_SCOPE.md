@@ -4,7 +4,7 @@ One opt-in business button, any compatible client, independently accountable tra
 
 Never replace evidence from an earlier experiment. Fixture studies remain historical; controls tested in later studies supersede their evidentiary strength, not their archived bytes. Formal reports link immutable manifests; preliminary designs remain labeled separately.
 
-**Inventory:** 30 frozen historical reports; 15 versioned evidence bundles; 6 supplemental design directories. These counts are not a progress score.
+**Inventory:** 30 frozen historical reports; 15 versioned evidence bundles; 7 supplemental design directories. These counts are not a progress score.
 
 | Scope | Status | Evidence groups | Next acceptance test |
 |---|---|---|---|
@@ -13,9 +13,9 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 | Does authority bind user, business, action, price, expiration and terms? | bounded-local | EXP-005, EXP-037-v1, EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-041-v1, live-effect-boundary, revocation-barrier | Integrate actual external live authority and exact merchant commitment with resource-local atomic permit transitions; compare distributed lease/fencing under partition and independent custody. Specify accepted, pending, effective and already consumed, no cutoff from a remote OAuth revocation alone. |
 | Can either side bypass or change signed merchant acceptance or mapping? | bounded-local | EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-040-v1, live-effect-boundary, revocation-barrier | Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version. |
 | Can conflicting, repeated and interrupted effects remain safe? | bounded-local | EXP-029, EXP-030, EXP-032-v1, EXP-038-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-040-v1, live-effect-boundary, revocation-barrier | Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load. |
-| Is the promised work actually verified rather than merely completed? | bounded-local | EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-039-v1, EXP-042-v1, EXP-043-v1, EXP-041-v1, aep-fit-gap | Compare released AEP and its future service artifact with a capable UBL + domain handover + in-toto baseline; contract-derived independently controlled observations distinguish booking, actual handover, cancellation and unknown. |
+| Is the promised work actually verified rather than merely completed? | bounded-local | EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-039-v1, EXP-042-v1, EXP-043-v1, EXP-041-v1, aep-fit-gap, service-evidence | Independent businesses supply actual digital and physical evidence, compare strong existing stack and forthcoming AEP service format; local token transfer is not physical pickup. |
 | Can ordinary software and different AI providers use the same transaction controls? | bounded-local | EXP-034-v1, EXP-035-v1, EXP-036-v1, EXP-037-v1, EXP-042-v1, agency-pilot | Independent non-AI implementations and different models/providers, no model-specific privilege or hidden prewritten answer key. |
-| Does this architecture reduce integration and maintenance work beyond current standards? | not-demonstrated | EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1, EXP-041-v1, aep-fit-gap | Blinded independent operators randomize order of direct vs standards profile setup, measure real time, errors, changes and regressions, compare strong existing tooling. |
+| Does this architecture reduce integration and maintenance work beyond current standards? | not-demonstrated | EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1, EXP-041-v1, aep-fit-gap, service-evidence | Measure consenting independent operators’ human integration and revision time, errors and assists. Local policy equality does not quantify adoption effort. |
 | Can independently administered businesses transact without common custody? | open | EXP-036-v1, EXP-044-v1, EXP-041-v1 | Consenting external business operators provision separate domains, credentials, infrastructure and independently verifiable evidence; publish redacted trial. |
 | Can commerce records, cancellation, settlement and dispute reconcile safely? | open | EXP-005, EXP-042-v1, EXP-046-v1, EXP-041-v1 | Local synthetic explicit cancellation releases the slot. Actual UBL/Peppol rule validation, procurement references, real settlement/refunds/disputes and lawful contracts; payment does not imply fulfillment. |
 | Can parties validate evidence without disclosing unnecessary private data? | open | EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-039-v1, EXP-046-v1, EXP-041-v1, aep-fit-gap | External receipt transparency, data minimization/redaction, retention and selective disclosure, independent audit and disputes. |
@@ -81,6 +81,8 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [research-design/EXP-043-v1/run.py](research-design/EXP-043-v1/run.py)
 - [research-design/aep-fit-gap/run.py](research-design/aep-fit-gap/run.py)
 - [research-design/aep-fit-gap/fit.py](research-design/aep-fit-gap/fit.py)
+- [research-design/service-evidence/run.py](research-design/service-evidence/run.py)
+- [research-design/service-evidence/audit.py](research-design/service-evidence/audit.py)
 
 ### Can ordinary software and different AI providers use the same transaction controls?
 
@@ -94,6 +96,8 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [research-design/EXP-045-v1/run.py](research-design/EXP-045-v1/run.py)
 - [research-design/aep-fit-gap/run.py](research-design/aep-fit-gap/run.py)
 - [research-design/aep-fit-gap/fit.py](research-design/aep-fit-gap/fit.py)
+- [research-design/service-evidence/run.py](research-design/service-evidence/run.py)
+- [research-design/service-evidence/audit.py](research-design/service-evidence/audit.py)
 
 ### Can independently administered businesses transact without common custody?
 
@@ -126,3 +130,4 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [aep-fit-gap](research-design/aep-fit-gap): Actual pinned AEP v1.0.3 published vector checks, paired cryptographic/consistency probe, and retrospective reservation-format fit audit; no full AEP conformance.
 - [live-effect-boundary](research-design/live-effect-boundary): Two actual local Hydra/PostgreSQL runs with exact signed grant and merchant commitment; live check avoids pre-check revoked effects but not the after-check/before-write race.
 - [revocation-barrier](research-design/revocation-barrier): Actual separated authority SQLite outbox and PostgreSQL permit transaction, signed resource confirmation, interrupted HTTP and authority restart. 120 local measured cases.
+- [service-evidence](research-design/service-evidence): Actual official UBL 2.5 XSD, separate HTTP witness and upstream in-toto 3.1; 96 paired revised cases, identical manual and compiled signed policy, no independent operators.

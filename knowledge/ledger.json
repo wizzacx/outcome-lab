@@ -302,7 +302,7 @@
       "depth": "pinned source inspected and installed file byte matched; actual library exercised",
       "locator": "in_toto_verify workflow: verify layout, link signatures and threshold, artifact rules, local inspection",
       "claim": "Full verification authenticates owner layout and functionaries, enforces artifact rules, and executes trusted inspection; reported command alignment is a warning, not a hard safety check.",
-      "impact": "Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism.",
+      "impact": "Adopt signed layout and actual inspections for bounded digital contract predicates. Do not create competing signature/attestation mechanism. Actual UBL evidence composition and manual/compiled signed policies reach identical local results in 96 pairs; use existing link mechanism.",
       "boundary": "One installed upstream implementation under local trust; no full organizational or general service interoperability."
     },
     {
@@ -483,8 +483,8 @@
       "reviewed": "2026-12-31",
       "depth": "primary standard/documentation reviewed; actual implementation exercised where specified",
       "locator": "Order, OrderResponse, ReceiptAdvice XSD",
-      "claim": "Actual official schema validates structures including mismatched references.",
-      "impact": "Adopt procurement references, check exact accepted contract and evidence across messages separately.",
+      "claim": "Actual official schema validates structures including mismatched references. Two expanded service evidence runs validate 264/264 documents but semantic evidence gate refuses invalid signed claims.",
+      "impact": "Adopt procurement references, check exact accepted contract and evidence across messages separately. Compose with signed in-toto and separately obtained domain observations; schema validity does not imply truthful fulfillment.",
       "boundary": "No Peppol conformance or commercial/legal fulfillment."
     },
     {
