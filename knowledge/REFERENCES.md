@@ -1,6 +1,6 @@
 # Research reference index
 
-**154 distinct external references** (154 URL spellings), 67 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
+**158 distinct external references** (158 URL spellings), 68 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -207,6 +207,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [PAPER_SPEC.md](../PAPER_SPEC.md) (technical writing guidance; line 56)
+
+### REF-f58d7138ba8f — event history
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.temporal.io/encyclopedia/event-history](https://docs.temporal.io/encyclopedia/event-history)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/durable-revocation-workflow/README.md](../research-design/durable-revocation-workflow/README.md) (candidate / design reference; line 49)
 
 ### REF-f8741ebe455c — GitHub custom agents
 
@@ -688,6 +699,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/36)
 
+### REF-12f2c64ad396 — server command reference
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.temporal.io/cli/command-reference/server](https://docs.temporal.io/cli/command-reference/server)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/durable-revocation-workflow/README.md](../research-design/durable-revocation-workflow/README.md) (candidate / design reference; line 49)
+
 ### REF-0f32b54f0bcc — SQLite Transaction Control
 
 **Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
@@ -702,6 +724,20 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/24)
+
+### REF-7e6ec8bd95c9 — Temporal activity definition and retry
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://docs.temporal.io/activity-definition](https://docs.temporal.io/activity-definition)
+
+**Ledger [temporal-activities](README.md#temporal-activities):** Official docs inspected and actual upstream service and SDK exercised · Official docs; tested CLI v1.11.0 / Python SDK 1.38.0. Single local SQLite-backed dev service, no availability SLA, full conformance or independently controlled organizations.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/67)
+- [research-design/durable-revocation-workflow/README.md](../research-design/durable-revocation-workflow/README.md) (candidate / design reference; line 49)
 
 ### REF-6a0232b4e408 — The Update Framework specification
 
@@ -1173,6 +1209,18 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [research-design/EXP-047-v1/README.md](../research-design/EXP-047-v1/README.md) (candidate / design reference; line 14)
 - [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 52)
+- [research-design/durable-revocation-workflow/README.md](../research-design/durable-revocation-workflow/README.md) (candidate / design reference; line 60)
+
+### REF-25c8400a2867 — https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz](https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/durable-revocation-workflow/README.md](../research-design/durable-revocation-workflow/README.md) (candidate / design reference; line 63)
 
 ### REF-4c8ff8d2450a — in-toto 3.1.0 full verification engine
 
@@ -1939,6 +1987,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/59)
 - [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 44)
+- [research-design/durable-revocation-workflow/README.md](../research-design/durable-revocation-workflow/README.md) (candidate / design reference; line 49)
 - [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
 - [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 60)
 

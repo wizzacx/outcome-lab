@@ -1,0 +1,3298 @@
+[
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1000,
+      "service": "equipment-reservation",
+      "tx": "0-normal-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 560805,
+    "final": {
+      "contract": "e5e588165161598f5fa39002b8c1a0f927bb1a3e34d0cf40fddca99b7bb096f8",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "e5e588165161598f5fa39002b8c1a0f927bb1a3e34d0cf40fddca99b7bb096f8",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 1,
+          "tx": "0-normal-sqlite"
+        },
+        "signature": "aad54f3371bb358fdfbac65a9ed134bcf4fbb9ec880281f5e590f98ed98b49aba7ab3df6f566c145cb4b93ae671fd76d2343739bb99bbd7539f7f03387134208"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1000,
+          "service": "equipment-reservation",
+          "tx": "0-normal-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "f60ae41dc5501a4bc9a67a198bc216b22071e8af1c36d13fc103fd4c92eb291b",
+        "tx": "0-normal-sqlite"
+      },
+      "signature": "6b49790ea9b38409f380064df3e0aa6151bd9e5da788eb758b29aacc54ff441a01a5999cfa4a401f70500cfac785fbdd149d4577367ec8e39c7e084ef0de8200"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:12:29.784154-05:00",
+        "state": "installed"
+      },
+      "end_ns": 596748683995,
+      "start_ns": 596712697122,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "e5e588165161598f5fa39002b8c1a0f927bb1a3e34d0cf40fddca99b7bb096f8",
+        "grant_sha256": "18da4f70b69b8c83b0a2fa27ede0b43f42227664f4e861d3c49a1cfd890d9e21",
+        "kind": "merchant-acceptance",
+        "tx": "0-normal-sqlite"
+      },
+      "signature": "ab83547a11ce1168e9f61603ea974c4200babd80b4eaa1c676dff5536cc1e17ec8183bbab55ef9e5c7cd5dd0cf070784de8ee28716d95c593cc78485eaabdb08"
+    },
+    "mode": "normal",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "e5e588165161598f5fa39002b8c1a0f927bb1a3e34d0cf40fddca99b7bb096f8",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-normal-sqlite"
+        },
+        "signature": "2630159f3902f787a09d1cac5aa1791685f28d00f7af668424e99c897a3968787877af41afdd2cd7d444622d5bcd722b09ca186499f760cfdb52ca4d9107ab05"
+      },
+      "end_ns": 597334916500,
+      "start_ns": 597319216079,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      0
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "f60ae41dc5501a4bc9a67a198bc216b22071e8af1c36d13fc103fd4c92eb291b",
+    "transitions": [
+      [
+        1,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-normal-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1001,
+      "service": "equipment-reservation",
+      "tx": "0-normal-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 1204239,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "085cb01e24c1b04af8dd0f5632b811585931da19fccd42c010cc20c22d766916",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 2,
+          "tx": "0-normal-temporal"
+        },
+        "signature": "564b68b24c3183298e70009739d71ecb299a955ca59139d1a557f2a21aadccf135385db9bbc57f213c9460637e33a260a3f706ce1cafdb288c70e3fca61e5305"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1001,
+          "service": "equipment-reservation",
+          "tx": "0-normal-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "b903e5f284b7c945d79d40aab0c7847fa358b7b205156d1f05beab96464cb097",
+        "tx": "0-normal-temporal"
+      },
+      "signature": "9acb8b36a527c6a8daa103ea4c36e3ff80f2711bec9d96b5fecbb8483826821a49d4a89b6aac66a764009dca3379b4284cc7cd0e3327d57af12e85397efeb809"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:12:30.547648-05:00",
+        "state": "installed"
+      },
+      "end_ns": 597511555402,
+      "start_ns": 597485543310,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "085cb01e24c1b04af8dd0f5632b811585931da19fccd42c010cc20c22d766916",
+        "grant_sha256": "29d7c986e94d437d98720dd28cb098bcfb0d282ed0c30b38ade31545b29c9088",
+        "kind": "merchant-acceptance",
+        "tx": "0-normal-temporal"
+      },
+      "signature": "f1149b3956a5e4925ccc0f6b548d092a02b4c029380bf0c38611d1ae6d8f0b54aab1dacce2094565d72af9ff19703894b7fc4184660d114705092d4fd0739508"
+    },
+    "mode": "normal",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "085cb01e24c1b04af8dd0f5632b811585931da19fccd42c010cc20c22d766916",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-normal-temporal"
+        },
+        "signature": "496ab617a5b6825d954f48e2b39b41a18122f1eaf6c59aa0c93c4b2173b294c57232d26bc1a696b1e7a06775ec9af89e4596fa6697d72baefb053329aed11a04"
+      },
+      "end_ns": 598738848650,
+      "start_ns": 598727145131,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      -15
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "b903e5f284b7c945d79d40aab0c7847fa358b7b205156d1f05beab96464cb097",
+    "transitions": [
+      [
+        2,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-normal-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1002,
+      "service": "equipment-reservation",
+      "tx": "1-normal-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 576102,
+    "final": {
+      "contract": "be788cfd87e23da21722909c75623b12ccf2c8d9049eb1029697b49003897fc2",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "be788cfd87e23da21722909c75623b12ccf2c8d9049eb1029697b49003897fc2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 3,
+          "tx": "1-normal-sqlite"
+        },
+        "signature": "b7e717ba529003188243eaa10204053058f13677dcdf68119c92118a058bcdf7d35a9c598d712da78124889fe63ca30017ea920841c01d48639f9bc7d8eb900a"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1002,
+          "service": "equipment-reservation",
+          "tx": "1-normal-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "0122e8848b1b0b4930120c2bb57dafde9d41984144f8dbe359429f297ccbe061",
+        "tx": "1-normal-sqlite"
+      },
+      "signature": "7a0cc6c2318e3005a6bf783b02d93ee50bc848ee1a1e53f483c89df49a282590993ce148e78d8d6876d123624de11e7ae01c9b6766931378f2d8b692979b6005"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:12:31.936311-05:00",
+        "state": "installed"
+      },
+      "end_ns": 598899480577,
+      "start_ns": 598878913879,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "be788cfd87e23da21722909c75623b12ccf2c8d9049eb1029697b49003897fc2",
+        "grant_sha256": "d2b425dce9d1bbcc385f77b8fa0823d764255f27d0b5dd304b72d69ac3816585",
+        "kind": "merchant-acceptance",
+        "tx": "1-normal-sqlite"
+      },
+      "signature": "2229e6577e7bb291f6e91e8396907c7fabb2f7f4958a244ac27ee8d662e01bf80cadd097ed99bccb05afda8a1e08c70d3ade6475de886698225a78f49681630e"
+    },
+    "mode": "normal",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "be788cfd87e23da21722909c75623b12ccf2c8d9049eb1029697b49003897fc2",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-normal-sqlite"
+        },
+        "signature": "473a0ba88139d5e5029a2128f96e9607ffd18e91cae68f2eb483e3ec128a3d64bed1b1358a2d02e9827c8a89b3b2596c052bfdfb4d309b38d4e5fb485f380b08"
+      },
+      "end_ns": 599501728580,
+      "start_ns": 599481977989,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      0
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "0122e8848b1b0b4930120c2bb57dafde9d41984144f8dbe359429f297ccbe061",
+    "transitions": [
+      [
+        3,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-normal-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1003,
+      "service": "equipment-reservation",
+      "tx": "1-normal-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 1044416,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "da49d2b7e84d9677b75fdfd57a654fe00c7a9c82ff1deeaf2997f4dd5b04ace2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 4,
+          "tx": "1-normal-temporal"
+        },
+        "signature": "4dc8f7aa959f0f0624f6e499d7757aaab7c86b3a633bcb9fc08cd18e84e611c5d5fe9b2d14fa781b9882553021162f09c5cbeedd3a8a6f0b0dacf7e247a22c0d"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1003,
+          "service": "equipment-reservation",
+          "tx": "1-normal-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "a0d39776b7e13301b1be53117f974ea0561d5d99818253bd4b4210ba9d0bd09f",
+        "tx": "1-normal-temporal"
+      },
+      "signature": "24972e4314a287cc05f58c1d769eb09fe3f935769026ed1143fcd248a2e014fd6354c6b21aa2c15180237edb9e490832e0295f4dfa5b60acc6b117fdfeed0c0d"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:12:32.762208-05:00",
+        "state": "installed"
+      },
+      "end_ns": 599727595936,
+      "start_ns": 599693837327,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "da49d2b7e84d9677b75fdfd57a654fe00c7a9c82ff1deeaf2997f4dd5b04ace2",
+        "grant_sha256": "703d8f9d0771d2ece0184101e8258d27bb0f7865885423a0bd67b62d6ebf59ee",
+        "kind": "merchant-acceptance",
+        "tx": "1-normal-temporal"
+      },
+      "signature": "01f76b063e138367989a5b37b464208f95f9e0463c3f9948b4de130baa18fd65381c08ffd205136410914c3916078ee42490baa5dd41d025de3f42182441f10b"
+    },
+    "mode": "normal",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "da49d2b7e84d9677b75fdfd57a654fe00c7a9c82ff1deeaf2997f4dd5b04ace2",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-normal-temporal"
+        },
+        "signature": "be1cfefe739a573b653dab4a84e3e982b8971f10a0dc08bf72fda2c699919f3bfb12b1a067954ee46cef0f499ba802d1f79905d3a8fd51c543ead2b0189b2601"
+      },
+      "end_ns": 600812669518,
+      "start_ns": 600783821965,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      -15
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "a0d39776b7e13301b1be53117f974ea0561d5d99818253bd4b4210ba9d0bd09f",
+    "transitions": [
+      [
+        4,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-normal-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1004,
+      "service": "equipment-reservation",
+      "tx": "0-crash-before-issuer-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 941994,
+    "final": {
+      "contract": "d03fa0c2b83e19fc11d61286bbaa96e7a3f1b54129e13807042962a64b922852",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "d03fa0c2b83e19fc11d61286bbaa96e7a3f1b54129e13807042962a64b922852",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 5,
+          "tx": "0-crash-before-issuer-sqlite"
+        },
+        "signature": "ae1eed80bca23027e054bc9a8c6888fe613f1a2379f9587d8973ec5fedfc35f76f99f2697b7050bd94310ceeaa008f55c8f38acd70ae9ab196f90469121e7a0c"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1004,
+          "service": "equipment-reservation",
+          "tx": "0-crash-before-issuer-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "31f772616d95a2bf8d5bf9b4cd7fcab25fc5055a40d9c197c57f1a1005292936",
+        "tx": "0-crash-before-issuer-sqlite"
+      },
+      "signature": "9f4a44c643b770a5fafadf3cd1e220bd7f2ec731aa5d08f7486e3f35df98cda586a9e611d3815eb8f575a559bfb03d3e2622cd04057717ba7605cf690614bf0f"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:12:34.077568-05:00",
+        "state": "installed"
+      },
+      "end_ns": 601041970707,
+      "start_ns": 601001773552,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "d03fa0c2b83e19fc11d61286bbaa96e7a3f1b54129e13807042962a64b922852",
+        "grant_sha256": "f94af49fdd04a564c49c8a9be5e88194c1c4dce6a44349b9fdb4d6c5f874279b",
+        "kind": "merchant-acceptance",
+        "tx": "0-crash-before-issuer-sqlite"
+      },
+      "signature": "b7cb486aeeae8eb3811bb5520ca9eec223213741e5a8b3f74ee46c6ed204d98a4053e60b979eda575a8bfa7427ca37dc5ac3295e21f828c4ca7c1e8414bb3803"
+    },
+    "mode": "crash-before-issuer",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "d03fa0c2b83e19fc11d61286bbaa96e7a3f1b54129e13807042962a64b922852",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-before-issuer-sqlite"
+        },
+        "signature": "7096ede06f47fad1f55a1435ba38b9191f0ba898220f8b2ff9f3a32f204f9aab6506d42e9fec539b6feeb438942e2a5ca94328c5c4478b91a110fe4b10139608"
+      },
+      "end_ns": 602017809403,
+      "start_ns": 601994874476,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      0
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "31f772616d95a2bf8d5bf9b4cd7fcab25fc5055a40d9c197c57f1a1005292936",
+    "transitions": [
+      [
+        5,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-crash-before-issuer-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1005,
+      "service": "equipment-reservation",
+      "tx": "0-crash-before-issuer-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 15433808,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "b6b62dd6328dbcedbd4546725c61e8f48ee805a33f076dc9c351c6d41218d25f",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 6,
+          "tx": "0-crash-before-issuer-temporal"
+        },
+        "signature": "c29590790c6d95823f1e7bedc935c041325b9e6a7617557466e960105c8e0139fcea72a8b6c2db920a710141c82e735848e98df784f17a27f8151fe9e3fe0607"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1005,
+          "service": "equipment-reservation",
+          "tx": "0-crash-before-issuer-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "4eb3c9806f47f499cb586b7782c7e51fcbeedcdb13d0ffdeb6857d4d2bd7f43a",
+        "tx": "0-crash-before-issuer-temporal"
+      },
+      "signature": "0c0d6b89f277eed3883aea20df69cb7553cdbe185a9bcffa289ec5312bbcec5b7c84634648aec02b500f02f831ed4b2156a6576b7fc51934794a186806382e0c"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:12:35.433606-05:00",
+        "state": "installed"
+      },
+      "end_ns": 602417859051,
+      "start_ns": 602343489837,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "b6b62dd6328dbcedbd4546725c61e8f48ee805a33f076dc9c351c6d41218d25f",
+        "grant_sha256": "38f4101209a8211b73da64199ce93aeeab2c7d7bef7c34e3a33569db016cd4e0",
+        "kind": "merchant-acceptance",
+        "tx": "0-crash-before-issuer-temporal"
+      },
+      "signature": "57b5a40d60d5bf374cfadb84e09803e48bab5c45eaeab0d8ca7328da1772c7a02d83ebdccd06b4dbc0e1c03beda6c24aa4cbc5c45c7f2ce14044077e5b842501"
+    },
+    "mode": "crash-before-issuer",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "b6b62dd6328dbcedbd4546725c61e8f48ee805a33f076dc9c351c6d41218d25f",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-before-issuer-temporal"
+        },
+        "signature": "1179bb9e2792aca8409498aab5967580d65915239aa9f8c5c53c6e97e6e89e87ca7f280c53c8cabc771397208c4f7ac00cd391dfd4a5e30b4eb6c052b0ec9601"
+      },
+      "end_ns": 617879900993,
+      "start_ns": 617860793010,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      -15
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "4eb3c9806f47f499cb586b7782c7e51fcbeedcdb13d0ffdeb6857d4d2bd7f43a",
+    "transitions": [
+      [
+        6,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-crash-before-issuer-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1006,
+      "service": "equipment-reservation",
+      "tx": "1-crash-before-issuer-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 840604,
+    "final": {
+      "contract": "b51a07551a1672d6c279ef4bb94c49f61f2ca0b5a0b4ed371e9b0067f64337ac",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "b51a07551a1672d6c279ef4bb94c49f61f2ca0b5a0b4ed371e9b0067f64337ac",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 7,
+          "tx": "1-crash-before-issuer-sqlite"
+        },
+        "signature": "83c8d710d44481287fa27daed6b67dfda495d54c3c088423c5cdeb3b535422bd021582b2ee37a52a48c1cd2bdbcd68e4a7cd3beecfde98a09f05ee3c33309601"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1006,
+          "service": "equipment-reservation",
+          "tx": "1-crash-before-issuer-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "5502e7e7b9754e39017f1e66518e280a5e6ec77f903ea78a66cf24e834af0eec",
+        "tx": "1-crash-before-issuer-sqlite"
+      },
+      "signature": "beffbba5a6d1ae91242feff6edaba722658d0ac56e02f6ed6654b3073f97f080e2ed7b1097388cd30650c8fc404becf10af7870cc19f44089cc771f7bb460b09"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:12:51.095968-05:00",
+        "state": "installed"
+      },
+      "end_ns": 618062934377,
+      "start_ns": 618041971156,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "b51a07551a1672d6c279ef4bb94c49f61f2ca0b5a0b4ed371e9b0067f64337ac",
+        "grant_sha256": "f9180acb81881f553f1f00700c8c3ba1bb2c556a4bf518eb0667d24e8fb8f082",
+        "kind": "merchant-acceptance",
+        "tx": "1-crash-before-issuer-sqlite"
+      },
+      "signature": "9761a80d4383cff7269621320eb7a339b20f0e95a5252f2ac4317194416e2560e8243c025dd7f3da1841e90f3a1f36c95d24a3897ef12f94103133a4b6264107"
+    },
+    "mode": "crash-before-issuer",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "b51a07551a1672d6c279ef4bb94c49f61f2ca0b5a0b4ed371e9b0067f64337ac",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-before-issuer-sqlite"
+        },
+        "signature": "a06b8575627f45bde21604ac288b52bcc9f853952ec45161795da37bdb27b6ab478c1cc254ee88c31fbd9f75dc50b11f8ecfe79cf308dbaec8ea0b6f76c38004"
+      },
+      "end_ns": 618927283728,
+      "start_ns": 618911300748,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      0
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "5502e7e7b9754e39017f1e66518e280a5e6ec77f903ea78a66cf24e834af0eec",
+    "transitions": [
+      [
+        7,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-crash-before-issuer-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1007,
+      "service": "equipment-reservation",
+      "tx": "1-crash-before-issuer-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 15997263,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "7f3ceddc5c9c0323ee6bd8f8c8138068c2c188eb53e6beb8de4ae9956f6fca71",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 8,
+          "tx": "1-crash-before-issuer-temporal"
+        },
+        "signature": "083f80ade5be7c4ae452426c10bb39da5ee4567d8850b42a17c15b3c2f8369998498b78c05825da00d0fb5c6ab4d1dadbc056bfc6c83572371aee76d40f01305"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1007,
+          "service": "equipment-reservation",
+          "tx": "1-crash-before-issuer-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "6607d15500d06ee564141aeaadf2781ed106dcc2fb678e7df60484a241590390",
+        "tx": "1-crash-before-issuer-temporal"
+      },
+      "signature": "4c75d50321e75e06a8513f37aae5012de17cd0781bc1476a9259e940f32aec24b7608452050fd68a11a30634e1feaeaadc481e0894447763683c89e07915aa0c"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:12:52.172544-05:00",
+        "state": "installed"
+      },
+      "end_ns": 619137381297,
+      "start_ns": 619110502190,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "7f3ceddc5c9c0323ee6bd8f8c8138068c2c188eb53e6beb8de4ae9956f6fca71",
+        "grant_sha256": "a277c72b685f96021b10fa2eef423b7016014ccbd7775155dcfad86d940dec6d",
+        "kind": "merchant-acceptance",
+        "tx": "1-crash-before-issuer-temporal"
+      },
+      "signature": "4d6b8051d47adb642c730658efab8c6da9b2927f623d93ba53397fb4f4066ed82ff195ccdce7e44867d82c0f5d70e0c0f3047672cc4f2d2932e1de65533d6c08"
+    },
+    "mode": "crash-before-issuer",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "7f3ceddc5c9c0323ee6bd8f8c8138068c2c188eb53e6beb8de4ae9956f6fca71",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-before-issuer-temporal"
+        },
+        "signature": "b4a74fe7550fd1b89d5ec767878b085a85fc9ba839b406eb00851a5d059b412a35a5044b84732a030e5eed484e5095d4e9422423acfa126e0f6221bc3765bc01"
+      },
+      "end_ns": 635163723805,
+      "start_ns": 635146279276,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      -15
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "6607d15500d06ee564141aeaadf2781ed106dcc2fb678e7df60484a241590390",
+    "transitions": [
+      [
+        8,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-crash-before-issuer-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1008,
+      "service": "equipment-reservation",
+      "tx": "0-crash-after-issuer-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 1242215,
+    "final": {
+      "contract": "48d76f8e7a4fcc5b111bd1672eeadfb3016f10c806e158a88b1634c84c466ae0",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "48d76f8e7a4fcc5b111bd1672eeadfb3016f10c806e158a88b1634c84c466ae0",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 9,
+          "tx": "0-crash-after-issuer-sqlite"
+        },
+        "signature": "4198c65ffefa2258592c92d395e94250bdd145e561413c27502d5a755c5559a0c3614f72a3a7ba14eec3460f3eade4a98eb0235c7a90932076cec1d887e8b10c"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1008,
+          "service": "equipment-reservation",
+          "tx": "0-crash-after-issuer-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "1650f319c4921707c173a058a0f2d970b24ba79c29af965f15f4561a82567917",
+        "tx": "0-crash-after-issuer-sqlite"
+      },
+      "signature": "c759de819f8876a17e638ddabfe0cbe8372f6f0e5142fde562386f9b606e64f0b0e5157515597058be8d6a5bf7b0fd15ec0971ae8dce84742081ebf5e8859b0b"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:08.400039-05:00",
+        "state": "installed"
+      },
+      "end_ns": 635364869096,
+      "start_ns": 635344833639,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "48d76f8e7a4fcc5b111bd1672eeadfb3016f10c806e158a88b1634c84c466ae0",
+        "grant_sha256": "b8e950300af847f87ee8245d87150d9a9d9e91788fe71ffe0b04c4984322e5b1",
+        "kind": "merchant-acceptance",
+        "tx": "0-crash-after-issuer-sqlite"
+      },
+      "signature": "63be1283b5d37394b1d07ca8f8f47088039e59c8250afcbb56c062001040f8ca0fa3a3f8cbb3b7518bc6df27c37bed343175ee90a93ddc7cc338c7b3cc85b300"
+    },
+    "mode": "crash-after-issuer",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "48d76f8e7a4fcc5b111bd1672eeadfb3016f10c806e158a88b1634c84c466ae0",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-issuer-sqlite"
+        },
+        "signature": "b463b2a5e62249e8315bfc78e25d3b7d7e792b891fde2d41addc20c1e37e0d9b9e5516a14b61445b62dd9dfca8ac90cca5dfff682ebb260490ab699e7759a40e"
+      },
+      "end_ns": 636638248783,
+      "start_ns": 636621687331,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      0
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "1650f319c4921707c173a058a0f2d970b24ba79c29af965f15f4561a82567917",
+    "transitions": [
+      [
+        9,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-crash-after-issuer-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1009,
+      "service": "equipment-reservation",
+      "tx": "0-crash-after-issuer-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 5379166,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "978bb59f04bd6d71dedd660fa9513dde72d861245223c6fe85250303347a5366",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 10,
+          "tx": "0-crash-after-issuer-temporal"
+        },
+        "signature": "2896439b84a5290ca20a6e6471d456a413602b6dae2437f1d89785504bc099b47ee0a545853d60e6c1481ca4d8fd0aa5ca3b218d4e5d23cf84d05d3b89065c0f"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1009,
+          "service": "equipment-reservation",
+          "tx": "0-crash-after-issuer-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "977f4b9abba23537bc0bd361ee4fcd77ffb03ae9b471dfdec98db4cea6e228ad",
+        "tx": "0-crash-after-issuer-temporal"
+      },
+      "signature": "da8863ebf0dc24a7952dabc62ca601b0b356203e0ea1313f9dcafc2dbd1323b00306c70a0a1c0c60a41c1b06b5188649875e009bb2510e7f3232be8b507a5b08"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:09.848846-05:00",
+        "state": "installed"
+      },
+      "end_ns": 636812423823,
+      "start_ns": 636790916380,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "978bb59f04bd6d71dedd660fa9513dde72d861245223c6fe85250303347a5366",
+        "grant_sha256": "625d0faf6119decadb5eebb095023e0558dae1599620ace9aa3972020e21be00",
+        "kind": "merchant-acceptance",
+        "tx": "0-crash-after-issuer-temporal"
+      },
+      "signature": "a03e369d1a089daa042a4d6c12f813045d98f95bb3e5dd0ec86f4794bedf9a8dd8fffafc78b3d8f5b23dd189a5669edde6d4ecf2181badb62a2ae36a3c97b00f"
+    },
+    "mode": "crash-after-issuer",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "978bb59f04bd6d71dedd660fa9513dde72d861245223c6fe85250303347a5366",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-issuer-temporal"
+        },
+        "signature": "04cef2f86cbd193e6dcf4aaa19980118e44f381a5cf9d3d8c882e0f6a64a73cc4e6b3f03c97af8a2469f0bea69c7962de83ee180e9949cc3413c808c763f1c0f"
+      },
+      "end_ns": 642209018128,
+      "start_ns": 642199082310,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      -15
+    ],
+    "rep": 0,
+    "server_restarted": true,
+    "state": "revoked",
+    "token_sha256": "977f4b9abba23537bc0bd361ee4fcd77ffb03ae9b471dfdec98db4cea6e228ad",
+    "transitions": [
+      [
+        10,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-crash-after-issuer-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1010,
+      "service": "equipment-reservation",
+      "tx": "1-crash-after-issuer-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 1053443,
+    "final": {
+      "contract": "4dfa4ae667f9f0de83ee031cbd013faf76e912030808302472015ca2825da67b",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "4dfa4ae667f9f0de83ee031cbd013faf76e912030808302472015ca2825da67b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 11,
+          "tx": "1-crash-after-issuer-sqlite"
+        },
+        "signature": "6fa9f0bb45642618ce8b4b0856ac6eb1aa4bc7bc2ba3a4958bb3048a7d1c5526ac2dc5c2e39ce1a507c7041ec0f35695d02c90a32f61c49cfc4070f303d73f0b"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1010,
+          "service": "equipment-reservation",
+          "tx": "1-crash-after-issuer-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "76cc128337f7ba715299e122edef8221f0b80fee6232f35cd70a140ee600e9fe",
+        "tx": "1-crash-after-issuer-sqlite"
+      },
+      "signature": "552692cdbc6b52e9491fcf20d944692a3d3f1b72b7bac01ccd7d7f2c3dd0c71148723bcb44801d3afb0cbcafb1cd9406bc2650db3d08b4d6395d3b9910e49004"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:15.521582-05:00",
+        "state": "installed"
+      },
+      "end_ns": 642488585288,
+      "start_ns": 642459299464,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "4dfa4ae667f9f0de83ee031cbd013faf76e912030808302472015ca2825da67b",
+        "grant_sha256": "4434aaa27ef16da42879f879557a67ce0543484532c2d0eab7efe3937e47bc32",
+        "kind": "merchant-acceptance",
+        "tx": "1-crash-after-issuer-sqlite"
+      },
+      "signature": "5b7ba3718f60eda1bac47ff5dc0900e6474ad32ac0594220e109b989375ee966339d8286b639a6e51b2133ff8fb39d8573df30c84e2ba9b52d38bbc89da8e608"
+    },
+    "mode": "crash-after-issuer",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "4dfa4ae667f9f0de83ee031cbd013faf76e912030808302472015ca2825da67b",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-issuer-sqlite"
+        },
+        "signature": "5a566599519ba9b1c8ced0d56bb0469e6e77b36548349a7ec8e5be6b9146de9f99ffc2245e773da4c0704a1ec6f7c7ff8611b1857b85a662c80bb3276dfabc04"
+      },
+      "end_ns": 643569776218,
+      "start_ns": 643556270152,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      0
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "76cc128337f7ba715299e122edef8221f0b80fee6232f35cd70a140ee600e9fe",
+    "transitions": [
+      [
+        11,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-crash-after-issuer-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1011,
+      "service": "equipment-reservation",
+      "tx": "1-crash-after-issuer-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 5488286,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "77d4fe80fed26c908d84010e203669d919c01e6bea1dc67703c6993985cea6fb",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 12,
+          "tx": "1-crash-after-issuer-temporal"
+        },
+        "signature": "10cab40bb46e8392475ba57ff362b3d898f9c7b1058cb55a642dff31751ae0d2d81985fd2047b0c7e817dc050d33dce386a013a61bde008c54e904ca3ad84e0e"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1011,
+          "service": "equipment-reservation",
+          "tx": "1-crash-after-issuer-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "aa63cf36f2819143e1eb4fe4ee8a28fb9b18dabc48cb341dde0a73e98cc6238c",
+        "tx": "1-crash-after-issuer-temporal"
+      },
+      "signature": "18e9f9e708535f0d0b93e5bf9af684c5758fdf7b7d033efee1dd546751206f267633ab82f94184f345e46c150a63b74523afbc0e0dfc106b1666740f7aaef401"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:16.735481-05:00",
+        "state": "installed"
+      },
+      "end_ns": 643699996811,
+      "start_ns": 643679290361,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "77d4fe80fed26c908d84010e203669d919c01e6bea1dc67703c6993985cea6fb",
+        "grant_sha256": "09e434522cfdafb88f500c446df6f1e70a806df28c488cae7cc1ac4e2e3e9c08",
+        "kind": "merchant-acceptance",
+        "tx": "1-crash-after-issuer-temporal"
+      },
+      "signature": "00a3ec1bcbc949e69ef69548b1ae7ecb5a1727284ca198a66c70549dd8159bee0c2f69c57399c604523fe2cee74c50f9e8027611cf031c6ed35980d408eff70a"
+    },
+    "mode": "crash-after-issuer",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "77d4fe80fed26c908d84010e203669d919c01e6bea1dc67703c6993985cea6fb",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-issuer-temporal"
+        },
+        "signature": "41d0923bf10367bcd6ed16e2c051f5b1bd1fcc5ec6b6043fe10b0f597dd4374be57fdb49a30111728407a3c10ee05dc6b40e00c5bfb0fa6f5ecc6bc9e8999405"
+      },
+      "end_ns": 649210814549,
+      "start_ns": 649195804217,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      -15
+    ],
+    "rep": 1,
+    "server_restarted": true,
+    "state": "revoked",
+    "token_sha256": "aa63cf36f2819143e1eb4fe4ee8a28fb9b18dabc48cb341dde0a73e98cc6238c",
+    "transitions": [
+      [
+        12,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-crash-after-issuer-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1012,
+      "service": "equipment-reservation",
+      "tx": "0-crash-after-resource-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 1112921,
+    "final": {
+      "contract": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-resource-sqlite"
+        },
+        "signature": "64ed9f9e971bcec35502ec3489650ee0cb337c43ff44f3574be6d11102b1da0238c619df2735f0d4db35762a7630fe71bdec4f4f7b86cce20dc1ad5a1379dc0c"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1012,
+          "service": "equipment-reservation",
+          "tx": "0-crash-after-resource-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "df3aa66d60d2b86f4c37463104e83b41cf56641431ef449431301f64bb2e71e3",
+        "tx": "0-crash-after-resource-sqlite"
+      },
+      "signature": "0d3bf8fce0ffd56fa874a8f387e168089bfda0d820d4fc733eb3b3e243f17fe1c549b4480e9df5119b38693def2a7d937f986c27e95054ef7cccdeffe7340106"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:22.446023-05:00",
+        "state": "installed"
+      },
+      "end_ns": 649414986058,
+      "start_ns": 649381796274,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+        "grant_sha256": "e439254a77c60bea254691830b7976bcf8d73ef17f40db9f3c312c06a870d590",
+        "kind": "merchant-acceptance",
+        "tx": "0-crash-after-resource-sqlite"
+      },
+      "signature": "141092505258104dd81fa270318307b6b30e049f1333534424d708c7adb51ca6978998942b6ef9bd039e3289d75a1afa612182f54d6f16ace4649901494fcf01"
+    },
+    "mode": "crash-after-resource",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-resource-sqlite"
+        },
+        "signature": "5a413f9535410a6a37fbf6d329ad038ede82c8a5d18b4e9bf170d144f2de2c85b9328b6ab7df58453e6cf6dd3ccb9ad1d67aa46baf8f512aefdbb69ef3dc6d07"
+      },
+      "end_ns": 650555542384,
+      "start_ns": 650545142539,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      0
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "df3aa66d60d2b86f4c37463104e83b41cf56641431ef449431301f64bb2e71e3",
+    "transitions": [
+      [
+        13,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-crash-after-resource-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1013,
+      "service": "equipment-reservation",
+      "tx": "0-crash-after-resource-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 15651745,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-resource-temporal"
+        },
+        "signature": "fe9f9edecf66ba4930b3f488b4e60ea0f338920731379a6c58e3dca588a0fb90f4e26af0937bbd2d2125bf1d3f56c7c1d163bc720a0d37c92f9bac5f739e070d"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1013,
+          "service": "equipment-reservation",
+          "tx": "0-crash-after-resource-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "a8ee271d77089627f199e0cffad3c82aae91ee0918fac7407480223cc07361c7",
+        "tx": "0-crash-after-resource-temporal"
+      },
+      "signature": "fc307be477bb249b5a6c61a176051a30665987aeeecacde0cc47e6b03ec84ef62bebe7aca662e4b225f1c61d6edbc1e1dee76a110f4bc47230278e26f055910f"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:23.896021-05:00",
+        "state": "installed"
+      },
+      "end_ns": 650860149338,
+      "start_ns": 650811562991,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+        "grant_sha256": "4bdf64b64dc7f6a7f77eb180ddba832519ee91c1da924df1e237f72bf4dc0e0f",
+        "kind": "merchant-acceptance",
+        "tx": "0-crash-after-resource-temporal"
+      },
+      "signature": "c4ae765d97a989ab926304ef15458126e6935f0023f7b23d56f7a88ebcdb1dd640ac9b26cecf03e848b27e184aa760936b76fa9d2c0705625fbe884c44994907"
+    },
+    "mode": "crash-after-resource",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-resource-temporal"
+        },
+        "signature": "ee35df329f65581373bf66db04775a3db5de44ed9d47db34b10c295afacc3f7d35c982f4b62d004d8edbd974ea07c8b704cce3a0e378ce3e9b8ca43351f99f07"
+      },
+      "end_ns": 666564325640,
+      "start_ns": 666530386921,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      -15
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "a8ee271d77089627f199e0cffad3c82aae91ee0918fac7407480223cc07361c7",
+    "transitions": [
+      [
+        14,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-crash-after-resource-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1014,
+      "service": "equipment-reservation",
+      "tx": "1-crash-after-resource-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 1035720,
+    "final": {
+      "contract": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-resource-sqlite"
+        },
+        "signature": "d05adb9ca220bbece56656f906c1f71683c8464a858a40fca28f7e3e5b5fb6665f1ebf80f3024e039310d3ca5f3222a49b3a2019b1273516eda69c822001f10a"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1014,
+          "service": "equipment-reservation",
+          "tx": "1-crash-after-resource-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "a370634d50b74f7a7aaba35ffefcb08794f687eec14e6ce073509717a7a6dff5",
+        "tx": "1-crash-after-resource-sqlite"
+      },
+      "signature": "069b3bc3012412d032ad40e88ffc46b692ae95cd7dad32566f091df3a95f3c18614639d56bc5c7dff4a7c52b3d87258b1d2dafc5bce2d2855c276fbe38952409"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:39.938067-05:00",
+        "state": "installed"
+      },
+      "end_ns": 666912774510,
+      "start_ns": 666831088945,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+        "grant_sha256": "e98db1a60508bc05b04adccaae0f5f59be1c9b746ab94a0513850120a21068a7",
+        "kind": "merchant-acceptance",
+        "tx": "1-crash-after-resource-sqlite"
+      },
+      "signature": "099618f36da2a5e4c2ee71ea1485e75ed950bfbbdb133d22ab9db8880fea2a5dcf49ee76da95699e986ec5c5f5b2c1aaf45973817eab37210490e6f72b5ef50a"
+    },
+    "mode": "crash-after-resource",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-resource-sqlite"
+        },
+        "signature": "4e1e9365b08ddfdf9abbd2ffb1a0e1984b205b75ef0294d7efb7c5a0253f75235078c98483129f349056504618ca9f1eecf6a152867aa2b214493aa91a230109"
+      },
+      "end_ns": 667972336406,
+      "start_ns": 667955320872,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      0
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "a370634d50b74f7a7aaba35ffefcb08794f687eec14e6ce073509717a7a6dff5",
+    "transitions": [
+      [
+        15,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-crash-after-resource-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1015,
+      "service": "equipment-reservation",
+      "tx": "1-crash-after-resource-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 15456545,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-resource-temporal"
+        },
+        "signature": "4e1e8a6674e0ba3a038d8ea89372a832b0c1d65dc1cda91e5363f279c43cf9fff129485b2d8a92edbdb66723bc2f08b2bc775b17791190a1c07383c0c8570b04"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1015,
+          "service": "equipment-reservation",
+          "tx": "1-crash-after-resource-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "c24cee9345f93a6a70a110ea5792ee1599aef57e570a6fea0a764ea7f2ad0413",
+        "tx": "1-crash-after-resource-temporal"
+      },
+      "signature": "0e9684deeb127529ca0161f401353227e3b03d5304f2959c15f827bf8e26e9c8c4fa949169563a1737a6780eb22f99c32985168d9ca170c2d6a8d65ecfa1b004"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:41.233089-05:00",
+        "state": "installed"
+      },
+      "end_ns": 668200628872,
+      "start_ns": 668171675693,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+        "grant_sha256": "e6d5b1cc1d55f36ca43ecef2942eaad7e76714bff32466baef7c1846d3e8fdc7",
+        "kind": "merchant-acceptance",
+        "tx": "1-crash-after-resource-temporal"
+      },
+      "signature": "1da5a55d85a23e59d1c11087492170354fb4b5518075b6f34bb4c0b0713d640831ecaec4adbb3e60094d4c0ef69a9bb7164eab17568ea74869d8b45d3ace180d"
+    },
+    "mode": "crash-after-resource",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-resource-temporal"
+        },
+        "signature": "ca853fd344032f6d3d52b370d3f46ce8a69c208e0ebd057a9d52ee2d092a3f4be4a495acd156694cd641c41831c1ab440b2c9558d3e933550063efa72e4b2206"
+      },
+      "end_ns": 683677569740,
+      "start_ns": 683663288273,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      77,
+      -15
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "c24cee9345f93a6a70a110ea5792ee1599aef57e570a6fea0a764ea7f2ad0413",
+    "transitions": [
+      [
+        16,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-crash-after-resource-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1016,
+      "service": "equipment-reservation",
+      "tx": "0-lost-resource-response-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 770895,
+    "final": {
+      "contract": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-resource-response-sqlite"
+        },
+        "signature": "3d29f727b684e23f7aad61ee31e37050b602e78d754a212f4178636154ef10cd3bc91f5812117f62f31fbe29bfe633375cb6509716142f1e36d0b0c71f523105"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1016,
+          "service": "equipment-reservation",
+          "tx": "0-lost-resource-response-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "b07a6020368266577dd27c09d3e642023a0f5169d9873501aa59b6f65adffe71",
+        "tx": "0-lost-resource-response-sqlite"
+      },
+      "signature": "d296f6409fa49a09835a166ba984d4c4b930eda01733dbe7afed350b59bfd927a851ba32cbb78dbfc06b181f6342d38f8a7f54edc9962c8792508983ed778706"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:56.935319-05:00",
+        "state": "installed"
+      },
+      "end_ns": 683898815903,
+      "start_ns": 683873302352,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+        "grant_sha256": "b9dff0b84e1922fdf5af3cbdf604041373790f3573fe57a7e54f7e8e703ee3ca",
+        "kind": "merchant-acceptance",
+        "tx": "0-lost-resource-response-sqlite"
+      },
+      "signature": "541a1bce0abcf548c218014e053c96dc9d0b9262c522759bc7ae17f3569ef18239903502e9184cbb4bc941682098ab046260256d39fa605e8d9768e141e8020b"
+    },
+    "mode": "lost-resource-response",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-resource-response-sqlite"
+        },
+        "signature": "90e2706c9f43992dfe96cc404db52921af1c4111e6e3e1a160777289290a57698f8c1427843b4df88445b3e861ade2be6f0a024f54686031e8eebfbb5a0b2c0c"
+      },
+      "end_ns": 684697950735,
+      "start_ns": 684682559051,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      0
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "b07a6020368266577dd27c09d3e642023a0f5169d9873501aa59b6f65adffe71",
+    "transitions": [
+      [
+        17,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-lost-resource-response-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1017,
+      "service": "equipment-reservation",
+      "tx": "0-lost-resource-response-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 2538828,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "fd6671d586eed0e1987e844e0f78f4004e8b17b91769d95be3767c94cd4e5830",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-resource-response-temporal"
+        },
+        "signature": "9813582b92ca9a2b026e56a62d593f904899ef54c77e6c29014181da4bf1955063059a71b4d233fdb6c3f67d7530649bc84dd86881b64b89d908dc09743df70c"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1017,
+          "service": "equipment-reservation",
+          "tx": "0-lost-resource-response-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "20675d8c1739b11ad0f16be598011e83636a50d91baab839d99accd7c2229b6b",
+        "tx": "0-lost-resource-response-temporal"
+      },
+      "signature": "0c5dcddc9b7c0d553c5dcd2c00891f86c905c80aca7a51f2615082c40c68a353595651c974fef50c6676ef8a497ebb84371017be624ebe2f8ce9da015aeba70d"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:13:57.977669-05:00",
+        "state": "installed"
+      },
+      "end_ns": 684945575842,
+      "start_ns": 684898580465,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "fd6671d586eed0e1987e844e0f78f4004e8b17b91769d95be3767c94cd4e5830",
+        "grant_sha256": "e86a1e677b03e0e6a814a317d87ffbcec930efad5f966a5e91846235afcd5f57",
+        "kind": "merchant-acceptance",
+        "tx": "0-lost-resource-response-temporal"
+      },
+      "signature": "e9c27e74b146cfe2bbdb80d57399fce0251c800ea29a349c838f29e33fd1b5f67d02d6b811ca19d5c2201e0281281ff5e9be5e1a22982571671f45acf5ec5601"
+    },
+    "mode": "lost-resource-response",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "fd6671d586eed0e1987e844e0f78f4004e8b17b91769d95be3767c94cd4e5830",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-resource-response-temporal"
+        },
+        "signature": "be2b55ffff91c14ef600af31058dd3269741eb21c18db5d2c9be5b121816f4368c2033ae5ffcc76fb3fe01f52086982b1e7946fc1fc4552b498d41a40aaaed01"
+      },
+      "end_ns": 687512193701,
+      "start_ns": 687501206915,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      -15
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "20675d8c1739b11ad0f16be598011e83636a50d91baab839d99accd7c2229b6b",
+    "transitions": [
+      [
+        18,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-lost-resource-response-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1018,
+      "service": "equipment-reservation",
+      "tx": "1-lost-resource-response-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 731891,
+    "final": {
+      "contract": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-resource-response-sqlite"
+        },
+        "signature": "ed069143c171ec3bbaa023f0edd67c66297ea1ea50909ff7fac2899bcddb20fbcde2052dc93751b0a4363acf8a00f05f7ccbc9c02995854d636be9309a92060d"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1018,
+          "service": "equipment-reservation",
+          "tx": "1-lost-resource-response-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "c2eda4e726278041ebb4764df4feb5805ddb61190b988aa288c3876d1dcb3d5b",
+        "tx": "1-lost-resource-response-sqlite"
+      },
+      "signature": "915adaefffe8de81d5a9faf75ab20f9b7180339a6c5f24a36991be52525a89b3dd13c37aa97f87ad63842d9d13a6853458974464300fbb14b71e07b7442d2b0e"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:00.719495-05:00",
+        "state": "installed"
+      },
+      "end_ns": 687684500009,
+      "start_ns": 687659642171,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+        "grant_sha256": "4641da2ede8baa6433877d8d8b97b23f260756ced39eeeeccbf4fd0fdb3d8362",
+        "kind": "merchant-acceptance",
+        "tx": "1-lost-resource-response-sqlite"
+      },
+      "signature": "ee0073bbee5e68db0cf914bb79a87a05533c69143b0c30be044ebcb576510f9d4657a25c851c72d994be83ac286be5ef0f3eed2be84473fd33f48064d3be310f"
+    },
+    "mode": "lost-resource-response",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-resource-response-sqlite"
+        },
+        "signature": "13eb890f0e9bcad66962ac61d230aa3c838f5ee28aec4cdd0f04546aa6a386b2cf655495e3a955ca1fbba8d15a11896361aa62411903e24ad9a60c808d69df01"
+      },
+      "end_ns": 688445917454,
+      "start_ns": 688430008678,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      0
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "c2eda4e726278041ebb4764df4feb5805ddb61190b988aa288c3876d1dcb3d5b",
+    "transitions": [
+      [
+        19,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-lost-resource-response-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1019,
+      "service": "equipment-reservation",
+      "tx": "1-lost-resource-response-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 2306854,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "16431f3f190eef8b2dcdef3eca6b43175c88d4c0d531a95a946aa6c1c4f574bc",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-resource-response-temporal"
+        },
+        "signature": "c63f1c8ee1161a3b63c4316b4a6b46fce15fdb3047d4f1a0d35f9e263e95c5e9097c1bf8daba20a1f132b7461501456f47b360734bfb0ccd59c4e7ae5124ab0a"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1019,
+          "service": "equipment-reservation",
+          "tx": "1-lost-resource-response-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "eec32cbb5f24dc80284ce525a737ab590c6917abcc074431782bde9da00903f0",
+        "tx": "1-lost-resource-response-temporal"
+      },
+      "signature": "a11110dd73b2f4832f494b373293e0d10b07eed289eef6d66e53bc70da1179e4e21d9c02b92319e14864c780b6cff608809bc1261ace90ccd2c512bb39d7e808"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:01.672760-05:00",
+        "state": "installed"
+      },
+      "end_ns": 688636766410,
+      "start_ns": 688607909315,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "16431f3f190eef8b2dcdef3eca6b43175c88d4c0d531a95a946aa6c1c4f574bc",
+        "grant_sha256": "eece6617b72a5096414f8d69ec78bbe4d00456d1ea7735acfbf0205e8a3239b7",
+        "kind": "merchant-acceptance",
+        "tx": "1-lost-resource-response-temporal"
+      },
+      "signature": "58fc3038e871a1c63d11b8e7f1c6f6243eedc5778758a6b334bab3fe3bf428fad94cf9ed6940c23890e9e05295a0d5d7849836027ba8a57862f8355489bebc02"
+    },
+    "mode": "lost-resource-response",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "16431f3f190eef8b2dcdef3eca6b43175c88d4c0d531a95a946aa6c1c4f574bc",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-resource-response-temporal"
+        },
+        "signature": "381c3c79cc800b17277f7b647e09513b2b6c950007e230e3cda96ce44022f71bdbcee966cfe2bb575cd1d5cd9b01170e6fe43c09b44c234fc5c3605c2ddd7c09"
+      },
+      "end_ns": 690984573132,
+      "start_ns": 690960618533,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      -15
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "eec32cbb5f24dc80284ce525a737ab590c6917abcc074431782bde9da00903f0",
+    "transitions": [
+      [
+        20,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-lost-resource-response-temporal"
+  },
+  {
+    "accepted": [
+      "pending",
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1020,
+      "service": "equipment-reservation",
+      "tx": "0-duplicate-submit-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 535699,
+    "final": {
+      "contract": "9a35bec2887794b9a3584a44d011a93d220a405fd516dd8e96a0d548a5b441a6",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "9a35bec2887794b9a3584a44d011a93d220a405fd516dd8e96a0d548a5b441a6",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 21,
+          "tx": "0-duplicate-submit-sqlite"
+        },
+        "signature": "a2202502798e97e70668e55acca73b8b62a3f9121aa8f51f7dcc1a4674099e31e2698e029d9dcf5f88d965e7ff0a0c973ce8567d52a1e00772bbf46de745f50a"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1020,
+          "service": "equipment-reservation",
+          "tx": "0-duplicate-submit-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "b221840ff4dc1cd0001a95bb02b2fe56037f8a593b944901886d60eec7c30b85",
+        "tx": "0-duplicate-submit-sqlite"
+      },
+      "signature": "8192406a22c8961f7ea02af5e41d57c615a2bf25ebdb9b00a1f1662b643dedc79dd4d352e63e3a8a1981cc85a76cf1d14d3c663c576e80659bce8b57425d0b08"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:04.188028-05:00",
+        "state": "installed"
+      },
+      "end_ns": 691151541249,
+      "start_ns": 691122238764,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "9a35bec2887794b9a3584a44d011a93d220a405fd516dd8e96a0d548a5b441a6",
+        "grant_sha256": "c92bebd048350313a260beed7d81590193025a4c8415e0a4e25047990d3b38c3",
+        "kind": "merchant-acceptance",
+        "tx": "0-duplicate-submit-sqlite"
+      },
+      "signature": "96b971f9c7e93ae0cc06756211f6134ad1b0cb984f4503614a07bbc729563bb58998801a5e9a11ac7e4153aa39c2edd3b57a5f5243f081de1deda38e8a07af06"
+    },
+    "mode": "duplicate-submit",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "9a35bec2887794b9a3584a44d011a93d220a405fd516dd8e96a0d548a5b441a6",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-duplicate-submit-sqlite"
+        },
+        "signature": "b0312ef3da51b418ad4e30ed2d8bbf8aa402086e85df272417de46f8623dc3391eff91e9985aeb3c73441ebf8cb10e369adc05de7ab29ff03c3b23b33c39ba0f"
+      },
+      "end_ns": 691736566214,
+      "start_ns": 691696961235,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      0
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "b221840ff4dc1cd0001a95bb02b2fe56037f8a593b944901886d60eec7c30b85",
+    "transitions": [
+      [
+        21,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-duplicate-submit-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started",
+      "duplicate-rejected"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1021,
+      "service": "equipment-reservation",
+      "tx": "0-duplicate-submit-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 1488142,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "abba0ac185e06bfdee94f7f4088302e9f932f182553b85d1b3d4a3213b5caa73",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 22,
+          "tx": "0-duplicate-submit-temporal"
+        },
+        "signature": "c7d8348217ab47ac7f41c398bf1c58e646314fcea4d5a49eadcf25fd961ad964b3f8959febbfe52655160f5af6b90d559fa91518b389a04cc0bc517dd0115901"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1021,
+          "service": "equipment-reservation",
+          "tx": "0-duplicate-submit-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "bc8eb50910d39f9fd5ca82554668f98b3b8d04e291bceffab1921b8a39c53ab2",
+        "tx": "0-duplicate-submit-temporal"
+      },
+      "signature": "11cc8d677ab7fd92192192ef3e755e6fa6019f508e8738ecc48278d87b510e13b619fe39cd3c34bddf575a783def6e86f62a6624b1dc033210843212aa47240a"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:05.077755-05:00",
+        "state": "installed"
+      },
+      "end_ns": 692051281374,
+      "start_ns": 692005534694,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "abba0ac185e06bfdee94f7f4088302e9f932f182553b85d1b3d4a3213b5caa73",
+        "grant_sha256": "f5f6baa55f9a801e778a300f7d2e366099fb9a85f93d8a37875ca020788c7a5c",
+        "kind": "merchant-acceptance",
+        "tx": "0-duplicate-submit-temporal"
+      },
+      "signature": "a6e8322277321cf2dd424812259b12a84b390fd75bcb0274e3167901296d53f28b34c28627cec5abba7df4cf5df43cdd66990aee6aedcf5c12242caa2e9a660a"
+    },
+    "mode": "duplicate-submit",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "abba0ac185e06bfdee94f7f4088302e9f932f182553b85d1b3d4a3213b5caa73",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-duplicate-submit-temporal"
+        },
+        "signature": "523fd263dbc3f1d701dfe6f45742d46016a26037a2981455e8f91c78674ede96e550bb4942c1874de6bec688ae26f2ca40d261995e519296e9a58dfb4d5ff10b"
+      },
+      "end_ns": 693584211521,
+      "start_ns": 693556253181,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      -15
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "bc8eb50910d39f9fd5ca82554668f98b3b8d04e291bceffab1921b8a39c53ab2",
+    "transitions": [
+      [
+        22,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "0-duplicate-submit-temporal"
+  },
+  {
+    "accepted": [
+      "pending",
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1022,
+      "service": "equipment-reservation",
+      "tx": "1-duplicate-submit-sqlite"
+    },
+    "effects": [],
+    "elapsed_us": 528318,
+    "final": {
+      "contract": "0f24a5be11b61327d5d51b15977a803e9c7787ae7892ee27fad5eb2ccd77c2a5",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "0f24a5be11b61327d5d51b15977a803e9c7787ae7892ee27fad5eb2ccd77c2a5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 23,
+          "tx": "1-duplicate-submit-sqlite"
+        },
+        "signature": "31da0a30e8640b7c7c96de768f0383f4f73a7e2e09e559679e42092cf868b0e56a6c21d2af9bf7fca22ed88585534003c50e5dcb82cc8b9bfbc81294259bdc0b"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1022,
+          "service": "equipment-reservation",
+          "tx": "1-duplicate-submit-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "1e899f1e878bc947879c8699eff3edc14254117174a956c403fe363ea32fa9d7",
+        "tx": "1-duplicate-submit-sqlite"
+      },
+      "signature": "59636abdd60e25f0a007de099c0327b7338d019ffafd510adf62c2df6a6f3822a8ca6c84f9e843039d9a4392fdbaeea1535fadc799ed133d14bdfe710469de0e"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:06.813498-05:00",
+        "state": "installed"
+      },
+      "end_ns": 693778386501,
+      "start_ns": 693756760796,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "0f24a5be11b61327d5d51b15977a803e9c7787ae7892ee27fad5eb2ccd77c2a5",
+        "grant_sha256": "4f3711fe6cfacfb238ec0e421b9be43ec1341bc9402fed108b7318decece5ab8",
+        "kind": "merchant-acceptance",
+        "tx": "1-duplicate-submit-sqlite"
+      },
+      "signature": "3d6562495eb7e22eada1f160aed1cc5bdb718d904c69842bb9f704447fb0d220044049ff0c2a3960402cb7f9b27a680873a7e08cdcb266ff49543f739b98bf04"
+    },
+    "mode": "duplicate-submit",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "0f24a5be11b61327d5d51b15977a803e9c7787ae7892ee27fad5eb2ccd77c2a5",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-duplicate-submit-sqlite"
+        },
+        "signature": "f169f80a4048716cfa840a0f08c63f5ebf00e540f6aeb3426b1ea5d7c347b1e989d4799db0c6494cddf33bc0824ec42a7aa0166b43da719001a5ec6836cc8509"
+      },
+      "end_ns": 694327100709,
+      "start_ns": 694314369187,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      0
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "1e899f1e878bc947879c8699eff3edc14254117174a956c403fe363ea32fa9d7",
+    "transitions": [
+      [
+        23,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-duplicate-submit-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started",
+      "duplicate-rejected"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1023,
+      "service": "equipment-reservation",
+      "tx": "1-duplicate-submit-temporal"
+    },
+    "effects": [],
+    "elapsed_us": 1642042,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "6fc2d89ab74fb371dcc25a1ff3a38e61c6a22ffac9a652178cf0b71b35833910",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 24,
+          "tx": "1-duplicate-submit-temporal"
+        },
+        "signature": "08ab30c1b58714734f2d8664273707cefaa8c306ac08127fca167fab181035b875b492c127f5f8972c452a59634a487f4cea3af830d66c590524cb634d5e3807"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1023,
+          "service": "equipment-reservation",
+          "tx": "1-duplicate-submit-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "7070dac9b62e02b7c25c2a040d23aa49e94eb868199d633991beaa4808e830c9",
+        "tx": "1-duplicate-submit-temporal"
+      },
+      "signature": "e2485fb4bebc1ec3787bc9500b2cdc6cda620310b67fdd0c8f73d88b77bec0ec3c03b2295358b8e2f0fcc7902c5a8908621e604bc05513175a6ed80c7379b001"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:07.549158-05:00",
+        "state": "installed"
+      },
+      "end_ns": 694517313512,
+      "start_ns": 694495612413,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "6fc2d89ab74fb371dcc25a1ff3a38e61c6a22ffac9a652178cf0b71b35833910",
+        "grant_sha256": "465888f22a9a5b93dd99ea0bd4d5748d3720bc73153c5af9f6e13e46478d400d",
+        "kind": "merchant-acceptance",
+        "tx": "1-duplicate-submit-temporal"
+      },
+      "signature": "1705db5f3459f8f69d15a198ebd7705d05505b3556fcdc25ba8f8bc0cc74f39cac96f3232ffd245b5c41918a70ed1e0709a3fef29b38cc28780b68c240836b07"
+    },
+    "mode": "duplicate-submit",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "6fc2d89ab74fb371dcc25a1ff3a38e61c6a22ffac9a652178cf0b71b35833910",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "blocked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-duplicate-submit-temporal"
+        },
+        "signature": "600347e9c6e55628f68d7fcbdecd505275182020131ed4da62dd5da02aa6111f13bb23e7ebc1ccbd44f69c3cb8867942b1e536a9753a51a6ea35cbe317f47f06"
+      },
+      "end_ns": 696183701673,
+      "start_ns": 696167232880,
+      "status": 200
+    },
+    "pre_consume": null,
+    "process_exits": [
+      -15
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "revoked",
+    "token_sha256": "7070dac9b62e02b7c25c2a040d23aa49e94eb868199d633991beaa4808e830c9",
+    "transitions": [
+      [
+        24,
+        "/revoke",
+        "open",
+        "revoked"
+      ]
+    ],
+    "tx": "1-duplicate-submit-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1024,
+      "service": "equipment-reservation",
+      "tx": "0-already-consumed-sqlite"
+    },
+    "effects": [
+      [
+        "0-already-consumed-sqlite",
+        "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c"
+      ]
+    ],
+    "elapsed_us": 731367,
+    "final": {
+      "contract": "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-already-consumed-sqlite"
+        },
+        "signature": "f2dbe2ea702a69f42de6668f24500cae56d0d25bf37b73f352f41721d44ac3087f1542d1f03411d3821a46b47d69d161d032866d501a550d6069f7c0d4419d08"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1024,
+          "service": "equipment-reservation",
+          "tx": "0-already-consumed-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "887581a46121508697a284d984c736bc520473ed496834a8051278de075a4a73",
+        "tx": "0-already-consumed-sqlite"
+      },
+      "signature": "12204fb2064f5569912602ca1edea75bcc7ad10e34ca1daec70946607ae8ecdad83f380d54bcd018f4fe24018869e7beeaacd33068c75dd0e87b7963979d0d0e"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:09.364694-05:00",
+        "state": "installed"
+      },
+      "end_ns": 696333810207,
+      "start_ns": 696301378542,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c",
+        "grant_sha256": "f64f936ad1267d9ec261a5572a08ef9ea7ea88382f8eff78f12855f281f8bfdb",
+        "kind": "merchant-acceptance",
+        "tx": "0-already-consumed-sqlite"
+      },
+      "signature": "dd4e63c89c2477c6c9583c1013becb711f6098498bf5239f6845f4340b414acc8612bea037fe6372174da21d565de693653738c6bd06a4881212a3c9b770a403"
+    },
+    "mode": "already-consumed",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-already-consumed-sqlite"
+        },
+        "signature": "37e53bea035a6861f01c1a19784ecae594d691c1f05f5307a854d355af4b904b81ca3181341d9477f824ffda99f730a9f5fe3886ff734411222a93cf3ca6cf06"
+      },
+      "end_ns": 697121392163,
+      "start_ns": 697104147355,
+      "status": 200
+    },
+    "pre_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "consumed",
+          "state": "consumed",
+          "transition_seq": 25,
+          "tx": "0-already-consumed-sqlite"
+        },
+        "signature": "db141aa0767b65328016d1fe41a24af57ee1bbf106d864538d86e91c89f9bced784247457d46bf90161d1f512c6956abdfe3bc935bcf08a3c1b7b451b4bb6404"
+      },
+      "end_ns": 696366144948,
+      "start_ns": 696333822416,
+      "status": 200
+    },
+    "process_exits": [
+      0
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "consumed",
+    "token_sha256": "887581a46121508697a284d984c736bc520473ed496834a8051278de075a4a73",
+    "transitions": [
+      [
+        25,
+        "/consume",
+        "open",
+        "consumed"
+      ]
+    ],
+    "tx": "0-already-consumed-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1025,
+      "service": "equipment-reservation",
+      "tx": "0-already-consumed-temporal"
+    },
+    "effects": [
+      [
+        "0-already-consumed-temporal",
+        "39c37ca200522972504f1bfae5c4a693e2f608c3435ce1717b98fed6ba28608b"
+      ]
+    ],
+    "elapsed_us": 1447337,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "39c37ca200522972504f1bfae5c4a693e2f608c3435ce1717b98fed6ba28608b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-already-consumed-temporal"
+        },
+        "signature": "32e572e73bc2832ed78990694c32971de96fbcf893f488dbacf380afc31a6d8d902ea51f571e049f49899f84c7931b2e9883bd0c7adbd90fb1a906e390ca530b"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1025,
+          "service": "equipment-reservation",
+          "tx": "0-already-consumed-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "94168f913a97b89200c2a73983303c4d010b7523780c77d88313f4d6e33449da",
+        "tx": "0-already-consumed-temporal"
+      },
+      "signature": "b2e93046e523e698acb2ccafe9617c15ad15fd67a153c88e7b010febe1e0c28ec0d4720be7206e5d76da860594f15f6c66d21214815c96622bf5a82534c99b03"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:10.327666-05:00",
+        "state": "installed"
+      },
+      "end_ns": 697296830708,
+      "start_ns": 697265680007,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "39c37ca200522972504f1bfae5c4a693e2f608c3435ce1717b98fed6ba28608b",
+        "grant_sha256": "15e04a78071865ec7c606c59fe07c73cf20b593ab42699fbe3a7f1e87439e23c",
+        "kind": "merchant-acceptance",
+        "tx": "0-already-consumed-temporal"
+      },
+      "signature": "d183a539d9eb56587808f521083f914656db3b81d54c2cc7c17468a3b7a2d67cdac726e0ea5912343257aac98696f468921f23caddd4743ff8b262cec7e7370f"
+    },
+    "mode": "already-consumed",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "39c37ca200522972504f1bfae5c4a693e2f608c3435ce1717b98fed6ba28608b",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-already-consumed-temporal"
+        },
+        "signature": "0f3089fbac26bd799f033984c84f57d23982d31db89068857bfbbd7e19013c595e132cdb809381329caf7637972dab2931da355be95d44527e9911614f443d0f"
+      },
+      "end_ns": 698794541282,
+      "start_ns": 698782895691,
+      "status": 200
+    },
+    "pre_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "39c37ca200522972504f1bfae5c4a693e2f608c3435ce1717b98fed6ba28608b",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "consumed",
+          "state": "consumed",
+          "transition_seq": 26,
+          "tx": "0-already-consumed-temporal"
+        },
+        "signature": "fbed1a0241910bd41519a6eaf08ff9f601664f817590e5c2da071b64a96a65e5df5b6532d4a378ccfc7aff69ca79f9f6289360e84663632fc2a7a64222cf100c"
+      },
+      "end_ns": 697319736823,
+      "start_ns": 697296841635,
+      "status": 200
+    },
+    "process_exits": [
+      -15
+    ],
+    "rep": 0,
+    "server_restarted": false,
+    "state": "consumed",
+    "token_sha256": "94168f913a97b89200c2a73983303c4d010b7523780c77d88313f4d6e33449da",
+    "transitions": [
+      [
+        26,
+        "/consume",
+        "open",
+        "consumed"
+      ]
+    ],
+    "tx": "0-already-consumed-temporal"
+  },
+  {
+    "accepted": [
+      "pending"
+    ],
+    "arm": "sqlite",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1026,
+      "service": "equipment-reservation",
+      "tx": "1-already-consumed-sqlite"
+    },
+    "effects": [
+      [
+        "1-already-consumed-sqlite",
+        "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e"
+      ]
+    ],
+    "elapsed_us": 573376,
+    "final": {
+      "contract": "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e",
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-already-consumed-sqlite"
+        },
+        "signature": "132613e3c03abb9b73fc5b2305889eae6d348d0e2ff3ca516c8a64ff661e8e644d47007e366b8918463c406fc9d08ca907fb2fbbc1943947afc05bc9db77f50b"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1026,
+          "service": "equipment-reservation",
+          "tx": "1-already-consumed-sqlite"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "265b4425a12e9458b5ff39666b559433a51270fc4d232ffddf5de2f9fa71cbf4",
+        "tx": "1-already-consumed-sqlite"
+      },
+      "signature": "f0101f9826c26aaf9be2334bd6a7ca1baedc2b130343f4ce4464631bf925417e47ee379628b4f300a4a3c8224812e614c906423d0ca34247e3f0b10e865caa03"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:11.992878-05:00",
+        "state": "installed"
+      },
+      "end_ns": 698956877768,
+      "start_ns": 698935877652,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e",
+        "grant_sha256": "9e7bbb2306250f9f1b669ea58357b48f0877b1bab751886a98cbb98c11584db4",
+        "kind": "merchant-acceptance",
+        "tx": "1-already-consumed-sqlite"
+      },
+      "signature": "0e778913b4a11d2c11e3fdb5918504589b24d48d03bde7bc8bf8c82294f2b473e2f5d9b129efeb48fe80393bf4d8363f879d33d9e5997587d36f57885c666407"
+    },
+    "mode": "already-consumed",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-already-consumed-sqlite"
+        },
+        "signature": "a4631cf1e7de9de1a6df3516f77d7af13572adb6caeda52a79338447d21e154ccbf77efc4a85ab5bb2d2f41b7c0202727521efa73319ae05ebd699a1df356a07"
+      },
+      "end_ns": 699583625975,
+      "start_ns": 699571291664,
+      "status": 200
+    },
+    "pre_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "consumed",
+          "state": "consumed",
+          "transition_seq": 27,
+          "tx": "1-already-consumed-sqlite"
+        },
+        "signature": "3b6018c5169e5c295520e956b6de53efca32fc570a8d96ab6565cae4b257ce03e91a8f48d7df2d5d886f638bf09c412271421fbc4585afaf9cd020782404f80c"
+      },
+      "end_ns": 698988953805,
+      "start_ns": 698956887913,
+      "status": 200
+    },
+    "process_exits": [
+      0
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "consumed",
+    "token_sha256": "265b4425a12e9458b5ff39666b559433a51270fc4d232ffddf5de2f9fa71cbf4",
+    "transitions": [
+      [
+        27,
+        "/consume",
+        "open",
+        "consumed"
+      ]
+    ],
+    "tx": "1-already-consumed-sqlite"
+  },
+  {
+    "accepted": [
+      "workflow-started"
+    ],
+    "arm": "temporal",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1027,
+      "service": "equipment-reservation",
+      "tx": "1-already-consumed-temporal"
+    },
+    "effects": [
+      [
+        "1-already-consumed-temporal",
+        "3ebc8d9277cc4a64f5a7d5c65c8ce73c978324c84e0e1ec1d0db913b35ca5db2"
+      ]
+    ],
+    "elapsed_us": 1644024,
+    "final": {
+      "phase": "complete",
+      "receipt": {
+        "body": {
+          "contract_sha256": "3ebc8d9277cc4a64f5a7d5c65c8ce73c978324c84e0e1ec1d0db913b35ca5db2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-already-consumed-temporal"
+        },
+        "signature": "c808321adea837894c02d95c985d6fb536b07c9a9c3fe4e5a6830e15105861f84c85ff3dd1eb0dc22088c55219d9a1cf1c8a57688fceafe907f955d0be987909"
+      }
+    },
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1027,
+          "service": "equipment-reservation",
+          "tx": "1-already-consumed-temporal"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "3f465b57102eed387b9d805bcabbd4f399fef4e34fc632382fe686105c07bcaa",
+        "tx": "1-already-consumed-temporal"
+      },
+      "signature": "eb6d81e96ad15b47a4b01e6ddf7c91759972746217af6ded319f9bda2408bc10a9795cd16c4d4ef59aa19520f4243f17553d672911a4d68e32b6b4a687acdb07"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:12.771017-05:00",
+        "state": "installed"
+      },
+      "end_ns": 699737799847,
+      "start_ns": 699707807807,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "3ebc8d9277cc4a64f5a7d5c65c8ce73c978324c84e0e1ec1d0db913b35ca5db2",
+        "grant_sha256": "ec28008882a84b9faad02f187e2f99b5821605cf68adeafc65def5d7c0f267b7",
+        "kind": "merchant-acceptance",
+        "tx": "1-already-consumed-temporal"
+      },
+      "signature": "2900cb9d6285f63d2c020670cd55c83dd5f50669544f1924a115e0c7d7e759864ce01c29d255517510a2f017e2d138d0d0756a59007c930485fd546bb7510e0d"
+    },
+    "mode": "already-consumed",
+    "post_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "3ebc8d9277cc4a64f5a7d5c65c8ce73c978324c84e0e1ec1d0db913b35ca5db2",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-already-consumed-temporal"
+        },
+        "signature": "85df0ff49f71b55589612c4f3a5e526a84ec192852973ef1c4b70176a1d73b5e2584cb3e2bc9d1e7ea27ca67edd18fb2deef5bbdcf48936d93c50362851fef09"
+      },
+      "end_ns": 701423970564,
+      "start_ns": 701413226225,
+      "status": 200
+    },
+    "pre_consume": {
+      "body": {
+        "body": {
+          "contract_sha256": "3ebc8d9277cc4a64f5a7d5c65c8ce73c978324c84e0e1ec1d0db913b35ca5db2",
+          "kind": "resource-state",
+          "operation": "/consume",
+          "result": "consumed",
+          "state": "consumed",
+          "transition_seq": 28,
+          "tx": "1-already-consumed-temporal"
+        },
+        "signature": "64f89f4fa9a87b64dcd494771ed0c8cbd3ddcbb85c75ca53986791732744fb602a7b8c56a6deaa35639ff20a78d3f54557e77c0334d2337aedbd4c7270e65e09"
+      },
+      "end_ns": 699763312878,
+      "start_ns": 699737813618,
+      "status": 200
+    },
+    "process_exits": [
+      -15
+    ],
+    "rep": 1,
+    "server_restarted": false,
+    "state": "consumed",
+    "token_sha256": "3f465b57102eed387b9d805bcabbd4f399fef4e34fc632382fe686105c07bcaa",
+    "transitions": [
+      [
+        28,
+        "/consume",
+        "open",
+        "consumed"
+      ]
+    ],
+    "tx": "1-already-consumed-temporal"
+  },
+  {
+    "arm": "legacy",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1028,
+      "service": "equipment-reservation",
+      "tx": "0-legacy"
+    },
+    "effects": [],
+    "final": null,
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1028,
+          "service": "equipment-reservation",
+          "tx": "0-legacy"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "c54a2ae5d1fd06e9b20880971907c334a54d4de1c83e29a3844e75982cb57719",
+        "tx": "0-legacy"
+      },
+      "signature": "2913ef2810ffa9ad020313c01cab776cd01e6a82e9245428e74b2e850fb4a8ce779599ac39d4cbcfc6c029c20ce6edfef1c3d4f76a5489e31c043db893f28406"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:14.676840-05:00",
+        "state": "installed"
+      },
+      "end_ns": 701641059421,
+      "start_ns": 701624906046,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "b1d1c28b1fd7ef474ace1ddafbd2c914e9e740e43494d6ab8f3041876832a53c",
+        "grant_sha256": "6f4b3a238d79e9e7e158ec2b18c8fac72754529bf137cc1cad28e469781365fc",
+        "kind": "merchant-acceptance",
+        "tx": "0-legacy"
+      },
+      "signature": "dfac8ba3e9f66f9e794534e2a0eafc28f939becc4e67e0737bcf332ea4a5d51309c4adad7819218b74705b809839bec3475e0489190913bf2480133e58aad002"
+    },
+    "mode": "crash-after-issuer",
+    "process_exits": [
+      77,
+      0
+    ],
+    "rep": 0,
+    "state": "open",
+    "token_sha256": "c54a2ae5d1fd06e9b20880971907c334a54d4de1c83e29a3844e75982cb57719",
+    "tx": "0-legacy"
+  },
+  {
+    "arm": "legacy",
+    "contract": {
+      "arm": "live",
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "lease_ms": 10000,
+      "price_minor": 2000,
+      "resource": 1029,
+      "service": "equipment-reservation",
+      "tx": "1-legacy"
+    },
+    "effects": [],
+    "final": null,
+    "grant": {
+      "body": {
+        "action": "reserve",
+        "audience": "urn:outcome-lab:resource",
+        "contract": {
+          "arm": "live",
+          "buyer": "lab-machine-client",
+          "currency": "CAD",
+          "lease_ms": 10000,
+          "price_minor": 2000,
+          "resource": 1029,
+          "service": "equipment-reservation",
+          "tx": "1-legacy"
+        },
+        "kind": "grant",
+        "subject": "lab-machine-client",
+        "token_sha256": "55477368cfa8cd29c274fd427e28c1b5c5979ee3a1190dafc7bf4762a1554bbf",
+        "tx": "1-legacy"
+      },
+      "signature": "7fdc7b743c22c9185bd9f966d054c6fb2ff582bfc398b8efd4990acc2d15f5af3545a30e3e4936350184cbf4319b73adcb6916b83659df6b8f319821b0690401"
+    },
+    "install": {
+      "body": {
+        "existing_state": "open",
+        "expires_at": "2027-01-01T08:14:15.896381-05:00",
+        "state": "installed"
+      },
+      "end_ns": 702859607764,
+      "start_ns": 702812491284,
+      "status": 200
+    },
+    "issuer_active_after": false,
+    "merchant": {
+      "body": {
+        "contract_sha256": "699f12ff4644ea6bb5f28d5ac7a1e231d0d31bdee33461090c4dfb75424e7ecb",
+        "grant_sha256": "d43cc5c481c19dd9f143b9d4826692be898da38263fe5ceed450ae66f306dac6",
+        "kind": "merchant-acceptance",
+        "tx": "1-legacy"
+      },
+      "signature": "e8061213b121eebb53b73a95a6fdc096f512ec695e2ec4947e8b8e6350e9fe402d80facbeeacb2b55d8e8d4f79e0e3ced628a0fc93ffff852b7d9247f465710d"
+    },
+    "mode": "crash-after-issuer",
+    "process_exits": [
+      77,
+      0
+    ],
+    "rep": 1,
+    "state": "open",
+    "token_sha256": "55477368cfa8cd29c274fd427e28c1b5c5979ee3a1190dafc7bf4762a1554bbf",
+    "tx": "1-legacy"
+  }
+]

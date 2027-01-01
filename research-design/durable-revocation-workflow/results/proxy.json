@@ -1,0 +1,794 @@
+[
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "e5e588165161598f5fa39002b8c1a0f927bb1a3e34d0cf40fddca99b7bb096f8",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 1,
+          "tx": "0-normal-sqlite"
+        },
+        "signature": "d9bbe449ead4e92a4d15b6619230ad647e5f4f2758a4125a4ab1ce7fb91c6a3162bbb4201a708fd4290fa8856a65d7a0e688fdfc24b10d512220e1d246b10e05"
+      },
+      "end_ns": 451963855898,
+      "start_ns": 451925682028,
+      "status": 200
+    },
+    "ns": 451963866314,
+    "tx": "0-normal-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "085cb01e24c1b04af8dd0f5632b811585931da19fccd42c010cc20c22d766916",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 2,
+          "tx": "0-normal-temporal"
+        },
+        "signature": "0c9425388c0876c139f2f0ce7709e29aad29d246df8098b285f2c214e8c8b8fe66c6193614ff31148a9200f92561253d65d902a99478342f8479e150644ff503"
+      },
+      "end_ns": 454120542075,
+      "start_ns": 454096890374,
+      "status": 200
+    },
+    "ns": 454120553903,
+    "tx": "0-normal-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "be788cfd87e23da21722909c75623b12ccf2c8d9049eb1029697b49003897fc2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 3,
+          "tx": "1-normal-sqlite"
+        },
+        "signature": "8cb9215747d61946dc2dacfb6b87717cb3a68f66997bd927beb8b5e8310b24f135d2d65052e4732197146bc6590978df4d381ebe7e35fecda70e31137af03e05"
+      },
+      "end_ns": 455028255758,
+      "start_ns": 455008878677,
+      "status": 200
+    },
+    "ns": 455028263560,
+    "tx": "1-normal-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "da49d2b7e84d9677b75fdfd57a654fe00c7a9c82ff1deeaf2997f4dd5b04ace2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 4,
+          "tx": "1-normal-temporal"
+        },
+        "signature": "40afd5ac09874044cab0aa415746a7ba69afc109eb004980837bc87eafd4f594b4a7e20cd97ff874d77d2179b2ecc04bd3f1326606149d985488910b35734c0e"
+      },
+      "end_ns": 456965384528,
+      "start_ns": 456952451436,
+      "status": 200
+    },
+    "ns": 456965400402,
+    "tx": "1-normal-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "d03fa0c2b83e19fc11d61286bbaa96e7a3f1b54129e13807042962a64b922852",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 5,
+          "tx": "0-crash-before-issuer-sqlite"
+        },
+        "signature": "46f6e47001b050a7bbb45748ec8d20c1c2b11ffaf2ef2262966d54575a7993e5c77a74c97802dc5a782c5e88ae8832339c1a9fd892e8bcabd857995a6f978607"
+      },
+      "end_ns": 458222954233,
+      "start_ns": 458197294937,
+      "status": 200
+    },
+    "ns": 458222962556,
+    "tx": "0-crash-before-issuer-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "b6b62dd6328dbcedbd4546725c61e8f48ee805a33f076dc9c351c6d41218d25f",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 6,
+          "tx": "0-crash-before-issuer-temporal"
+        },
+        "signature": "1459589d80e430d2a6086661eedb09c4c7cb12cde2ea101e0771a63b24a78b84f9782a847aac5d9254f35d4a7ad1bd358c3b1aab3f66952eb27b23ed18942504"
+      },
+      "end_ns": 473886804257,
+      "start_ns": 473863935830,
+      "status": 200
+    },
+    "ns": 473886812359,
+    "tx": "0-crash-before-issuer-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "b51a07551a1672d6c279ef4bb94c49f61f2ca0b5a0b4ed371e9b0067f64337ac",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 7,
+          "tx": "1-crash-before-issuer-sqlite"
+        },
+        "signature": "c6c0c9305a983121232a2d975a5883dc0cd7169498322611123e6997276dea90ccd8eebfab4b63eb15e166402a3cf2afe3a63afcd4eeda6cc6b0eebb2588cd01"
+      },
+      "end_ns": 474917328940,
+      "start_ns": 474906780817,
+      "status": 200
+    },
+    "ns": 474917339386,
+    "tx": "1-crash-before-issuer-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "7f3ceddc5c9c0323ee6bd8f8c8138068c2c188eb53e6beb8de4ae9956f6fca71",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 8,
+          "tx": "1-crash-before-issuer-temporal"
+        },
+        "signature": "c7a80481ebd7f0e86cdd4d196dd8e2b320570305b0b577103c5e3fe3d48c2105cf48cb4ae50c7ee7e413960532618b4664f86b07e5e00ebbd0ec8836a6c3550b"
+      },
+      "end_ns": 490389550026,
+      "start_ns": 490370468446,
+      "status": 200
+    },
+    "ns": 490389568914,
+    "tx": "1-crash-before-issuer-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "48d76f8e7a4fcc5b111bd1672eeadfb3016f10c806e158a88b1634c84c466ae0",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 9,
+          "tx": "0-crash-after-issuer-sqlite"
+        },
+        "signature": "ff3cb4537505cc9f42039e667f421bb4ace8eb800a5eec95f780ca4f87da5f25645d8107ec2679358a6cd69a7d7cca5f8186a688ae7d1268e0aceaf15e380c0f"
+      },
+      "end_ns": 491557208300,
+      "start_ns": 491533965147,
+      "status": 200
+    },
+    "ns": 491557223213,
+    "tx": "0-crash-after-issuer-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "978bb59f04bd6d71dedd660fa9513dde72d861245223c6fe85250303347a5366",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 10,
+          "tx": "0-crash-after-issuer-temporal"
+        },
+        "signature": "47637780ce4cb1969b416ffba3b240141aaea63250e8192d7f5294d23235f7616b0d1e3452c1f88fce52241b78879cce51c7a5e5de30ecac96306ecb7c4cbd01"
+      },
+      "end_ns": 497535947477,
+      "start_ns": 497515206370,
+      "status": 200
+    },
+    "ns": 497535959625,
+    "tx": "0-crash-after-issuer-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "4dfa4ae667f9f0de83ee031cbd013faf76e912030808302472015ca2825da67b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 11,
+          "tx": "1-crash-after-issuer-sqlite"
+        },
+        "signature": "a3fed3b0d0370e20f19bab043cc65e536764dc65d4825a039f73879a034cf678b7386ef8f59e39592653196283344d498f83243e5e9411925ffec437908b3d0c"
+      },
+      "end_ns": 498831768752,
+      "start_ns": 498817412394,
+      "status": 200
+    },
+    "ns": 498831782142,
+    "tx": "1-crash-after-issuer-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "77d4fe80fed26c908d84010e203669d919c01e6bea1dc67703c6993985cea6fb",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 12,
+          "tx": "1-crash-after-issuer-temporal"
+        },
+        "signature": "8e5bda7e4421676deb16dc3f40aabfd98244d2d3ea7856ff9a6204565015a5f926a6238bd05a1254e6663d68cbcf95122e08eb319d037b460af083292c7b3606"
+      },
+      "end_ns": 504528877935,
+      "start_ns": 504512945857,
+      "status": 200
+    },
+    "ns": 504528888190,
+    "tx": "1-crash-after-issuer-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 13,
+          "tx": "0-crash-after-resource-sqlite"
+        },
+        "signature": "bf25dbb143c6941ac885e5ff675227e975df4779ea5ebfa05128ca201c2f4cbbfdb76e209488d7253c0982e0f0a6e4d4c640c16e3f80d0490722c392d3070f0d"
+      },
+      "end_ns": 505606652855,
+      "start_ns": 505581603703,
+      "status": 200
+    },
+    "ns": 505606662840,
+    "tx": "0-crash-after-resource-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-resource-sqlite"
+        },
+        "signature": "3529cb0ef96a82ca3014972c0689d2383685375e31cfea7a14ce4556145a8daf2ae1d508ea1a2990268893ad61b77ddff9ceb2d6cad71e27ed3c19513bb5f00a"
+      },
+      "end_ns": 506060424683,
+      "start_ns": 506040737088,
+      "status": 200
+    },
+    "ns": 506060752746,
+    "tx": "0-crash-after-resource-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 14,
+          "tx": "0-crash-after-resource-temporal"
+        },
+        "signature": "8f98fc0b9e1f2ca997609d618cce7e406d2f66b17ce403e5dc407c8f5d66691a697dbaa60626a3fa493203aa8e0d773c9e9aa80489330742526e9ef4f30a0606"
+      },
+      "end_ns": 507936491251,
+      "start_ns": 507896690709,
+      "status": 200
+    },
+    "ns": 507936503109,
+    "tx": "0-crash-after-resource-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-resource-temporal"
+        },
+        "signature": "dcd34114aa79aefc373631c79e9507cb2ee121b547bbecaa0881c539567be04093bfad17ecff6b1bf416180d2469cd23bb4c385c8caa3f84ec3d535611ca5c08"
+      },
+      "end_ns": 511808582208,
+      "start_ns": 511794826136,
+      "status": 200
+    },
+    "ns": 511808597361,
+    "tx": "0-crash-after-resource-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 15,
+          "tx": "1-crash-after-resource-sqlite"
+        },
+        "signature": "2bdfb099d2f8366a33154edeede70d9568b9ef4d34009498e121c658cb979af83ba5107ee01369ebe63a343be010b4f9a78ee0db4910f4f4e5d65d9328357e0c"
+      },
+      "end_ns": 523082332604,
+      "start_ns": 523065523276,
+      "status": 200
+    },
+    "ns": 523082344201,
+    "tx": "1-crash-after-resource-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-resource-sqlite"
+        },
+        "signature": "d43d92865efa5825be1993c19307d975bb567e63535f33c7ee7d250211635b7d9f9d2d245367dd6cbd313bbe1c2781aea906fef8646118a657eec1bda4164006"
+      },
+      "end_ns": 523632102366,
+      "start_ns": 523617893284,
+      "status": 200
+    },
+    "ns": 523632112701,
+    "tx": "1-crash-after-resource-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 16,
+          "tx": "1-crash-after-resource-temporal"
+        },
+        "signature": "bdc45a341db25ce8d340be23b2cb87331947c67cbf49840ab4d4480afa5d5a49dd0443d8dfba9129a41a95b0086d19d8e39363270e64b7e4e86caf004f526a08"
+      },
+      "end_ns": 525602840747,
+      "start_ns": 525582504433,
+      "status": 200
+    },
+    "ns": 525602852384,
+    "tx": "1-crash-after-resource-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-resource-temporal"
+        },
+        "signature": "f6339715e3b6c9f5d2f0f5cac236bd424a368d29e0c1068c10e502b9eb6abff9d7f2e8ce203552180014c64430839771fcb19a91225ca3fba18c59f62364a001"
+      },
+      "end_ns": 529578250225,
+      "start_ns": 529556415239,
+      "status": 200
+    },
+    "ns": 529578261221,
+    "tx": "1-crash-after-resource-temporal"
+  },
+  {
+    "dropped": true,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 17,
+          "tx": "0-lost-resource-response-sqlite"
+        },
+        "signature": "2ca2c6a628929361085eb1025b7fc4cf661b8831a9711d32339574437e0804d064b9a57b9842aea530a15573cc41eaceca5972351915b3f4b038979087adda00"
+      },
+      "end_ns": 540251467708,
+      "start_ns": 540242226932,
+      "status": 200
+    },
+    "ns": 540251482440,
+    "tx": "0-lost-resource-response-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-resource-response-sqlite"
+        },
+        "signature": "5b1921a6550f8b77eaa326f962468f8a4636491c6e58d73aaa108d08cc6340d84116d721ab098c25c914aceaf0f5ceae0731dd38725f177f30b91202d550bf06"
+      },
+      "end_ns": 540419778460,
+      "start_ns": 540409560054,
+      "status": 200
+    },
+    "ns": 540419793562,
+    "tx": "0-lost-resource-response-sqlite"
+  },
+  {
+    "dropped": true,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "fd6671d586eed0e1987e844e0f78f4004e8b17b91769d95be3767c94cd4e5830",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 18,
+          "tx": "0-lost-resource-response-temporal"
+        },
+        "signature": "7e584fb8a07ebc79e58115c87b57da89c1f021f2f92da5f2983940f363f07e78d3c65d8d4fe6a5c44dde9a3df6b4e783cc2348c0e6773f4fce3a78f36742ce00"
+      },
+      "end_ns": 542295085870,
+      "start_ns": 542282703062,
+      "status": 200
+    },
+    "ns": 542295097087,
+    "tx": "0-lost-resource-response-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "fd6671d586eed0e1987e844e0f78f4004e8b17b91769d95be3767c94cd4e5830",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-resource-response-temporal"
+        },
+        "signature": "56b2809b85c57278f2f2bd6a7da049c5ddc2f0e561fb79fd24065d22af85b9b488527334aab8440ecfe18e2978ad42a70b0b50da96b81dbdea75c7d802501a03"
+      },
+      "end_ns": 543272609538,
+      "start_ns": 543260536996,
+      "status": 200
+    },
+    "ns": 543272621737,
+    "tx": "0-lost-resource-response-temporal"
+  },
+  {
+    "dropped": true,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 19,
+          "tx": "1-lost-resource-response-sqlite"
+        },
+        "signature": "277bb828d300351ef17a988492bca0b17430201b37479dcfb6badfe633486cc3b575ee0c9d330a5b275c00b87d8e18cbd767c28db943f139c1723e3747e66b07"
+      },
+      "end_ns": 544361979048,
+      "start_ns": 544343875012,
+      "status": 200
+    },
+    "ns": 544361989583,
+    "tx": "1-lost-resource-response-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-resource-response-sqlite"
+        },
+        "signature": "57403cbfd251ae5ea74599bb5d4648bf7529270d6a1e1231ff72b8ce19ea61a8a13552b8b44308d09265d8611fa3e751e22120d05bbbba5e28efd8215033c304"
+      },
+      "end_ns": 544530245506,
+      "start_ns": 544518967498,
+      "status": 200
+    },
+    "ns": 544530255331,
+    "tx": "1-lost-resource-response-sqlite"
+  },
+  {
+    "dropped": true,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "16431f3f190eef8b2dcdef3eca6b43175c88d4c0d531a95a946aa6c1c4f574bc",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 20,
+          "tx": "1-lost-resource-response-temporal"
+        },
+        "signature": "ac29499be3f21118f56df2abc3ef4d59066d35f1534fddb418741750343fbc665b447679f989e8990efd873729a180128cb18d7fc84b8d8033329ee13468140a"
+      },
+      "end_ns": 546237008544,
+      "start_ns": 546217504267,
+      "status": 200
+    },
+    "ns": 546237018629,
+    "tx": "1-lost-resource-response-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "16431f3f190eef8b2dcdef3eca6b43175c88d4c0d531a95a946aa6c1c4f574bc",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-resource-response-temporal"
+        },
+        "signature": "ed4f9c8dce6259a3a2c5b0be74d66731d596d882072358df687493624ae381a9193e1abcd22ffdb8362996e1d0e0898e1306507f21ec5f8cafa8cbd743331601"
+      },
+      "end_ns": 547231163161,
+      "start_ns": 547212806007,
+      "status": 200
+    },
+    "ns": 547231173046,
+    "tx": "1-lost-resource-response-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "9a35bec2887794b9a3584a44d011a93d220a405fd516dd8e96a0d548a5b441a6",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 21,
+          "tx": "0-duplicate-submit-sqlite"
+        },
+        "signature": "ac65d3f003af2fbfd44f8f9b60d15121a35c066e53e4f50fece59de140b1648e2d9928bbdbb1cbdcdf49dcd6cfc0e7807698cd057d8f1d497e4a59587b197f0b"
+      },
+      "end_ns": 547938974024,
+      "start_ns": 547916816281,
+      "status": 200
+    },
+    "ns": 547938982467,
+    "tx": "0-duplicate-submit-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "abba0ac185e06bfdee94f7f4088302e9f932f182553b85d1b3d4a3213b5caa73",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 22,
+          "tx": "0-duplicate-submit-temporal"
+        },
+        "signature": "11b2eea0e01859a734752c565b680b9443f75c5e0a76eb357ad65427e5db7a0815d8c570c66dacedd442a29dfdc133c29066aa9dfe1502b31408ca0a3b633304"
+      },
+      "end_ns": 549542334846,
+      "start_ns": 549525616390,
+      "status": 200
+    },
+    "ns": 549542343039,
+    "tx": "0-duplicate-submit-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "0f24a5be11b61327d5d51b15977a803e9c7787ae7892ee27fad5eb2ccd77c2a5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 23,
+          "tx": "1-duplicate-submit-sqlite"
+        },
+        "signature": "175458abac1e23fc5228bfa422e59850a1ca751115ce4db349cff011975536a53a4a369ab04cde1c8904c821003edfa9702bfd076760ba3302b2a4742405bc0d"
+      },
+      "end_ns": 550249278652,
+      "start_ns": 550237383121,
+      "status": 200
+    },
+    "ns": 550249288527,
+    "tx": "1-duplicate-submit-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "6fc2d89ab74fb371dcc25a1ff3a38e61c6a22ffac9a652178cf0b71b35833910",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 24,
+          "tx": "1-duplicate-submit-temporal"
+        },
+        "signature": "b4aabe24093813c2363a1bda7d3f0a25430ba3b7a88585b2865c8bc5d92ac91280c07ebe734c3035caabe67f09e9d53a0a24c61b68c9664e5d33c13a189a9a03"
+      },
+      "end_ns": 551883210219,
+      "start_ns": 551867988982,
+      "status": 200
+    },
+    "ns": 551883221416,
+    "tx": "1-duplicate-submit-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-already-consumed-sqlite"
+        },
+        "signature": "dfa8690873a7f403638d4b94486e1c8d6e5a66bbb791f979c782811e9110d0301a6bba3544fbf2437655f474868ff58cf6bf75fe030137e36889e86026a7b908"
+      },
+      "end_ns": 552520776528,
+      "start_ns": 552503888717,
+      "status": 200
+    },
+    "ns": 552520787054,
+    "tx": "0-already-consumed-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "39c37ca200522972504f1bfae5c4a693e2f608c3435ce1717b98fed6ba28608b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-already-consumed-temporal"
+        },
+        "signature": "932a0ca17599f2824b3473392cd8348fde6649f9345054b2f5b466e9d7619dbac2427557b93dc83364a4c332b0ac9d6390fc0883a2e9a5c5c542de9b987daa07"
+      },
+      "end_ns": 554348250659,
+      "start_ns": 554337158039,
+      "status": 200
+    },
+    "ns": 554348260233,
+    "tx": "0-already-consumed-temporal"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-already-consumed-sqlite"
+        },
+        "signature": "e414a2c39d482eca7378f1af0ed4333e6d43086e346dd42afbbb50b9f1f82d249ae4971e4706a5c12d0585c9ec8dc2f7d0f69b5d09e59394f76579908cbc250a"
+      },
+      "end_ns": 555083927681,
+      "start_ns": 555067866627,
+      "status": 200
+    },
+    "ns": 555084057606,
+    "tx": "1-already-consumed-sqlite"
+  },
+  {
+    "dropped": false,
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "3ebc8d9277cc4a64f5a7d5c65c8ce73c978324c84e0e1ec1d0db913b35ca5db2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-already-consumed-temporal"
+        },
+        "signature": "348ed89f2b07faf13519cf383114b654c4195f9dfe4a3e45b5a958005fe29119de8d749cf717525a344dca8df6e881dd64a988a087c72d3f5b1d642997d3500a"
+      },
+      "end_ns": 556623175159,
+      "start_ns": 556607081819,
+      "status": 200
+    },
+    "ns": 556623186646,
+    "tx": "1-already-consumed-temporal"
+  }
+]

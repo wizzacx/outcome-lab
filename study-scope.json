@@ -10,7 +10,8 @@
     "live-effect-boundary": "Two actual local Hydra/PostgreSQL runs with exact signed grant and merchant commitment; live check avoids pre-check revoked effects but not the after-check/before-write race.",
     "revocation-barrier": "Actual separated authority SQLite outbox and PostgreSQL permit transaction, signed resource confirmation, interrupted HTTP and authority restart. 120 local measured cases.",
     "service-evidence": "Actual official UBL 2.5 XSD, separate HTTP witness and upstream in-toto 3.1; 96 paired revised cases, identical manual and compiled signed policy, no independent operators.",
-    "authority-effect-integration": "Actual Hydra machine authority, separate merchant/resource/authority processes, local permit and outbox, two 52-case revised runs live vs bounded cached lease; no independent operators."
+    "authority-effect-integration": "Actual Hydra machine authority, separate merchant/resource/authority processes, local permit and outbox, two 52-case revised runs live vs bounded cached lease; no independent operators.",
+    "durable-revocation-workflow": "Actual Temporal 1.11.0 dev server, SDK 1.38.0, compared with durable SQLite intent before first issuer call. 28/28 each across two local runs, 4/4 legacy unrecovered. Independent operator trial design; no external enrollment."
   },
   "dimensions": [
     {
@@ -71,7 +72,8 @@
         "EXP-041-v1",
         "live-effect-boundary",
         "revocation-barrier",
-        "authority-effect-integration"
+        "authority-effect-integration",
+        "durable-revocation-workflow"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
@@ -84,7 +86,9 @@
         "research-design/revocation-barrier/run.py",
         "research-design/revocation-barrier/audit.py",
         "research-design/authority-effect-integration/run.py",
-        "research-design/authority-effect-integration/audit.py"
+        "research-design/authority-effect-integration/audit.py",
+        "research-design/durable-revocation-workflow/run.py",
+        "research-design/durable-revocation-workflow/audit.py"
       ],
       "next": "Independent authority and merchant/resource operators agree cutoff; test authenticated endpoints, issuer-to-outbox crash interval and actual irreversible effects. Cached lease is not immediate revoke."
     },
@@ -138,7 +142,8 @@
         "EXP-040-v1",
         "live-effect-boundary",
         "revocation-barrier",
-        "authority-effect-integration"
+        "authority-effect-integration",
+        "durable-revocation-workflow"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
@@ -153,9 +158,11 @@
         "research-design/revocation-barrier/run.py",
         "research-design/revocation-barrier/audit.py",
         "research-design/authority-effect-integration/run.py",
-        "research-design/authority-effect-integration/audit.py"
+        "research-design/authority-effect-integration/audit.py",
+        "research-design/durable-revocation-workflow/run.py",
+        "research-design/durable-revocation-workflow/audit.py"
       ],
-      "next": "Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load."
+      "next": "Independent authenticated services, secure credential retrieval, non-cooperative/permanent failure, sustained workloads and dispute recovery."
     },
     {
       "id": "fulfillment",
@@ -241,12 +248,15 @@
         "independent-mapping"
       ],
       "supplements": [
-        "EXP-041-v1"
+        "EXP-041-v1",
+        "durable-revocation-workflow"
       ],
       "tests": [
-        "research-design/EXP-044-v1/OPERATOR-TRIAL.md"
+        "research-design/EXP-044-v1/OPERATOR-TRIAL.md",
+        "research-design/durable-revocation-workflow/run.py",
+        "research-design/durable-revocation-workflow/audit.py"
       ],
-      "next": "Consenting external business operators provision separate domains, credentials, infrastructure and independently verifiable evidence; publish redacted trial."
+      "next": "Two consenting independent operators hold distinct infrastructure and keys; use trial plan and real elapsed human effort. No recruitment or external deployment yet."
     },
     {
       "id": "settlement",

@@ -1,0 +1,14 @@
+{
+  "base_commit": "8291fcbd80544f735559c6bb0be344490e58484e",
+  "hydra_tar_sha256": "9a05dca5076427d18f6a57bc58542c75989a0e37a605c85962ffc8a7cc3ba707",
+  "hydra_binary_sha256": "d34aa4c8f89ca0cf70d29a37506041c542c8351e5852e5a2dcc206134ddac127",
+  "temporal_cli_version": "1.11.0",
+  "temporal_archive_url": "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz",
+  "temporal_archive_sha256": "aa4f18975ef08c367052549568e06f94038a6c3755c4581fa1556f5eb62fa24f",
+  "temporal_binary_sha256": "0b7d64209a7783f271bddabfb2065bd6022c7137edbd7b0d9acab5f023509c7b",
+  "temporal_sdk_version": "1.38.0",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "memory": "10206448 kB",
+  "model": "none",
+  "freeze": "Design and source SHA-frozen before execution; not externally preregistered. Dependency file records versions installed before first execution; full histories are public synthetic-only and credentials omitted."
+}

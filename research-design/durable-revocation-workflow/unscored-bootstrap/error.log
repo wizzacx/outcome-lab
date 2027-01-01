@@ -1,0 +1,22 @@
+/tmp/wf-deps/venv/lib/python3.12/site-packages/platformdirs/api.py:443: RuntimeDirWarning: XDG_RUNTIME_DIR /home/agent/.local/run has mode 0755, not 0700, falling back to /tmp/runtime-1000
+  return Path(self.user_runtime_dir)
+Traceback (most recent call last):
+  File "/tmp/oc-workflow/research-design/durable-revocation-workflow/run.py", line 167, in <module>
+    if __name__=='__main__':asyncio.run(run(Path(sys.argv[1]),Path(sys.argv[2]),Path(sys.argv[3])))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/asyncio/base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/tmp/oc-workflow/research-design/durable-revocation-workflow/run.py", line 55, in run
+    warm=issue()
+         ^^^^^^^
+  File "/tmp/oc-workflow/research-design/durable-revocation-workflow/run.py", line 54, in issue
+    st,v=http(public+'/oauth2/token',{'grant_type':'client_credentials','scope':'reserve','audience':AUD},CLIENT+':'+secret);assert st==200;return v['access_token']
+                                                                                                                                    ^^^^^^^
+AssertionError

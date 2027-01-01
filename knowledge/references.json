@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 154,
+    "exact_url_spellings": 158,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 67,
+    "reviewed_ledger_entries": 68,
     "studies": 47,
-    "unique_references": 154,
+    "unique_references": 158,
     "versioned_experiment_records": 15
   },
   "historical_source_records": [
@@ -2558,6 +2558,35 @@
     },
     {
       "experiments": [],
+      "id": "REF-f58d7138ba8f",
+      "key": "https://docs.temporal.io/encyclopedia/event-history",
+      "kind": "documentation / guidance",
+      "labels": [
+        "event history"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.temporal.io/encyclopedia/event-history",
+          "experiment": null,
+          "label": "event history",
+          "location": "line 49",
+          "path": "research-design/durable-revocation-workflow/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "event history",
+      "urls": [
+        "https://docs.temporal.io/encyclopedia/event-history"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-f8741ebe455c",
       "key": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents",
       "kind": "documentation / guidance",
@@ -4187,6 +4216,35 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-12f2c64ad396",
+      "key": "https://docs.temporal.io/cli/command-reference/server",
+      "kind": "documentation / guidance",
+      "labels": [
+        "server command reference"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.temporal.io/cli/command-reference/server",
+          "experiment": null,
+          "label": "server command reference",
+          "location": "line 49",
+          "path": "research-design/durable-revocation-workflow/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "server command reference",
+      "urls": [
+        "https://docs.temporal.io/cli/command-reference/server"
+      ]
+    },
+    {
       "experiments": [
         "EXP-038-v1"
       ],
@@ -4239,6 +4297,59 @@
       "title": "SQLite Transaction Control",
       "urls": [
         "https://www.sqlite.org/lang_transaction.html"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-7e6ec8bd95c9",
+      "key": "https://docs.temporal.io/activity-definition",
+      "kind": "documentation / guidance",
+      "labels": [
+        "Temporal activity definition and retry",
+        "activity definition"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Single local SQLite-backed dev service, no availability SLA, full conformance or independently controlled organizations.",
+          "bytes": null,
+          "claim": "Activity execution can repeat if a worker fails before reporting completion. External operations need idempotence even when workflow state is durable.",
+          "depth": "Official docs inspected and actual upstream service and SDK exercised",
+          "id": "temporal-activities",
+          "impact": "Actual dev server and SDK compare with a competent durable-intent queue. Use existing orchestration rather than inventing a new retry primitive.",
+          "locator": "Activity idempotence, retry and crash detection",
+          "reviewed": "2027-01-01",
+          "revision": "Official docs; tested CLI v1.11.0 / Python SDK 1.38.0",
+          "sha256": null,
+          "title": "Temporal activity definition and retry"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.temporal.io/activity-definition",
+          "experiment": null,
+          "label": "Temporal activity definition and retry",
+          "location": "/sources/67",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://docs.temporal.io/activity-definition",
+          "experiment": null,
+          "label": "activity definition",
+          "location": "line 49",
+          "path": "research-design/durable-revocation-workflow/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "Temporal activity definition and retry",
+      "urls": [
+        "https://docs.temporal.io/activity-definition"
       ]
     },
     {
@@ -5717,6 +5828,14 @@
           "location": "line 52",
           "path": "research-design/authority-effect-integration/README.md",
           "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
+          "context": "curl -fL https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz -o /tmp/oc-wf-tools/hydra.tar.gz",
+          "experiment": null,
+          "location": "line 60",
+          "path": "research-design/durable-revocation-workflow/README.md",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
@@ -5726,6 +5845,33 @@
       "title": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
       "urls": [
         "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-25c8400a2867",
+      "key": "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz",
+      "kind": "repository / source",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz",
+          "context": "curl -fL https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz -o /tmp/oc-wf-tools/temporal.tar.gz",
+          "experiment": null,
+          "location": "line 63",
+          "path": "research-design/durable-revocation-workflow/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz",
+      "urls": [
+        "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz"
       ]
     },
     {
@@ -8634,6 +8780,14 @@
           "label": "RFC 7009",
           "location": "line 44",
           "path": "research-design/authority-effect-integration/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
+          "experiment": null,
+          "label": "RFC 7009",
+          "location": "line 49",
+          "path": "research-design/durable-revocation-workflow/README.md",
           "role": "candidate / design reference"
         },
         {

@@ -184,6 +184,20 @@ jobs:
           "$RUNNER_TEMP/outcome-047/bin/python" research-design/authority-effect-integration/audit.py research-design/authority-effect-integration/results-repeat
           cmp "$RUNNER_TEMP/authority-effect/metrics.json" research-design/authority-effect-integration/results/metrics.json
           python tools/authority_effect_update.py --check
+      - name: Compare actual Temporal workflow and durable local revocation intent
+        run: |
+          mkdir -p "$RUNNER_TEMP/temporal-wf"
+          curl -fsSL --retry 3 https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz -o "$RUNNER_TEMP/temporal-wf/temporal.tar.gz"
+          echo "aa4f18975ef08c367052549568e06f94038a6c3755c4581fa1556f5eb62fa24f  $RUNNER_TEMP/temporal-wf/temporal.tar.gz" | sha256sum -c -
+          tar -xzf "$RUNNER_TEMP/temporal-wf/temporal.tar.gz" -C "$RUNNER_TEMP/temporal-wf" temporal
+          "$RUNNER_TEMP/outcome-047/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: -r research-design/durable-revocation-workflow/requirements.txt
+          sha256sum -c research-design/durable-revocation-workflow/design.sha256
+          sha256sum -c research-design/durable-revocation-workflow/artifacts.sha256
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/durable-revocation-workflow/run.py "$RUNNER_TEMP/hydra-047/hydra" "$RUNNER_TEMP/temporal-wf/temporal" "$RUNNER_TEMP/wf-result"
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/durable-revocation-workflow/audit.py "$RUNNER_TEMP/wf-result"
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/durable-revocation-workflow/audit.py research-design/durable-revocation-workflow/results-repeat
+          cmp "$RUNNER_TEMP/wf-result/metrics.json" research-design/durable-revocation-workflow/results/metrics.json
+          python tools/durable_revocation_update.py --check
       - name: Verify the design and research publication loop
         run: |
           python tools/research_portal.py --check

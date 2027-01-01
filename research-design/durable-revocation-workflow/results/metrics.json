@@ -1,0 +1,127 @@
+{
+  "arms": {
+    "legacy": {
+      "cases": 2,
+      "issuer_calls": 2,
+      "resource_calls": 0,
+      "unrecovered": 2,
+      "worker_crashes": 2
+    },
+    "sqlite": {
+      "cases": 14,
+      "duplicate_intent_controls": 2,
+      "effect_rows": 2,
+      "issuer_calls": 16,
+      "lost_response_recovered": 2,
+      "recovered": 14,
+      "resource_calls": 18,
+      "worker_crashes": 6
+    },
+    "temporal": {
+      "cases": 14,
+      "duplicate_intent_controls": 2,
+      "effect_rows": 2,
+      "engine_restarts_recovered": 2,
+      "issuer_calls": 16,
+      "lost_response_recovered": 2,
+      "recovered": 14,
+      "resource_calls": 18,
+      "worker_crashes": 6
+    }
+  },
+  "cases": 30,
+  "duplicate_effects": 0,
+  "groups": [
+    {
+      "arm": "legacy",
+      "count": 2,
+      "mode": "crash-after-issuer",
+      "result": "unrecovered"
+    },
+    {
+      "arm": "sqlite",
+      "count": 2,
+      "mode": "already-consumed",
+      "result": "recovered"
+    },
+    {
+      "arm": "sqlite",
+      "count": 2,
+      "mode": "crash-after-issuer",
+      "result": "recovered"
+    },
+    {
+      "arm": "sqlite",
+      "count": 2,
+      "mode": "crash-after-resource",
+      "result": "recovered"
+    },
+    {
+      "arm": "sqlite",
+      "count": 2,
+      "mode": "crash-before-issuer",
+      "result": "recovered"
+    },
+    {
+      "arm": "sqlite",
+      "count": 2,
+      "mode": "duplicate-submit",
+      "result": "recovered"
+    },
+    {
+      "arm": "sqlite",
+      "count": 2,
+      "mode": "lost-resource-response",
+      "result": "recovered"
+    },
+    {
+      "arm": "sqlite",
+      "count": 2,
+      "mode": "normal",
+      "result": "recovered"
+    },
+    {
+      "arm": "temporal",
+      "count": 2,
+      "mode": "already-consumed",
+      "result": "recovered"
+    },
+    {
+      "arm": "temporal",
+      "count": 2,
+      "mode": "crash-after-issuer",
+      "result": "recovered"
+    },
+    {
+      "arm": "temporal",
+      "count": 2,
+      "mode": "crash-after-resource",
+      "result": "recovered"
+    },
+    {
+      "arm": "temporal",
+      "count": 2,
+      "mode": "crash-before-issuer",
+      "result": "recovered"
+    },
+    {
+      "arm": "temporal",
+      "count": 2,
+      "mode": "duplicate-submit",
+      "result": "recovered"
+    },
+    {
+      "arm": "temporal",
+      "count": 2,
+      "mode": "lost-resource-response",
+      "result": "recovered"
+    },
+    {
+      "arm": "temporal",
+      "count": 2,
+      "mode": "normal",
+      "result": "recovered"
+    }
+  ],
+  "post_effective_resource_revoke_effects": 0
+}

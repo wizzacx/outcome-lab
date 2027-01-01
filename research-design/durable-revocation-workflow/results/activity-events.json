@@ -1,0 +1,1360 @@
+[
+  {
+    "name": "issuer-response",
+    "ns": 451912708209,
+    "status": 200,
+    "token_sha256": "e2ae14edae55d2be1ea2b438c3c16a0b3a3d9389df58b3364355a129a0148b91",
+    "tx": "0-normal-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 451964862024,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "e5e588165161598f5fa39002b8c1a0f927bb1a3e34d0cf40fddca99b7bb096f8",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 1,
+          "tx": "0-normal-sqlite"
+        },
+        "signature": "d9bbe449ead4e92a4d15b6619230ad647e5f4f2758a4125a4ab1ce7fb91c6a3162bbb4201a708fd4290fa8856a65d7a0e688fdfc24b10d512220e1d246b10e05"
+      },
+      "end_ns": 451964800943,
+      "start_ns": 451916389763,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "e5e588165161598f5fa39002b8c1a0f927bb1a3e34d0cf40fddca99b7bb096f8",
+        "kind": "revoke",
+        "tx": "0-normal-sqlite"
+      },
+      "signature": "007be5cb81a08805753286281322bc62d27813a8c9d72a60a7281b183c2ccb95e5ec849c91d9f1d46ccfb6eda2827f6bb39e19633b5a0885e4a9d222e65e8108"
+    },
+    "tx": "0-normal-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 454049727825,
+    "status": 200,
+    "token_sha256": "568e08170fc830684bc600d2e786ef2f5805c9113a3a183a9384223526f583ee",
+    "tx": "0-normal-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 454123131614,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "085cb01e24c1b04af8dd0f5632b811585931da19fccd42c010cc20c22d766916",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 2,
+          "tx": "0-normal-temporal"
+        },
+        "signature": "0c9425388c0876c139f2f0ce7709e29aad29d246df8098b285f2c214e8c8b8fe66c6193614ff31148a9200f92561253d65d902a99478342f8479e150644ff503"
+      },
+      "end_ns": 454123067037,
+      "start_ns": 454094061075,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "085cb01e24c1b04af8dd0f5632b811585931da19fccd42c010cc20c22d766916",
+        "kind": "revoke",
+        "tx": "0-normal-temporal"
+      },
+      "signature": "abe870e5b595a98431a56b0941eec5c73b17db2571afe23b887d3bd444e2022ce9f98ac04bfa2a48e06be142889825100038501eacf218d5fe2afd546acb9200"
+    },
+    "tx": "0-normal-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 455002508460,
+    "status": 200,
+    "token_sha256": "373ff842b76e8499c48fde7fdafe1c48a5359c7c6dc670348c322e9bb3742280",
+    "tx": "1-normal-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 455029597568,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "be788cfd87e23da21722909c75623b12ccf2c8d9049eb1029697b49003897fc2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 3,
+          "tx": "1-normal-sqlite"
+        },
+        "signature": "8cb9215747d61946dc2dacfb6b87717cb3a68f66997bd927beb8b5e8310b24f135d2d65052e4732197146bc6590978df4d381ebe7e35fecda70e31137af03e05"
+      },
+      "end_ns": 455029511058,
+      "start_ns": 455004852200,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "be788cfd87e23da21722909c75623b12ccf2c8d9049eb1029697b49003897fc2",
+        "kind": "revoke",
+        "tx": "1-normal-sqlite"
+      },
+      "signature": "cfbdafd95268faf07685065f8ad8e8a1f745c0d1ccf1e1863de89f1bda02e5fd0c74dae003e650cfc06b60dda59e470c9d02bb9b2de99174e13bf9d58a2bbf03"
+    },
+    "tx": "1-normal-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 456887137897,
+    "status": 200,
+    "token_sha256": "71f492df64cf93f907621c0eb6198a4b164e4aea433c0dd07e8ac54e27b43786",
+    "tx": "1-normal-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 456966423419,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "da49d2b7e84d9677b75fdfd57a654fe00c7a9c82ff1deeaf2997f4dd5b04ace2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 4,
+          "tx": "1-normal-temporal"
+        },
+        "signature": "40afd5ac09874044cab0aa415746a7ba69afc109eb004980837bc87eafd4f594b4a7e20cd97ff874d77d2179b2ecc04bd3f1326606149d985488910b35734c0e"
+      },
+      "end_ns": 456966091891,
+      "start_ns": 456947039779,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "da49d2b7e84d9677b75fdfd57a654fe00c7a9c82ff1deeaf2997f4dd5b04ace2",
+        "kind": "revoke",
+        "tx": "1-normal-temporal"
+      },
+      "signature": "e75eb35e5d40bb0cf3e31781277a051d50042f5a46624dd349e9e10916f6e56921ea8b36e2b8b641e083ae67072729c668ef61cc17978bad14f9b4eba5460400"
+    },
+    "tx": "1-normal-temporal"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 457828839508,
+    "point": "crash-before-issuer",
+    "tx": "0-crash-before-issuer-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 458186506270,
+    "status": 200,
+    "token_sha256": "d5b520214e4854567ef722d30464a80af5213cef7b6c74ebda1ca343dbea90d8",
+    "tx": "0-crash-before-issuer-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 458223486683,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "d03fa0c2b83e19fc11d61286bbaa96e7a3f1b54129e13807042962a64b922852",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 5,
+          "tx": "0-crash-before-issuer-sqlite"
+        },
+        "signature": "46f6e47001b050a7bbb45748ec8d20c1c2b11ffaf2ef2262966d54575a7993e5c77a74c97802dc5a782c5e88ae8832339c1a9fd892e8bcabd857995a6f978607"
+      },
+      "end_ns": 458223395967,
+      "start_ns": 458190826348,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "d03fa0c2b83e19fc11d61286bbaa96e7a3f1b54129e13807042962a64b922852",
+        "kind": "revoke",
+        "tx": "0-crash-before-issuer-sqlite"
+      },
+      "signature": "366d62dd086f9c929d40469b9c6f33a1d87ccc07646319af92edb65e66db7f58d42750e21bdf8295ff8430d2cc6557c8525ff84469512df6a3041e374322da06"
+    },
+    "tx": "0-crash-before-issuer-sqlite"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 459739979737,
+    "point": "crash-before-issuer",
+    "tx": "0-crash-before-issuer-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 463782194803,
+    "status": 200,
+    "token_sha256": "3fb5f8d67b78f536875624d9d28ce8d0daffe4d200f0dd00f82adcb1eb8a7320",
+    "tx": "0-crash-before-issuer-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 473887989817,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "b6b62dd6328dbcedbd4546725c61e8f48ee805a33f076dc9c351c6d41218d25f",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 6,
+          "tx": "0-crash-before-issuer-temporal"
+        },
+        "signature": "1459589d80e430d2a6086661eedb09c4c7cb12cde2ea101e0771a63b24a78b84f9782a847aac5d9254f35d4a7ad1bd358c3b1aab3f66952eb27b23ed18942504"
+      },
+      "end_ns": 473887921244,
+      "start_ns": 473853278292,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "b6b62dd6328dbcedbd4546725c61e8f48ee805a33f076dc9c351c6d41218d25f",
+        "kind": "revoke",
+        "tx": "0-crash-before-issuer-temporal"
+      },
+      "signature": "840939a62371c0e4ea574edead3ef4f9a5992fc0ac140a348e37d67d278aacabe8b1fa6e32f51be5ad9234bf9eb4a538dfdf984dd9d7e606edc952f4446a710a"
+    },
+    "tx": "0-crash-before-issuer-temporal"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 474533188621,
+    "point": "crash-before-issuer",
+    "tx": "1-crash-before-issuer-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 474901815564,
+    "status": 200,
+    "token_sha256": "5bd4480af21b751f126bce885338b58e233e2d1d9f6167af8d650cfdd42a31a6",
+    "tx": "1-crash-before-issuer-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 474919125003,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "b51a07551a1672d6c279ef4bb94c49f61f2ca0b5a0b4ed371e9b0067f64337ac",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 7,
+          "tx": "1-crash-before-issuer-sqlite"
+        },
+        "signature": "c6c0c9305a983121232a2d975a5883dc0cd7169498322611123e6997276dea90ccd8eebfab4b63eb15e166402a3cf2afe3a63afcd4eeda6cc6b0eebb2588cd01"
+      },
+      "end_ns": 474919057181,
+      "start_ns": 474903188136,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "b51a07551a1672d6c279ef4bb94c49f61f2ca0b5a0b4ed371e9b0067f64337ac",
+        "kind": "revoke",
+        "tx": "1-crash-before-issuer-sqlite"
+      },
+      "signature": "a32242cb1c341330a8a8e2d1be7e2d82986225d7350b7bfce43c67504ac07fc85d4bbb76e96f0950642a825a5ba95f9862fe76267aae5c5dbed681fa8b757500"
+    },
+    "tx": "1-crash-before-issuer-sqlite"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 476267179296,
+    "point": "crash-before-issuer",
+    "tx": "1-crash-before-issuer-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 480306374822,
+    "status": 200,
+    "token_sha256": "2e657c50aaf2d0d1b799557144b20b42d4eccbe89e6e5bfaebbffb14357112b5",
+    "tx": "1-crash-before-issuer-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 490391357981,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "7f3ceddc5c9c0323ee6bd8f8c8138068c2c188eb53e6beb8de4ae9956f6fca71",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 8,
+          "tx": "1-crash-before-issuer-temporal"
+        },
+        "signature": "c7a80481ebd7f0e86cdd4d196dd8e2b320570305b0b577103c5e3fe3d48c2105cf48cb4ae50c7ee7e413960532618b4664f86b07e5e00ebbd0ec8836a6c3550b"
+      },
+      "end_ns": 490390352761,
+      "start_ns": 490363691267,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "7f3ceddc5c9c0323ee6bd8f8c8138068c2c188eb53e6beb8de4ae9956f6fca71",
+        "kind": "revoke",
+        "tx": "1-crash-before-issuer-temporal"
+      },
+      "signature": "2bc37678ea91126e63ede8667d0859ada04a5ab844b6b55aad7c58d227a12ac0a86ac6ba4fa3c1895a97b784c80dd5b379a2591668f0b6b53f100ccad5949400"
+    },
+    "tx": "1-crash-before-issuer-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 491099782072,
+    "status": 200,
+    "token_sha256": "1c9f4c2ed3e2daf905353f2d042e3f35624dca07a2f4736e0a9924382b382dfa",
+    "tx": "0-crash-after-issuer-sqlite"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 491102143249,
+    "point": "crash-after-issuer",
+    "tx": "0-crash-after-issuer-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 491526650441,
+    "status": 200,
+    "token_sha256": "1c9f4c2ed3e2daf905353f2d042e3f35624dca07a2f4736e0a9924382b382dfa",
+    "tx": "0-crash-after-issuer-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 491558487722,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "48d76f8e7a4fcc5b111bd1672eeadfb3016f10c806e158a88b1634c84c466ae0",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 9,
+          "tx": "0-crash-after-issuer-sqlite"
+        },
+        "signature": "ff3cb4537505cc9f42039e667f421bb4ace8eb800a5eec95f780ca4f87da5f25645d8107ec2679358a6cd69a7d7cca5f8186a688ae7d1268e0aceaf15e380c0f"
+      },
+      "end_ns": 491558365449,
+      "start_ns": 491530118996,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "48d76f8e7a4fcc5b111bd1672eeadfb3016f10c806e158a88b1634c84c466ae0",
+        "kind": "revoke",
+        "tx": "0-crash-after-issuer-sqlite"
+      },
+      "signature": "d3c52300b72bc1a23ea44d140dd610d65f98d22b7b57c626e79c3abfe688bc24c57c904ae481c827b92096dc8f9ff8584f6afd769244996791f9feec492ccb07"
+    },
+    "tx": "0-crash-after-issuer-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 493397468920,
+    "status": 200,
+    "token_sha256": "1a8997a02379025e586eae237fe78931b6510fd7887d2b1a2f120a8955d9d071",
+    "tx": "0-crash-after-issuer-temporal"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 493399127491,
+    "point": "crash-after-issuer",
+    "tx": "0-crash-after-issuer-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 497445238331,
+    "status": 200,
+    "token_sha256": "1a8997a02379025e586eae237fe78931b6510fd7887d2b1a2f120a8955d9d071",
+    "tx": "0-crash-after-issuer-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 497536545335,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "978bb59f04bd6d71dedd660fa9513dde72d861245223c6fe85250303347a5366",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 10,
+          "tx": "0-crash-after-issuer-temporal"
+        },
+        "signature": "47637780ce4cb1969b416ffba3b240141aaea63250e8192d7f5294d23235f7616b0d1e3452c1f88fce52241b78879cce51c7a5e5de30ecac96306ecb7c4cbd01"
+      },
+      "end_ns": 497536484303,
+      "start_ns": 497509579789,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "978bb59f04bd6d71dedd660fa9513dde72d861245223c6fe85250303347a5366",
+        "kind": "revoke",
+        "tx": "0-crash-after-issuer-temporal"
+      },
+      "signature": "7f92d4814bf6e1c14b758ec9074440978ce48c7e2f4d024866668f4923cb02f6d0f6edf0fffb4eb545c1c5d0a655a6e8123b89597133db8bc9f2411d4f7bc804"
+    },
+    "tx": "0-crash-after-issuer-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 498291969465,
+    "status": 200,
+    "token_sha256": "29d9733145cda37e87545abf7bf0669821d11dd0c11f85b525de7465ecd2b9ca",
+    "tx": "1-crash-after-issuer-sqlite"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 498293092432,
+    "point": "crash-after-issuer",
+    "tx": "1-crash-after-issuer-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 498809800906,
+    "status": 200,
+    "token_sha256": "29d9733145cda37e87545abf7bf0669821d11dd0c11f85b525de7465ecd2b9ca",
+    "tx": "1-crash-after-issuer-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 498834379708,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "4dfa4ae667f9f0de83ee031cbd013faf76e912030808302472015ca2825da67b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 11,
+          "tx": "1-crash-after-issuer-sqlite"
+        },
+        "signature": "a3fed3b0d0370e20f19bab043cc65e536764dc65d4825a039f73879a034cf678b7386ef8f59e39592653196283344d498f83243e5e9411925ffec437908b3d0c"
+      },
+      "end_ns": 498834295752,
+      "start_ns": 498813799377,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "4dfa4ae667f9f0de83ee031cbd013faf76e912030808302472015ca2825da67b",
+        "kind": "revoke",
+        "tx": "1-crash-after-issuer-sqlite"
+      },
+      "signature": "e9cce994f667c02ebd9a2d765397277b6318c015c11cdcb1046189399859334360ded2102459b2e6880778ba40e3c63ebf075cbc04db3b6d12cdc53f3cecfe0c"
+    },
+    "tx": "1-crash-after-issuer-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 500942668584,
+    "status": 200,
+    "token_sha256": "db9336960cbc1502837620ea3d5736a8e84948dfbf62ea4008feed2710001ea9",
+    "tx": "1-crash-after-issuer-temporal"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 500943199431,
+    "point": "crash-after-issuer",
+    "tx": "1-crash-after-issuer-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 504426062955,
+    "status": 200,
+    "token_sha256": "db9336960cbc1502837620ea3d5736a8e84948dfbf62ea4008feed2710001ea9",
+    "tx": "1-crash-after-issuer-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 504534036633,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "77d4fe80fed26c908d84010e203669d919c01e6bea1dc67703c6993985cea6fb",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 12,
+          "tx": "1-crash-after-issuer-temporal"
+        },
+        "signature": "8e5bda7e4421676deb16dc3f40aabfd98244d2d3ea7856ff9a6204565015a5f926a6238bd05a1254e6663d68cbcf95122e08eb319d037b460af083292c7b3606"
+      },
+      "end_ns": 504533965837,
+      "start_ns": 504510058540,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "77d4fe80fed26c908d84010e203669d919c01e6bea1dc67703c6993985cea6fb",
+        "kind": "revoke",
+        "tx": "1-crash-after-issuer-temporal"
+      },
+      "signature": "8c8c6f9f7c6d095a0dca5d37cee7fae31a4f1c1c36d7f2e7eccee3403cf7e803441851a527dbc5ec96fb629f17d77be9d3a049cc039cea5155c13f3ba10b0a01"
+    },
+    "tx": "1-crash-after-issuer-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 505575157532,
+    "status": 200,
+    "token_sha256": "be7785cb278d96cb1f3dea9c9fec3a928c41f08ab40736803280532a22f71410",
+    "tx": "0-crash-after-resource-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 505607617564,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 13,
+          "tx": "0-crash-after-resource-sqlite"
+        },
+        "signature": "bf25dbb143c6941ac885e5ff675227e975df4779ea5ebfa05128ca201c2f4cbbfdb76e209488d7253c0982e0f0a6e4d4c640c16e3f80d0490722c392d3070f0d"
+      },
+      "end_ns": 505607553548,
+      "start_ns": 505577194802,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+        "kind": "revoke",
+        "tx": "0-crash-after-resource-sqlite"
+      },
+      "signature": "c5084ff66f27559120f40ba1102bc66be3062fcee440f2419129c89a16c1768b52a9d17957781a91abc363f401c66cbe7757ac1555cfe5b0a305145b11cfa805"
+    },
+    "tx": "0-crash-after-resource-sqlite"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 505609633402,
+    "point": "crash-after-resource",
+    "tx": "0-crash-after-resource-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 506062717367,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-resource-sqlite"
+        },
+        "signature": "3529cb0ef96a82ca3014972c0689d2383685375e31cfea7a14ce4556145a8daf2ae1d508ea1a2990268893ad61b77ddff9ceb2d6cad71e27ed3c19513bb5f00a"
+      },
+      "end_ns": 506062514792,
+      "start_ns": 506025716374,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "08632532a208fa2f8d1e9f89a9167ed7334796c8ec5e9000f0c676348c5978c3",
+        "kind": "revoke",
+        "tx": "0-crash-after-resource-sqlite"
+      },
+      "signature": "c5084ff66f27559120f40ba1102bc66be3062fcee440f2419129c89a16c1768b52a9d17957781a91abc363f401c66cbe7757ac1555cfe5b0a305145b11cfa805"
+    },
+    "tx": "0-crash-after-resource-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 507785526752,
+    "status": 200,
+    "token_sha256": "b1a2fe93376db6f1300efe73e757dd99333af8bd2721fc227df45aee24c0c585",
+    "tx": "0-crash-after-resource-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 507944321402,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 14,
+          "tx": "0-crash-after-resource-temporal"
+        },
+        "signature": "8f98fc0b9e1f2ca997609d618cce7e406d2f66b17ce403e5dc407c8f5d66691a697dbaa60626a3fa493203aa8e0d773c9e9aa80489330742526e9ef4f30a0606"
+      },
+      "end_ns": 507944216184,
+      "start_ns": 507869570023,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+        "kind": "revoke",
+        "tx": "0-crash-after-resource-temporal"
+      },
+      "signature": "3173cb85c1985a5aacfd2daca469ad6dcf02fb6e0bdf6dcb9bda6216e10a465f5278ada25a3f015177dfc060cd2e0eed9887404d928c736893ed00b8edc9df09"
+    },
+    "tx": "0-crash-after-resource-temporal"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 507945116897,
+    "point": "crash-after-resource",
+    "tx": "0-crash-after-resource-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 511810728412,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-crash-after-resource-temporal"
+        },
+        "signature": "dcd34114aa79aefc373631c79e9507cb2ee121b547bbecaa0881c539567be04093bfad17ecff6b1bf416180d2469cd23bb4c385c8caa3f84ec3d535611ca5c08"
+      },
+      "end_ns": 511810661972,
+      "start_ns": 511777184031,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "84d29fd95b1b59388fdeb4122dcdae7d108f04aa1daf9c916a8e050ba95ab60d",
+        "kind": "revoke",
+        "tx": "0-crash-after-resource-temporal"
+      },
+      "signature": "3173cb85c1985a5aacfd2daca469ad6dcf02fb6e0bdf6dcb9bda6216e10a465f5278ada25a3f015177dfc060cd2e0eed9887404d928c736893ed00b8edc9df09"
+    },
+    "tx": "0-crash-after-resource-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 523054831624,
+    "status": 200,
+    "token_sha256": "80b79f14b164c0eda8a435e73dc3b17a5684f688a2d4c348534ffd21a4313e05",
+    "tx": "1-crash-after-resource-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 523086353784,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 15,
+          "tx": "1-crash-after-resource-sqlite"
+        },
+        "signature": "2bdfb099d2f8366a33154edeede70d9568b9ef4d34009498e121c658cb979af83ba5107ee01369ebe63a343be010b4f9a78ee0db4910f4f4e5d65d9328357e0c"
+      },
+      "end_ns": 523086274455,
+      "start_ns": 523059855314,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+        "kind": "revoke",
+        "tx": "1-crash-after-resource-sqlite"
+      },
+      "signature": "b30902f7782eb22b8dfef543e083990c3cfdfbbb6c37a1ebbf129ca8a9eecc09b84b664a10fea875c76e6cbfa2c9b6fe3c2359ea5d7664bfa58a78f39c883003"
+    },
+    "tx": "1-crash-after-resource-sqlite"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 523088299887,
+    "point": "crash-after-resource",
+    "tx": "1-crash-after-resource-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 523633498373,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-resource-sqlite"
+        },
+        "signature": "d43d92865efa5825be1993c19307d975bb567e63535f33c7ee7d250211635b7d9f9d2d245367dd6cbd313bbe1c2781aea906fef8646118a657eec1bda4164006"
+      },
+      "end_ns": 523633404512,
+      "start_ns": 523605190294,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "6b6ab5483d1c8f06d63af7e86fec77686686cc94335e6e6d28c266edb153762b",
+        "kind": "revoke",
+        "tx": "1-crash-after-resource-sqlite"
+      },
+      "signature": "b30902f7782eb22b8dfef543e083990c3cfdfbbb6c37a1ebbf129ca8a9eecc09b84b664a10fea875c76e6cbfa2c9b6fe3c2359ea5d7664bfa58a78f39c883003"
+    },
+    "tx": "1-crash-after-resource-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 525549571929,
+    "status": 200,
+    "token_sha256": "381777a15e7743e222ab2bc480a4120fcfded904f05e4824c645c3a1c6753788",
+    "tx": "1-crash-after-resource-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 525603542075,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 16,
+          "tx": "1-crash-after-resource-temporal"
+        },
+        "signature": "bdc45a341db25ce8d340be23b2cb87331947c67cbf49840ab4d4480afa5d5a49dd0443d8dfba9129a41a95b0086d19d8e39363270e64b7e4e86caf004f526a08"
+      },
+      "end_ns": 525603472360,
+      "start_ns": 525574847667,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+        "kind": "revoke",
+        "tx": "1-crash-after-resource-temporal"
+      },
+      "signature": "ebd55f7d75bac7825c8c829a98c1b3692419374c95ca66b3f35612f38fb25d0a00ab6728ca5e03d250d304c6d9cfc39f03191d1f0ce40d0b85d915bbc846e00b"
+    },
+    "tx": "1-crash-after-resource-temporal"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 525604687075,
+    "point": "crash-after-resource",
+    "tx": "1-crash-after-resource-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 529579785291,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-crash-after-resource-temporal"
+        },
+        "signature": "f6339715e3b6c9f5d2f0f5cac236bd424a368d29e0c1068c10e502b9eb6abff9d7f2e8ce203552180014c64430839771fcb19a91225ca3fba18c59f62364a001"
+      },
+      "end_ns": 529579721204,
+      "start_ns": 529527831837,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "70520468541b692aa0450eff20ca70ac22e19d16d11ccdebd2cf0ec9f705784e",
+        "kind": "revoke",
+        "tx": "1-crash-after-resource-temporal"
+      },
+      "signature": "ebd55f7d75bac7825c8c829a98c1b3692419374c95ca66b3f35612f38fb25d0a00ab6728ca5e03d250d304c6d9cfc39f03191d1f0ce40d0b85d915bbc846e00b"
+    },
+    "tx": "1-crash-after-resource-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 540238528354,
+    "status": 200,
+    "token_sha256": "4bae5f07f77fe510431aa28912a9763c43f276f376edc72522b477f51a0c0acc",
+    "tx": "0-lost-resource-response-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 540251840178,
+    "response": {
+      "end_ns": 540251763012,
+      "error": "RemoteDisconnected",
+      "start_ns": 540240479987,
+      "status": null
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+        "kind": "revoke",
+        "tx": "0-lost-resource-response-sqlite"
+      },
+      "signature": "0f36e6d209fb1cdb0b3aa43d1d180f616421a7eb4cc98d9f031c326b5d954cc599eac9de41451895b7a0910aee448d3c5054010094beeab3d496fdd3f37f9a04"
+    },
+    "tx": "0-lost-resource-response-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 540420609378,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-resource-response-sqlite"
+        },
+        "signature": "5b1921a6550f8b77eaa326f962468f8a4636491c6e58d73aaa108d08cc6340d84116d721ab098c25c914aceaf0f5ceae0731dd38725f177f30b91202d550bf06"
+      },
+      "end_ns": 540420542658,
+      "start_ns": 540405608315,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "9a7500a75382d271f3cf15d1d4a684a56fca0857f7da7623a867afff5152c95e",
+        "kind": "revoke",
+        "tx": "0-lost-resource-response-sqlite"
+      },
+      "signature": "0f36e6d209fb1cdb0b3aa43d1d180f616421a7eb4cc98d9f031c326b5d954cc599eac9de41451895b7a0910aee448d3c5054010094beeab3d496fdd3f37f9a04"
+    },
+    "tx": "0-lost-resource-response-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 542235574157,
+    "status": 200,
+    "token_sha256": "85e16e703dae532cc24ce6732a829c7546bf00c21f9c14ed0433363a4e12133b",
+    "tx": "0-lost-resource-response-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 542295498570,
+    "response": {
+      "end_ns": 542295396607,
+      "error": "RemoteDisconnected",
+      "start_ns": 542279707761,
+      "status": null
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "fd6671d586eed0e1987e844e0f78f4004e8b17b91769d95be3767c94cd4e5830",
+        "kind": "revoke",
+        "tx": "0-lost-resource-response-temporal"
+      },
+      "signature": "dcd02c3418f8d5e39f709a4b6d814da788d8ab55c7f6f8112d85ff34d9e635909e01afba42497c724facfa16cb327b2d99c8a48eb10ef5a3de5e2d314137470f"
+    },
+    "tx": "0-lost-resource-response-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 543273992657,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "fd6671d586eed0e1987e844e0f78f4004e8b17b91769d95be3767c94cd4e5830",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-resource-response-temporal"
+        },
+        "signature": "56b2809b85c57278f2f2bd6a7da049c5ddc2f0e561fb79fd24065d22af85b9b488527334aab8440ecfe18e2978ad42a70b0b50da96b81dbdea75c7d802501a03"
+      },
+      "end_ns": 543273913388,
+      "start_ns": 543258316820,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "fd6671d586eed0e1987e844e0f78f4004e8b17b91769d95be3767c94cd4e5830",
+        "kind": "revoke",
+        "tx": "0-lost-resource-response-temporal"
+      },
+      "signature": "dcd02c3418f8d5e39f709a4b6d814da788d8ab55c7f6f8112d85ff34d9e635909e01afba42497c724facfa16cb327b2d99c8a48eb10ef5a3de5e2d314137470f"
+    },
+    "tx": "0-lost-resource-response-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 544335752242,
+    "status": 200,
+    "token_sha256": "b7cf5e5f7f17201cfdae57f3965b49443a44835947f34c3f04284080219e2b93",
+    "tx": "1-lost-resource-response-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 544362583391,
+    "response": {
+      "end_ns": 544362235077,
+      "error": "RemoteDisconnected",
+      "start_ns": 544338501162,
+      "status": null
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+        "kind": "revoke",
+        "tx": "1-lost-resource-response-sqlite"
+      },
+      "signature": "dd9aad20a6a6bd4e397d6ac803d881b4ca033ae361f4c42b68c8a715c253d8955979edc106344bb5b1981d582e897dbc8be1752a284c22a90637ccc1721d0500"
+    },
+    "tx": "1-lost-resource-response-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 544530971898,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-resource-response-sqlite"
+        },
+        "signature": "57403cbfd251ae5ea74599bb5d4648bf7529270d6a1e1231ff72b8ce19ea61a8a13552b8b44308d09265d8611fa3e751e22120d05bbbba5e28efd8215033c304"
+      },
+      "end_ns": 544530853440,
+      "start_ns": 544514081951,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "c2892dae081fe917a5ef27e1df058261dc3a8c53138d757c23e020ae973f4a98",
+        "kind": "revoke",
+        "tx": "1-lost-resource-response-sqlite"
+      },
+      "signature": "dd9aad20a6a6bd4e397d6ac803d881b4ca033ae361f4c42b68c8a715c253d8955979edc106344bb5b1981d582e897dbc8be1752a284c22a90637ccc1721d0500"
+    },
+    "tx": "1-lost-resource-response-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 546188074566,
+    "status": 200,
+    "token_sha256": "28aaf22db338ecd9297145952a0594ac861929d63c0106baa7db94b35c2e4f92",
+    "tx": "1-lost-resource-response-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 546237554113,
+    "response": {
+      "end_ns": 546237337408,
+      "error": "RemoteDisconnected",
+      "start_ns": 546214799374,
+      "status": null
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "16431f3f190eef8b2dcdef3eca6b43175c88d4c0d531a95a946aa6c1c4f574bc",
+        "kind": "revoke",
+        "tx": "1-lost-resource-response-temporal"
+      },
+      "signature": "d5bc364e5999f91e82436ac9e46c8d2afd7f604c9e81527416e2c7c4d53785b53fa7000c3b8742bdda562326929ba49bf388efd32883fd0cc17632214c6f1e0c"
+    },
+    "tx": "1-lost-resource-response-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 547233596876,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "16431f3f190eef8b2dcdef3eca6b43175c88d4c0d531a95a946aa6c1c4f574bc",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-resource-response-temporal"
+        },
+        "signature": "ed4f9c8dce6259a3a2c5b0be74d66731d596d882072358df687493624ae381a9193e1abcd22ffdb8362996e1d0e0898e1306507f21ec5f8cafa8cbd743331601"
+      },
+      "end_ns": 547233491148,
+      "start_ns": 547207688444,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "16431f3f190eef8b2dcdef3eca6b43175c88d4c0d531a95a946aa6c1c4f574bc",
+        "kind": "revoke",
+        "tx": "1-lost-resource-response-temporal"
+      },
+      "signature": "d5bc364e5999f91e82436ac9e46c8d2afd7f604c9e81527416e2c7c4d53785b53fa7000c3b8742bdda562326929ba49bf388efd32883fd0cc17632214c6f1e0c"
+    },
+    "tx": "1-lost-resource-response-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 547905490959,
+    "status": 200,
+    "token_sha256": "07ab11fc86c232d518b20c2a0c70804827c338b5ec87e48d5fb74a8a7d54e67b",
+    "tx": "0-duplicate-submit-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 547939846544,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "9a35bec2887794b9a3584a44d011a93d220a405fd516dd8e96a0d548a5b441a6",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 21,
+          "tx": "0-duplicate-submit-sqlite"
+        },
+        "signature": "ac65d3f003af2fbfd44f8f9b60d15121a35c066e53e4f50fece59de140b1648e2d9928bbdbb1cbdcdf49dcd6cfc0e7807698cd057d8f1d497e4a59587b197f0b"
+      },
+      "end_ns": 547939783009,
+      "start_ns": 547908942644,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "9a35bec2887794b9a3584a44d011a93d220a405fd516dd8e96a0d548a5b441a6",
+        "kind": "revoke",
+        "tx": "0-duplicate-submit-sqlite"
+      },
+      "signature": "2a503a41730a0ea5be9ed287d83ebd0b96a02083b3a4dbf7bb9a50fd28f695d42c41f6c00af82e66d6f744c31faf367d55fc6fcdb320b9c0c215900c858de80d"
+    },
+    "tx": "0-duplicate-submit-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 549478941048,
+    "status": 200,
+    "token_sha256": "438f331d73b9cb9baf728773364657acfcd304a0c2c25f19ff0f00aceb10c591",
+    "tx": "0-duplicate-submit-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 549543082595,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "abba0ac185e06bfdee94f7f4088302e9f932f182553b85d1b3d4a3213b5caa73",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 22,
+          "tx": "0-duplicate-submit-temporal"
+        },
+        "signature": "11b2eea0e01859a734752c565b680b9443f75c5e0a76eb357ad65427e5db7a0815d8c570c66dacedd442a29dfdc133c29066aa9dfe1502b31408ca0a3b633304"
+      },
+      "end_ns": 549542866350,
+      "start_ns": 549518508581,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "abba0ac185e06bfdee94f7f4088302e9f932f182553b85d1b3d4a3213b5caa73",
+        "kind": "revoke",
+        "tx": "0-duplicate-submit-temporal"
+      },
+      "signature": "a03961b93fa939eacc674b5f08fddbb462230e4286c26a3c4342f71a81e732e00d4fa4fd4704e45fb3d680304141a6f9a116aff4e4b68fa50ca1f132fd972607"
+    },
+    "tx": "0-duplicate-submit-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 550229802402,
+    "status": 200,
+    "token_sha256": "91c56faa23ec10a721cb83ce5076e49c51d62ee8c501c75d3c9879899d415640",
+    "tx": "1-duplicate-submit-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 550250685536,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "0f24a5be11b61327d5d51b15977a803e9c7787ae7892ee27fad5eb2ccd77c2a5",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 23,
+          "tx": "1-duplicate-submit-sqlite"
+        },
+        "signature": "175458abac1e23fc5228bfa422e59850a1ca751115ce4db349cff011975536a53a4a369ab04cde1c8904c821003edfa9702bfd076760ba3302b2a4742405bc0d"
+      },
+      "end_ns": 550250626817,
+      "start_ns": 550232507746,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "0f24a5be11b61327d5d51b15977a803e9c7787ae7892ee27fad5eb2ccd77c2a5",
+        "kind": "revoke",
+        "tx": "1-duplicate-submit-sqlite"
+      },
+      "signature": "0309d743a24da03c216c8e03dc8ee80e0ae25957de2172a31eaede5d07b87d0fcabef59a304bc9eef1383f9f17540035c50ed49a4ddb393b1fe1e98360100301"
+    },
+    "tx": "1-duplicate-submit-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 551829651568,
+    "status": 200,
+    "token_sha256": "9294bec5f7497a62d3bc8a2fec02e065d65add2191bacb7abfc09523e47555e3",
+    "tx": "1-duplicate-submit-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 551883794197,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "6fc2d89ab74fb371dcc25a1ff3a38e61c6a22ffac9a652178cf0b71b35833910",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 24,
+          "tx": "1-duplicate-submit-temporal"
+        },
+        "signature": "b4aabe24093813c2363a1bda7d3f0a25430ba3b7a88585b2865c8bc5d92ac91280c07ebe734c3035caabe67f09e9d53a0a24c61b68c9664e5d33c13a189a9a03"
+      },
+      "end_ns": 551883736891,
+      "start_ns": 551863012126,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "6fc2d89ab74fb371dcc25a1ff3a38e61c6a22ffac9a652178cf0b71b35833910",
+        "kind": "revoke",
+        "tx": "1-duplicate-submit-temporal"
+      },
+      "signature": "40108ea988f50ed3498ebf05ae33d5302ebb71ccd4447033da8be6522c635ce5972aeb155df1bc250d3e096ce39c44182f08035832a1a7ed6c9b65e654fe0f0a"
+    },
+    "tx": "1-duplicate-submit-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 552497225868,
+    "status": 200,
+    "token_sha256": "e48f06dfe5f1dd7ce22b765df11cc073c8284f6642c741c962ddca509e4a7075",
+    "tx": "0-already-consumed-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 552521408728,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-already-consumed-sqlite"
+        },
+        "signature": "dfa8690873a7f403638d4b94486e1c8d6e5a66bbb791f979c782811e9110d0301a6bba3544fbf2437655f474868ff58cf6bf75fe030137e36889e86026a7b908"
+      },
+      "end_ns": 552521349128,
+      "start_ns": 552499198401,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "c09579f991666324cb409d99d269afdffda99505761a67bd5bcd19768b4e616c",
+        "kind": "revoke",
+        "tx": "0-already-consumed-sqlite"
+      },
+      "signature": "9b015956cc6354a389fc667f8c5ff0346d6cedffcd020ff905d177235f5e837ed89313cb6a57067f727615df1840f9fc0d5583322830ad740470ad5ba7783d0e"
+    },
+    "tx": "0-already-consumed-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 554298976548,
+    "status": 200,
+    "token_sha256": "fd298d4b0f010663787b23f0304a70c3178a12c0921f26cf0d52359085812aa5",
+    "tx": "0-already-consumed-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 554349180706,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "39c37ca200522972504f1bfae5c4a693e2f608c3435ce1717b98fed6ba28608b",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-already-consumed-temporal"
+        },
+        "signature": "932a0ca17599f2824b3473392cd8348fde6649f9345054b2f5b466e9d7619dbac2427557b93dc83364a4c332b0ac9d6390fc0883a2e9a5c5c542de9b987daa07"
+      },
+      "end_ns": 554349116249,
+      "start_ns": 554331808683,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "39c37ca200522972504f1bfae5c4a693e2f608c3435ce1717b98fed6ba28608b",
+        "kind": "revoke",
+        "tx": "0-already-consumed-temporal"
+      },
+      "signature": "305cb0ffe8be2d6fdc50b324f5b8872934b966b744e1bf0ee5e08e80596c81b8977bffbcbc9d5a0515313123d3c595dce9e5f0b983adedf0db49a5a356f6a209"
+    },
+    "tx": "0-already-consumed-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 555056654277,
+    "status": 200,
+    "token_sha256": "ed9567583f2f0a369e631a8b8fb65f697d3da8e1ae67478530d0a98dfa0bc4b9",
+    "tx": "1-already-consumed-sqlite"
+  },
+  {
+    "name": "resource-response",
+    "ns": 555085656178,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-already-consumed-sqlite"
+        },
+        "signature": "e414a2c39d482eca7378f1af0ed4333e6d43086e346dd42afbbb50b9f1f82d249ae4971e4706a5c12d0585c9ec8dc2f7d0f69b5d09e59394f76579908cbc250a"
+      },
+      "end_ns": 555085577650,
+      "start_ns": 555061933434,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "f428bb5230e35499d7d6b7e917249a647067dfc7a07d40b1752fb93149b9708e",
+        "kind": "revoke",
+        "tx": "1-already-consumed-sqlite"
+      },
+      "signature": "9aa76d3a36e9b2a9f454bafd658c5c57fffa9d29d1867750fe417ec3b5081ace7be7289a23e889724f4a29df67a90ade427de3e86b4b27fa4349474279b25709"
+    },
+    "tx": "1-already-consumed-sqlite"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 556559509180,
+    "status": 200,
+    "token_sha256": "1b23e88f188ec11eb3d1caaa040eca5cda528ce6d7c94df895624d39a9476a2f",
+    "tx": "1-already-consumed-temporal"
+  },
+  {
+    "name": "resource-response",
+    "ns": 556623788535,
+    "response": {
+      "body": {
+        "body": {
+          "contract_sha256": "3ebc8d9277cc4a64f5a7d5c65c8ce73c978324c84e0e1ec1d0db913b35ca5db2",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-already-consumed-temporal"
+        },
+        "signature": "348ed89f2b07faf13519cf383114b654c4195f9dfe4a3e45b5a958005fe29119de8d749cf717525a344dca8df6e881dd64a988a087c72d3f5b1d642997d3500a"
+      },
+      "end_ns": 556623723437,
+      "start_ns": 556602455398,
+      "status": 200
+    },
+    "revocation": {
+      "body": {
+        "contract_sha256": "3ebc8d9277cc4a64f5a7d5c65c8ce73c978324c84e0e1ec1d0db913b35ca5db2",
+        "kind": "revoke",
+        "tx": "1-already-consumed-temporal"
+      },
+      "signature": "fe2ea836974ba9e297ec234f52c4ecc7a2dea2b36bce65c40890a48275ef65886bc546abfe2ca89749ade03995256418909135a7dbb5a5ed1c32334b9e8a520a"
+    },
+    "tx": "1-already-consumed-temporal"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 557357780170,
+    "status": 200,
+    "token_sha256": "8fc197bd9e54b4397235340bc8c9a784bc5574c11cfe5a53740589de9d0f5b8a",
+    "tx": "0-legacy"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 557361962372,
+    "point": "crash-after-issuer",
+    "tx": "0-legacy"
+  },
+  {
+    "name": "issuer-response",
+    "ns": 558633081769,
+    "status": 200,
+    "token_sha256": "8cb98e541d213057697bdb66996a105ff5b40694a2af0b4ce9dd3c63592c40d3",
+    "tx": "1-legacy"
+  },
+  {
+    "name": "worker-exit",
+    "ns": 558634168522,
+    "point": "crash-after-issuer",
+    "tx": "1-legacy"
+  }
+]

@@ -498,7 +498,7 @@
         }
       ],
       "id": "novelty",
-      "next": "Test independent operator interoperability and human integration costs, including forthcoming AEP service support.",
+      "next": "Independent human onboarding, service-specific outcomes and maintenance comparison against the strongest existing standard and workflow composition.",
       "status": "not-demonstrated",
       "summary": "AEP already defines signed commerce evidence. Existing UBL/in-toto composition and compiled profile gave identical decisions and wire size on 96 paired local cases; no foundational requirement demonstrated.",
       "title": "A new foundational protocol is necessary"
@@ -575,7 +575,7 @@
         }
       ],
       "id": "authority",
-      "next": "Independent issuer and resource operators agree cutoff, authenticate endpoints and recover the crash gap between issuer revocation and durable dispatch.",
+      "next": "Independently administered issuer and resource agree explicit cutoff, independently authenticate endpoints and exercise durable revocation workflow across real organization boundaries.",
       "status": "bounded-local",
       "summary": "Actual Hydra, merchant and resource processes integrate exact grant and local ordering; live check 8 effects vs cached lease 20 across 52 cases each. Cached lease caused 8 effects after actual issuer revocation; both zero after effective resource revocation.",
       "title": "An AI cannot exceed its delegated authority"
@@ -623,9 +623,9 @@
         }
       ],
       "id": "recovery-contention",
-      "next": "Cross-service durable outbox/inbox, genuine network interruption before acknowledgment, recovery from non-cooperative uncertainty and sustained load.",
+      "next": "Independent operators, protected credential service, permanent failure/dispute and sustained load with authenticated external communication.",
       "status": "bounded-local",
-      "summary": "Actual PostgreSQL contention and a child exit after durable booking were recovered; stale cancellation grants were rejected after the lock fix.",
+      "summary": "Actual Temporal and durable SQLite intent each recover 28/28 local cases including worker crashes, dropped acknowledgements and duplicate intent; legacy issuer-before-intent order stranded 4/4.",
       "title": "Retries and conflicting requests are safe"
     },
     {
@@ -806,39 +806,39 @@
   },
   "priorities": [
     {
-      "acceptance": "Independent authority, merchant and resource agree explicit cutoff; test durable issuer-to-resource reconciliation and externally controlled resource evidence.",
-      "href": "study-scope.html#authority",
-      "rank": 1,
-      "reason": "Actual local issuer and resource composition establishes the known cache trade-off; the crash gap before outbox persistence remains open.",
-      "title": "Test independent policy and recovery"
-    },
-    {
       "acceptance": "Two consenting businesses operate separate domains, credentials, storage and evidence sources. Use the published operator kit; no unilateral outreach.",
-      "href": "https://github.com/wizzacx/outcome-lab/blob/main/research-design/EXP-044-v1/OPERATOR-TRIAL.md",
-      "rank": 2,
-      "reason": "This is the essential external gate. Local witnesses and CI runners do not create independent businesses.",
+      "href": "https://github.com/wizzacx/outcome-lab/blob/main/research-design/durable-revocation-workflow/OPERATOR-TRIAL-PLAN.md",
+      "rank": 1,
+      "reason": "Local durable workflow and existing evidence composition now pass their bounded tests. Independent operator evidence is the decisive gap.",
       "title": "Independent operator trial"
-    },
-    {
-      "acceptance": "Use durable outbox/inbox and established workflows; cut real communication before and after acknowledgment, reconcile without double effects.",
-      "href": "study-scope.html#recovery-contention",
-      "rank": 3,
-      "reason": "Local post-commit child termination works; a real partition and independent durable services remain different.",
-      "title": "Recover across service boundaries"
     },
     {
       "acceptance": "Independent operators compare the existing composition and forthcoming AEP service format; test genuine domain handover, cancellation, no-show, contradiction and missing evidence.",
       "href": "study-scope.html#fulfillment",
-      "rank": 4,
+      "rank": 2,
       "reason": "Actual local UBL/in-toto composition reached equal outcomes for both policies. Independent custody and portable business agreement remain unproved.",
       "title": "Verify actual service outcomes"
     },
     {
       "acceptance": "Blinded independent onboarding benchmark, maintenance/revision cost, sustained throughput and real procurement/settlement evidence.",
       "href": "study-scope.html#friction",
-      "rank": 5,
+      "rank": 3,
       "reason": "The current profile has no measured advantage over competent existing tooling; novelty must not be assumed.",
       "title": "Measure business integration friction and scale"
+    },
+    {
+      "acceptance": "Independent authority and resource agree cutoff, authenticate external endpoints and test real failure/settlement evidence.",
+      "href": "study-scope.html#authority",
+      "rank": 4,
+      "reason": "Existing durable workflow and SQLite intent close the tested local crash interval; independent cutoff, secure credentials and administrative control are untested.",
+      "title": "Test independent policy and recovery"
+    },
+    {
+      "acceptance": "Use durable outbox/inbox and established workflows; cut real communication before and after acknowledgment, reconcile without double effects.",
+      "href": "study-scope.html#recovery-contention",
+      "rank": 5,
+      "reason": "Local post-commit child termination works; a real partition and independent durable services remain different.",
+      "title": "Recover across service boundaries"
     }
   ],
   "schema": "outcome-commons-snapshot-v1",
@@ -849,7 +849,7 @@
       "title": "Discover"
     },
     {
-      "detail": "Actual Hydra issuer, exact signed merchant acceptance and resource-local permit integration. Live and cached lease differ during issuer revocation/outage; zero post-effective-resource-revoke effects locally.",
+      "detail": "Actual OAuth authority and a signed exact merchant commitment compose with a resource-local permit. Both durable-before-call workflows recover the tested revocation crash gap; remote atomicity remains unproved.",
       "status": "bounded-local",
       "title": "Authorize"
     },
@@ -859,7 +859,7 @@
       "title": "Commit"
     },
     {
-      "detail": "Durable effects, contention, cancellation and local process crash recovery have been tested.",
+      "detail": "Actual existing Temporal durable activities and SQLite intent recover the issuer/resource crash gap; both require idempotent resource effects.",
       "status": "bounded-local",
       "title": "Execute"
     },
@@ -874,10 +874,10 @@
       "title": "Audit"
     }
   ],
-  "update": "update-authority-effect-2027-01-01.html",
+  "update": "update-durable-workflow-2027-01-01.html",
   "updated": "2027-01-01",
   "verdict": {
-    "detail": "AEP and existing standards cover our tested evidence mechanisms. Actual live OAuth plus durable resource ordering works locally; a cached lease exposes the already known stale-authority trade-off. Independent business adoption, integration effort and physical fulfillment remain unproved.",
+    "detail": "Actual existing durable workflow, OAuth and evidence mechanisms cover the local failure cases. No correctness advantage for a new primitive has been demonstrated. Independent operators, service evidence and measurable integration friction remain unproved.",
     "label": "The gap is not established"
   }
 }

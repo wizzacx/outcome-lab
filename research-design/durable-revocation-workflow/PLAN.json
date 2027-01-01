@@ -1,0 +1,12 @@
+{
+ "question":"Can established durable execution recover issuer-to-resource revocation across real worker crashes, including the earlier crash before an outbox was persisted, without a novel protocol?",
+ "baseline":"Competent SQLite durable-before-first-call intent, phase checkpoint, explicit restart/resume and idempotent issuer/resource operations.",
+ "comparison":"Actual self-hosted Temporal CLI dev server with persistent SQLite event history, Python SDK workflow and retriable issuer/resource activities. Same external authority/resource APIs and protected token retrieval.",
+ "modes":["normal","crash-before-issuer","crash-after-issuer","crash-after-resource","lost-resource-response","duplicate-submit","already-consumed"],
+ "repeats":2,
+ "arms":["sqlite","temporal"],
+ "negative_control":"Old order: call issuer then persist intention; actual process exits after issuer success but before queue insertion. Vault is not dispatch intent. No recovery can discover it from an empty queue.",
+ "metrics":["recovered signed resource state","issuer calls","resource calls","worker exits","durable transition uniqueness","unresolved resource states","actual elapsed time","duplicate submissions","workflow event history"],
+ "stop":"Two fresh runs of 28 paired-arm cases plus two negative controls (30 cases each). Crash injected once per case via real worker exit; raw HTTP observations and signed result recomputed. Count outcomes separately from negative control.",
+ "scope":"Local actual Hydra machine client and three existing HTTP services, PostgreSQL resource, SQLite intent and Temporal development server. Protected token material held in ephemeral encrypted vault, no bearer in workflow input/history/logs. No production vault, independent businesses, real external effect, or availability claim under permanent outage."
+}

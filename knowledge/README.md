@@ -850,6 +850,18 @@ SHA-256 of inspected file: `8f17fa9c56aacce62a2aa231b94bfce3e2f2e5644191353f542a
 
 **Limit:** Minimal local implementation of the pattern tested, not a deployed AWS product. No independent operator or throughput claim.
 
+### temporal-activities · Temporal activity definition and retry
+
+[Primary source](https://docs.temporal.io/activity-definition) · Official docs; tested CLI v1.11.0 / Python SDK 1.38.0 · Official docs inspected and actual upstream service and SDK exercised · reviewed 2027-01-01
+
+**Location:** Activity idempotence, retry and crash detection
+
+**Source claim (paraphrased):** Activity execution can repeat if a worker fails before reporting completion. External operations need idempotence even when workflow state is durable.
+
+**Research impact:** Actual dev server and SDK compare with a competent durable-intent queue. Use existing orchestration rather than inventing a new retry primitive.
+
+**Limit:** Single local SQLite-backed dev service, no availability SLA, full conformance or independently controlled organizations.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.

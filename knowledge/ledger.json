@@ -920,6 +920,19 @@
       "claim": "Persisting intent before delivering an event addresses the dual-write boundary; replay and idempotence must be handled by the consumer. It does not make remote effects part of the local database transaction.",
       "impact": "Compare resource-effective confirmation with ordinary durable request acceptance while both use the same outbox and local transaction.",
       "boundary": "Minimal local implementation of the pattern tested, not a deployed AWS product. No independent operator or throughput claim."
+    },
+    {
+      "id": "temporal-activities",
+      "title": "Temporal activity definition and retry",
+      "url": "https://docs.temporal.io/activity-definition",
+      "revision": "Official docs; tested CLI v1.11.0 / Python SDK 1.38.0",
+      "reviewed": "2027-01-01",
+      "depth": "Official docs inspected and actual upstream service and SDK exercised",
+      "locator": "Activity idempotence, retry and crash detection",
+      "claim": "Activity execution can repeat if a worker fails before reporting completion. External operations need idempotence even when workflow state is durable.",
+      "impact": "Actual dev server and SDK compare with a competent durable-intent queue. Use existing orchestration rather than inventing a new retry primitive.",
+      "boundary": "Single local SQLite-backed dev service, no availability SLA, full conformance or independently controlled organizations.",
+      "sha256": null
     }
   ],
   "hypotheses": [
