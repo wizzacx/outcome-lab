@@ -1,0 +1,22 @@
+{
+  "cases": 40,
+  "observed": {
+    "agreement_refusals": 4,
+    "authenticated_http_requests": 20,
+    "correct": 40,
+    "false_confirmations": 0,
+    "http_200": 16,
+    "http_404": 4,
+    "pin_refusals": 4,
+    "schema_valid": 96,
+    "transport_refusals": 8
+  },
+  "outcomes": {
+    "confirmed": 4,
+    "invalid": 12,
+    "not-observed": 4,
+    "transport-refused": 8,
+    "trust-refused": 8,
+    "unknown": 4
+  }
+}

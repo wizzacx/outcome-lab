@@ -1,21 +1,21 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 158,
+    "exact_url_spellings": 161,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 68,
+    "reviewed_ledger_entries": 69,
     "studies": 47,
-    "unique_references": 158,
+    "unique_references": 161,
     "versioned_experiment_records": 15
   },
   "historical_source_records": [
     {
       "artifact_inventory": [
         {
-          "line": 49,
-          "recorded": "`experiments/EXP-001-semantic-compatibility/README.md` — SHA-256 `12b628f15820bdd5301ecbd13b2a9c8f54f98d2cdc0833b3e9c72eb70f37a084` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 49
         }
       ],
       "experiment": "EXP-001",
@@ -24,13 +24,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 54,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-001, release early experiment; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 55,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -38,13 +38,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 54,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-001, release early experiment; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 55,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -68,7 +68,7 @@
           "availability": "internal repository reference",
           "line": 59,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-001/index.md"
@@ -76,12 +76,12 @@
     {
       "artifact_inventory": [
         {
-          "line": 46,
-          "recorded": "`experiments/EXP-002-ollama-semantic-match/README.md` — SHA-256 `27caa641ca7850833deb4489295ef5b62f90762c5431b60b151f11e961d7f6ce` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 46
         },
         {
-          "line": 47,
-          "recorded": "`experiments/EXP-002-ollama-semantic-match/RESULTS.md` — SHA-256 `87b7abb30449e18a7dca1decda41eb7a958e53ebfa84d60a50215f8778ec298f` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 47
         }
       ],
       "experiment": "EXP-002",
@@ -90,13 +90,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 52,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-002, release early experiment; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 53,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -104,13 +104,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 52,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-002, release early experiment; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 53,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -134,7 +134,7 @@
           "availability": "internal repository reference",
           "line": 57,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-002/index.md"
@@ -142,12 +142,12 @@
     {
       "artifact_inventory": [
         {
-          "line": 46,
-          "recorded": "`experiments/EXP-003-meaning-match-evaluation/results.json` — SHA-256 `8c1eb65b5ee64129225498b0095db003e2ef6b194f89fb16f7625b3eacabc8ff` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 46
         },
         {
-          "line": 47,
-          "recorded": "`experiments/EXP-003-meaning-match-evaluation/cases.json` — SHA-256 `84aa59bc7a8b6742f68a91edda241b6278311231e3de2f1444349a4eef6386c3` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 47
         }
       ],
       "experiment": "EXP-003",
@@ -156,13 +156,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 52,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-003, release early experiment; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 53,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -170,13 +170,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 52,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-003, release early experiment; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 53,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -200,7 +200,7 @@
           "availability": "internal repository reference",
           "line": 57,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-003/index.md"
@@ -208,16 +208,16 @@
     {
       "artifact_inventory": [
         {
-          "line": 51,
-          "recorded": "`experiments/EXP-004-hybrid-outcome-compatibility/README.md` — SHA-256 `886fae99a033d38f172ee3aba74e9c66485eb80c6396c6238832671376b8257c` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 51
         },
         {
-          "line": 52,
-          "recorded": "`experiments/EXP-004-hybrid-outcome-compatibility/VERSIONED-RECORD.md` — SHA-256 `bcdfbd994bc5d80df401013faef6f1389503005b31980788784b9aa0f735d080` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 52
         },
         {
-          "line": 53,
-          "recorded": "`experiments/EXP-004-hybrid-outcome-compatibility/offline-reference.txt` — SHA-256 `c1b8d5ada04d514d2c9b1b9a28d888473f51a97adeb5fc98f3d2b5854e4bfc4f` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 53
         }
       ],
       "experiment": "EXP-004",
@@ -226,13 +226,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 58,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-004, release early experiment; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 59,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -240,13 +240,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 58,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-004, release early experiment; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 59,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -270,7 +270,7 @@
           "availability": "internal repository reference",
           "line": 63,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-004/index.md"
@@ -278,12 +278,12 @@
     {
       "artifact_inventory": [
         {
-          "line": 59,
-          "recorded": "`experiments/EXP-005-commitments/README.md` — SHA-256 `3316fe7bdefcb330503caf917b3087aa89ee5ecf91eda818308508a37637ea3d` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 59
         },
         {
-          "line": 60,
-          "recorded": "`experiments/EXP-005-commitments/records/VERIFICATION.md` — SHA-256 `51f1eb9727f9ea625fa33eaab5c15f76b7e8c12877ab06ff81d5043eb0e34161` (local inspected artifact; not yet public)."
+          "availability": "unreleased artifact detail omitted from public index",
+          "line": 60
         }
       ],
       "experiment": "EXP-005",
@@ -292,13 +292,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 69,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-005, release 0.2.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 70,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -306,13 +306,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 69,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-005, release 0.2.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 70,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -336,7 +336,7 @@
           "availability": "internal repository reference",
           "line": 74,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-005/index.md"
@@ -349,13 +349,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-006, release 0.3.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -363,13 +363,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-006, release 0.3.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -393,7 +393,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-006/index.md"
@@ -406,13 +406,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-007, release 0.4.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -420,13 +420,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-007, release 0.4.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -450,7 +450,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-007/index.md"
@@ -463,13 +463,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-008, release 0.5.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -477,13 +477,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-008, release 0.5.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -507,7 +507,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-008/index.md"
@@ -520,13 +520,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-009, release 0.6.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -534,13 +534,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-009, release 0.6.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -564,7 +564,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-009/index.md"
@@ -577,13 +577,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-010, release 0.7.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -591,13 +591,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-010, release 0.7.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -621,7 +621,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-010/index.md"
@@ -634,13 +634,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-011, release 0.8.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -648,13 +648,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-011, release 0.8.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -678,7 +678,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-011/index.md"
@@ -691,13 +691,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-012, release 0.9.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -705,13 +705,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-012, release 0.9.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -735,7 +735,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-012/index.md"
@@ -748,13 +748,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-013, release 0.10.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -762,13 +762,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-013, release 0.10.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -792,7 +792,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-013/index.md"
@@ -805,13 +805,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-014, release 0.11.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -819,13 +819,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-014, release 0.11.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -849,7 +849,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-014/index.md"
@@ -862,13 +862,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-015, release 0.12.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -876,13 +876,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-015, release 0.12.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -906,7 +906,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-015/index.md"
@@ -919,13 +919,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-016, release 0.13.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -933,13 +933,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-016, release 0.13.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -963,7 +963,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-016/index.md"
@@ -976,13 +976,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-017, release 0.14.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -990,13 +990,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-017, release 0.14.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1020,7 +1020,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-017/index.md"
@@ -1033,13 +1033,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-018, release 0.15.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1047,13 +1047,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-018, release 0.15.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1077,7 +1077,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-018/index.md"
@@ -1090,13 +1090,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-019, release 0.16.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1104,13 +1104,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-019, release 0.16.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1134,7 +1134,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-019/index.md"
@@ -1147,13 +1147,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-020, release 0.17.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1161,13 +1161,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-020, release 0.17.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1191,7 +1191,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-020/index.md"
@@ -1204,13 +1204,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-021, release 0.18.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1218,13 +1218,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-021, release 0.18.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1248,7 +1248,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-021/index.md"
@@ -1261,13 +1261,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-022, release 0.19.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1275,13 +1275,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-022, release 0.19.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1305,7 +1305,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-022/index.md"
@@ -1318,13 +1318,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-023, release 0.20.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1332,13 +1332,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-023, release 0.20.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1362,7 +1362,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-023/index.md"
@@ -1375,13 +1375,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-024, release 0.21.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1389,13 +1389,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-024, release 0.21.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1419,7 +1419,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-024/index.md"
@@ -1432,13 +1432,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-025, release 0.22.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1446,13 +1446,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-025, release 0.22.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1476,7 +1476,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-025/index.md"
@@ -1489,13 +1489,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-026, release 0.23.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1503,13 +1503,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-026, release 0.23.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1533,7 +1533,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-026/index.md"
@@ -1546,13 +1546,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-027, release 0.24.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1560,13 +1560,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-027, release 0.24.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1590,7 +1590,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-027/index.md"
@@ -1603,13 +1603,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-028, release 0.25.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1617,13 +1617,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-028, release 0.25.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1647,7 +1647,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-028/index.md"
@@ -1660,13 +1660,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-029, release 0.26.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1674,13 +1674,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-029, release 0.26.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 68,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1704,7 +1704,7 @@
           "availability": "internal repository reference",
           "line": 72,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-029/index.md"
@@ -1717,13 +1717,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 66,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-030, release 0.27.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "references": [
@@ -1731,13 +1731,13 @@
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 66,
           "number": 1,
-          "recorded": "Outcome Lab, original experiment EXP-030, release 0.27.0; archived project design/results and local source records (inspected 2026-12-30)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "no public URL recorded; original artifact not fully released",
           "line": 67,
           "number": 2,
-          "recorded": "Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records)."
+          "recorded": "Historical source detail omitted from public index."
         },
         {
           "availability": "external citation (retrospective; original use unestablished)",
@@ -1761,7 +1761,7 @@
           "availability": "internal repository reference",
           "line": 71,
           "number": 6,
-          "recorded": "Outcome Lab, [PAPER_SPEC](../../PAPER_SPEC.md), v1.0, 2026."
+          "recorded": "Historical source detail omitted from public index."
         }
       ],
       "report": "case-studies/EXP-030/index.md"
@@ -1827,7 +1827,6 @@
       "occurrences": [
         {
           "cited_url": "https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/",
-          "context": "| [IETF agentic overlay draft](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) | Proposed cross-domain agent infrastructure. | Treat draft as prior art, not accepted Internet standard. |",
           "experiment": null,
           "label": "IETF agentic overlay draft",
           "location": "line 27",
@@ -2076,7 +2075,6 @@
         },
         {
           "cited_url": "https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/",
-          "context": "- The [IETF Agentic Overlay Network architecture draft](https://datatracker.ietf.org/doc/draft-xu-agentic-overlay-network-architecture/) investigates discovery, identity, policy and auditability across agent networks. It is a draft, not an established internet standard.",
           "experiment": null,
           "label": "IETF Agentic Overlay Network architecture draft",
           "location": "line 82",
@@ -2111,7 +2109,6 @@
       "occurrences": [
         {
           "cited_url": "https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09",
-          "context": "| Recovery | [HTTP Idempotency-Key Internet-Draft, revision 09](https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09), [transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) | Use durable deduplication, atomic local operations, retry reconciliation, and idempotent consumers. A local key does not magically atomically cover a remote side effect. |",
           "experiment": null,
           "label": "HTTP Idempotency-Key Internet-Draft, revision 09",
           "location": "line 13",
@@ -2151,7 +2148,6 @@
       "occurrences": [
         {
           "cited_url": "https://icml.cc/Conferences/2025/AuthorInstructions",
-          "context": "- ICML, [2025 Author Instructions](https://icml.cc/Conferences/2025/AuthorInstructions). Reference example for structure and supplementary material; recheck current venue requirements for submission.",
           "experiment": null,
           "label": "2025 Author Instructions",
           "location": "line 54",
@@ -2181,7 +2177,6 @@
       "occurrences": [
         {
           "cited_url": "https://authors.acm.org/binaries/content/assets/publications/taps/acm_master_article_template_instructions.pdf",
-          "context": "- ACM, [Primary Article Template](https://www.acm.org/publications/proceedings-template); [ACM template instructions](https://authors.acm.org/binaries/content/assets/publications/taps/acm_master_article_template_instructions.pdf). Use for actual ACM formatting.",
           "experiment": null,
           "label": "ACM template instructions",
           "location": "line 51",
@@ -2212,7 +2207,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.agenticcommerce.dev/docs",
-          "context": "| [Agentic Commerce Protocol (ACP)](https://www.agenticcommerce.dev/docs) | Programmatic purchase between agent, buyer, merchant and payment provider. | Reuse compatible checkout semantics; do not duplicate an existing purchase flow. |",
           "experiment": null,
           "label": "Agentic Commerce Protocol (ACP)",
           "location": "line 21",
@@ -2221,7 +2215,6 @@
         },
         {
           "cited_url": "https://www.agenticcommerce.dev/docs",
-          "context": "| Merchant commerce | [UCP order overview](https://ucp.dev/specification/order/), [order REST](https://ucp.dev/specification/order-rest/), [signatures and idempotency](https://ucp.dev/specification/signatures/), [ACP](https://www.agenticcommerce.dev/docs) | Reuse discovery, checkout, orders, signed asynchronous updates, reconciliation and request deduplication where supported. Do not call those gaps. The [draft UCP order spec](https://ucp.dev/draft/specification/shopping/order/) also specifies stable webhook identifiers and timestamps for retries. |",
           "experiment": null,
           "label": "ACP",
           "location": "line 10",
@@ -2254,7 +2247,6 @@
       "occurrences": [
         {
           "cited_url": "https://ap2-protocol.org/ap2/specification/",
-          "context": "| [Agent Payments Protocol (AP2)](https://ap2-protocol.org/ap2/specification/) | Mandates establish constrained payment authority and evidence of what participants authorized. | Do not invent a new payment network. Investigate post-commitment fulfillment evidence beyond payments. |",
           "experiment": null,
           "label": "Agent Payments Protocol (AP2)",
           "location": "line 22",
@@ -2294,7 +2286,6 @@
       "occurrences": [
         {
           "cited_url": "https://a2a-protocol.org/",
-          "context": "- [Agent2Agent (A2A)](https://a2a-protocol.org/) addresses communication between agents.",
           "experiment": null,
           "label": "Agent2Agent (A2A)",
           "location": "line 80",
@@ -2324,7 +2315,6 @@
       "occurrences": [
         {
           "cited_url": "https://ap2-protocol.org/ap2/agent_authorization/",
-          "context": "| Delegation and identity | [AP2 agent authorization](https://ap2-protocol.org/ap2/agent_authorization/), [Visa Trusted Agent Protocol](https://developer.visa.com/docs/trusted-agent-protocol/trusted-agent-protocol-specifications) | Use authorization constraints and identity signals rather than inventing an agent identity network. A signature alone is not proof of fulfillment. |",
           "experiment": null,
           "label": "AP2 agent authorization",
           "location": "line 11",
@@ -2354,7 +2344,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.acm.org/publications/policies/artifact-review-and-badging-current",
-          "context": "- ACM, [Artifact Review and Badging](https://www.acm.org/publications/policies/artifact-review-and-badging-current). Distinguish tested artifacts from independently reproduced/replicated results; never self-award an ACM badge. Direct page was inaccessible during preparation; confirm current policy before any formal claim.",
           "experiment": null,
           "label": "Artifact Review and Badging",
           "location": "line 55",
@@ -2384,7 +2373,6 @@
       "occurrences": [
         {
           "cited_url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/",
-          "context": "- IEEE, [Authoring Tools and Templates](https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/). Use official templates and validation for venue-specific output.",
           "experiment": null,
           "label": "Authoring Tools and Templates",
           "location": "line 52",
@@ -2417,7 +2405,6 @@
       "occurrences": [
         {
           "cited_url": "https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp",
-          "context": "| [WebMCP](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp) | Website exposes structured browser tools for discovery and execution. | Prefer as an optional browser adapter. A button alone is not new. |",
           "experiment": null,
           "label": "WebMCP",
           "location": "line 19",
@@ -2426,7 +2413,6 @@
         },
         {
           "cited_url": "https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp",
-          "context": "| Capability discovery and tool calls | [MCP tools specification](https://modelcontextprotocol.io/specification/2026-07-28/server/tools), [WebMCP](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp) | Adapt typed tools; direct non-AI clients remain supported. MCP itself notes lost tool responses can invite repeated effects. |",
           "experiment": null,
           "label": "WebMCP",
           "location": "line 9",
@@ -2509,7 +2495,6 @@
       "occurrences": [
         {
           "cited_url": "https://ucp.dev/draft/specification/shopping/order/",
-          "context": "| Merchant commerce | [UCP order overview](https://ucp.dev/specification/order/), [order REST](https://ucp.dev/specification/order-rest/), [signatures and idempotency](https://ucp.dev/specification/signatures/), [ACP](https://www.agenticcommerce.dev/docs) | Reuse discovery, checkout, orders, signed asynchronous updates, reconciliation and request deduplication where supported. Do not call those gaps. The [draft UCP order spec](https://ucp.dev/draft/specification/shopping/order/) also specifies stable webhook identifiers and timestamps for retries. |",
           "experiment": null,
           "label": "draft UCP order spec",
           "location": "line 10",
@@ -2539,7 +2524,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.sigplan.org/Resources/EmpiricalEvaluation/",
-          "context": "- ACM SIGPLAN, [Empirical Evaluation Guidelines](https://www.sigplan.org/Resources/EmpiricalEvaluation/). Basis for explicit claims, suitable comparisons, metrics, empirical design and analysis.",
           "experiment": null,
           "label": "Empirical Evaluation Guidelines",
           "location": "line 56",
@@ -2598,7 +2582,6 @@
       "occurrences": [
         {
           "cited_url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents",
-          "context": "See [PAPER_SPEC.md](PAPER_SPEC.md) for the full human-authored standards and sources (ACM, IEEE, NeurIPS, ICML, ACM Artifact Review, SIGPLAN, Pineau, Peyton Jones, Widom, Zobel). The rules are enforced through the case-study contract, computed metrics, and a structured artifact checklist. Copilot profile format: [GitHub custom agents](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/create-custom-agents). Custom instructions alone cannot guarantee compliance; the Actions gate is the enforcement mechanism.",
           "experiment": null,
           "label": "GitHub custom agents",
           "location": "line 40",
@@ -2628,7 +2611,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/",
-          "context": "- Simon Peyton Jones, [How to Write a Great Research Paper](https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper/). State the core idea and checkable contributions; reader-first structure.",
           "experiment": null,
           "label": "How to Write a Great Research Paper",
           "location": "line 58",
@@ -2971,7 +2953,13 @@
         },
         {
           "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
-          "context": "curl -fL https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip -o /tmp/ubl-25.zip",
+          "experiment": null,
+          "location": "line 15",
+          "path": "research-design/operator-handoff/QUICKSTART.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
           "experiment": null,
           "location": "line 48",
           "path": "research-design/service-evidence/README.md",
@@ -3028,7 +3016,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.postgresql.org/docs/15/rangetypes.html",
-          "context": "Proposed unscored capability smoke (Dec 31): official PostgreSQL range types https://www.postgresql.org/docs/15/rangetypes.html supply existing durable overlap exclusion, and RFC 5545 https://www.rfc-editor.org/rfc/rfc5545.html uses noninclusive event end. RFC 4791 and RFC 6638 define calendar APIs/scheduling, not proof of pickup. Do not use bare calendar event acceptance as the strong booking baseline.",
           "experiment": "EXP-043-v1",
           "location": "line 3",
           "path": "research-design/EXP-043-v1/START.md",
@@ -3120,6 +3107,35 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-4bfbe928b830",
+      "key": "https://in-toto.io/docs/getting-started",
+      "kind": "documentation / guidance",
+      "labels": [
+        "in-toto signed layouts/links"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://in-toto.io/docs/getting-started/",
+          "experiment": null,
+          "label": "in-toto signed layouts/links",
+          "location": "line 44",
+          "path": "research-design/operator-handoff/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "in-toto signed layouts/links",
+      "urls": [
+        "https://in-toto.io/docs/getting-started/"
+      ]
+    },
+    {
       "experiments": [
         "EXP-031-v1",
         "EXP-042-v1"
@@ -3137,7 +3153,6 @@
       "occurrences": [
         {
           "cited_url": "https://in-toto.io/docs/specs/",
-          "context": "| [in-toto](https://in-toto.io/docs/specs/) | Software supply-chain attestations and verifiable evidence chains. | Baseline for software artifacts, rather than pretending evidence chains are new. |",
           "experiment": null,
           "label": "in-toto",
           "location": "line 26",
@@ -3146,7 +3161,6 @@
         },
         {
           "cited_url": "https://in-toto.io/docs/specs/",
-          "context": "| Evidence | [W3C PROV constraints](https://www.w3.org/TR/prov-constraints/), [in-toto specifications](https://in-toto.io/docs/specs/) | Model provenance and attestation; investigate cross-domain outcome verification and conflicting dependent evidence. |",
           "experiment": null,
           "label": "in-toto specifications",
           "location": "line 14",
@@ -3357,7 +3371,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.cs.mcgill.ca/~jpineau/ReproducibilityChecklist.pdf",
-          "context": "- Joelle Pineau, [Machine Learning Reproducibility Checklist v2.0 (2020)](https://www.cs.mcgill.ca/~jpineau/ReproducibilityChecklist.pdf). Exact data/model parameters, runs, measures, computing environment and code.",
           "experiment": null,
           "label": "Machine Learning Reproducibility Checklist v2.0 (2020)",
           "location": "line 57",
@@ -3387,7 +3400,6 @@
       "occurrences": [
         {
           "cited_url": "https://modelcontextprotocol.io/",
-          "context": "- [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) standardizes how AI applications connect to tools and context.",
           "experiment": null,
           "label": "Model Context Protocol (MCP)",
           "location": "line 79",
@@ -3420,7 +3432,6 @@
       "occurrences": [
         {
           "cited_url": "https://modelcontextprotocol.io/specification/2026-07-28/server/tools",
-          "context": "| Capability discovery and tool calls | [MCP tools specification](https://modelcontextprotocol.io/specification/2026-07-28/server/tools), [WebMCP](https://developer.chrome.com/docs/modern-web-guidance/guides/webmcp/webmcp) | Adapt typed tools; direct non-AI clients remain supported. MCP itself notes lost tool responses can invite repeated effects. |",
           "experiment": null,
           "label": "MCP tools specification",
           "location": "line 9",
@@ -3524,6 +3535,14 @@
           "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html",
           "experiment": null,
           "label": "OASIS UBL 2.5",
+          "location": "line 44",
+          "path": "research-design/operator-handoff/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html",
+          "experiment": null,
+          "label": "OASIS UBL 2.5",
           "location": "line 58",
           "path": "research-design/service-evidence/README.md",
           "role": "candidate / design reference"
@@ -3552,7 +3571,6 @@
       "occurrences": [
         {
           "cited_url": "https://ui.shadcn.com/docs",
-          "context": "The shadcn/ui [official component documentation](https://ui.shadcn.com/docs)",
           "experiment": null,
           "label": "official component documentation",
           "location": "line 59",
@@ -3734,7 +3752,6 @@
       "occurrences": [
         {
           "cited_url": "https://ucp.dev/specification/order-rest/",
-          "context": "| Merchant commerce | [UCP order overview](https://ucp.dev/specification/order/), [order REST](https://ucp.dev/specification/order-rest/), [signatures and idempotency](https://ucp.dev/specification/signatures/), [ACP](https://www.agenticcommerce.dev/docs) | Reuse discovery, checkout, orders, signed asynchronous updates, reconciliation and request deduplication where supported. Do not call those gaps. The [draft UCP order spec](https://ucp.dev/draft/specification/shopping/order/) also specifies stable webhook identifiers and timestamps for retries. |",
           "experiment": null,
           "label": "order REST",
           "location": "line 10",
@@ -3798,7 +3815,6 @@
         },
         {
           "cited_url": "https://www.ory.com/docs/hydra/guides/oauth2-token-introspection",
-          "context": "[Hydra introspection](https://www.ory.com/docs/hydra/guides/oauth2-token-introspection);",
           "experiment": "EXP-047-v1",
           "label": "Hydra introspection",
           "location": "line 27",
@@ -3830,7 +3846,6 @@
       "occurrences": [
         {
           "cited_url": "https://neurips.cc/public/guides/PaperChecklist",
-          "context": "- NeurIPS, [Paper Checklist](https://neurips.cc/public/guides/PaperChecklist). Claims, limitations, reproducibility, ethics, data, compute and uncertainty.",
           "experiment": null,
           "label": "Paper Checklist",
           "location": "line 53",
@@ -3953,7 +3968,6 @@
         },
         {
           "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
-          "context": "and [explicit locking](https://www.postgresql.org/docs/16/explicit-locking.html)",
           "experiment": "EXP-043-v1",
           "label": "explicit locking",
           "location": "line 27",
@@ -3970,7 +3984,6 @@
         },
         {
           "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
-          "context": "References: [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html), [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html), [Ory Hydra release](https://github.com/ory/hydra/releases/tag/v2.3.0), [PostgreSQL locking](https://www.postgresql.org/docs/16/explicit-locking.html). Prior Outcome Commons EXP-043, EXP-046 and EXP-047 established separate pieces. AI-assisted experiment authoring, no independent peer review.",
           "experiment": null,
           "label": "PostgreSQL locking",
           "location": "line 45",
@@ -3979,7 +3992,6 @@
         },
         {
           "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
-          "context": "- [PostgreSQL 16 explicit row-level locking](https://www.postgresql.org/docs/16/explicit-locking.html) and [transaction isolation](https://www.postgresql.org/docs/16/transaction-iso.html): the resource transition is a conventional local transaction.",
           "experiment": null,
           "label": "PostgreSQL 16 explicit row-level locking",
           "location": "line 58",
@@ -4092,7 +4104,6 @@
         },
         {
           "cited_url": "https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html",
-          "context": "[PostgreSQL serialization and rollback retry guidance](https://www.postgresql.org/docs/16/mvcc-serialization-failure-handling.html)",
           "experiment": "EXP-043-v1",
           "label": "PostgreSQL serialization and rollback retry guidance",
           "location": "line 26",
@@ -4123,7 +4134,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.acm.org/publications/proceedings-template",
-          "context": "- ACM, [Primary Article Template](https://www.acm.org/publications/proceedings-template); [ACM template instructions](https://authors.acm.org/binaries/content/assets/publications/taps/acm_master_article_template_instructions.pdf). Use for actual ACM formatting.",
           "experiment": null,
           "label": "Primary Article Template",
           "location": "line 51",
@@ -4301,6 +4311,35 @@
     },
     {
       "experiments": [],
+      "id": "REF-ae8b3d7da91e",
+      "key": "https://docs.python.org/3.12/library/ssl.html",
+      "kind": "documentation / guidance",
+      "labels": [
+        "SSLContext certificate verification"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.python.org/3.12/library/ssl.html",
+          "experiment": null,
+          "label": "SSLContext certificate verification",
+          "location": "line 44",
+          "path": "research-design/operator-handoff/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "SSLContext certificate verification",
+      "urls": [
+        "https://docs.python.org/3.12/library/ssl.html"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-7e6ec8bd95c9",
       "key": "https://docs.temporal.io/activity-definition",
       "kind": "documentation / guidance",
@@ -4398,7 +4437,6 @@
         },
         {
           "cited_url": "https://theupdateframework.github.io/specification/v1.0.34/",
-          "context": "Existing standards: TUF spec https://theupdateframework.github.io/specification/v1.0.34/; Python reference https://github.com/theupdateframework/python-tuf; RFC 7009 revocation and RFC 7662 introspection motivate live authority checking but are not implemented by a TUF profile update. PostgreSQL range/exclusion and explicit locking remain established DB techniques. Scope: a signed profile lifecycle, not token revocation, separately administered businesses, novel trust metadata or legal cancellation.",
           "experiment": "EXP-046-v1",
           "location": "line 10",
           "path": "research-design/EXP-046-v1/PLAN.md",
@@ -4429,7 +4467,6 @@
       "occurrences": [
         {
           "cited_url": "https://cs.stanford.edu/people/widom/paper-writing.html",
-          "context": "- Jennifer Widom, [Tips for Writing Technical Papers](https://cs.stanford.edu/people/widom/paper-writing.html). Clear abstract, question, related work, experimental argument and presentation.",
           "experiment": null,
           "label": "Tips for Writing Technical Papers",
           "location": "line 59",
@@ -4459,7 +4496,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.postgresql.org/docs/16/transaction-iso.html",
-          "context": "- [PostgreSQL 16 explicit row-level locking](https://www.postgresql.org/docs/16/explicit-locking.html) and [transaction isolation](https://www.postgresql.org/docs/16/transaction-iso.html): the resource transition is a conventional local transaction.",
           "experiment": null,
           "label": "transaction isolation",
           "location": "line 58",
@@ -4509,7 +4545,6 @@
       "occurrences": [
         {
           "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
-          "context": "| Recovery | [HTTP Idempotency-Key Internet-Draft, revision 09](https://datatracker.ietf.org/doc/html/draft-ietf-httpapi-idempotency-key-header-09), [transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html) | Use durable deduplication, atomic local operations, retry reconciliation, and idempotent consumers. A local key does not magically atomically cover a remote side effect. |",
           "experiment": null,
           "label": "transactional outbox pattern",
           "location": "line 13",
@@ -4543,7 +4578,6 @@
         },
         {
           "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
-          "context": "- [Transactional outbox guidance](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html): durable request before delivery and idempotent reconciliation, not an assertion of remote-side effect. The test is a minimal implementation of the pattern, not the AWS service.",
           "experiment": null,
           "label": "Transactional outbox guidance",
           "location": "line 59",
@@ -4575,7 +4609,6 @@
       "occurrences": [
         {
           "cited_url": "https://ucp.dev/specification/order/",
-          "context": "| Merchant commerce | [UCP order overview](https://ucp.dev/specification/order/), [order REST](https://ucp.dev/specification/order-rest/), [signatures and idempotency](https://ucp.dev/specification/signatures/), [ACP](https://www.agenticcommerce.dev/docs) | Reuse discovery, checkout, orders, signed asynchronous updates, reconciliation and request deduplication where supported. Do not call those gaps. The [draft UCP order spec](https://ucp.dev/draft/specification/shopping/order/) also specifies stable webhook identifiers and timestamps for retries. |",
           "experiment": null,
           "label": "UCP order overview",
           "location": "line 10",
@@ -4608,7 +4641,6 @@
       "occurrences": [
         {
           "cited_url": "https://ucp.dev/specification/signatures/",
-          "context": "| Merchant commerce | [UCP order overview](https://ucp.dev/specification/order/), [order REST](https://ucp.dev/specification/order-rest/), [signatures and idempotency](https://ucp.dev/specification/signatures/), [ACP](https://www.agenticcommerce.dev/docs) | Reuse discovery, checkout, orders, signed asynchronous updates, reconciliation and request deduplication where supported. Do not call those gaps. The [draft UCP order spec](https://ucp.dev/draft/specification/shopping/order/) also specifies stable webhook identifiers and timestamps for retries. |",
           "experiment": null,
           "label": "signatures and idempotency",
           "location": "line 10",
@@ -4651,7 +4683,6 @@
       "occurrences": [
         {
           "cited_url": "https://ucp.dev/latest/specification/overview/",
-          "context": "| [Universal Commerce Protocol (UCP)](https://ucp.dev/latest/specification/overview/) | Business profiles, discovery, negotiation, services and transport bindings. | Compare formal business profile, checkout and order semantics before proposing a new discovery format. |",
           "experiment": null,
           "label": "Universal Commerce Protocol (UCP)",
           "location": "line 20",
@@ -4691,7 +4722,6 @@
       "occurrences": [
         {
           "cited_url": "https://developer.visa.com/docs/trusted-agent-protocol/trusted-agent-protocol-specifications",
-          "context": "| Delegation and identity | [AP2 agent authorization](https://ap2-protocol.org/ap2/agent_authorization/), [Visa Trusted Agent Protocol](https://developer.visa.com/docs/trusted-agent-protocol/trusted-agent-protocol-specifications) | Use authorization constraints and identity signals rather than inventing an agent identity network. A signature alone is not proof of fulfillment. |",
           "experiment": null,
           "label": "Visa Trusted Agent Protocol",
           "location": "line 11",
@@ -4721,7 +4751,6 @@
       "occurrences": [
         {
           "cited_url": "https://docs.x402.org/introduction",
-          "context": "| Settlement | [x402](https://docs.x402.org/introduction), [Machine Payments Protocol](https://github.com/tempoxyz/mpp-specs/blob/main/README.md) | Compare pay-per-request HTTP challenge flows and receipt binding; optional adapters, no actual payments. A payment receipt is not necessarily proof that a promised service was delivered. |",
           "experiment": null,
           "label": "x402",
           "location": "line 12",
@@ -4794,7 +4823,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20",
-          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
           "experiment": null,
           "label": "rental issue #20",
           "location": "line 65",
@@ -4833,7 +4861,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65",
-          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
           "experiment": null,
           "label": "in-person services issue #65",
           "location": "line 65",
@@ -4871,7 +4898,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md",
-          "context": "| Taste design-taste-frontend | [033b4aa…/skills/taste-skill/SKILL.md](https://github.com/Leonxlnx/taste-skill/blob/033b4aa63209158a6a8dd90c8a20bc2e782efbca/skills/taste-skill/SKILL.md) | MIT | Brief-specific visual plan and responsive browser review. Requested named skill now resides in taste-skill folder; old path 404. Contains executable Stop hook; not activated. |",
           "experiment": null,
           "label": "033b4aa…/skills/taste-skill/SKILL.md",
           "location": "line 52",
@@ -4901,7 +4927,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md",
-          "context": "| Vercel web-design-guidelines | [18e8440…/skills/web-design-guidelines/SKILL.md](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) | README declares MIT; root LICENSE returned 404 at inspected pin | Accessibility review and terse diagnostics. No redistribution of missing-license upstream material. Source guideline pin in upstream: [434b7f9…](https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md). |",
           "experiment": null,
           "label": "18e8440…/skills/web-design-guidelines/SKILL.md",
           "location": "line 55",
@@ -4931,7 +4956,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/emil-design-eng/SKILL.md",
-          "context": "| Emil design engineering | [3ee2f06…/skills/emil-design-eng/SKILL.md](https://github.com/emilkowalski/skills/blob/3ee2f065beba5b627beba0217d79d17b9c2a8423/skills/emil-design-eng/SKILL.md) | MIT | Consider whether motion improves comprehension; review details, avoid generic animation. |",
           "experiment": null,
           "label": "3ee2f06…/skills/emil-design-eng/SKILL.md",
           "location": "line 53",
@@ -4961,7 +4985,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md",
-          "context": "| Vercel web-design-guidelines | [18e8440…/skills/web-design-guidelines/SKILL.md](https://github.com/vercel-labs/agent-skills/blob/18e8440f8e9eebe072fe1617bf19af957e942a97/skills/web-design-guidelines/SKILL.md) | README declares MIT; root LICENSE returned 404 at inspected pin | Accessibility review and terse diagnostics. No redistribution of missing-license upstream material. Source guideline pin in upstream: [434b7f9…](https://github.com/vercel-labs/web-interface-guidelines/blob/434b7f91364665f2f733b310ec54809bf8f37937/command.md). |",
           "experiment": null,
           "label": "434b7f9…",
           "location": "line 55",
@@ -4991,7 +5014,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md",
-          "context": "| Anthropic frontend-design | [719bc4d…/skills/frontend-design/SKILL.md](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/frontend-design/SKILL.md) | Associated LICENSE.txt Apache-2.0 | Subject-specific editorial typography and critique before building. |",
           "experiment": null,
           "label": "719bc4d…/skills/frontend-design/SKILL.md",
           "location": "line 51",
@@ -5021,7 +5043,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md",
-          "context": "| Anthropic skill-creator | [719bc4d…/skills/skill-creator/SKILL.md](https://github.com/anthropics/skills/blob/719bc4d770751e89b8937629f83a2f87bcdef070/skills/skill-creator/SKILL.md) | Associated LICENSE.txt Apache-2.0 | Focused trigger, executable validation and testable behavior. |",
           "experiment": null,
           "label": "719bc4d…/skills/skill-creator/SKILL.md",
           "location": "line 56",
@@ -5051,7 +5072,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md",
-          "context": "| Impeccable | [98b3a9d…/plugin/skills/impeccable/SKILL.md](https://github.com/pbakaus/impeccable/blob/98b3a9d307d5e2477bac5fba66b557c8728bf3ad/plugin/skills/impeccable/SKILL.md) | Apache-2.0 | Critique, distill, clarify, audit. Installer can create hooks or install globally; no installer execution. |",
           "experiment": null,
           "label": "98b3a9d…/plugin/skills/impeccable/SKILL.md",
           "location": "line 54",
@@ -5084,7 +5104,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/a2aproject/a2a-python",
-          "context": "- [A2A protocol and SDK](https://github.com/a2aproject/a2a-python): reusable agent discovery, messaging and artifacts already exist; use them as transport while testing precise commitments and fulfillment.",
           "experiment": null,
           "label": "A2A protocol and SDK",
           "location": "line 157",
@@ -5124,7 +5143,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/a2aproject/a2a-python/tree/30c76b0d25a1f49bdc548466ebcc42ab9f740c11",
-          "context": "The SDK agency adapter imports the official [A2A Python SDK 1.4.1](https://github.com/a2aproject/a2a-python/tree/30c76b0d25a1f49bdc548466ebcc42ab9f740c11) (Apache-2.0) and [MCP Python SDK 2.4.1](https://github.com/modelcontextprotocol/python-sdk/tree/8472c8a24364fe3015cae5948de5f58904edd708) (MIT). The actual package releases were installed and exercised in EXP-035; their source is not copied into this repository. The pinned dependency versions are in `sdk-requirements.txt`. Each installed dependency remains under its own upstream terms and notices.",
           "experiment": null,
           "label": "A2A Python SDK 1.4.1",
           "location": "line 5",
@@ -5238,7 +5256,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/agentic-commerce-protocol/agentic-commerce-protocol",
-          "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "ACP",
           "location": "line 156",
@@ -5297,7 +5314,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/releases/tag/v1.0.3",
-          "context": "- [AEP final v1.0.3 release](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/releases/tag/v1.0.3).",
           "experiment": null,
           "label": "AEP final v1.0.3 release",
           "location": "line 62",
@@ -5350,7 +5366,6 @@
         },
         {
           "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md",
-          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
           "experiment": null,
           "label": "Pinned disposition log, I20/I65/D66",
           "location": "line 65",
@@ -5404,7 +5419,6 @@
         },
         {
           "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py",
-          "context": "- [Pinned vector inventory](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md) and [checker](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py).",
           "experiment": null,
           "label": "checker",
           "location": "line 64",
@@ -5458,7 +5472,6 @@
         },
         {
           "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html",
-          "context": "- [Pinned specification](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html), §§3.5, 3.7, 3.9.21, 4, 5, 6.3 and Appendix D.",
           "experiment": null,
           "label": "Pinned specification",
           "location": "line 63",
@@ -5729,7 +5742,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md",
-          "context": "| Ponytail | [c018488…/AGENTS.md](https://github.com/DietrichGebert/ponytail/blob/c01848810e995f356b91dfcf5d1d24fa8c5dda67/AGENTS.md) | MIT | Reuse existing code, stdlib, smallest complete change. Marketplace/plugin can add hooks and affect GitHub workflows; not installed. |",
           "experiment": null,
           "label": "c018488…/AGENTS.md",
           "location": "line 57",
@@ -5757,7 +5769,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git",
-          "context": "git clone https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git /tmp/aep",
           "experiment": null,
           "location": "line 50",
           "path": "research-design/aep-fit-gap/README.md",
@@ -5786,7 +5797,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt",
-          "context": "curl -fLO https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt",
           "experiment": "EXP-047-v1",
           "location": "line 15",
           "path": "research-design/EXP-047-v1/README.md",
@@ -5815,7 +5825,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
-          "context": "curl -fLO https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
           "experiment": "EXP-047-v1",
           "location": "line 14",
           "path": "research-design/EXP-047-v1/README.md",
@@ -5823,7 +5832,6 @@
         },
         {
           "cited_url": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
-          "context": "curl -fL https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz -o /tmp/hydra-2.3.0.tar.gz",
           "experiment": null,
           "location": "line 52",
           "path": "research-design/authority-effect-integration/README.md",
@@ -5831,7 +5839,6 @@
         },
         {
           "cited_url": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
-          "context": "curl -fL https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz -o /tmp/oc-wf-tools/hydra.tar.gz",
           "experiment": null,
           "location": "line 60",
           "path": "research-design/durable-revocation-workflow/README.md",
@@ -5858,7 +5865,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz",
-          "context": "curl -fL https://github.com/temporalio/cli/releases/download/v1.11.0/temporal_cli_1.11.0_linux_amd64.tar.gz -o /tmp/oc-wf-tools/temporal.tar.gz",
           "experiment": null,
           "location": "line 63",
           "path": "research-design/durable-revocation-workflow/README.md",
@@ -5915,7 +5921,6 @@
         },
         {
           "cited_url": "https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py",
-          "context": "EXP-039 installs and invokes the actual [in-toto 3.1.0 verification implementation](https://github.com/in-toto/in-toto/blob/c82fe5d21aaa61c7f1a213db20a46f10bb3f411a/in_toto/verifylib.py) (Apache-2.0) and securesystemslib 1.6.0 via the pinned contract-requirements.txt. The installed verifylib bytes matched the pinned upstream file (SHA-256 2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92cac018689cd585). Upstream code and private keys are not redistributed. The test uses full signed-layout, link and inspection checks; no full conformance or organizational independence is claimed.",
           "experiment": null,
           "label": "in-toto 3.1.0 verification implementation",
           "location": "line 9",
@@ -5964,7 +5969,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/in-toto/attestation",
-          "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "in-toto attestation",
           "location": "line 158",
@@ -6180,7 +6184,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/tempoxyz/mpp-specs/blob/main/README.md",
-          "context": "| Settlement | [x402](https://docs.x402.org/introduction), [Machine Payments Protocol](https://github.com/tempoxyz/mpp-specs/blob/main/README.md) | Compare pay-per-request HTTP challenge flows and receipt binding; optional adapters, no actual payments. A payment receipt is not necessarily proof that a promised service was delivered. |",
           "experiment": null,
           "label": "Machine Payments Protocol",
           "location": "line 12",
@@ -6242,7 +6245,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/modelcontextprotocol/python-sdk/tree/8472c8a24364fe3015cae5948de5f58904edd708",
-          "context": "The SDK agency adapter imports the official [A2A Python SDK 1.4.1](https://github.com/a2aproject/a2a-python/tree/30c76b0d25a1f49bdc548466ebcc42ab9f740c11) (Apache-2.0) and [MCP Python SDK 2.4.1](https://github.com/modelcontextprotocol/python-sdk/tree/8472c8a24364fe3015cae5948de5f58904edd708) (MIT). The actual package releases were installed and exercised in EXP-035; their source is not copied into this repository. The pinned dependency versions are in `sdk-requirements.txt`. Each installed dependency remains under its own upstream terms and notices.",
           "experiment": null,
           "label": "MCP Python SDK 2.4.1",
           "location": "line 5",
@@ -6729,7 +6731,6 @@
         },
         {
           "cited_url": "https://github.com/ory/hydra/releases/tag/v2.3.0",
-          "context": "References: [Hydra v2.3.0](https://github.com/ory/hydra/releases/tag/v2.3.0);",
           "experiment": "EXP-047-v1",
           "label": "Hydra v2.3.0",
           "location": "line 26",
@@ -6738,7 +6739,6 @@
         },
         {
           "cited_url": "https://github.com/ory/hydra/releases/tag/v2.3.0",
-          "context": "References: [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html), [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html), [Ory Hydra release](https://github.com/ory/hydra/releases/tag/v2.3.0), [PostgreSQL locking](https://www.postgresql.org/docs/16/explicit-locking.html). Prior Outcome Commons EXP-043, EXP-046 and EXP-047 established separate pieces. AI-assisted experiment authoring, no independent peer review.",
           "experiment": null,
           "label": "Ory Hydra release",
           "location": "line 45",
@@ -6770,7 +6770,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md",
-          "context": "- [Pinned vector inventory](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md) and [checker](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py).",
           "experiment": null,
           "label": "Pinned vector inventory",
           "location": "line 64",
@@ -6824,7 +6823,6 @@
         },
         {
           "cited_url": "https://github.com/anishathalye/porcupine/tree/v1.3.1",
-          "context": "- Porcupine v1.3.1: 204/204 legacy histories violate the sequential contract model and 204/204 hardened histories satisfy it. Inspect [legacy visualization](results/legacy-fixture.html), [hardened visualization](results/closed-kernel.html), [all machine-readable results](results/history-results.json). The checker uses actual request/response timestamps and observed HTTP statuses with grant hashes; not a prewritten answer. Source: https://github.com/anishathalye/porcupine/tree/v1.3.1",
           "experiment": "EXP-040-v1",
           "location": "line 5",
           "path": "research-design/EXP-040-v1/README.md",
@@ -6930,7 +6928,6 @@
         },
         {
           "cited_url": "https://github.com/theupdateframework/python-tuf",
-          "context": "Existing standards: TUF spec https://theupdateframework.github.io/specification/v1.0.34/; Python reference https://github.com/theupdateframework/python-tuf; RFC 7009 revocation and RFC 7662 introspection motivate live authority checking but are not implemented by a TUF profile update. PostgreSQL range/exclusion and explicit locking remain established DB techniques. Scope: a signed profile lifecycle, not token revocation, separately administered businesses, novel trust metadata or legal cancellation.",
           "experiment": "EXP-046-v1",
           "location": "line 10",
           "path": "research-design/EXP-046-v1/PLAN.md",
@@ -7433,7 +7430,6 @@
       "occurrences": [
         {
           "cited_url": "https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference",
-          "context": "- [UCP reference implementation](https://github.com/Universal-Commerce-Protocol/ucp/tree/main/reference) and [ACP](https://github.com/agentic-commerce-protocol/agentic-commerce-protocol): discovery, checkout, negotiation, order events and idempotency already have concrete specifications.",
           "experiment": null,
           "label": "UCP reference implementation",
           "location": "line 156",
@@ -7791,7 +7787,6 @@
         },
         {
           "cited_url": "https://arxiv.org/abs/1503.00310",
-          "context": "- [Data-fusion research](https://arxiv.org/abs/1503.00310) already studies how to reconcile competing and dependent sources.",
           "experiment": null,
           "label": "Data-fusion research",
           "location": "line 83",
@@ -7850,7 +7845,6 @@
         },
         {
           "cited_url": "https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf",
-          "context": "- [in-toto attestation](https://github.com/in-toto/attestation) and [RIFL](https://web.stanford.edu/~ouster/cgi-bin/papers/rifl.pdf): compare existing evidence formats and recovery mechanisms instead of reinventing them.",
           "experiment": null,
           "label": "RIFL",
           "location": "line 158",
@@ -7952,7 +7946,6 @@
       "occurrences": [
         {
           "cited_url": "https://doi.org/10.1007/978-1-4471-6639-9",
-          "context": "- Justin Zobel, [Writing for Computer Science, third edition (2014)](https://doi.org/10.1007/978-1-4471-6639-9). Bibliographic/overview reference; full subscription text was not accessed.",
           "experiment": null,
           "label": "Writing for Computer Science, third edition (2014)",
           "location": "line 60",
@@ -8000,7 +7993,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf",
-          "context": "- [Xing et al. (2001)](https://www.csc2.ncsu.edu/faculty/mpsingh/papers/databases/ieice-xing-wan-rustogi-singh-01.pdf): decentralized business commitments and exceptions are established research, not our invention.",
           "experiment": null,
           "label": "Xing et al. (2001)",
           "location": "line 155",
@@ -8246,7 +8238,6 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc5545.html",
-          "context": "Proposed unscored capability smoke (Dec 31): official PostgreSQL range types https://www.postgresql.org/docs/15/rangetypes.html supply existing durable overlap exclusion, and RFC 5545 https://www.rfc-editor.org/rfc/rfc5545.html uses noninclusive event end. RFC 4791 and RFC 6638 define calendar APIs/scheduling, not proof of pickup. Do not use bare calendar event acceptance as the strong booking baseline.",
           "experiment": "EXP-043-v1",
           "location": "line 3",
           "path": "research-design/EXP-043-v1/START.md",
@@ -8591,7 +8582,6 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc7662",
-          "context": "[RFC 7662](https://www.rfc-editor.org/rfc/rfc7662);",
           "experiment": "EXP-047-v1",
           "label": "RFC 7662",
           "location": "line 28",
@@ -8657,7 +8647,6 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc7662.html",
-          "context": "References: [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html), [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html), [Ory Hydra release](https://github.com/ory/hydra/releases/tag/v2.3.0), [PostgreSQL locking](https://www.postgresql.org/docs/16/explicit-locking.html). Prior Outcome Commons EXP-043, EXP-046 and EXP-047 established separate pieces. AI-assisted experiment authoring, no independent peer review.",
           "experiment": null,
           "label": "RFC 7662",
           "location": "line 45",
@@ -8666,7 +8655,6 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc7662.html",
-          "context": "- [RFC 7009 OAuth token revocation](https://www.rfc-editor.org/rfc/rfc7009.html) and [RFC 7662 introspection](https://www.rfc-editor.org/rfc/rfc7662.html): earlier actual Hydra probe, separate from this synthetic grant state machine.",
           "experiment": null,
           "label": "RFC 7662 introspection",
           "location": "line 60",
@@ -8710,7 +8698,6 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc7009",
-          "context": "[RFC 7009](https://www.rfc-editor.org/rfc/rfc7009).",
           "experiment": "EXP-047-v1",
           "label": "RFC 7009",
           "location": "line 29",
@@ -8792,7 +8779,6 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
-          "context": "References: [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html), [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html), [Ory Hydra release](https://github.com/ory/hydra/releases/tag/v2.3.0), [PostgreSQL locking](https://www.postgresql.org/docs/16/explicit-locking.html). Prior Outcome Commons EXP-043, EXP-046 and EXP-047 established separate pieces. AI-assisted experiment authoring, no independent peer review.",
           "experiment": null,
           "label": "RFC 7009",
           "location": "line 45",
@@ -8801,7 +8787,6 @@
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
-          "context": "- [RFC 7009 OAuth token revocation](https://www.rfc-editor.org/rfc/rfc7009.html) and [RFC 7662 introspection](https://www.rfc-editor.org/rfc/rfc7662.html): earlier actual Hydra probe, separate from this synthetic grant state machine.",
           "experiment": null,
           "label": "RFC 7009 OAuth token revocation",
           "location": "line 60",
@@ -9020,7 +9005,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.w3.org/TR/prov-dm/",
-          "context": "| [W3C PROV](https://www.w3.org/TR/prov-dm/) | Origin, derivation and responsibility of information. | Compare provenance representation and common dependencies. |",
           "experiment": null,
           "label": "W3C PROV",
           "location": "line 25",
@@ -9269,7 +9253,6 @@
         },
         {
           "cited_url": "https://www.w3.org/TR/prov-dm/",
-          "context": "- [W3C PROV](https://www.w3.org/TR/prov-dm/) describes provenance: how information was produced, by whom and from which sources.",
           "experiment": null,
           "label": "W3C PROV",
           "location": "line 81",
@@ -9471,7 +9454,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc8615.html",
-          "context": "| [RFC 8615](https://www.rfc-editor.org/rfc/rfc8615.html) | Registered well-known URIs for service metadata discovery. | Use established web discovery mechanisms; avoid claiming an unregistered path is a universal standard. |",
           "experiment": null,
           "label": "RFC 8615",
           "location": "line 23",
@@ -9504,7 +9486,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc9421.html",
-          "context": "| [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html) | Authentication and integrity for selected HTTP message components. | Reuse standard signing and content-binding mechanisms. Signatures authenticate assertions, not physical truth. |",
           "experiment": null,
           "label": "RFC 9421",
           "location": "line 24",
@@ -9645,6 +9626,59 @@
     },
     {
       "experiments": [],
+      "id": "REF-44fb24f763f3",
+      "key": "https://www.rfc-editor.org/info/rfc9846",
+      "kind": "standard / recommendation",
+      "labels": [
+        "RFC 9846",
+        "TLS 1.3 mutual authentication"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Local self-signed trust anchors and explicit fingerprint pins, no real independently controlled PKI, full standards conformance or production hardening.",
+          "bytes": null,
+          "claim": "Certificate-based TLS permits authentication of both endpoints; application trust must establish the peer identity.",
+          "depth": "Official standard/implementation reference inspected; actual Python/OpenSSL TLS 1.3 exercised",
+          "id": "tls13-mutual-auth",
+          "impact": "Use pinned sandbox role certificates, authenticated artifact retrieval and separate signed evidence; no new transport protocol.",
+          "locator": "Certificate authentication and identity verification; Python 3 TLS SSLContext CERT_REQUIRED, hostname checks",
+          "reviewed": "2027-01-01",
+          "revision": "RFC 9846 (TLS 1.3)",
+          "sha256": null,
+          "title": "TLS 1.3 mutual authentication"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/info/rfc9846/",
+          "experiment": null,
+          "label": "TLS 1.3 mutual authentication",
+          "location": "/sources/68",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/info/rfc9846/",
+          "experiment": null,
+          "label": "RFC 9846",
+          "location": "line 44",
+          "path": "research-design/operator-handoff/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "TLS 1.3 mutual authentication",
+      "urls": [
+        "https://www.rfc-editor.org/info/rfc9846/"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-f1ff16175db2",
       "key": "https://www.w3.org/TR/prov-constraints",
       "kind": "standard / recommendation",
@@ -9656,7 +9690,6 @@
       "occurrences": [
         {
           "cited_url": "https://www.w3.org/TR/prov-constraints/",
-          "context": "| Evidence | [W3C PROV constraints](https://www.w3.org/TR/prov-constraints/), [in-toto specifications](https://in-toto.io/docs/specs/) | Model provenance and attestation; investigate cross-domain outcome verification and conflicting dependent evidence. |",
           "experiment": null,
           "label": "W3C PROV constraints",
           "location": "line 14",
@@ -9731,7 +9764,7 @@
     }
   ],
   "schema": "outcome-reference-index-v1",
-  "scope": "All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.",
+  "scope": "All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifact names, hashes and source text excluded from the public index. Historical gap counts and reference locations retained.",
   "studies": [
     {
       "experiment": "EXP-001",

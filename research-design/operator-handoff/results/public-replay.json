@@ -1,0 +1,230 @@
+{
+  "cases": 32,
+  "correct": 32,
+  "rows": [
+    {
+      "actual": "confirmed",
+      "case": "valid",
+      "domain": "digital-normalization",
+      "expected": "confirmed",
+      "repeat": 0
+    },
+    {
+      "actual": "unknown",
+      "case": "provider-only",
+      "domain": "digital-normalization",
+      "expected": "unknown",
+      "repeat": 0
+    },
+    {
+      "actual": "invalid",
+      "case": "wrong-delivery-bytes",
+      "domain": "digital-normalization",
+      "expected": "invalid",
+      "repeat": 0
+    },
+    {
+      "actual": "not-observed",
+      "case": "unavailable-artifact",
+      "domain": "digital-normalization",
+      "expected": "not-observed",
+      "repeat": 0
+    },
+    {
+      "actual": "unknown",
+      "case": "wrong-tls-peer",
+      "domain": "digital-normalization",
+      "expected": "unknown",
+      "repeat": 0
+    },
+    {
+      "actual": "unknown",
+      "case": "no-client-credential",
+      "domain": "digital-normalization",
+      "expected": "unknown",
+      "repeat": 0
+    },
+    {
+      "actual": "invalid",
+      "case": "tampered-evidence",
+      "domain": "digital-normalization",
+      "expected": "invalid",
+      "repeat": 0
+    },
+    {
+      "actual": "invalid",
+      "case": "foreign-witness",
+      "domain": "digital-normalization",
+      "expected": "invalid",
+      "repeat": 0
+    },
+    {
+      "actual": "confirmed",
+      "case": "valid",
+      "domain": "digital-normalization",
+      "expected": "confirmed",
+      "repeat": 1
+    },
+    {
+      "actual": "unknown",
+      "case": "provider-only",
+      "domain": "digital-normalization",
+      "expected": "unknown",
+      "repeat": 1
+    },
+    {
+      "actual": "invalid",
+      "case": "wrong-delivery-bytes",
+      "domain": "digital-normalization",
+      "expected": "invalid",
+      "repeat": 1
+    },
+    {
+      "actual": "not-observed",
+      "case": "unavailable-artifact",
+      "domain": "digital-normalization",
+      "expected": "not-observed",
+      "repeat": 1
+    },
+    {
+      "actual": "unknown",
+      "case": "wrong-tls-peer",
+      "domain": "digital-normalization",
+      "expected": "unknown",
+      "repeat": 1
+    },
+    {
+      "actual": "unknown",
+      "case": "no-client-credential",
+      "domain": "digital-normalization",
+      "expected": "unknown",
+      "repeat": 1
+    },
+    {
+      "actual": "invalid",
+      "case": "tampered-evidence",
+      "domain": "digital-normalization",
+      "expected": "invalid",
+      "repeat": 1
+    },
+    {
+      "actual": "invalid",
+      "case": "foreign-witness",
+      "domain": "digital-normalization",
+      "expected": "invalid",
+      "repeat": 1
+    },
+    {
+      "actual": "confirmed",
+      "case": "valid",
+      "domain": "local-custody-token",
+      "expected": "confirmed",
+      "repeat": 0
+    },
+    {
+      "actual": "unknown",
+      "case": "provider-only",
+      "domain": "local-custody-token",
+      "expected": "unknown",
+      "repeat": 0
+    },
+    {
+      "actual": "invalid",
+      "case": "wrong-delivery-bytes",
+      "domain": "local-custody-token",
+      "expected": "invalid",
+      "repeat": 0
+    },
+    {
+      "actual": "not-observed",
+      "case": "unavailable-artifact",
+      "domain": "local-custody-token",
+      "expected": "not-observed",
+      "repeat": 0
+    },
+    {
+      "actual": "unknown",
+      "case": "wrong-tls-peer",
+      "domain": "local-custody-token",
+      "expected": "unknown",
+      "repeat": 0
+    },
+    {
+      "actual": "unknown",
+      "case": "no-client-credential",
+      "domain": "local-custody-token",
+      "expected": "unknown",
+      "repeat": 0
+    },
+    {
+      "actual": "invalid",
+      "case": "tampered-evidence",
+      "domain": "local-custody-token",
+      "expected": "invalid",
+      "repeat": 0
+    },
+    {
+      "actual": "invalid",
+      "case": "foreign-witness",
+      "domain": "local-custody-token",
+      "expected": "invalid",
+      "repeat": 0
+    },
+    {
+      "actual": "confirmed",
+      "case": "valid",
+      "domain": "local-custody-token",
+      "expected": "confirmed",
+      "repeat": 1
+    },
+    {
+      "actual": "unknown",
+      "case": "provider-only",
+      "domain": "local-custody-token",
+      "expected": "unknown",
+      "repeat": 1
+    },
+    {
+      "actual": "invalid",
+      "case": "wrong-delivery-bytes",
+      "domain": "local-custody-token",
+      "expected": "invalid",
+      "repeat": 1
+    },
+    {
+      "actual": "not-observed",
+      "case": "unavailable-artifact",
+      "domain": "local-custody-token",
+      "expected": "not-observed",
+      "repeat": 1
+    },
+    {
+      "actual": "unknown",
+      "case": "wrong-tls-peer",
+      "domain": "local-custody-token",
+      "expected": "unknown",
+      "repeat": 1
+    },
+    {
+      "actual": "unknown",
+      "case": "no-client-credential",
+      "domain": "local-custody-token",
+      "expected": "unknown",
+      "repeat": 1
+    },
+    {
+      "actual": "invalid",
+      "case": "tampered-evidence",
+      "domain": "local-custody-token",
+      "expected": "invalid",
+      "repeat": 1
+    },
+    {
+      "actual": "invalid",
+      "case": "foreign-witness",
+      "domain": "local-custody-token",
+      "expected": "invalid",
+      "repeat": 1
+    }
+  ]
+}

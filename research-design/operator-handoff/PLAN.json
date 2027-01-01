@@ -1,0 +1,11 @@
+{
+ "question":"Can independently operated roles use a bounded self-serve standards-based handoff without sharing private keys, databases or control, and can actual authenticated artifact retrieval and portable evidence fail closed?",
+ "scope":"Rehearsal only: isolated role directories, distinct signing and TLS keys, separate real CLI processes and mutual TLS loopback endpoint, actual UBL 2.5 schema and in-toto library. No external operator, business, actual payment, physical possession, production identity, or human integration-time measurement.",
+ "domains":["digital-normalization","local-custody-token"],
+ "modes":["valid","provider-only","wrong-delivery-bytes","unavailable-artifact","wrong-tls-peer","no-client-credential","tampered-evidence","wrong-public-pin","wrong-agreement","foreign-witness"],
+ "expected":{"valid":"confirmed","provider-only":"unknown","wrong-delivery-bytes":"invalid","unavailable-artifact":"not-observed","wrong-tls-peer":"transport-refused","no-client-credential":"transport-refused","tampered-evidence":"invalid","wrong-public-pin":"trust-refused","wrong-agreement":"trust-refused","foreign-witness":"invalid"},
+ "repetitions":2,
+ "primary":["observed outcome and unknown","false confirmations","actual mutual TLS handshake refusals","public-key pin refusals","actual HTTP statuses","no private-role material in portable export"],
+ "secondary":["artifact bundle bytes","CLI elapsed time","actual human integration-time template only (unmeasured)"],
+ "stopping_rule":"Complete two fresh runs of 40 constructed cases each (two domains x ten cases x two repeats) using actual process commands and distinct role keys; audit actual outputs and reproduce stable metrics. Archive deviations."
+}

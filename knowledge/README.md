@@ -862,6 +862,18 @@ SHA-256 of inspected file: `8f17fa9c56aacce62a2aa231b94bfce3e2f2e5644191353f542a
 
 **Limit:** Single local SQLite-backed dev service, no availability SLA, full conformance or independently controlled organizations.
 
+### tls13-mutual-auth · TLS 1.3 mutual authentication
+
+[Primary source](https://www.rfc-editor.org/info/rfc9846/) · RFC 9846 (TLS 1.3) · Official standard/implementation reference inspected; actual Python/OpenSSL TLS 1.3 exercised · reviewed 2027-01-01
+
+**Location:** Certificate authentication and identity verification; Python 3 TLS SSLContext CERT_REQUIRED, hostname checks
+
+**Source claim (paraphrased):** Certificate-based TLS permits authentication of both endpoints; application trust must establish the peer identity.
+
+**Research impact:** Use pinned sandbox role certificates, authenticated artifact retrieval and separate signed evidence; no new transport protocol.
+
+**Limit:** Local self-signed trust anchors and explicit fingerprint pins, no real independently controlled PKI, full standards conformance or production hardening.
+
 ## Local measured claims
 
 Values checked by code against versioned metrics; the artifact publisher separately recomputes metrics from raw rows and verifies manifest hashes. Older EXP-001–030 are retrospective partial-evidence records, not part of this stronger gate.

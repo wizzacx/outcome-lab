@@ -198,6 +198,17 @@ jobs:
           "$RUNNER_TEMP/outcome-047/bin/python" research-design/durable-revocation-workflow/audit.py research-design/durable-revocation-workflow/results-repeat
           cmp "$RUNNER_TEMP/wf-result/metrics.json" research-design/durable-revocation-workflow/results/metrics.json
           python tools/durable_revocation_update.py --check
+      - name: Rehearse actual mutually authenticated operator handoff
+        run: |
+          sha256sum -c research-design/operator-handoff/design.sha256
+          sha256sum -c research-design/operator-handoff/artifacts.sha256
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/operator-handoff/run.py --schemas "$RUNNER_TEMP/ubl-25/os-UBL-2.5/xsd/maindoc" --output "$RUNNER_TEMP/operator-handoff"
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/operator-handoff/audit.py "$RUNNER_TEMP/operator-handoff" --schemas "$RUNNER_TEMP/ubl-25/os-UBL-2.5/xsd/maindoc"
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/operator-handoff/audit.py research-design/operator-handoff/results-repeat --schemas "$RUNNER_TEMP/ubl-25/os-UBL-2.5/xsd/maindoc"
+          cmp "$RUNNER_TEMP/operator-handoff/metrics.json" research-design/operator-handoff/results/metrics.json
+          "$RUNNER_TEMP/outcome-contract/bin/python" research-design/operator-handoff/replay_public.py "$RUNNER_TEMP/operator-handoff" --schemas "$RUNNER_TEMP/ubl-25/os-UBL-2.5/xsd/maindoc" --output "$RUNNER_TEMP/operator-handoff/public-replay.json"
+          cmp "$RUNNER_TEMP/operator-handoff/public-replay.json" research-design/operator-handoff/results/public-replay.json
+          python tools/operator_handoff_update.py --check
       - name: Verify the design and research publication loop
         run: |
           python tools/research_portal.py --check

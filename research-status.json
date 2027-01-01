@@ -3,9 +3,9 @@
   "updated": "2027-01-01",
   "verdict": {
     "label": "The gap is not established",
-    "detail": "Actual existing durable workflow, OAuth and evidence mechanisms cover the local failure cases. No correctness advantage for a new primitive has been demonstrated. Independent operators, service evidence and measurable integration friction remain unproved."
+    "detail": "Existing standards cover the tested local evidence and recovery mechanisms. A self-serve mutual-TLS UBL/in-toto handoff now rehearses the next independent trial. Actual independent businesses, human integration effort and physical fulfillment remain unproved."
   },
-  "latest_update": "update-durable-workflow-2027-01-01.html",
+  "latest_update": "update-operator-handoff-2027-01-01.html",
   "stages": [
     {
       "title": "Discover",
@@ -30,7 +30,7 @@
     {
       "title": "Verify",
       "status": "bounded-local",
-      "detail": "Actual UBL and in-toto policies classified 96/96 local cases per arm, including missing and contradictory evidence. No physical delivery or independent organizations."
+      "detail": "Actual mutual TLS, UBL/in-toto and a separately executed buyer observation produce public evidence without handing over private keys; local rehearsal only."
     },
     {
       "title": "Audit",
@@ -283,18 +283,18 @@
         "EXP-044",
         "EXP-045"
       ],
-      "next": "Consenting independent operators randomly order direct-standard versus proposed onboarding, measure human time, changes, errors and regressions."
+      "next": "Use the independent trial kit and blank human-time record; randomize manual versus compiled path, measure actual domain integration and revision work."
     },
     {
       "id": "administration",
       "title": "Two independently administered firms can transact",
       "status": "open",
-      "summary": "Independent source authors, runtimes and CI runners were exercised, but all real trials shared administrative control.",
+      "summary": "Runnable two-operator kit with distinct local role keys and mutual TLS; all test roles still share one administrator.",
       "evidence": [
         "EXP-044",
         "EXP-046"
       ],
-      "next": "Two consenting operators own separate domains, credentials, databases and trust decisions and exchange a signed contract plus external evidence."
+      "next": "Two consenting independent operators execute the quickstart with their own pinned keys and private connection; then integrate real domains."
     },
     {
       "id": "settlement",
@@ -335,9 +335,9 @@
     {
       "rank": 1,
       "title": "Independent operator trial",
-      "reason": "Local durable workflow and existing evidence composition now pass their bounded tests. Independent operator evidence is the decisive gap.",
+      "reason": "Self-serve TLS and signed evidence exchange is ready for a consenting trial; a local rehearsal is not two independently operated businesses.",
       "acceptance": "Two consenting businesses operate separate domains, credentials, storage and evidence sources. Use the published operator kit; no unilateral outreach.",
-      "href": "https://github.com/wizzacx/outcome-lab/blob/main/research-design/durable-revocation-workflow/OPERATOR-TRIAL-PLAN.md"
+      "href": "https://github.com/wizzacx/outcome-lab/blob/main/research-design/operator-handoff/QUICKSTART.md"
     },
     {
       "rank": 2,

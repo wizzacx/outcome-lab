@@ -1,8 +1,8 @@
 # Research reference index
 
-**158 distinct external references** (158 URL spellings), 68 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
+**161 distinct external references** (161 URL spellings), 69 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
-All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
+All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifact names, hashes and source text excluded from the public index. Historical gap counts and reference locations retained.
 
 The [source and claim ledger](README.md) records what was actually reviewed, what code was exercised, and the limits of each claim. This index records all citations and reference links in the defined public corpus; **a citation is not proof it was read, implemented, tested, or used to derive a historical experiment**. No paywalled works have been copied. A current URL may change or be unavailable; only entries with recorded review metadata have an indicated level of checked evidence.
 
@@ -343,6 +343,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
+- [research-design/operator-handoff/QUICKSTART.md](../research-design/operator-handoff/QUICKSTART.md) (candidate / design reference; line 15)
 - [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 48)
 
 ### REF-c0e4a53eb164 — https://pypi.org/project/pgserver/
@@ -393,6 +394,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/3)
+
+### REF-4bfbe928b830 — in-toto signed layouts/links
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://in-toto.io/docs/getting-started/](https://in-toto.io/docs/getting-started/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/operator-handoff/README.md](../research-design/operator-handoff/README.md) (candidate / design reference; line 44)
 
 ### REF-7679305a1d66 — in-toto specifications
 
@@ -513,6 +525,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/34)
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
+- [research-design/operator-handoff/README.md](../research-design/operator-handoff/README.md) (candidate / design reference; line 44)
 - [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 58)
 
 ### REF-bf102fe8a697 — official component documentation
@@ -724,6 +737,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [experiments/EXP-038-v1/record.json](../experiments/EXP-038-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/24)
+
+### REF-ae8b3d7da91e — SSLContext certificate verification
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.python.org/3.12/library/ssl.html](https://docs.python.org/3.12/library/ssl.html)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/operator-handoff/README.md](../research-design/operator-handoff/README.md) (candidate / design reference; line 44)
 
 ### REF-7e6ec8bd95c9 — Temporal activity definition and retry
 
@@ -2183,6 +2207,20 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-043-v1/record.json](../experiments/EXP-043-v1/record.json) (versioned experiment citation; /references/1)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/40)
 
+### REF-44fb24f763f3 — TLS 1.3 mutual authentication
+
+**Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://www.rfc-editor.org/info/rfc9846/](https://www.rfc-editor.org/info/rfc9846/)
+
+**Ledger [tls13-mutual-auth](README.md#tls13-mutual-auth):** Official standard/implementation reference inspected; actual Python/OpenSSL TLS 1.3 exercised · RFC 9846 (TLS 1.3). Local self-signed trust anchors and explicit fingerprint pins, no real independently controlled PKI, full standards conformance or production hardening.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/68)
+- [research-design/operator-handoff/README.md](../research-design/operator-handoff/README.md) (candidate / design reference; line 44)
+
 ### REF-f1ff16175db2 — W3C PROV constraints
 
 **Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
@@ -2552,121 +2590,121 @@ Versioned studies point to their structured record citations plus other authored
 60 unlinked citation occurrences are indexed across 30 historical reports. These are repeated internal citations, not necessarily distinct works. Historical artifact releases may be partial; an archive hash is not a public download link.
 
 ### [EXP-001](../case-studies/EXP-001/index.md)
-- Ref 1 (line 54): Outcome Lab, original experiment EXP-001, release early experiment; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 55): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 54): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 55): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-002](../case-studies/EXP-002/index.md)
-- Ref 1 (line 52): Outcome Lab, original experiment EXP-002, release early experiment; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 53): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 52): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 53): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-003](../case-studies/EXP-003/index.md)
-- Ref 1 (line 52): Outcome Lab, original experiment EXP-003, release early experiment; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 53): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 52): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 53): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-004](../case-studies/EXP-004/index.md)
-- Ref 1 (line 58): Outcome Lab, original experiment EXP-004, release early experiment; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 59): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 58): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 59): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-005](../case-studies/EXP-005/index.md)
-- Ref 1 (line 69): Outcome Lab, original experiment EXP-005, release 0.2.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 70): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 69): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 70): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-006](../case-studies/EXP-006/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-006, release 0.3.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-007](../case-studies/EXP-007/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-007, release 0.4.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-008](../case-studies/EXP-008/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-008, release 0.5.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-009](../case-studies/EXP-009/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-009, release 0.6.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-010](../case-studies/EXP-010/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-010, release 0.7.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-011](../case-studies/EXP-011/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-011, release 0.8.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-012](../case-studies/EXP-012/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-012, release 0.9.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-013](../case-studies/EXP-013/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-013, release 0.10.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-014](../case-studies/EXP-014/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-014, release 0.11.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-015](../case-studies/EXP-015/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-015, release 0.12.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-016](../case-studies/EXP-016/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-016, release 0.13.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-017](../case-studies/EXP-017/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-017, release 0.14.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-018](../case-studies/EXP-018/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-018, release 0.15.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-019](../case-studies/EXP-019/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-019, release 0.16.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-020](../case-studies/EXP-020/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-020, release 0.17.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-021](../case-studies/EXP-021/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-021, release 0.18.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-022](../case-studies/EXP-022/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-022, release 0.19.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-023](../case-studies/EXP-023/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-023, release 0.20.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-024](../case-studies/EXP-024/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-024, release 0.21.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-025](../case-studies/EXP-025/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-025, release 0.22.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-026](../case-studies/EXP-026/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-026, release 0.23.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-027](../case-studies/EXP-027/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-027, release 0.24.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-028](../case-studies/EXP-028/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-028, release 0.25.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-029](../case-studies/EXP-029/index.md)
-- Ref 1 (line 67): Outcome Lab, original experiment EXP-029, release 0.26.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 68): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 67): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 68): Historical source detail omitted from public index. **No public URL recorded.**
 
 ### [EXP-030](../case-studies/EXP-030/index.md)
-- Ref 1 (line 66): Outcome Lab, original experiment EXP-030, release 0.27.0; archived project design/results and local source records (inspected 2026-12-30). **No public URL recorded.**
-- Ref 2 (line 67): Outcome Lab, v0.27.0 archive, `README.md` and `docs/project.json` (internal source records). **No public URL recorded.**
+- Ref 1 (line 66): Historical source detail omitted from public index. **No public URL recorded.**
+- Ref 2 (line 67): Historical source detail omitted from public index. **No public URL recorded.**

@@ -33,7 +33,7 @@ def canonical(url):
 def excluded(url):
     s=urlsplit(url); host=(s.hostname or "").lower()
     return (host=="localhost" or host.startswith("127.") or host in {"0.0.0.0","::1"} or
-        host.endswith(".invalid") or host in {"example.com","example.org","example.net"} or
+        host.endswith((".invalid",".example",".local",".internal")) or host in {"example.com","example.org","example.net"} or
         host=="wizzacx.github.io" or (host=="github.com" and s.path.lower().startswith("/wizzacx/outcome-lab")) or
         host in {"img.shields.io","shields.io","badgen.net","raw.githubusercontent.com"} and "wizzacx/outcome-lab" in s.path)
 
@@ -90,13 +90,16 @@ def collect(root):
             if line.startswith("## "):
                 inside=False;artifact="Reproducibility and artifact inventory" in line
             if artifact and line.startswith("- `"):
-                artifacts.append({"line":n,"recorded":line[2:]})
+                artifacts.append({"line":n,"availability":"unreleased artifact detail omitted from public index"})
             if not inside:continue
             m=re.match(r"^(\d+)\.\s+(.*)$",line)
             if not m:continue
             item={"number":int(m[1]),"line":n,"recorded":m[2]}
             links=LINK.findall(line)
             if not links:
+                # A public reference index discloses the existence and location of an
+                # archival gap, not names, digests or text of unreleased source records.
+                item["recorded"]="Historical source detail omitted from public index."
                 if re.search(r"\]\([^)]*\)",line):item["availability"]="internal repository reference"
                 else:item["availability"]="no public URL recorded; original artifact not fully released";gaps.append(item)
             else:
@@ -142,7 +145,7 @@ def collect(root):
             for raw in URL.findall(line):
                 url=raw.rstrip(".,;")
                 tag="protocol identifier in implementation" if url.rstrip("/")=="https://in-toto.io/Statement/v1" else role
-                add(url,labels.get(url),path,f"line {n}",tag,study_for(path),{"context":line.strip()[:600]} if p.suffix==".md" and len(line.strip())<=600 else None)
+                add(url,labels.get(url),path,f"line {n}",tag,study_for(path))
 
     # Optional reviewed bibliographic metadata: records actual source checks, not new sources.
     metadata=read_json(root/"knowledge/reference-metadata.json")
@@ -169,7 +172,7 @@ def collect(root):
     ids={d["key"]:d["id"] for d in result}
     studies=[{"experiment":e,"references":sorted(ids[k] for k in keys),"status":"retrospective citation only; original derivation not established" if re.fullmatch(r"EXP-\d{3}",e) else "recorded versioned study sources; check per-source review depth" if e in published else "research design / implementation mention only; no published experiment reference record"} for e,keys in sorted(study_sources.items())]
     legacy_gap=sum(len(e["missing_public_url"]) for e in legacy)
-    return {"schema":SCHEMA,"scope":"All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.","counts":{"unique_references":len(result),"exact_url_spellings":sum(len(x["urls"]) for x in result),"reviewed_ledger_entries":len(ledger["sources"]),"additional_bibliographic_checks":len(metadata["verified"]),"studies":len(studies),"versioned_experiment_records":len(published),"planned_or_supplement_only":sum(s["experiment"] not in published and not re.fullmatch(r"EXP-\d{3}",s["experiment"]) for s in studies),"historical_reports":len(legacy),"historical_unlinked_reference_occurrences":legacy_gap},"references":result,"studies":studies,"historical_source_records":legacy}
+    return {"schema":SCHEMA,"scope":"All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifact names, hashes and source text excluded from the public index. Historical gap counts and reference locations retained.","counts":{"unique_references":len(result),"exact_url_spellings":sum(len(x["urls"]) for x in result),"reviewed_ledger_entries":len(ledger["sources"]),"additional_bibliographic_checks":len(metadata["verified"]),"studies":len(studies),"versioned_experiment_records":len(published),"planned_or_supplement_only":sum(s["experiment"] not in published and not re.fullmatch(r"EXP-\d{3}",s["experiment"]) for s in studies),"historical_reports":len(legacy),"historical_unlinked_reference_occurrences":legacy_gap},"references":result,"studies":studies,"historical_source_records":legacy}
 
 def markdown(d):
     c=d["counts"];by_id={r["id"]:r for r in d["references"]}

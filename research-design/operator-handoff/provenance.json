@@ -1,0 +1,9 @@
+{
+  "base_commit": "99cf07495b90a6c825a65433e76eab9eaecc2b3d",
+  "schema_archive_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+  "schema_archive_sha256": "5c90bbd9380cb9a3acf7aa357722c13fc61c1fff63cbf3f3b9649b91bef53f5d",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "memory": "10206448 kB",
+  "model": "none",
+  "freeze": "Plan, runner and CLI content-hashed before scored run. An unscored initial smoke verified real TLSv1.3 and UBL/in-toto exchange. Two separate fresh processes run same matrix, overlapping execution on one host; timings descriptive, not production or human integration data."
+}

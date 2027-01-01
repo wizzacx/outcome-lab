@@ -36,6 +36,16 @@ class ReferenceIndexTests(unittest.TestCase):
         self.assertEqual(len([e for e in paper["occurrences"] if e["role"]=="retrospective citation"]),30)
         self.assertIn("not established",studies["EXP-001"]["status"])
 
+    def test_nonpublic_artifact_detail_omitted(self):
+        index=references.collect(ROOT)
+        for record in index["historical_source_records"]:
+            for item in record["artifact_inventory"]:
+                self.assertEqual(set(item),{"line","availability"})
+            for item in record["missing_public_url"]:
+                self.assertEqual(item["recorded"],"Historical source detail omitted from public index.")
+        self.assertFalse(any("context" in o for r in index["references"] for o in r["occurrences"]))
+        self.assertTrue(references.excluded("https://merchant.private.example:8443"))
+
     def test_generated_outputs_not_recursively_scanned(self):
         one,counts=references.render(ROOT)
         two,again=references.render(ROOT)

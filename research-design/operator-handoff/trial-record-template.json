@@ -1,0 +1,40 @@
+{
+  "operator_pseudonym": null,
+  "independently_controlled_account_and_keys_attestation": null,
+  "consent_for_redacted_evidence_publication": null,
+  "release_commit": null,
+  "role": null,
+  "domain_and_mapping_version": null,
+  "randomized_arm_order": null,
+  "arms": [
+    {
+      "arm": "existing-standards-manual",
+      "started_at": null,
+      "finished_at": null,
+      "elapsed_seconds": null,
+      "active_human_seconds": null,
+      "assists": null,
+      "deployment_attempts": null,
+      "changed_files": null,
+      "agreement_revisions": null,
+      "errors_and_unresolved_cases": null,
+      "completed_unassisted": null,
+      "evidence_bundle_sha256": null
+    },
+    {
+      "arm": "compiled-profile",
+      "started_at": null,
+      "finished_at": null,
+      "elapsed_seconds": null,
+      "active_human_seconds": null,
+      "assists": null,
+      "deployment_attempts": null,
+      "changed_files": null,
+      "agreement_revisions": null,
+      "errors_and_unresolved_cases": null,
+      "completed_unassisted": null,
+      "evidence_bundle_sha256": null
+    }
+  ],
+  "limitations": null
+}

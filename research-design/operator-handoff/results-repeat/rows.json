@@ -1,0 +1,282 @@
+[
+  {
+    "case": "valid",
+    "domain": "digital-normalization",
+    "expected": "confirmed",
+    "outcome": "confirmed",
+    "repeat": 0
+  },
+  {
+    "case": "provider-only",
+    "domain": "digital-normalization",
+    "expected": "unknown",
+    "outcome": "unknown",
+    "repeat": 0
+  },
+  {
+    "case": "wrong-delivery-bytes",
+    "domain": "digital-normalization",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 0
+  },
+  {
+    "case": "unavailable-artifact",
+    "domain": "digital-normalization",
+    "expected": "not-observed",
+    "outcome": "not-observed",
+    "repeat": 0
+  },
+  {
+    "case": "wrong-tls-peer",
+    "domain": "digital-normalization",
+    "expected": "transport-refused",
+    "outcome": "transport-refused",
+    "repeat": 0
+  },
+  {
+    "case": "no-client-credential",
+    "domain": "digital-normalization",
+    "expected": "transport-refused",
+    "outcome": "transport-refused",
+    "repeat": 0
+  },
+  {
+    "case": "tampered-evidence",
+    "domain": "digital-normalization",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 0
+  },
+  {
+    "case": "wrong-public-pin",
+    "domain": "digital-normalization",
+    "expected": "trust-refused",
+    "outcome": "trust-refused",
+    "repeat": 0
+  },
+  {
+    "case": "wrong-agreement",
+    "domain": "digital-normalization",
+    "expected": "trust-refused",
+    "outcome": "trust-refused",
+    "repeat": 0
+  },
+  {
+    "case": "foreign-witness",
+    "domain": "digital-normalization",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 0
+  },
+  {
+    "case": "valid",
+    "domain": "digital-normalization",
+    "expected": "confirmed",
+    "outcome": "confirmed",
+    "repeat": 1
+  },
+  {
+    "case": "provider-only",
+    "domain": "digital-normalization",
+    "expected": "unknown",
+    "outcome": "unknown",
+    "repeat": 1
+  },
+  {
+    "case": "wrong-delivery-bytes",
+    "domain": "digital-normalization",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 1
+  },
+  {
+    "case": "unavailable-artifact",
+    "domain": "digital-normalization",
+    "expected": "not-observed",
+    "outcome": "not-observed",
+    "repeat": 1
+  },
+  {
+    "case": "wrong-tls-peer",
+    "domain": "digital-normalization",
+    "expected": "transport-refused",
+    "outcome": "transport-refused",
+    "repeat": 1
+  },
+  {
+    "case": "no-client-credential",
+    "domain": "digital-normalization",
+    "expected": "transport-refused",
+    "outcome": "transport-refused",
+    "repeat": 1
+  },
+  {
+    "case": "tampered-evidence",
+    "domain": "digital-normalization",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 1
+  },
+  {
+    "case": "wrong-public-pin",
+    "domain": "digital-normalization",
+    "expected": "trust-refused",
+    "outcome": "trust-refused",
+    "repeat": 1
+  },
+  {
+    "case": "wrong-agreement",
+    "domain": "digital-normalization",
+    "expected": "trust-refused",
+    "outcome": "trust-refused",
+    "repeat": 1
+  },
+  {
+    "case": "foreign-witness",
+    "domain": "digital-normalization",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 1
+  },
+  {
+    "case": "valid",
+    "domain": "local-custody-token",
+    "expected": "confirmed",
+    "outcome": "confirmed",
+    "repeat": 0
+  },
+  {
+    "case": "provider-only",
+    "domain": "local-custody-token",
+    "expected": "unknown",
+    "outcome": "unknown",
+    "repeat": 0
+  },
+  {
+    "case": "wrong-delivery-bytes",
+    "domain": "local-custody-token",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 0
+  },
+  {
+    "case": "unavailable-artifact",
+    "domain": "local-custody-token",
+    "expected": "not-observed",
+    "outcome": "not-observed",
+    "repeat": 0
+  },
+  {
+    "case": "wrong-tls-peer",
+    "domain": "local-custody-token",
+    "expected": "transport-refused",
+    "outcome": "transport-refused",
+    "repeat": 0
+  },
+  {
+    "case": "no-client-credential",
+    "domain": "local-custody-token",
+    "expected": "transport-refused",
+    "outcome": "transport-refused",
+    "repeat": 0
+  },
+  {
+    "case": "tampered-evidence",
+    "domain": "local-custody-token",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 0
+  },
+  {
+    "case": "wrong-public-pin",
+    "domain": "local-custody-token",
+    "expected": "trust-refused",
+    "outcome": "trust-refused",
+    "repeat": 0
+  },
+  {
+    "case": "wrong-agreement",
+    "domain": "local-custody-token",
+    "expected": "trust-refused",
+    "outcome": "trust-refused",
+    "repeat": 0
+  },
+  {
+    "case": "foreign-witness",
+    "domain": "local-custody-token",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 0
+  },
+  {
+    "case": "valid",
+    "domain": "local-custody-token",
+    "expected": "confirmed",
+    "outcome": "confirmed",
+    "repeat": 1
+  },
+  {
+    "case": "provider-only",
+    "domain": "local-custody-token",
+    "expected": "unknown",
+    "outcome": "unknown",
+    "repeat": 1
+  },
+  {
+    "case": "wrong-delivery-bytes",
+    "domain": "local-custody-token",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 1
+  },
+  {
+    "case": "unavailable-artifact",
+    "domain": "local-custody-token",
+    "expected": "not-observed",
+    "outcome": "not-observed",
+    "repeat": 1
+  },
+  {
+    "case": "wrong-tls-peer",
+    "domain": "local-custody-token",
+    "expected": "transport-refused",
+    "outcome": "transport-refused",
+    "repeat": 1
+  },
+  {
+    "case": "no-client-credential",
+    "domain": "local-custody-token",
+    "expected": "transport-refused",
+    "outcome": "transport-refused",
+    "repeat": 1
+  },
+  {
+    "case": "tampered-evidence",
+    "domain": "local-custody-token",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 1
+  },
+  {
+    "case": "wrong-public-pin",
+    "domain": "local-custody-token",
+    "expected": "trust-refused",
+    "outcome": "trust-refused",
+    "repeat": 1
+  },
+  {
+    "case": "wrong-agreement",
+    "domain": "local-custody-token",
+    "expected": "trust-refused",
+    "outcome": "trust-refused",
+    "repeat": 1
+  },
+  {
+    "case": "foreign-witness",
+    "domain": "local-custody-token",
+    "expected": "invalid",
+    "outcome": "invalid",
+    "repeat": 1
+  }
+]
