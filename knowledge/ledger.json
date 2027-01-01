@@ -822,7 +822,7 @@
       "depth": "relevant official sections and implemented upstream client where identified",
       "locator": "Revocation endpoint and semantics",
       "claim": "Access-token revocation has a separate authorization-server operation.",
-      "impact": "Distinguish installed mapping policy revocation from actual access-token revocation.",
+      "impact": "Actual issuer revoke is distinct from signed resource-effective acknowledgement; interruption and issuer outage tested. No atomicity between issuer and outbox.",
       "boundary": "Reviewed RFC, no OAuth revocation endpoint implemented.",
       "sha256": null
     },
@@ -833,10 +833,10 @@
       "revision": "official published specification or upstream repository",
       "reviewed": "2026-12-31",
       "depth": "relevant official sections and implemented upstream client where identified",
-      "locator": "Active token response and security considerations",
+      "locator": "RFC 7662 \u00a72 and \u00a74: active state, caching tradeoff, token expiry limit",
       "claim": "A resource can query token active state, expiry and revocation.",
-      "impact": "Next benchmark for live authority in independently administered systems.",
-      "boundary": "Reviewed RFC, not executed here.",
+      "impact": "Actual Hydra introspection composed with exact signed grant and resource-local permit. Cache deadline capped by verified JWT expiry, stale authority produces known effects before local revocation.",
+      "boundary": "Actual Hydra exercised with local machine client and unauthenticated development admin interface; no production conformance or independent authority.",
       "sha256": null
     },
     {

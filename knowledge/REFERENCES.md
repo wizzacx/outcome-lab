@@ -1,6 +1,6 @@
 # Research reference index
 
-**153 distinct external references** (153 URL spellings), 67 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
+**154 distinct external references** (154 URL spellings), 67 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -618,6 +618,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/4)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/56)
 - [research-design/EXP-043-v1/ci-contention/README.md](../research-design/EXP-043-v1/ci-contention/README.md) (candidate / design reference; line 27)
+- [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 44)
 - [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
 - [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 58)
 
@@ -755,6 +756,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 13)
 - [experiments/EXP-032-v1/record.json](../experiments/EXP-032-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/66)
+- [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 44)
 - [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 59)
 
 ### REF-a917cb13fb8d — UCP order overview
@@ -1170,6 +1172,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/EXP-047-v1/README.md](../research-design/EXP-047-v1/README.md) (candidate / design reference; line 14)
+- [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 52)
 
 ### REF-4c8ff8d2450a — in-toto 3.1.0 full verification engine
 
@@ -1897,7 +1900,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **URL:** [https://www.rfc-editor.org/rfc/rfc7662.html](https://www.rfc-editor.org/rfc/rfc7662.html)
 
-**Ledger [oauth-introspect](README.md#oauth-introspect):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Reviewed RFC, not executed here.
+**Ledger [oauth-introspect](README.md#oauth-introspect):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Actual Hydra exercised with local machine client and unauthenticated development admin interface; no production conformance or independent authority.
 
 **Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
 **Study references:** EXP-046-v1
@@ -1935,6 +1938,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/59)
+- [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 44)
 - [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
 - [research-design/revocation-barrier/README.md](../research-design/revocation-barrier/README.md) (candidate / design reference; line 60)
 
@@ -2052,6 +2056,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/43)
+
+### REF-7a7c631cbaf5 — RFC 7662 §4
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.rfc-editor.org/rfc/rfc7662.html#section-4](https://www.rfc-editor.org/rfc/rfc7662.html#section-4)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 44)
 
 ### REF-ca2d814d7466 — RFC 8032 Edwards-Curve Digital Signature Algorithm
 

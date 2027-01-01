@@ -1,0 +1,490 @@
+[
+  {
+    "end_ns": 2291266421291,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "f10114edac7cf0ffdf2756e558d2212d1d00c392c034fb3eaf62d7c7952406fe",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 7,
+          "tx": "0-effective-revocation-live"
+        },
+        "signature": "0329591362483551cd1f5d66650b5c396ebd1351be2b859f7e3189917b1c8e43f2ad1a69603dc9194f4d18273e88ce61a301ec5a45192db66289d6c901883b02"
+      },
+      "end_ns": 2291266410765,
+      "start_ns": 2291226615103,
+      "status": 200
+    },
+    "start_ns": 2291226611898,
+    "tx": "0-effective-revocation-live"
+  },
+  {
+    "end_ns": 2291641153913,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "263ec3bcb4bda0bd8fe32f2dc45fab0dfc26874ac477032fe9ad4670951dc936",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 8,
+          "tx": "0-effective-revocation-lease"
+        },
+        "signature": "d709e0ed989be074e05fcf1b16ad6f2443ec2608226f3aefd70cb74137680678c6c31b54e43f4ec9f28c6715c1612b7e1ed1d2eb8c06016493fbff61cfdbb603"
+      },
+      "end_ns": 2291641144029,
+      "start_ns": 2291629179049,
+      "status": 200
+    },
+    "start_ns": 2291629176084,
+    "tx": "0-effective-revocation-lease"
+  },
+  {
+    "end_ns": 2291910039394,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "07aac9362f2fb6aaf219503c2f06af50ed91a45a0ac8627a9e1c83dd2c208d25",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 9,
+          "tx": "1-effective-revocation-live"
+        },
+        "signature": "685e17fc5065613b4a46331ef57ebd4a8b4233a9758190fd65218b0d903767c2808b74371a1f72eec5e24d1a80ce8c153a9064511957644e080515f3e5d7df04"
+      },
+      "end_ns": 2291910030631,
+      "start_ns": 2291901424824,
+      "status": 200
+    },
+    "start_ns": 2291901420257,
+    "tx": "1-effective-revocation-live"
+  },
+  {
+    "end_ns": 2292140653224,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "ce44d77377c8abfa0294c5ef7d2300715cfd27aa920b73474d2bd1cf6c67b587",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 10,
+          "tx": "1-effective-revocation-lease"
+        },
+        "signature": "2d947b70b5bf8033c0f8324e347d9cd48ede08fb5829755c83eea830b42a967dafca552019485604367bd57320364c4ce47ae40237736bda4f2397643b7f3d06"
+      },
+      "end_ns": 2292140644160,
+      "start_ns": 2292127000147,
+      "status": 200
+    },
+    "start_ns": 2292126997644,
+    "tx": "1-effective-revocation-lease"
+  },
+  {
+    "end_ns": 2292356435862,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 2292356434740,
+    "tx": "0-drop-before-live"
+  },
+  {
+    "end_ns": 2292676593014,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "a4668fc94a5b349f22b94e0db4e690743145aff5055b7344de35647680c759be",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 11,
+          "tx": "0-drop-before-live"
+        },
+        "signature": "0dc4e2a3378fe2daa42ef1c00ebd9f14eae7ffce13a1b43ada126cb5a6c5ff6e20758392e029afcad4d2cd725ff8ce96a040703a06ebe7aa886141fa36f45207"
+      },
+      "end_ns": 2292676584411,
+      "start_ns": 2292663937997,
+      "status": 200
+    },
+    "start_ns": 2292663935683,
+    "tx": "0-drop-before-live"
+  },
+  {
+    "end_ns": 2292880640527,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 2292880640017,
+    "tx": "0-drop-before-lease"
+  },
+  {
+    "end_ns": 2293205368639,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "7dd7429f97afeaadded9a296cc51ad61a317ea7f41e2e72bd4ef99c436b90f4c",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-drop-before-lease"
+        },
+        "signature": "10ee5fa52b312fcf327ea3f7eb80fbee9f03010d37cf72e2af9e5632308c1050dd5b1f67a8e9ddcbee77776f6b9626207d0d7304671feb455d67e9b19687b308"
+      },
+      "end_ns": 2293205361408,
+      "start_ns": 2293198836938,
+      "status": 200
+    },
+    "start_ns": 2293198834395,
+    "tx": "0-drop-before-lease"
+  },
+  {
+    "end_ns": 2293348545081,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 2293348543478,
+    "tx": "1-drop-before-live"
+  },
+  {
+    "end_ns": 2293789540197,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "f889f1436c54f0491a6923917df6394d283d4b9e028b8ef6870a953888ea8f3e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 13,
+          "tx": "1-drop-before-live"
+        },
+        "signature": "e566d0b6e788cb978b1952e21b8cfd7b31307973d77652bde08ad4a760b8cbd4ba771d0b493f77ac814fbc17d4d1f47afee13152e817c93c6beae67c31a1b504"
+      },
+      "end_ns": 2293789531494,
+      "start_ns": 2293763298217,
+      "status": 200
+    },
+    "start_ns": 2293763295393,
+    "tx": "1-drop-before-live"
+  },
+  {
+    "end_ns": 2294112212389,
+    "fault": "drop-before",
+    "forward": null,
+    "start_ns": 2294112211137,
+    "tx": "1-drop-before-lease"
+  },
+  {
+    "end_ns": 2294499817134,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "dfdc94b18910b927392d164bf5ee95b192a1d83b98bf7ff520240d54f6304fae",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-drop-before-lease"
+        },
+        "signature": "e4d87575958d1f6cfba8abae9266b2481ed958fa2d25aa0d6e49e89d10650c0d9bf40074510be9c7cda8cdb76cd0a5889bd95e19567bcfbea5691afc29fa6309"
+      },
+      "end_ns": 2294499808351,
+      "start_ns": 2294488340889,
+      "status": 200
+    },
+    "start_ns": 2294488338405,
+    "tx": "1-drop-before-lease"
+  },
+  {
+    "end_ns": 2294741258229,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "29a6334248b3c6a6a3fdc8d71db1eb06b32ccdad3ec4dd7f99f70aa16e79b74e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 15,
+          "tx": "0-lost-after-live"
+        },
+        "signature": "2fb65267b898ea3277ff215d9bb6955242fa4555ff60924d50237ff43c3f7ddb5f18ddc3a53d6d04dcd49d3e59865a311b769fcce2922ba104dfaa3699bc3b02"
+      },
+      "end_ns": 2294741249827,
+      "start_ns": 2294724657083,
+      "status": 200
+    },
+    "start_ns": 2294724654499,
+    "tx": "0-lost-after-live"
+  },
+  {
+    "end_ns": 2295174579660,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "29a6334248b3c6a6a3fdc8d71db1eb06b32ccdad3ec4dd7f99f70aa16e79b74e",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-after-live"
+        },
+        "signature": "d91f10af3e81dbaf4b7cfce07d25e6637cd65ac1410af9ab58e3b125492808ce3ed23d4c2258443b2e8f5f018ed3f5e3a1cfc5ddb8e6115a24dee625c12e8e00"
+      },
+      "end_ns": 2295174342944,
+      "start_ns": 2295164119981,
+      "status": 200
+    },
+    "start_ns": 2295164117578,
+    "tx": "0-lost-after-live"
+  },
+  {
+    "end_ns": 2295385929454,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "ff3b42e4a4892272440f7b0a0af186f19e7a691b3b8ab1684a9b5a85d4cea218",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 16,
+          "tx": "0-lost-after-lease"
+        },
+        "signature": "b22e02ad7ad62088062757854862037f547e49d80b6acb587605af98562696c8bc36f5523fcba5d1a3703bd54665b2c6e13c93bbb3e156ef78deb3c3e0e54209"
+      },
+      "end_ns": 2295385922223,
+      "start_ns": 2295376614485,
+      "status": 200
+    },
+    "start_ns": 2295376612532,
+    "tx": "0-lost-after-lease"
+  },
+  {
+    "end_ns": 2295673283135,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "ff3b42e4a4892272440f7b0a0af186f19e7a691b3b8ab1684a9b5a85d4cea218",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "0-lost-after-lease"
+        },
+        "signature": "5be6fdb6cfd3d868ed0c3b5a36b6cfb443e10f145f8b2c1908ba84acbc1eef99818ed4716273297a17e74addb5ec2fe275c4c0738a4415329582717f543a7b07"
+      },
+      "end_ns": 2295673275694,
+      "start_ns": 2295663830550,
+      "status": 200
+    },
+    "start_ns": 2295663827636,
+    "tx": "0-lost-after-lease"
+  },
+  {
+    "end_ns": 2295863550717,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "c560edcbb5fb36778ddfc41e27fe7d11fc82fd3033ece32ffa844c6adddfcad3",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 17,
+          "tx": "1-lost-after-live"
+        },
+        "signature": "4357558070da959989ca32fb0ab7b6e88eeec815231204878072b45b5d45c3975996c4a0532256fa293ffa08f06b1623a47e515aa7468cbf0b738f42cf723d01"
+      },
+      "end_ns": 2295863542935,
+      "start_ns": 2295850923491,
+      "status": 200
+    },
+    "start_ns": 2295850920837,
+    "tx": "1-lost-after-live"
+  },
+  {
+    "end_ns": 2296314339452,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "c560edcbb5fb36778ddfc41e27fe7d11fc82fd3033ece32ffa844c6adddfcad3",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-after-live"
+        },
+        "signature": "906e89b7a6843dc55049937e728055931c74bfc95b2c649c4ae0708151ebcf30f0f19b431c1680c1b023d5f74c01f911179e35e06e06a3fd24615eb34a350c0b"
+      },
+      "end_ns": 2296314332431,
+      "start_ns": 2296306418423,
+      "status": 200
+    },
+    "start_ns": 2296306415239,
+    "tx": "1-lost-after-live"
+  },
+  {
+    "end_ns": 2296575889491,
+    "fault": "lost-after",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "a960cb8b7812023a823a441f28e3ff86bd1a2372457f766219c5a113843c3685",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": 18,
+          "tx": "1-lost-after-lease"
+        },
+        "signature": "72496b6081a7d7094607c51ed830c33d4ced337dba320067119766b71949c5376f595bf9b41ccb4c34ad51b9606ed32722b30519fb6100aba088a18c44c2350a"
+      },
+      "end_ns": 2296575881810,
+      "start_ns": 2296564179443,
+      "status": 200
+    },
+    "start_ns": 2296564177170,
+    "tx": "1-lost-after-lease"
+  },
+  {
+    "end_ns": 2296987651662,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "a960cb8b7812023a823a441f28e3ff86bd1a2372457f766219c5a113843c3685",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "revoked",
+          "state": "revoked",
+          "transition_seq": null,
+          "tx": "1-lost-after-lease"
+        },
+        "signature": "c61faedbfd831c044b0e432bae2bec667d661683c565df42f8726490cc275e2e0dfbd90faee5bffe88a32b82d565c2ed2ee164b067d6513890748cb199b71104"
+      },
+      "end_ns": 2296987639664,
+      "start_ns": 2296975387171,
+      "status": 200
+    },
+    "start_ns": 2296975384547,
+    "tx": "1-lost-after-lease"
+  },
+  {
+    "end_ns": 2297387987502,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "d18fa9f6867999189dc34d7837e82eab57dc8319f92b1d8e41608f589c61bb37",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-duplicate-live"
+        },
+        "signature": "0583d5fdd14a21a949dc6fd71a8909a5fcabd93dfd012a7d8a5dbeffd9eb7bba60450d67bf2a5c329593043d6527bf4a2f0e2b36be796dce4ba30c4a0459ff04"
+      },
+      "end_ns": 2297387979730,
+      "start_ns": 2297370870569,
+      "status": 200
+    },
+    "start_ns": 2297370867374,
+    "tx": "0-duplicate-live"
+  },
+  {
+    "end_ns": 2297669240881,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "50d66ee3ea509aa8ae328c696d387958b13c6917c4ec13854e4dc2e6b8b3d9ea",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "0-duplicate-lease"
+        },
+        "signature": "fc98c0b822cc2b718b414ce33c14d2030250c5b7cbe55487ac322d6d9d1facd3a285859123f5b2cfd9d43a69d9ed660e03080fca8deeee9d30815c0c3c575806"
+      },
+      "end_ns": 2297669234422,
+      "start_ns": 2297656607105,
+      "status": 200
+    },
+    "start_ns": 2297656604511,
+    "tx": "0-duplicate-lease"
+  },
+  {
+    "end_ns": 2297906993869,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "37d6da2542373bb9cb64827501a6681c0c19a2f406c74633171ca3a114047510",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-duplicate-live"
+        },
+        "signature": "2caf8dd350f91e761ab854f90f28321fd074b4043c8f031c4655c56fa43b88556121630dfdada069f12a0b3ea319c7ec3e6c7dde903f3247f0e00cac79cc9909"
+      },
+      "end_ns": 2297906982181,
+      "start_ns": 2297892577474,
+      "status": 200
+    },
+    "start_ns": 2297892574930,
+    "tx": "1-duplicate-live"
+  },
+  {
+    "end_ns": 2298230492243,
+    "fault": "pass",
+    "forward": {
+      "body": {
+        "body": {
+          "contract_sha256": "0341f95c2944c5e51d72456b1523cb9979c9164f6f23623fa57ec0de7ab9b54f",
+          "kind": "resource-state",
+          "operation": "/revoke",
+          "result": "already-consumed",
+          "state": "consumed",
+          "transition_seq": null,
+          "tx": "1-duplicate-lease"
+        },
+        "signature": "f3c8239dc9a70f38b8c2a1a0c7560ba375ed2583852005ec1afc0e375637eeae73e24b8736904ad3b2c294cede8f228156056456c95adcd3e8c480756915b90e"
+      },
+      "end_ns": 2298230484371,
+      "start_ns": 2298217358621,
+      "status": 200
+    },
+    "start_ns": 2298217355987,
+    "tx": "1-duplicate-lease"
+  }
+]

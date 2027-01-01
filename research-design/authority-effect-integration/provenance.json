@@ -1,0 +1,11 @@
+{
+  "base_commit": "b9e28abab47ec6d22e338818a607c99f63dccb7c",
+  "initial_base_commit": "e3d6fd09aa0a6d36f2ce5267b607f0b043fdd7c2",
+  "upstream_hydra_release": "2.3.0",
+  "hydra_tar_sha256": "9a05dca5076427d18f6a57bc58542c75989a0e37a605c85962ffc8a7cc3ba707",
+  "hydra_binary_sha256": "d34aa4c8f89ca0cf70d29a37506041c542c8351e5852e5a2dcc206134ddac127",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "memory": "10206448 kB",
+  "model": "none",
+  "freeze": "Source hash frozen before original score and final revised score, no external preregistration. Unscored bootstrap preserved. Actual Hydra tokens and secrets deliberately omitted."
+}

@@ -1,0 +1,10 @@
+/tmp/oc-auth-deps/venv/lib/python3.12/site-packages/platformdirs/api.py:443: RuntimeDirWarning: XDG_RUNTIME_DIR /home/agent/.local/run has mode 0755, not 0700, falling back to /tmp/runtime-1000
+  return Path(self.user_runtime_dir)
+Traceback (most recent call last):
+  File "/tmp/oc-integration/research-design/authority-effect-integration/run.py", line 138, in <module>
+    if __name__=='__main__':run(Path(sys.argv[1]),Path(sys.argv[2]))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/oc-integration/research-design/authority-effect-integration/run.py", line 44, in run
+    warm=issue();st,jwks=http(public+'/.well-known/jwks.json');assert st==200;wr(base/'jwks.json',jwks)
+                                                                      ^^^^^^^
+AssertionError

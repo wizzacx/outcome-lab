@@ -175,6 +175,15 @@ jobs:
           "$RUNNER_TEMP/outcome-contract/bin/python" research-design/service-evidence/audit.py research-design/service-evidence/results --schemas "$RUNNER_TEMP/ubl-25/os-UBL-2.5/xsd/maindoc"
           cmp "$RUNNER_TEMP/service-evidence/metrics.json" research-design/service-evidence/results/metrics.json
           python tools/service_evidence_update.py --check
+      - name: Integrate live OAuth and atomic resource permit with bounded lease
+        run: |
+          sha256sum -c research-design/authority-effect-integration/design.sha256
+          sha256sum -c research-design/authority-effect-integration/artifacts.sha256
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/authority-effect-integration/run.py "$RUNNER_TEMP/hydra-047/hydra" "$RUNNER_TEMP/authority-effect"
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/authority-effect-integration/audit.py "$RUNNER_TEMP/authority-effect"
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/authority-effect-integration/audit.py research-design/authority-effect-integration/results-repeat
+          cmp "$RUNNER_TEMP/authority-effect/metrics.json" research-design/authority-effect-integration/results/metrics.json
+          python tools/authority_effect_update.py --check
       - name: Verify the design and research publication loop
         run: |
           python tools/research_portal.py --check

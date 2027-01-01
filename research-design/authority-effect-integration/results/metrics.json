@@ -1,0 +1,191 @@
+{
+  "after_effective_revoke_effects": 0,
+  "arms": {
+    "lease": {
+      "actual_token_expiry_denied": 2,
+      "cases": 26,
+      "confirmed_before_consume": 2,
+      "duplicate_reconciled": 2,
+      "effects": 10,
+      "fault_reconciled": 4,
+      "initial_unresolved": 4,
+      "outage_effects": 2,
+      "outage_unresolved": 0,
+      "post_oauth_revoke_effects": 4,
+      "short_lease_expiry_denied": 2
+    },
+    "live": {
+      "actual_token_expiry_denied": 2,
+      "cases": 26,
+      "confirmed_before_consume": 2,
+      "duplicate_reconciled": 2,
+      "effects": 4,
+      "fault_reconciled": 4,
+      "initial_unresolved": 4,
+      "outage_effects": 0,
+      "outage_unresolved": 2,
+      "post_oauth_revoke_effects": 0,
+      "short_lease_expiry_denied": 2
+    }
+  },
+  "cases": 52,
+  "duplicate_effects": 0,
+  "groups": [
+    {
+      "arm": "lease",
+      "case": "direct-revocation",
+      "count": 2,
+      "outcome": "effect"
+    },
+    {
+      "arm": "live",
+      "case": "direct-revocation",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "drop-before",
+      "count": 2,
+      "outcome": "effect"
+    },
+    {
+      "arm": "live",
+      "case": "drop-before",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "duplicate",
+      "count": 2,
+      "outcome": "effect"
+    },
+    {
+      "arm": "live",
+      "case": "duplicate",
+      "count": 2,
+      "outcome": "effect"
+    },
+    {
+      "arm": "lease",
+      "case": "effective-revocation",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "live",
+      "case": "effective-revocation",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "expired-while-locked",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "live",
+      "case": "expired-while-locked",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "issuer-outage",
+      "count": 2,
+      "outcome": "effect"
+    },
+    {
+      "arm": "live",
+      "case": "issuer-outage",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "lost-after",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "live",
+      "case": "lost-after",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "missing-commitment",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "live",
+      "case": "missing-commitment",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "substituted-token",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "live",
+      "case": "substituted-token",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "token-expired-while-locked",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "live",
+      "case": "token-expired-while-locked",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "valid",
+      "count": 2,
+      "outcome": "effect"
+    },
+    {
+      "arm": "live",
+      "case": "valid",
+      "count": 2,
+      "outcome": "effect"
+    },
+    {
+      "arm": "lease",
+      "case": "wrong-audience",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "live",
+      "case": "wrong-audience",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "lease",
+      "case": "wrong-scope",
+      "count": 2,
+      "outcome": "no-effect"
+    },
+    {
+      "arm": "live",
+      "case": "wrong-scope",
+      "count": 2,
+      "outcome": "no-effect"
+    }
+  ]
+}

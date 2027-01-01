@@ -756,7 +756,7 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 **Source claim (paraphrased):** Access-token revocation has a separate authorization-server operation.
 
-**Research impact:** Distinguish installed mapping policy revocation from actual access-token revocation.
+**Research impact:** Actual issuer revoke is distinct from signed resource-effective acknowledgement; interruption and issuer outage tested. No atomicity between issuer and outbox.
 
 **Limit:** Reviewed RFC, no OAuth revocation endpoint implemented.
 
@@ -764,13 +764,13 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 
 [Primary source](https://www.rfc-editor.org/rfc/rfc7662.html) · official published specification or upstream repository · relevant official sections and implemented upstream client where identified · reviewed 2026-12-31
 
-**Location:** Active token response and security considerations
+**Location:** RFC 7662 §2 and §4: active state, caching tradeoff, token expiry limit
 
 **Source claim (paraphrased):** A resource can query token active state, expiry and revocation.
 
-**Research impact:** Next benchmark for live authority in independently administered systems.
+**Research impact:** Actual Hydra introspection composed with exact signed grant and resource-local permit. Cache deadline capped by verified JWT expiry, stale authority produces known effects before local revocation.
 
-**Limit:** Reviewed RFC, not executed here.
+**Limit:** Actual Hydra exercised with local machine client and unauthenticated development admin interface; no production conformance or independent authority.
 
 ### hydra-release-v230 · Ory Hydra v2.3.0 release
 

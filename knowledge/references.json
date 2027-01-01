@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 153,
+    "exact_url_spellings": 154,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
     "reviewed_ledger_entries": 67,
     "studies": 47,
-    "unique_references": 153,
+    "unique_references": 154,
     "versioned_experiment_records": 15
   },
   "historical_source_records": [
@@ -3885,7 +3885,8 @@
         "PostgreSQL 16 explicit row-level locking",
         "PostgreSQL explicit locking",
         "PostgreSQL locking",
-        "explicit locking"
+        "explicit locking",
+        "row locking"
       ],
       "ledger_records": [
         {
@@ -3928,6 +3929,14 @@
           "label": "explicit locking",
           "location": "line 27",
           "path": "research-design/EXP-043-v1/ci-contention/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
+          "experiment": null,
+          "label": "row locking",
+          "location": "line 44",
+          "path": "research-design/authority-effect-integration/README.md",
           "role": "candidate / design reference"
         },
         {
@@ -4367,6 +4376,7 @@
         "AWS Prescriptive Guidance — transactional outbox pattern",
         "Transactional outbox guidance",
         "Transactional outbox pattern — AWS Prescriptive Guidance",
+        "transactional outbox",
         "transactional outbox pattern"
       ],
       "ledger_records": [
@@ -4411,6 +4421,14 @@
           "location": "/sources/66",
           "path": "knowledge/ledger.json",
           "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
+          "experiment": null,
+          "label": "transactional outbox",
+          "location": "line 44",
+          "path": "research-design/authority-effect-integration/README.md",
+          "role": "candidate / design reference"
         },
         {
           "cited_url": "https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html",
@@ -5690,6 +5708,14 @@
           "experiment": "EXP-047-v1",
           "location": "line 14",
           "path": "research-design/EXP-047-v1/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
+          "context": "curl -fL https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz -o /tmp/hydra-2.3.0.tar.gz",
+          "experiment": null,
+          "location": "line 52",
+          "path": "research-design/authority-effect-integration/README.md",
           "role": "candidate / design reference"
         }
       ],
@@ -8451,13 +8477,13 @@
       ],
       "ledger_records": [
         {
-          "boundary": "Reviewed RFC, not executed here.",
+          "boundary": "Actual Hydra exercised with local machine client and unauthenticated development admin interface; no production conformance or independent authority.",
           "bytes": null,
           "claim": "A resource can query token active state, expiry and revocation.",
           "depth": "relevant official sections and implemented upstream client where identified",
           "id": "oauth-introspect",
-          "impact": "Next benchmark for live authority in independently administered systems.",
-          "locator": "Active token response and security considerations",
+          "impact": "Actual Hydra introspection composed with exact signed grant and resource-local permit. Cache deadline capped by verified JWT expiry, stale authority produces known effects before local revocation.",
+          "locator": "RFC 7662 §2 and §4: active state, caching tradeoff, token expiry limit",
           "reviewed": "2026-12-31",
           "revision": "official published specification or upstream repository",
           "sha256": null,
@@ -8575,7 +8601,7 @@
           "claim": "Access-token revocation has a separate authorization-server operation.",
           "depth": "relevant official sections and implemented upstream client where identified",
           "id": "oauth-revoke",
-          "impact": "Distinguish installed mapping policy revocation from actual access-token revocation.",
+          "impact": "Actual issuer revoke is distinct from signed resource-effective acknowledgement; interruption and issuer outage tested. No atomicity between issuer and outbox.",
           "locator": "Revocation endpoint and semantics",
           "reviewed": "2026-12-31",
           "revision": "official published specification or upstream repository",
@@ -8601,6 +8627,14 @@
           "location": "/sources/59",
           "path": "knowledge/ledger.json",
           "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
+          "experiment": null,
+          "label": "RFC 7009",
+          "location": "line 44",
+          "path": "research-design/authority-effect-integration/README.md",
+          "role": "candidate / design reference"
         },
         {
           "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
@@ -9207,6 +9241,35 @@
       "title": "RDF Dataset Canonicalization",
       "urls": [
         "https://www.w3.org/TR/rdf-canon/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-7a7c631cbaf5",
+      "key": "https://www.rfc-editor.org/rfc/rfc7662.html#section-4",
+      "kind": "standard / recommendation",
+      "labels": [
+        "RFC 7662 §4"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7662.html#section-4",
+          "experiment": null,
+          "label": "RFC 7662 §4",
+          "location": "line 44",
+          "path": "research-design/authority-effect-integration/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "RFC 7662 §4",
+      "urls": [
+        "https://www.rfc-editor.org/rfc/rfc7662.html#section-4"
       ]
     },
     {

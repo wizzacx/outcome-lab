@@ -4,15 +4,15 @@ One opt-in business button, any compatible client, independently accountable tra
 
 Never replace evidence from an earlier experiment. Fixture studies remain historical; controls tested in later studies supersede their evidentiary strength, not their archived bytes. Formal reports link immutable manifests; preliminary designs remain labeled separately.
 
-**Inventory:** 30 frozen historical reports; 15 versioned evidence bundles; 7 supplemental design directories. These counts are not a progress score.
+**Inventory:** 30 frozen historical reports; 15 versioned evidence bundles; 8 supplemental design directories. These counts are not a progress score.
 
 | Scope | Status | Evidence groups | Next acceptance test |
 |---|---|---|---|
 | Can any compatible software find a participating merchant and discover versioned offers? | bounded-local | EXP-001, EXP-002, EXP-003, EXP-004, EXP-033-v1, EXP-035-v1, EXP-036-v1, EXP-046-v1 | Real independently governed HTTPS origins; standard discovery relation, capability negotiation changes, unsupported versions and malicious endpoint metadata. |
 | Can different internal vocabularies agree on exact transaction meaning? | bounded-local | EXP-001, EXP-002, EXP-003, EXP-004, EXP-031-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1, EXP-046-v1 | Independent operators author vocabularies and approve mappings; nonlinear unit/currency conversions, changing policy and multi-domain contract compatibility. |
-| Does authority bind user, business, action, price, expiration and terms? | bounded-local | EXP-005, EXP-037-v1, EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-041-v1, live-effect-boundary, revocation-barrier | Integrate actual external live authority and exact merchant commitment with resource-local atomic permit transitions; compare distributed lease/fencing under partition and independent custody. Specify accepted, pending, effective and already consumed, no cutoff from a remote OAuth revocation alone. |
-| Can either side bypass or change signed merchant acceptance or mapping? | bounded-local | EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-040-v1, live-effect-boundary, revocation-barrier | Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version. |
-| Can conflicting, repeated and interrupted effects remain safe? | bounded-local | EXP-029, EXP-030, EXP-032-v1, EXP-038-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-040-v1, live-effect-boundary, revocation-barrier | Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load. |
+| Does authority bind user, business, action, price, expiration and terms? | bounded-local | EXP-005, EXP-037-v1, EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-041-v1, live-effect-boundary, revocation-barrier, authority-effect-integration | Independent authority and merchant/resource operators agree cutoff; test authenticated endpoints, issuer-to-outbox crash interval and actual irreversible effects. Cached lease is not immediate revoke. |
+| Can either side bypass or change signed merchant acceptance or mapping? | bounded-local | EXP-038-v1, EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-040-v1, live-effect-boundary, revocation-barrier, authority-effect-integration | Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version. |
+| Can conflicting, repeated and interrupted effects remain safe? | bounded-local | EXP-029, EXP-030, EXP-032-v1, EXP-038-v1, EXP-043-v1, EXP-044-v1, EXP-046-v1, EXP-047-v1, EXP-040-v1, live-effect-boundary, revocation-barrier, authority-effect-integration | Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load. |
 | Is the promised work actually verified rather than merely completed? | bounded-local | EXP-006, EXP-007, EXP-008, EXP-009, EXP-010, EXP-011, EXP-012, EXP-013, EXP-014, EXP-015, EXP-016, EXP-017, EXP-018, EXP-019, EXP-020, EXP-021, EXP-022, EXP-023, EXP-024, EXP-025, EXP-026, EXP-027, EXP-028, EXP-039-v1, EXP-042-v1, EXP-043-v1, EXP-041-v1, aep-fit-gap, service-evidence | Independent businesses supply actual digital and physical evidence, compare strong existing stack and forthcoming AEP service format; local token transfer is not physical pickup. |
 | Can ordinary software and different AI providers use the same transaction controls? | bounded-local | EXP-034-v1, EXP-035-v1, EXP-036-v1, EXP-037-v1, EXP-042-v1, agency-pilot | Independent non-AI implementations and different models/providers, no model-specific privilege or hidden prewritten answer key. |
 | Does this architecture reduce integration and maintenance work beyond current standards? | not-demonstrated | EXP-042-v1, EXP-043-v1, EXP-044-v1, EXP-045-v1, EXP-041-v1, aep-fit-gap, service-evidence | Measure consenting independent operators’ human integration and revision time, errors and assists. Local policy equality does not quantify adoption effort. |
@@ -47,6 +47,8 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [research-design/live-effect-boundary/audit.py](research-design/live-effect-boundary/audit.py)
 - [research-design/revocation-barrier/run.py](research-design/revocation-barrier/run.py)
 - [research-design/revocation-barrier/audit.py](research-design/revocation-barrier/audit.py)
+- [research-design/authority-effect-integration/run.py](research-design/authority-effect-integration/run.py)
+- [research-design/authority-effect-integration/audit.py](research-design/authority-effect-integration/audit.py)
 
 ### Can either side bypass or change signed merchant acceptance or mapping?
 
@@ -59,6 +61,8 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [research-design/live-effect-boundary/audit.py](research-design/live-effect-boundary/audit.py)
 - [research-design/revocation-barrier/run.py](research-design/revocation-barrier/run.py)
 - [research-design/revocation-barrier/audit.py](research-design/revocation-barrier/audit.py)
+- [research-design/authority-effect-integration/run.py](research-design/authority-effect-integration/run.py)
+- [research-design/authority-effect-integration/audit.py](research-design/authority-effect-integration/audit.py)
 
 ### Can conflicting, repeated and interrupted effects remain safe?
 
@@ -73,6 +77,8 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [research-design/live-effect-boundary/audit.py](research-design/live-effect-boundary/audit.py)
 - [research-design/revocation-barrier/run.py](research-design/revocation-barrier/run.py)
 - [research-design/revocation-barrier/audit.py](research-design/revocation-barrier/audit.py)
+- [research-design/authority-effect-integration/run.py](research-design/authority-effect-integration/run.py)
+- [research-design/authority-effect-integration/audit.py](research-design/authority-effect-integration/audit.py)
 
 ### Is the promised work actually verified rather than merely completed?
 
@@ -131,3 +137,4 @@ Never replace evidence from an earlier experiment. Fixture studies remain histor
 - [live-effect-boundary](research-design/live-effect-boundary): Two actual local Hydra/PostgreSQL runs with exact signed grant and merchant commitment; live check avoids pre-check revoked effects but not the after-check/before-write race.
 - [revocation-barrier](research-design/revocation-barrier): Actual separated authority SQLite outbox and PostgreSQL permit transaction, signed resource confirmation, interrupted HTTP and authority restart. 120 local measured cases.
 - [service-evidence](research-design/service-evidence): Actual official UBL 2.5 XSD, separate HTTP witness and upstream in-toto 3.1; 96 paired revised cases, identical manual and compiled signed policy, no independent operators.
+- [authority-effect-integration](research-design/authority-effect-integration): Actual Hydra machine authority, separate merchant/resource/authority processes, local permit and outbox, two 52-case revised runs live vs bounded cached lease; no independent operators.

@@ -3,9 +3,9 @@
   "updated": "2027-01-01",
   "verdict": {
     "label": "The gap is not established",
-    "detail": "AEP already covers portable signed lifecycle evidence. Existing UBL and in-toto with domain predicates gave identical manual and compiled outcomes in 96 paired local service cases. Independent business adoption, integration effort and physical fulfillment remain unproved."
+    "detail": "AEP and existing standards cover our tested evidence mechanisms. Actual live OAuth plus durable resource ordering works locally; a cached lease exposes the already known stale-authority trade-off. Independent business adoption, integration effort and physical fulfillment remain unproved."
   },
-  "latest_update": "update-service-evidence-2027-01-01.html",
+  "latest_update": "update-authority-effect-2027-01-01.html",
   "stages": [
     {
       "title": "Discover",
@@ -15,7 +15,7 @@
     {
       "title": "Authorize",
       "status": "bounded-local",
-      "detail": "Exact signed grants and resource-local atomic consumption/revocation ordering work locally. Remote effective acknowledgement can be unavailable during interruption; OAuth-to-resource atomics and independent authority remain open."
+      "detail": "Actual Hydra issuer, exact signed merchant acceptance and resource-local permit integration. Live and cached lease differ during issuer revocation/outage; zero post-effective-resource-revoke effects locally."
     },
     {
       "title": "Commit",
@@ -213,7 +213,7 @@
       "id": "authority",
       "title": "An AI cannot exceed its delegated authority",
       "status": "bounded-local",
-      "summary": "Live introspection alone left a race. Two actual local transactional gate runs demonstrate zero effect after effective revocation, but requests accepted before confirmation can still precede a permitted effect.",
+      "summary": "Actual Hydra, merchant and resource processes integrate exact grant and local ordering; live check 8 effects vs cached lease 20 across 52 cases each. Cached lease caused 8 effects after actual issuer revocation; both zero after effective resource revocation.",
       "evidence": [
         "EXP-037",
         "EXP-038",
@@ -221,7 +221,7 @@
         "EXP-046",
         "EXP-047"
       ],
-      "next": "Integrate actual issuer and exact contract authority; test lease/fencing and independent operator partition semantics without implying an OAuth revocation atomically changes resource state."
+      "next": "Independent issuer and resource operators agree cutoff, authenticate endpoints and recover the crash gap between issuer revocation and durable dispatch."
     },
     {
       "id": "commitment-integrity",
@@ -334,9 +334,9 @@
   "priorities": [
     {
       "rank": 1,
-      "title": "Integrate explicit authority ordering",
-      "reason": "Existing local database transactions order consumption and revocation; acknowledgement alone cannot enforce a cutoff at an independent remote issuer.",
-      "acceptance": "Bind real issuer, exact merchant commitment and the resource transaction; compare existing lease/coordination approaches and quantify failures, unavailable authority and recovery.",
+      "title": "Test independent policy and recovery",
+      "reason": "Actual local issuer and resource composition establishes the known cache trade-off; the crash gap before outbox persistence remains open.",
+      "acceptance": "Independent authority, merchant and resource agree explicit cutoff; test durable issuer-to-resource reconciliation and externally controlled resource evidence.",
       "href": "study-scope.html#authority"
     },
     {

@@ -1,0 +1,18 @@
+{
+  "hydra_sha256": "d34aa4c8f89ca0cf70d29a37506041c542c8351e5852e5a2dcc206134ddac127",
+  "keys": {
+    "authority": "0b91944b97afe7367273291ac55cf9c09041b2262001cec1a6e8e800cb41e470",
+    "merchant": "ec72642cc0f51e97c028d859927a2f6e725621234cc5408c607a0c2248dd62b6",
+    "resource": "43b42b9414f326c3b44178b6da89a521b6b18d8d200f657ce77d8037933b9f0e"
+  },
+  "packages": {
+    "PyJWT": "2.13.0",
+    "cryptography": "50.0.0",
+    "pgserver": "0.1.4",
+    "psycopg": "3.3.11",
+    "rfc8785": "0.1.4"
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "postgres": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]"
+}

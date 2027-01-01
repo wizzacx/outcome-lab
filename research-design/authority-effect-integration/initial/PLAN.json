@@ -1,0 +1,13 @@
+{
+ "question":"Can actual current OAuth authority and exact merchant commitment compose with resource-atomic permit consumption/revocation, and what availability tradeoff has a bounded lease?",
+ "arms":["live","lease"],
+ "baseline":"Actual Hydra current introspection after resource row lock plus identical lease, exact signed scope, durable resource-local revocation and outbox",
+ "comparison":"Same installed permit and durable local revoke protocol, but use validated cached authority until explicitly bounded database-enforced lease deadline instead of per-consume introspection",
+ "modes":["valid","missing-commitment","substituted-token","wrong-scope","wrong-audience","direct-revocation","effective-revocation","drop-before","lost-after","duplicate","expired-while-locked","issuer-outage"],
+ "repeats":2,
+ "normal_lease_ms":10000,
+ "short_lease_ms":800,
+ "metrics":["effects by condition and arm","confirmed resource revocations","duplicate effects","post-effective-revocation effects","effects after direct actual OAuth revocation","unresolved responses and reconciliations","observed post-lock expiry denial","latency"],
+ "scope":"Actual Ory Hydra machine client, separately executed authority/merchant/resource HTTP processes, signed exact contract and token hash, PostgreSQL durable row transition, prior SQLite outbox and real proxy interruption. Local trusted clock only, no distributed clock-safety, user delegation, real business or external settlement. Direct OAuth revoke and resource revocation are not one atomic transaction; both explicit cutoffs, do not equate cached lease with immediate global revocation. Synthetic contract. Shared administration, no real pickup.",
+ "stop":"Complete two fresh 48-case runs; preserve failures, count constructed cases, exact stable metrics and raw signed state; no external claim."
+}
