@@ -146,6 +146,15 @@ jobs:
             cmp "$RUNNER_TEMP/aep-results/$f" "research-design/aep-fit-gap/results/$f"
           done
           python tools/aep_update.py --check
+      - name: Re-run actual live authorization at durable effect boundary
+        run: |
+          "$RUNNER_TEMP/outcome-047/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: pgserver==0.1.4 'psycopg[binary]==3.3.11' rfc8785==0.1.4
+          (cd research-design/live-effect-boundary && sha256sum -c design-repeat.sha256 && sha256sum -c artifacts.sha256)
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/live-effect-boundary/run.py "$RUNNER_TEMP/hydra-047/hydra" "$RUNNER_TEMP/live-effect-results"
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/live-effect-boundary/audit.py "$RUNNER_TEMP/live-effect-results"
+          "$RUNNER_TEMP/outcome-047/bin/python" research-design/live-effect-boundary/audit.py research-design/live-effect-boundary/results-repeat
+          cmp "$RUNNER_TEMP/live-effect-results/metrics.json" research-design/live-effect-boundary/results-repeat/metrics.json
+          python tools/live_effect_update.py --check
       - name: Verify the design and research publication loop
         run: |
           python tools/research_portal.py --check

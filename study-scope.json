@@ -6,7 +6,8 @@
     "EXP-040-v1": "Actual Porcupine histories, finite TLC model, RFC 8785 cross-runtime canonicalization and Hypothesis stateful checks; preliminary.",
     "EXP-041-v1": "Actual standards fit-gap probes of RAR, ODRL, UBL and SCITT; operator trial kit, preliminary.",
     "agency-pilot": "Historical local model agency development kit, not an independent business trial.",
-    "aep-fit-gap": "Actual pinned AEP v1.0.3 published vector checks, paired cryptographic/consistency probe, and retrospective reservation-format fit audit; no full AEP conformance."
+    "aep-fit-gap": "Actual pinned AEP v1.0.3 published vector checks, paired cryptographic/consistency probe, and retrospective reservation-format fit audit; no full AEP conformance.",
+    "live-effect-boundary": "Two actual local Hydra/PostgreSQL runs with exact signed grant and merchant commitment; live check avoids pre-check revoked effects but not the after-check/before-write race."
   },
   "dimensions": [
     {
@@ -64,16 +65,19 @@
         "live-authority"
       ],
       "supplements": [
-        "EXP-041-v1"
+        "EXP-041-v1",
+        "live-effect-boundary"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
         "research-design/EXP-042-v1/run.py",
         "research-design/EXP-044-v1/run.py",
         "research-design/EXP-046-v1/run.py",
-        "research-design/EXP-047-v1/run.py"
+        "research-design/EXP-047-v1/run.py",
+        "research-design/live-effect-boundary/run.py",
+        "research-design/live-effect-boundary/audit.py"
       ],
-      "next": "Actual Hydra upstream live check and revocation work in synthetic machine-client test. Integrate into exact signed buyer/merchant/receiver authority, test revocation after commitment before effect, lock wait, authority outage, actual end-user delegation and independent issuer."
+      "next": "Specify revocation/effect order and compare established transactional lease/consumption, fencing or revocation barrier at resource; actual partitions and independently operated authorities. Live check alone leaves a demonstrated check-to-write race."
     },
     {
       "id": "commitment-integrity",
@@ -88,14 +92,17 @@
         "live-authority"
       ],
       "supplements": [
-        "EXP-040-v1"
+        "EXP-040-v1",
+        "live-effect-boundary"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
         "research-design/EXP-043-v1/run.py",
         "research-design/EXP-044-v1/run.py",
         "research-design/EXP-046-v1/run.py",
-        "research-design/EXP-047-v1/run.py"
+        "research-design/EXP-047-v1/run.py",
+        "research-design/live-effect-boundary/run.py",
+        "research-design/live-effect-boundary/audit.py"
       ],
       "next": "Signed version distribution, stale or revoked mapping approval and independent merchant key administration; transaction commitment remains bound to old accepted exact version."
     },
@@ -113,7 +120,8 @@
         "live-authority"
       ],
       "supplements": [
-        "EXP-040-v1"
+        "EXP-040-v1",
+        "live-effect-boundary"
       ],
       "tests": [
         "research-design/EXP-038-v1/run.py",
@@ -122,7 +130,9 @@
         "tools/reservation_contention_regression.py",
         "research-design/EXP-046-v1/run.py",
         "tools/cancellation_expiry_regression.py",
-        "research-design/EXP-047-v1/run.py"
+        "research-design/EXP-047-v1/run.py",
+        "research-design/live-effect-boundary/run.py",
+        "research-design/live-effect-boundary/audit.py"
       ],
       "next": "Actual network partition, durable outbox/inbox and inter-organizational lost response recovery, token revocation mid-effect, sustained production-like load."
     },

@@ -1,0 +1,16 @@
+"""Render the local live-effect evidence supplement; no new formal experiment count."""
+import argparse,json,html
+from pathlib import Path
+ROOT=Path(__file__).resolve().parents[1];D=ROOT/"research-design/live-effect-boundary"
+def render():
+ runs=[json.loads((D/p/"metrics.json").read_text()) for p in ("results","results-repeat")]
+ assert runs[0]==runs[1] and all(x["mismatches"]==0 for x in runs)
+ groups=runs[0]["groups"];rows=[]
+ for mode,g in groups.items():
+    a,b=g["offline"],g["live"];n=2*len(a["decisions"])
+    rows.append(f'<tr><th scope="row">{html.escape(mode.replace("-"," "))}</th><td>{2*a["effects"]}/{n}</td><td>{2*b["effects"]}/{n}</td></tr>')
+ return '''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revocation vs durable effect — Outcome Commons</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="landing.css"></head><body class="oc-landing"><header class="oc-header"><nav><a class="wordmark" href="index.html">Outcome Commons.</a><div class="navlinks"><a href="study-scope.html">Acceptance gates</a><a href="archive.html">Archive</a></div></nav></header><main class="wrap oc-wrap"><section class="hero"><span class="oc-kicker">JAN 1 2027 · PRELIMINARY ACTUAL PROBE</span><h1>A valid check is not an atomic outcome.</h1><p>A remote authority may revoke permission after a resource checks it but before the resource commits a durable effect. Real Hydra and PostgreSQL instances reproduced this interval.</p><div class="callout"><b>Negative result:</b> checking live authority after acquiring the resource lock is necessary for the tested cases, but cannot itself provide a strict revocation cutoff across independent systems.</div></section><section class="oc-section"><h2>Measured durable effects</h2><p>Two complete local runs; nine cases, two repeats per arm per run. The rows count persisted resource effects, not assertions of success.</p><table><thead><tr><th scope="col">Case</th><th scope="col">Offline signed authority</th><th scope="col">+ live introspection</th></tr></thead><tbody>'''+''.join(rows)+'''</tbody></table><p>The issuer-outage live responses were unresolved, not successful. No independent firm, physical pickup or production-scale guarantee is demonstrated.</p></section><section class="oc-section"><h2>The next acceptance gate</h2><p>Specify when permission becomes irrevocably consumed for an agreed effect, or test a coordinated revocation barrier using existing transaction/fencing mechanisms. Compare failure and partition semantics without assuming new foundational technology.</p><a class="btn" href="https://github.com/wizzacx/outcome-lab/tree/main/research-design/live-effect-boundary">Case supplement, methods and raw evidence</a> <a href="update-aep-2027-01-01.html">Earlier AEP comparison</a></section></main><footer>Outcome Commons · Open research, bounded evidence.</footer></body></html>\n'''
+if __name__=="__main__":
+ p=argparse.ArgumentParser();g=p.add_mutually_exclusive_group(required=True);g.add_argument("--publish",action="store_true");g.add_argument("--check",action="store_true");a=p.parse_args();f=ROOT/"site/update-live-effect-2027-01-01.html";v=render()
+ if a.publish:f.write_text(v)
+ else:assert f.read_text()==v

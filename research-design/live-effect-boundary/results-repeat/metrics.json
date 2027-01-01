@@ -1,0 +1,151 @@
+{
+  "groups": {
+    "issuer-outage": {
+      "live": {
+        "decisions": [
+          "unresolved",
+          "unresolved"
+        ],
+        "effects": 0
+      },
+      "offline": {
+        "decisions": [
+          "reserved",
+          "reserved"
+        ],
+        "effects": 2
+      }
+    },
+    "missing-commitment": {
+      "live": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      },
+      "offline": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      }
+    },
+    "revoked-after-check-before-write": {
+      "live": {
+        "decisions": [
+          "reserved",
+          "reserved"
+        ],
+        "effects": 2
+      },
+      "offline": {
+        "decisions": [
+          "reserved",
+          "reserved"
+        ],
+        "effects": 2
+      }
+    },
+    "revoked-before-entry": {
+      "live": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      },
+      "offline": {
+        "decisions": [
+          "reserved",
+          "reserved"
+        ],
+        "effects": 2
+      }
+    },
+    "revoked-while-waiting": {
+      "live": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      },
+      "offline": {
+        "decisions": [
+          "reserved",
+          "reserved"
+        ],
+        "effects": 2
+      }
+    },
+    "substituted-token": {
+      "live": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      },
+      "offline": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      }
+    },
+    "valid": {
+      "live": {
+        "decisions": [
+          "reserved",
+          "reserved"
+        ],
+        "effects": 2
+      },
+      "offline": {
+        "decisions": [
+          "reserved",
+          "reserved"
+        ],
+        "effects": 2
+      }
+    },
+    "wrong-audience": {
+      "live": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      },
+      "offline": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      }
+    },
+    "wrong-scope": {
+      "live": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      },
+      "offline": {
+        "decisions": [
+          "blocked",
+          "blocked"
+        ],
+        "effects": 0
+      }
+    }
+  },
+  "mismatches": 0,
+  "rows": 36,
+  "total_effects": 14
+}

@@ -5,7 +5,7 @@
     "label": "The gap is not established",
     "detail": "AEP already covers signed lifecycle evidence; existing standards match our strongest tested mechanisms. Its retail format does not represent onsite service fulfillment. AEP documents that limitation. Independent business adoption, lower integration effort and physical fulfillment remain unproved."
   },
-  "latest_update": "update-aep-2027-01-01.html",
+  "latest_update": "update-live-effect-2027-01-01.html",
   "stages": [
     {
       "title": "Discover",
@@ -15,7 +15,7 @@
     {
       "title": "Authorize",
       "status": "bounded-local",
-      "detail": "Signed exact scope and budget are enforced locally. Existing live OAuth revocation works in a separate machine-client probe; effect-bound integration remains open."
+      "detail": "Signed exact scope and budget enforced locally; live OAuth introspection blocks revocation before check, but a remote revocation after check can still precede durable resource write."
     },
     {
       "title": "Commit",
@@ -213,7 +213,7 @@
       "id": "authority",
       "title": "An AI cannot exceed its delegated authority",
       "status": "bounded-local",
-      "summary": "Exact scope and budget guard tested; actual OAuth introspection refuses revoked tokens and holds when issuer stops. No effect-bound live authority test yet.",
+      "summary": "Live OAuth checks block revoked grants before and during resource-lock wait, but in two reproduced runs four live-arm grants revoked after check still created durable effects.",
       "evidence": [
         "EXP-037",
         "EXP-038",
@@ -221,7 +221,7 @@
         "EXP-046",
         "EXP-047"
       ],
-      "next": "Connect actual live authority to signed user/merchant contract and durable effect. Test revocation after commitment, wait for lock, network outage and independently administered authority."
+      "next": "Require defined revocation/effect ordering; test existing transaction or fencing mechanisms, failure and partition semantics."
     },
     {
       "id": "commitment-integrity",
@@ -334,9 +334,9 @@
   "priorities": [
     {
       "rank": 1,
-      "title": "Live authority at the durable business effect",
-      "reason": "The actual upstream authority probe works; a grant can still become invalid between a check, commitment and resource write.",
-      "acceptance": "Bind actual OAuth introspection/revocation to signed exact merchant and resource writes; test revoke after commitment, lock wait, outage and uncertain reply without unauthorized effects.",
+      "title": "Order revocation and durable execution",
+      "reason": "Actual Hydra plus PostgreSQL experiment reproduced a post-introspection revocation preceding a durable booking; remote authorization and resource write are not atomic.",
+      "acceptance": "Benchmark agreed linearization point, resource-local atomic consumption or revocation barrier against existing systems; test independent authority, outage, replay and partitions.",
       "href": "study-scope.html#authority"
     },
     {

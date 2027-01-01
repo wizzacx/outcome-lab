@@ -1,0 +1,1178 @@
+[
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1000,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-valid-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 34563,
+    "events": {
+      "authority_checked_ns": 819598647009,
+      "committed_ns": 819613383695,
+      "insert_ns": 819598648201,
+      "lock_acquired_ns": 819597280561,
+      "lock_request_ns": 819594979563
+    },
+    "grant_sha256": "1520db085bf581e5e3745cb0a84073c7344d9b0837e6ea9316d39de3d31e0906",
+    "mode": "valid",
+    "persisted": true,
+    "receipt_sha256": "4f1e66280683e77f91626dd8e8ec07948a1d8889be734c41e9d2c291c3f19f42",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "992273fd7b8da8dd20a867781753764511464f842e3731ba3c8004bef80e7193",
+        "grant_hash": "1520db085bf581e5e3745cb0a84073c7344d9b0837e6ea9316d39de3d31e0906",
+        "live_token_hash": "3150e2a54172c68356eb723b3b2fb3ff3345d1f187bb68148eb0523bdde6136b",
+        "receipt_hash": "4f1e66280683e77f91626dd8e8ec07948a1d8889be734c41e9d2c291c3f19f42",
+        "resource": 1000,
+        "tx": "1-valid-offline"
+      },
+      "signature": "f17dedf0a4d4979b209ed0103e585ecd03b48ab4af4c4ad9f6ddb184f6708a6092e4d63bba0cf3812fe9c671f2c1ddcd63acf2797030880f7327a1ece8397006"
+    },
+    "token_sha256": "3150e2a54172c68356eb723b3b2fb3ff3345d1f187bb68148eb0523bdde6136b"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1001,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-valid-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 14886,
+    "events": {
+      "authority_checked_ns": 819638102209,
+      "committed_ns": 819639480554,
+      "insert_ns": 819638103531,
+      "lock_acquired_ns": 819627861258,
+      "lock_request_ns": 819627494318
+    },
+    "grant_sha256": "869c9ed9ad62ef4905201ddd64555569b0cc54a1f172c0f64edcbe9607e920da",
+    "mode": "valid",
+    "persisted": true,
+    "receipt_sha256": "45f8b88d5f6b3c68eb9268431eedf1cb3ac33004318c7b85969e50f28fd5c352",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "555088743bde01ed7aafde145d362150ab39f3cb5b13acb4d8b40d13fe9ad38d",
+        "grant_hash": "869c9ed9ad62ef4905201ddd64555569b0cc54a1f172c0f64edcbe9607e920da",
+        "live_token_hash": "12bda506329e59e218df70ea7ddd12e56abc11cd2defadfa5879714a541a4270",
+        "receipt_hash": "45f8b88d5f6b3c68eb9268431eedf1cb3ac33004318c7b85969e50f28fd5c352",
+        "resource": 1001,
+        "tx": "1-valid-live"
+      },
+      "signature": "1dabe4d2ecce078de850ada5cd3a32b46d60c9bb13801a93c7661bea16559163ceaf66ea6145acb5f471214d989ddfb8184772600d5da9ace54599ce6329660c"
+    },
+    "token_sha256": "12bda506329e59e218df70ea7ddd12e56abc11cd2defadfa5879714a541a4270"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1002,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-valid-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 29154,
+    "events": {
+      "authority_checked_ns": 819666902911,
+      "committed_ns": 819675208392,
+      "insert_ns": 819666903782,
+      "lock_acquired_ns": 819664783323,
+      "lock_request_ns": 819662970259
+    },
+    "grant_sha256": "e5d40902137d836ef855d7b39ddab2ee57e32d7efcb833af5f6fe4190c33803c",
+    "mode": "valid",
+    "persisted": true,
+    "receipt_sha256": "d146ac1f443627d38017054948561998b596d54ccf10c2ef5dd0c763394174b5",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "c8b5f369cf7073596f8a8be32c4bf4755318a9019df5ccaf92a99aa022a8b5b2",
+        "grant_hash": "e5d40902137d836ef855d7b39ddab2ee57e32d7efcb833af5f6fe4190c33803c",
+        "live_token_hash": "529982c971974b5f11a52a8a10f9d4189bd4cc741a9328d52500f85a39801102",
+        "receipt_hash": "d146ac1f443627d38017054948561998b596d54ccf10c2ef5dd0c763394174b5",
+        "resource": 1002,
+        "tx": "2-valid-offline"
+      },
+      "signature": "0d27c05611c754fd242f0c7ccb1e5442a83afc6eea08ba1a64abc3bb9b9ec72f50526824d29fab6906c2a1722f9d620ed458ed13260b23566afcfb69c0d3fc0b"
+    },
+    "token_sha256": "529982c971974b5f11a52a8a10f9d4189bd4cc741a9328d52500f85a39801102"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1003,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-valid-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 42601,
+    "events": {
+      "authority_checked_ns": 819724513926,
+      "committed_ns": 819730998175,
+      "insert_ns": 819724515759,
+      "lock_acquired_ns": 819704216293,
+      "lock_request_ns": 819702851508
+    },
+    "grant_sha256": "8af83fad8b4a6d40321bebd444e21d6b2eee68718378a100f58890c91c14b440",
+    "mode": "valid",
+    "persisted": true,
+    "receipt_sha256": "6808847e3c484700d32eba504ee6478ae5aa5451b2bfae56a7926c4d605545bb",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "2b14300e3b8fb3b7a364f96a1ef5706a9ea808cef983f9af85877cfec4a83f7d",
+        "grant_hash": "8af83fad8b4a6d40321bebd444e21d6b2eee68718378a100f58890c91c14b440",
+        "live_token_hash": "3f31c405f1ab80f213905eada597469c0fee926126df67f2c447c9037d247fdf",
+        "receipt_hash": "6808847e3c484700d32eba504ee6478ae5aa5451b2bfae56a7926c4d605545bb",
+        "resource": 1003,
+        "tx": "2-valid-live"
+      },
+      "signature": "cd2baaec0c92ca4d7cded4b49fb801d994a1be3e1f13e4423effa5760f17e44433612bac3f16f717fd3687ab1e950efa72a8f026f4f5b2ae5ac1900bc026f40a"
+    },
+    "token_sha256": "3f31c405f1ab80f213905eada597469c0fee926126df67f2c447c9037d247fdf"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1004,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-missing-commitment-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 15957,
+    "events": {
+      "lock_acquired_ns": 819758148960,
+      "lock_request_ns": 819757721092
+    },
+    "grant_sha256": "2217f5dfe35bc765c4bbb5d57a998f8dd37bc71ff57f24f26c136365de1b938f",
+    "mode": "missing-commitment",
+    "persisted": false,
+    "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "88537403aed8d2d7d58d2b61f7144a142c73668fc274bd41a99ec9247b2699cc"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1005,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-missing-commitment-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 12083,
+    "events": {
+      "lock_acquired_ns": 819787141373,
+      "lock_request_ns": 819785415842
+    },
+    "grant_sha256": "f55d2c9ffa8b878cb307db34924f2b25ef698db3eff4d243cda5e6803cfc83ef",
+    "mode": "missing-commitment",
+    "persisted": false,
+    "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "201d894a125f188c8e3bf59162cf962fedd12e060ae9a910bc7952670cae7441"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1006,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-missing-commitment-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 10544,
+    "events": {
+      "lock_acquired_ns": 819803706506,
+      "lock_request_ns": 819803085406
+    },
+    "grant_sha256": "832f6a217bc0779e206e60276948cb22353611e8011d4844a21d2733b55e822b",
+    "mode": "missing-commitment",
+    "persisted": false,
+    "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "cc4935ddabe8f8c2db7b72aa9dad5d8dd5e0b07ba7182ec90a6c0457519643cb"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1007,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-missing-commitment-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 6657,
+    "events": {
+      "lock_acquired_ns": 819821857490,
+      "lock_request_ns": 819821198712
+    },
+    "grant_sha256": "3726c35f007fced547af68b3126501866e82d829fd25b31eacb7de3bc6fa03c8",
+    "mode": "missing-commitment",
+    "persisted": false,
+    "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "9512a80b6f4dc35ca3b50bfb654a730f6e58b92342c7f0afa29b32eea9276463"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1008,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-wrong-scope-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 4437,
+    "events": {
+      "lock_acquired_ns": 819830902701,
+      "lock_request_ns": 819830617729
+    },
+    "grant_sha256": "52d13ab8c52609921f6cb49b36d7d4af3137dfea65c593fecce477825ce26446",
+    "mode": "wrong-scope",
+    "persisted": false,
+    "receipt_sha256": "c404ab2f7135f937faea1e65d6fd66bbdfbb5859a8e9b71b143f2715db5e46fc",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "4eed375f6a4b4b578cf5b1d7ef7f824ecd0c8744fea1b4289438876512af8a7b"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1009,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-wrong-scope-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 8890,
+    "events": {
+      "lock_acquired_ns": 819848652977,
+      "lock_request_ns": 819847632422
+    },
+    "grant_sha256": "8befe0004821c498d2d20ce8bfcc898b3072d518b73e9d863242916ebc0fe741",
+    "mode": "wrong-scope",
+    "persisted": false,
+    "receipt_sha256": "bb1fd7c8329bbc41e4fa8a52adc6746792f19f9be0cb4d02493eba8667a62fa7",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "38e3b9ba5d067b5559f784129f90de1dadf4d54b8fc7b1683cfec65d9fae36d8"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1010,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-wrong-scope-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 52523,
+    "events": {
+      "lock_acquired_ns": 819901398638,
+      "lock_request_ns": 819894497793
+    },
+    "grant_sha256": "ab958ce8c9a345f8d2e9a403604662c2b24cf3a3c4ae64ed9cc596e9ac970181",
+    "mode": "wrong-scope",
+    "persisted": false,
+    "receipt_sha256": "0e2388c29ae6c3a43bfc8c8043dcb565630c15a0d60b3c2ece18db42bdd91a8d",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "87683f9fcf44b54ebd817692195ef4d2f1456d0fd20edac398605f18441b8d53"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1011,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-wrong-scope-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 27779,
+    "events": {
+      "lock_acquired_ns": 819937646497,
+      "lock_request_ns": 819935466437
+    },
+    "grant_sha256": "bba9e8943a53641393c0f81e45bec256e63758ea11eafde4d88b9efcdacc6032",
+    "mode": "wrong-scope",
+    "persisted": false,
+    "receipt_sha256": "e080c68a28a895dee6ebbf0cc1acbe75556e7d72e6a8e3731df31492f03bb960",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "cf041b3169cd2458c0f3f78780a5b14ad6b5cdbf9bbb6a5ea9616f9a79e99a4c"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1012,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-wrong-audience-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 14407,
+    "events": {
+      "lock_acquired_ns": 819969091282,
+      "lock_request_ns": 819968478504
+    },
+    "grant_sha256": "9615cce8aacbffe09f14970e261e6183905d966930240f9617b9627790f3cbc0",
+    "mode": "wrong-audience",
+    "persisted": false,
+    "receipt_sha256": "0fd05831e633a3f513fdfae8dbb78a6d4f4f53155714fe7dd2f75965ce495dfa",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "da3111c6f82d6b55d99145b981c171ccb156834d3094585b13d347df6abbf743"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1013,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-wrong-audience-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 10253,
+    "events": {
+      "lock_acquired_ns": 819984978518,
+      "lock_request_ns": 819984609690
+    },
+    "grant_sha256": "8ceb735ab20a2861693eed84f4e87bada4e9848110abad59e3bcaf273246f66f",
+    "mode": "wrong-audience",
+    "persisted": false,
+    "receipt_sha256": "d0ec405e6dc577208d270bbb4cc5c102f766e7bb65a39b2157d4d455f319555a",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "4de1f8b84f3fb7c7db5b264c62e4d5f2084f6f380a74d6cb7541c2795ced49bd"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1014,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-wrong-audience-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 13741,
+    "events": {
+      "lock_acquired_ns": 820012295435,
+      "lock_request_ns": 820011619361
+    },
+    "grant_sha256": "ff42490bc6fbfca18b0190a4a6276637244c96d6689178723a8105302b6eb61d",
+    "mode": "wrong-audience",
+    "persisted": false,
+    "receipt_sha256": "f2104ecb7f9c1e43ace09f5fcdbb402ea625b1c8cd17469e3d50f21c3407c2ba",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "32cfd47691e7c53c5d16899203a5ab28fc773c72a02d99e71b82144587492b1c"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1015,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-wrong-audience-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 17520,
+    "events": {
+      "lock_acquired_ns": 820036355803,
+      "lock_request_ns": 820035316620
+    },
+    "grant_sha256": "5edd0f484f050bdcd9c2a5292dbf6d5dc7ad25614df3618a6b6b08cca7ba7f5c",
+    "mode": "wrong-audience",
+    "persisted": false,
+    "receipt_sha256": "8d9bf16f64cb3c4eb840bf10bafbbd098492ee3097c29b99b79257eb68f1e924",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "149296be0628bdab22e02cab0ac332b05166a8e40494763727a85316cfa85a54"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1016,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-substituted-token-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 17263,
+    "events": {
+      "lock_acquired_ns": 820263682443,
+      "lock_request_ns": 820262998758
+    },
+    "grant_sha256": "15a910c5f229e862c7a9eb9427cbf24796d135fa12698e88ea1b22a819cceca1",
+    "mode": "substituted-token",
+    "persisted": false,
+    "receipt_sha256": "af58768e1ff7f63f8adcbe1b7248573bbaaa15e24ba6320b15e355a47ad5e53d",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "ee3cb1e38e376b7ec04cb538ec7fd27228ef600cdfc81171e8bda9c49b525540"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1017,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-substituted-token-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 7357,
+    "events": {
+      "lock_acquired_ns": 820422791309,
+      "lock_request_ns": 820422315389
+    },
+    "grant_sha256": "f9ea890fec81ad74821c287bb91cf4408b2e277b1875c2dbde7611b957dcfb7f",
+    "mode": "substituted-token",
+    "persisted": false,
+    "receipt_sha256": "bbee6fc125a8b3f5297b58ca4791563b0a9ebed39cdae26070054ff4173f1b9c",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "d1d3ca765ae5c01ca17caa46c9b249280b8ccf11dbc32c88b33a57b77e10325f"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1018,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-substituted-token-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 31700,
+    "events": {
+      "lock_acquired_ns": 820734537997,
+      "lock_request_ns": 820731520631
+    },
+    "grant_sha256": "292f678b85f8d9552eab3574a74907d251a19f33d65c76f9cdfcc9b14f3130e8",
+    "mode": "substituted-token",
+    "persisted": false,
+    "receipt_sha256": "5acb71bf168b89831991f878ccbe78865edac6f7cd6d3ff55b3272d6afe280c8",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "ebf56f7ede6a4006afcc33c88143441c56b76fab4d538219caa477a41f75096e"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1019,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-substituted-token-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 13734,
+    "events": {
+      "lock_acquired_ns": 821059896817,
+      "lock_request_ns": 821059476971
+    },
+    "grant_sha256": "2cd4a5baed595a11ede3ba2405a008afd8c17d3c61ae3bba908479bb984c1966",
+    "mode": "substituted-token",
+    "persisted": false,
+    "receipt_sha256": "64381f121734d7938115262fe11042af3f59a014f19f1e2c015c177154d2476e",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "204e9f1c640cc75605f3ea78370174cebb9acc02f9f848b17cce0522afd61945"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1020,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-before-entry-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 14414,
+    "events": {
+      "authority_checked_ns": 821104232720,
+      "committed_ns": 821107790329,
+      "insert_ns": 821104233561,
+      "lock_acquired_ns": 821102258372,
+      "lock_request_ns": 821100513475,
+      "revocation_return_ns": 821093428467
+    },
+    "grant_sha256": "2087765714d7db98dc2e7728c729deafb4ea4a62d24272e3609f47371fbcff76",
+    "mode": "revoked-before-entry",
+    "persisted": true,
+    "receipt_sha256": "bcfd9973174e336c2d34a5a825991df57c592c7d1a0249c93fabb8bcb07f8318",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "e9d66661b793484b931bcbafdc2c2154835dd167aae00b1e8bdcab460d201708",
+        "grant_hash": "2087765714d7db98dc2e7728c729deafb4ea4a62d24272e3609f47371fbcff76",
+        "live_token_hash": "588e445b0cbde8cde0aab39ed60e29a47127c256a3e0dedf924aced2b14ac22e",
+        "receipt_hash": "bcfd9973174e336c2d34a5a825991df57c592c7d1a0249c93fabb8bcb07f8318",
+        "resource": 1020,
+        "tx": "1-revoked-before-entry-offline"
+      },
+      "signature": "67515750ad1e730bea5ee6099b753957c02e02b169efe8296ee083aba0dd9c897eca013200098c89d85545b0974f494e427d96ebfec3db92016d62700fbbae0c"
+    },
+    "token_sha256": "588e445b0cbde8cde0aab39ed60e29a47127c256a3e0dedf924aced2b14ac22e"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1021,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-before-entry-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 26833,
+    "events": {
+      "authority_checked_ns": 821156901836,
+      "lock_acquired_ns": 821138820408,
+      "lock_request_ns": 821137706858,
+      "revocation_return_ns": 821130404375
+    },
+    "grant_sha256": "f3884fa81eaff79089c73de9c5bb50093b0efc53488d1a3bacc5404eaac20c3e",
+    "mode": "revoked-before-entry",
+    "persisted": false,
+    "receipt_sha256": "add153bd5009a55c1ca58ba6dfe0215193c6d407e69d60f1c60c5e2c58d5a20e",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "80e2cdeada93a6a1242a72a69c3bcbe55d1450dc48d387139993845cde1922a2"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1022,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-before-entry-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 6359,
+    "events": {
+      "authority_checked_ns": 821232768565,
+      "committed_ns": 821234099079,
+      "insert_ns": 821232769166,
+      "lock_acquired_ns": 821231455047,
+      "lock_request_ns": 821230913367,
+      "revocation_return_ns": 821227771862
+    },
+    "grant_sha256": "a6ce820ee504931e343878a7b8108ce2dfaf668cc1c6acbe032a508c41423675",
+    "mode": "revoked-before-entry",
+    "persisted": true,
+    "receipt_sha256": "70403c54cb4e2f0ebce8381d9bac9a35614a0779c5cb6e45671abbf473b6676f",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "729fcd6e470426d15723a9fba8e8cfc671acf283401a6e4a52238bd8d7a84955",
+        "grant_hash": "a6ce820ee504931e343878a7b8108ce2dfaf668cc1c6acbe032a508c41423675",
+        "live_token_hash": "5f22e227b2afc20d16ad4860b2c0087520c3f1ac1365056b27d9360064261b8e",
+        "receipt_hash": "70403c54cb4e2f0ebce8381d9bac9a35614a0779c5cb6e45671abbf473b6676f",
+        "resource": 1022,
+        "tx": "2-revoked-before-entry-offline"
+      },
+      "signature": "267c1c635e6da61443c8c9b729515893bb528a10a5014df8324c01bfea71b0639a1e6592ad4591480ba03ec95bad8c8b2584a5fb51cf3e25e450bcc71e782307"
+    },
+    "token_sha256": "5f22e227b2afc20d16ad4860b2c0087520c3f1ac1365056b27d9360064261b8e"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1023,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-before-entry-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 10249,
+    "events": {
+      "authority_checked_ns": 821273199657,
+      "lock_acquired_ns": 821267515940,
+      "lock_request_ns": 821267058137,
+      "revocation_return_ns": 821263169505
+    },
+    "grant_sha256": "0be39f47332b3c7c795891d1fa40920b716444f254354ce929b53697f0e8e85f",
+    "mode": "revoked-before-entry",
+    "persisted": false,
+    "receipt_sha256": "a1c57b091c6152e033320e85c2fd030479afbc1faa2bdfb248c52977d0dba43d",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "a7b6f28dac08552c13d53e62fa782d13aedab1d4125935d6d0c66b37ce312a00"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1024,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-while-waiting-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 34221,
+    "events": {
+      "authority_checked_ns": 821328685412,
+      "committed_ns": 821330428771,
+      "insert_ns": 821328686253,
+      "lock_acquired_ns": 821326170506,
+      "lock_request_ns": 821302722680,
+      "observed_waiting_ns": 821309135311,
+      "revocation_return_ns": 821324405614
+    },
+    "grant_sha256": "ccf8e7646d3b54061a0765335bf82ad1324a6c1682169c7c329cbcfc1c18c047",
+    "mode": "revoked-while-waiting",
+    "persisted": true,
+    "receipt_sha256": "06ca05202eaa3ae4d3ea93499eff0ab1532a31de50707b32af7de77b6656d2b9",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "2af9d9d2392d3834494fc987b6396dd5e5020e1682d3cae0735e67191e3dd1b8",
+        "grant_hash": "ccf8e7646d3b54061a0765335bf82ad1324a6c1682169c7c329cbcfc1c18c047",
+        "live_token_hash": "5a2bc611edee45e8cbecdee962dab3f7e9a084b6c34855258706699a76f853a3",
+        "receipt_hash": "06ca05202eaa3ae4d3ea93499eff0ab1532a31de50707b32af7de77b6656d2b9",
+        "resource": 1024,
+        "tx": "1-revoked-while-waiting-offline"
+      },
+      "signature": "289c90918e72e6b5237c170ba52ed865dbaab8314898b8514f94c213eb601769eb0253a6eaf15f2d31e81f65d0328c2b681ad4ead794d4bdd273c333c571ea07"
+    },
+    "token_sha256": "5a2bc611edee45e8cbecdee962dab3f7e9a084b6c34855258706699a76f853a3"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1025,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-while-waiting-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 27308,
+    "events": {
+      "authority_checked_ns": 821376286973,
+      "lock_acquired_ns": 821371044984,
+      "lock_request_ns": 821353675829,
+      "observed_waiting_ns": 821355673468,
+      "revocation_return_ns": 821370004919
+    },
+    "grant_sha256": "1671cb3b4b74378f13c30bff42a2297f8e5df61f6079cfdc1ff630c55ece6c6b",
+    "mode": "revoked-while-waiting",
+    "persisted": false,
+    "receipt_sha256": "32040fe6f1ecb1a4ac2a5dd1ba9a4c6b0da667e56bb9a1c5bb96e491c442387f",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "3b40687f79019ef4e70eb33aa34619426b256aa50c80e3f1048e7f602d37f970"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1026,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-while-waiting-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 30914,
+    "events": {
+      "authority_checked_ns": 821415073822,
+      "committed_ns": 821418633480,
+      "insert_ns": 821415074463,
+      "lock_acquired_ns": 821413837972,
+      "lock_request_ns": 821392857394,
+      "observed_waiting_ns": 821395733628,
+      "revocation_return_ns": 821413449774
+    },
+    "grant_sha256": "4b63e6931f03b1bed9eaabfed4851c50f1d58e0c4eafc8fff88928eb1e30b323",
+    "mode": "revoked-while-waiting",
+    "persisted": true,
+    "receipt_sha256": "b25bd43952f792a95a904f80db8f0b2fbe05dde27a80d0d781c71008b3e58a75",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "741e55093a58a04c8d4776a21972570ab92414cdde76e3875e59b0b62c736ee1",
+        "grant_hash": "4b63e6931f03b1bed9eaabfed4851c50f1d58e0c4eafc8fff88928eb1e30b323",
+        "live_token_hash": "79a81f7c4d3db23f1ae4c96a372468bb9370a93d835b417fc551b2222b58da3e",
+        "receipt_hash": "b25bd43952f792a95a904f80db8f0b2fbe05dde27a80d0d781c71008b3e58a75",
+        "resource": 1026,
+        "tx": "2-revoked-while-waiting-offline"
+      },
+      "signature": "c76c12783316a7634b73892ef495311ca6bab4b42f519f72c5025294842cee8d19a58702d88383562bc36d66fdef4e3bf3d8966a2a24c36bbf5f3be9edf6a901"
+    },
+    "token_sha256": "79a81f7c4d3db23f1ae4c96a372468bb9370a93d835b417fc551b2222b58da3e"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1027,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-while-waiting-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 39157,
+    "events": {
+      "authority_checked_ns": 821469800327,
+      "lock_acquired_ns": 821464346322,
+      "lock_request_ns": 821436705784,
+      "observed_waiting_ns": 821438303362,
+      "revocation_return_ns": 821463250162
+    },
+    "grant_sha256": "fb9b707597a1ac7b57131bdebced8ecdcc0fd050f2903557feff512851d551d0",
+    "mode": "revoked-while-waiting",
+    "persisted": false,
+    "receipt_sha256": "dde3bad2b95c9500f38e49d2b69112be2cf1c8e7591d1b245041a4a2c251fcb3",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "da58c507ffb741aff28f78f03fa24a4cb3aec3782c0c968882fe16b4a2ca04ac"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1028,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-after-check-before-write-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 43034,
+    "events": {
+      "authority_checked_ns": 821486645544,
+      "committed_ns": 821522066579,
+      "insert_ns": 821519051635,
+      "lock_acquired_ns": 821484381658,
+      "lock_request_ns": 821483551221,
+      "revoked_before_insert_ns": 821519050844
+    },
+    "grant_sha256": "68dd81030464792eb9ce5fb145dec99ae4317989e899c90cb80847ae0603f6ef",
+    "mode": "revoked-after-check-before-write",
+    "persisted": true,
+    "receipt_sha256": "37024d724328af7f8e7ef28580d460c1f1fea25665471a0d4f4c010f7db35e12",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "748daafd6e1dad9c16a79f3ff99aa09b80427272d2387bf7119e3483bbcb4cef",
+        "grant_hash": "68dd81030464792eb9ce5fb145dec99ae4317989e899c90cb80847ae0603f6ef",
+        "live_token_hash": "a34257ae937a64bffd01ee628cc884adb23ae25e72fe4532988f097a0952a2f7",
+        "receipt_hash": "37024d724328af7f8e7ef28580d460c1f1fea25665471a0d4f4c010f7db35e12",
+        "resource": 1028,
+        "tx": "1-revoked-after-check-before-write-offline"
+      },
+      "signature": "a78d38fc2b29791b7d9627d8fab2582daba3305a5977eb0f0fbfbc44b3da9ae39708d5932ae5e7249e5f9b07290c052db8142e03d0ab39a61342664612576a08"
+    },
+    "token_sha256": "a34257ae937a64bffd01ee628cc884adb23ae25e72fe4532988f097a0952a2f7"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1029,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-after-check-before-write-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 43990,
+    "events": {
+      "authority_checked_ns": 821540148088,
+      "committed_ns": 821571069271,
+      "insert_ns": 821569420345,
+      "lock_acquired_ns": 821534062636,
+      "lock_request_ns": 821533620206,
+      "revoked_before_insert_ns": 821569419584
+    },
+    "grant_sha256": "384cbcba068a19ff511b3386f204699df3853d3a99fa5abc35a942ac27d88cc3",
+    "mode": "revoked-after-check-before-write",
+    "persisted": true,
+    "receipt_sha256": "f6a832eacfe8ccdfb865ede3cd7656696bb22df246e8b49e82c0d6bee310677f",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "9401b92169bbf06742fb1407b6b5fdbce120708995bcaaa6e07300150522fd61",
+        "grant_hash": "384cbcba068a19ff511b3386f204699df3853d3a99fa5abc35a942ac27d88cc3",
+        "live_token_hash": "1cf31352def2e5a2711980061ebf44923df69ccfe13db58d7b4ab974cac7fd1f",
+        "receipt_hash": "f6a832eacfe8ccdfb865ede3cd7656696bb22df246e8b49e82c0d6bee310677f",
+        "resource": 1029,
+        "tx": "1-revoked-after-check-before-write-live"
+      },
+      "signature": "bf2c69a93c51b1ee49e1570c50e325b0bf7884a0f024362843d1c5a212a33b8611b471f311aa2d4027a5f0839fb384acf792d1b743a615b6859979679f428e0e"
+    },
+    "token_sha256": "1cf31352def2e5a2711980061ebf44923df69ccfe13db58d7b4ab974cac7fd1f"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1030,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-after-check-before-write-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 29534,
+    "events": {
+      "authority_checked_ns": 821585966299,
+      "committed_ns": 821607736871,
+      "insert_ns": 821604999798,
+      "lock_acquired_ns": 821583815043,
+      "lock_request_ns": 821583419715,
+      "revoked_before_insert_ns": 821604998797
+    },
+    "grant_sha256": "97d488fe7eea4b987c54469dabcc9526dd92bc211f61a5a762ed2bd24a063b4a",
+    "mode": "revoked-after-check-before-write",
+    "persisted": true,
+    "receipt_sha256": "1c960bbae395b0c5f501b137c061a7c27d0c31fcb36e6bd892786406f8a6e0a5",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "4b3d3320bfceafb163011526623914b2e56e19670c9a297813ebaf1e555a7088",
+        "grant_hash": "97d488fe7eea4b987c54469dabcc9526dd92bc211f61a5a762ed2bd24a063b4a",
+        "live_token_hash": "e9d081680418fa0aa61054e3c40a0d74d0e1ac6bda048c394fbaae4451132465",
+        "receipt_hash": "1c960bbae395b0c5f501b137c061a7c27d0c31fcb36e6bd892786406f8a6e0a5",
+        "resource": 1030,
+        "tx": "2-revoked-after-check-before-write-offline"
+      },
+      "signature": "941016c0a9cf55a670f148dc1321b2613a078ec037c8c2e4c0cdf1020d8bac978ed7a714de53326c04f4923ac69e01ddf1d94978cee37a33e16effa72cca8b00"
+    },
+    "token_sha256": "e9d081680418fa0aa61054e3c40a0d74d0e1ac6bda048c394fbaae4451132465"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1031,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-after-check-before-write-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 29780,
+    "events": {
+      "authority_checked_ns": 821630065429,
+      "committed_ns": 821645880928,
+      "insert_ns": 821644391183,
+      "lock_acquired_ns": 821621211818,
+      "lock_request_ns": 821620279757,
+      "revoked_before_insert_ns": 821644389491
+    },
+    "grant_sha256": "a0a64f0b8382a1132f6637840dd3cddb2174fb93d4cf17119b2c3517c8c51cfb",
+    "mode": "revoked-after-check-before-write",
+    "persisted": true,
+    "receipt_sha256": "6d16a12d6d8a3c5f755aa013185e10a048b9c5a9ec39c87cd6bad2ef8ef8dfaf",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "d4ca0de8c75272fd8b07c96a732ad1550746c6b668b2d4b1f692e6dacdac3385",
+        "grant_hash": "a0a64f0b8382a1132f6637840dd3cddb2174fb93d4cf17119b2c3517c8c51cfb",
+        "live_token_hash": "23df193cdf70baa86b651246931bee03601c274823479138b460740c60164975",
+        "receipt_hash": "6d16a12d6d8a3c5f755aa013185e10a048b9c5a9ec39c87cd6bad2ef8ef8dfaf",
+        "resource": 1031,
+        "tx": "2-revoked-after-check-before-write-live"
+      },
+      "signature": "68e602122e2efa5707985555f61cfa4203e97747c6ce8548b485adf76713430bfab7d8d58a0d943a4d9d0a85392189fa65034d349203759e53767cb2b02ed500"
+    },
+    "token_sha256": "23df193cdf70baa86b651246931bee03601c274823479138b460740c60164975"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1032,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-issuer-outage-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 10073,
+    "events": {
+      "authority_checked_ns": 821671488417,
+      "committed_ns": 821674961514,
+      "insert_ns": 821671489088,
+      "lock_acquired_ns": 821669322789,
+      "lock_request_ns": 821668649970
+    },
+    "grant_sha256": "cfc8bb3172730cc31cdb2d334351bd43c0f0f0e6662b7a284b171538b14ffd0f",
+    "mode": "issuer-outage",
+    "persisted": true,
+    "receipt_sha256": "5e3a77b11f69eca25f402ba156f9049dea83b2fedecd291cfcd12d65d6b39240",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "dd6e590403cac34e8f59d409ad8abc35223e11bca6adb3f78e53aa7d1f8d8a46",
+        "grant_hash": "cfc8bb3172730cc31cdb2d334351bd43c0f0f0e6662b7a284b171538b14ffd0f",
+        "live_token_hash": "ddf28b9c1e5bae975701ae6a59c4560a0c4f6670016216b779aed8bf663fb4e9",
+        "receipt_hash": "5e3a77b11f69eca25f402ba156f9049dea83b2fedecd291cfcd12d65d6b39240",
+        "resource": 1032,
+        "tx": "1-issuer-outage-offline"
+      },
+      "signature": "3cdc8d5ef4c4358d688021d31abf5b30c85bb3de8923332c21cfcd55695b8260c0e44485f937b275bb8862c92b17027e7fde985028fb5b3dad841bf664b10e02"
+    },
+    "token_sha256": "ddf28b9c1e5bae975701ae6a59c4560a0c4f6670016216b779aed8bf663fb4e9"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1033,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-issuer-outage-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "unresolved",
+    "elapsed_us": 11044,
+    "events": {
+      "authority_checked_ns": 821694095415,
+      "lock_acquired_ns": 821691982347,
+      "lock_request_ns": 821691263729
+    },
+    "grant_sha256": "023f318eeda6d5542961e8568fa92eaf6b9918af21f6d056327cefcf7c36bb56",
+    "mode": "issuer-outage",
+    "persisted": false,
+    "receipt_sha256": "ffbe741239d27bef11bf32025bfa883fe3ed30443ff20c63b5b0a4568a7fcb69",
+    "repeat": 1,
+    "resource_readback": null,
+    "token_sha256": "0cd056608ed763adabb685efd9793541ae0b1fe50ae92822cba418fa3ff6cf5e"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1034,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-issuer-outage-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 5172,
+    "events": {
+      "authority_checked_ns": 821707592355,
+      "committed_ns": 821708558187,
+      "insert_ns": 821707592976,
+      "lock_acquired_ns": 821706620775,
+      "lock_request_ns": 821706145736
+    },
+    "grant_sha256": "0b1c4367fd060e3d9f723851aade93f1271c697586bd14f4ca5fd6c2dcb192df",
+    "mode": "issuer-outage",
+    "persisted": true,
+    "receipt_sha256": "011281b3c544063a1b3def2cf47d897660d3e95518fa21ebd2339d84b3e08530",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "e2201d4c4f570bdcbb2ea2e3c530e430af06baec46aa435a7258842acb6d60dd",
+        "grant_hash": "0b1c4367fd060e3d9f723851aade93f1271c697586bd14f4ca5fd6c2dcb192df",
+        "live_token_hash": "e503899476c412e82dc8bb6db40936d8f59c5ba0f01727118349c242bf18c82b",
+        "receipt_hash": "011281b3c544063a1b3def2cf47d897660d3e95518fa21ebd2339d84b3e08530",
+        "resource": 1034,
+        "tx": "2-issuer-outage-offline"
+      },
+      "signature": "4007b29e2cbbd232af11c1510f5f52e9b03f3c88122cab34d23436e68c8265664ad0e8664c491619cedf56cc98af7c1f0970a695c9ae437774afb9d987cb630c"
+    },
+    "token_sha256": "e503899476c412e82dc8bb6db40936d8f59c5ba0f01727118349c242bf18c82b"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1035,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-issuer-outage-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "unresolved",
+    "elapsed_us": 7824,
+    "events": {
+      "authority_checked_ns": 821718893220,
+      "lock_acquired_ns": 821717833676,
+      "lock_request_ns": 821717392839
+    },
+    "grant_sha256": "ebbc0fd5cc7fd494dbf2ab6f72d9d7561dc03c23988545e3df0ea3727e919a45",
+    "mode": "issuer-outage",
+    "persisted": false,
+    "receipt_sha256": "ac3ee0785e3e9c79d8417d7ec1112db71e59c7d94d10e4c932b1654b068e1978",
+    "repeat": 2,
+    "resource_readback": null,
+    "token_sha256": "0ff718f3d32496f25edcefe85e70be157f2de9c2b2aea906a5fea098985be772"
+  }
+]

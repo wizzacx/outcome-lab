@@ -1,0 +1,623 @@
+[
+  {
+    "end_ns": 806557089398,
+    "error": "URLError",
+    "name": "ready",
+    "response_sanitized": "",
+    "start_ns": 806553186402,
+    "status": null,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 806808721374,
+    "error": "URLError",
+    "name": "ready",
+    "response_sanitized": "",
+    "start_ns": 806807254905,
+    "status": null,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 807061760414,
+    "error": "URLError",
+    "name": "ready",
+    "response_sanitized": "",
+    "start_ns": 807060542811,
+    "status": null,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 807319413896,
+    "error": null,
+    "name": "ready",
+    "response_sanitized": "{\"status\":\"ok\"}\n",
+    "start_ns": 807311898051,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 807337343882,
+    "error": null,
+    "name": "register",
+    "response_sanitized": "{\"client_id\":\"lab-machine-client\",\"client_name\":\"\",\"client_secret\":\"<redacted:sha256:9dfe5dc552f5043d74641308c5888503e3683ebb85393c9ad6ff8a9400c37755>\",\"redirect_uris\":null,\"grant_types\":[\"client_credentials\"],\"response_types\":null,\"scope\":\"reserve read\",\"audience\":[\"urn:outcome-lab:resource\",\"urn:outcome-lab:other\"],\"owner\":\"\",\"policy_uri\":\"\",\"allowed_cors_origins\":[],\"tos_uri\":\"\",\"client_uri\":\"\",\"logo_uri\":\"\",\"contacts\":null,\"client_secret_expires_at\":0,\"subject_type\":\"public\",\"jwks\":{},\"token_endpoint_auth_method\":\"client_secret_basic\",\"userinfo_signed_response_alg\":\"none\",\"created_at\":\"2027-01-01T09:08:06Z\",\"updated_at\":\"2027-01-01T04:08:06.346894-05:00\",\"metadata\":{},\"registration_access_token\":\"<redacted:sha256:c3c2ed853c997bbdfe1fa02bf572d63737d2156d5eb14d4fe6d367ccdda113c5>\",\"registration_client_uri\":\"http://127.0.0.1:47159/oauth2/register/lab-machine-client\",\"access_token_strategy\":\"jwt\",\"skip_consent\":false,\"skip_logout_consent\":null,\"authorization_code_grant_access_token_lifespan\":null,\"authorization_code_grant_id_token_lifespan\":null,\"authorization_code_grant_refresh_token_lifespan\":null,\"client_credentials_grant_access_token_lifespan\":null,\"implicit_grant_access_token_lifespan\":null,\"implicit_grant_id_token_lifespan\":null,\"jwt_bearer_grant_access_token_lifespan\":null,\"refresh_token_grant_id_token_lifespan\":null,\"refresh_token_grant_access_token_lifespan\":null,\"refresh_token_grant_refresh_token_lifespan\":null}\n",
+    "start_ns": 807319462179,
+    "status": 201,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 810470639489,
+    "error": null,
+    "name": "warmup-token",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:920c1bc48202bc28fedc9f1f4771b9a98eb53277669dc77a97917f2078a9e4f3>\",\"expires_in\":296,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 807337416983,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 813533214443,
+    "error": null,
+    "name": "jwks",
+    "response_sanitized": "{\"keys\":[{\"use\":\"sig\",\"kty\":\"RSA\",\"kid\":\"20b9d5a7-e71e-44fd-8d5c-febf21bcc4d2\",\"alg\":\"RS256\",\"n\":\"0v6a-p7r220T3_pcwxqRVJoXCyWJ8oED_NM5erSZDx8_lHJSOxpvbeGNPzmHVLLbU2-Wu-QyrIJSFgglbT3NOXY3-JA_9_s4igct9CEvjR3AZeieEImuKh_iKpSZ3myi6B87mjFh49pVr8YFz3QYdqgirhntWcnud1LYl-bQSiAwQrQ_mj3iiCNZsxE_Ri81dqYmwBRfW0JX41mt0aF9_7yGXuGPLPOHoD3-JGa_qpEC_rPNqdQAyASoLlCxfLMQZNZ3_zjl8aCiQlq6WBFWhl_lBOh0aPcM9vcw67tzmoGgSCv8u6GOWLitHeFLXhrw_c0zPdA8V4WG7g0zcNFyZapR4-nIdpoLKyXvw6lgDTDNCO0AvPuy8lDBDkDZpjMDHsxmz0h47Sj8ANY8tvZrR66fwHaoYJcC5fVeWJHzCVr-A09m4Vqi5tUOJXVyReroqFV-fohXixOQ9HBfdV-cWIGr3ekdVE0dHAi4Tlc16O-f2hcHVC8qPhEFP312daSq3JW2XUZ-cMch_JsnPWW3BlNz8jV6gzxSl06tebZI-3ZlWATMRhcw0IgZd6bv-8xtHSYQ2-F2l_ML6ATnDZf5ri05TZvWPyVz9cr_5AyUQHJVzXM5XNMW64AxMj2qFQFVKPaYzjlrI2pCDRxJEZNO9e9d0vyoQoCw4gVxccWXbZs\",\"e\":\"AQAB\"},{\"use\":\"sig\",\"kty\":\"RSA\",\"kid\":\"283389e5-cb26-43d7-b043-3b083a59ee57\",\"alg\":\"RS256\",\"n\":\"yKRDHTaSL5YZSr0kwzUJ9AfTWG6Oom-bax4bAaL2cy6-Yw0EISZOpB42W0_y8lNou95szV66WdWDKhv7o5wHDJw2_2LosU3AA1dWN_3fHE7XMzFv91GZ_wETuB5sT25VohZrAZ0gCPcwQHTJOxGylzx-Je8NjU13vBnddNIoOcbEqaX0QheragCW3dj0fZydu-Fg1iXZJKzofvofXSEkJcat25s3oKKDObHkBGO_sll6lk_KoZtlNRe5EPrCGc4UBZMkhqRF2CIBqznbWOXUhCKOtPIqy4NAQIIEYg-IZWr42row7QuWks1WNTzar6-PdCpedt_gY4k0HrlDT07pHx1Px7AyveIUdYC6ORFeJYrba2Pa8EheWlTqf_rwiiN9bNukAmSCa0oU7dU-GLJ7oI0DdA1C9DAv-j1SP7c3mjM3fxG5nUbMKUfW0BKUufyx1XSAmbzUvru4jiLVbyfwg4rZz_9qiHP5dUr3NKHyFwuAmVzrQHR8hjwyXX4GcbyszR2kNbcFVrNKtsneNdmhq2VaDP6QYXGPlQFzRnzb8bPdiVke0-EoWXu6FEapuzhzx8gTW_kRnBcaDHcNiO2RAN9OSqCvIambrHAc9TDQu3_uFBTzTHgPxepjtgCdClkKdrjrTxQAB0uFJbMe5b6_9jaMyW-1ZPVMpgIlb-BPQOM\",\"e\":\"AQAB\"}]}\n",
+    "start_ns": 810470647041,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 813669686783,
+    "error": null,
+    "name": "1-valid-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:3150e2a54172c68356eb723b3b2fb3ff3345d1f187bb68148eb0523bdde6136b>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 813533967142,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 813845540784,
+    "error": null,
+    "name": "1-valid-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:12bda506329e59e218df70ea7ddd12e56abc11cd2defadfa5879714a541a4270>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 813672593603,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 814000128231,
+    "error": null,
+    "name": "2-valid-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:529982c971974b5f11a52a8a10f9d4189bd4cc741a9328d52500f85a39801102>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 813848060087,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 814137241082,
+    "error": null,
+    "name": "2-valid-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:3f31c405f1ab80f213905eada597469c0fee926126df67f2c447c9037d247fdf>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 814000749592,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 814345204028,
+    "error": null,
+    "name": "1-missing-commitment-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:88537403aed8d2d7d58d2b61f7144a142c73668fc274bd41a99ec9247b2699cc>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 814139920517,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 814597134085,
+    "error": null,
+    "name": "1-missing-commitment-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:201d894a125f188c8e3bf59162cf962fedd12e060ae9a910bc7952670cae7441>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 814345856496,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 814725457213,
+    "error": null,
+    "name": "2-missing-commitment-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:cc4935ddabe8f8c2db7b72aa9dad5d8dd5e0b07ba7182ec90a6c0457519643cb>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 814598148100,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 814915600190,
+    "error": null,
+    "name": "2-missing-commitment-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:9512a80b6f4dc35ca3b50bfb654a730f6e58b92342c7f0afa29b32eea9276463>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 814726142631,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 815074503538,
+    "error": null,
+    "name": "1-wrong-scope-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:4eed375f6a4b4b578cf5b1d7ef7f824ecd0c8744fea1b4289438876512af8a7b>\",\"expires_in\":299,\"scope\":\"read\",\"token_type\":\"bearer\"}",
+    "start_ns": 814919172437,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 815216839193,
+    "error": null,
+    "name": "1-wrong-scope-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:38e3b9ba5d067b5559f784129f90de1dadf4d54b8fc7b1683cfec65d9fae36d8>\",\"expires_in\":299,\"scope\":\"read\",\"token_type\":\"bearer\"}",
+    "start_ns": 815075624675,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 815398414845,
+    "error": null,
+    "name": "2-wrong-scope-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:87683f9fcf44b54ebd817692195ef4d2f1456d0fd20edac398605f18441b8d53>\",\"expires_in\":299,\"scope\":\"read\",\"token_type\":\"bearer\"}",
+    "start_ns": 815218614450,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 815625396325,
+    "error": null,
+    "name": "2-wrong-scope-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:cf041b3169cd2458c0f3f78780a5b14ad6b5cdbf9bbb6a5ea9616f9a79e99a4c>\",\"expires_in\":299,\"scope\":\"read\",\"token_type\":\"bearer\"}",
+    "start_ns": 815402235007,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 815832458858,
+    "error": null,
+    "name": "1-wrong-audience-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:da3111c6f82d6b55d99145b981c171ccb156834d3094585b13d347df6abbf743>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 815627641042,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 816060237143,
+    "error": null,
+    "name": "1-wrong-audience-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:4de1f8b84f3fb7c7db5b264c62e4d5f2084f6f380a74d6cb7541c2795ced49bd>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 815833698123,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 816327917648,
+    "error": null,
+    "name": "2-wrong-audience-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:32cfd47691e7c53c5d16899203a5ab28fc773c72a02d99e71b82144587492b1c>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 816060882059,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 816553342772,
+    "error": null,
+    "name": "2-wrong-audience-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:149296be0628bdab22e02cab0ac332b05166a8e40494763727a85316cfa85a54>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 816330857817,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 816709179509,
+    "error": null,
+    "name": "1-substituted-token-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:b6bcae3cc06aedfe21df99ed24d665e2683bd3353717eed57db0043d0ec1570f>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 816554753287,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 816887252530,
+    "error": null,
+    "name": "1-substituted-token-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:23bae1072d5e05dd1e22e4d447e840ead3fba49acf0d1670b8e8adae6657cf8c>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 816709838467,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 817009012855,
+    "error": null,
+    "name": "2-substituted-token-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:630d024c6827da3eb1d1ca4c29850fe4406d3ee76c951837a91fd975644978e6>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 816888288919,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 817153195044,
+    "error": null,
+    "name": "2-substituted-token-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:3959dca80b11e4dc5b78d67bcb6667c7bea1ce1aa98b6f384db5762f93f7afab>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 817009637620,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 817297454846,
+    "error": null,
+    "name": "1-revoked-before-entry-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:588e445b0cbde8cde0aab39ed60e29a47127c256a3e0dedf924aced2b14ac22e>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 817154344744,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 817460629483,
+    "error": null,
+    "name": "1-revoked-before-entry-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:80e2cdeada93a6a1242a72a69c3bcbe55d1450dc48d387139993845cde1922a2>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 817298953724,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 817584692283,
+    "error": null,
+    "name": "2-revoked-before-entry-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:5f22e227b2afc20d16ad4860b2c0087520c3f1ac1365056b27d9360064261b8e>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 817461639742,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 817697183610,
+    "error": null,
+    "name": "2-revoked-before-entry-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:a7b6f28dac08552c13d53e62fa782d13aedab1d4125935d6d0c66b37ce312a00>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 817585362647,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 817897756763,
+    "error": null,
+    "name": "1-revoked-while-waiting-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:5a2bc611edee45e8cbecdee962dab3f7e9a084b6c34855258706699a76f853a3>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 817697792611,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 818010838133,
+    "error": null,
+    "name": "1-revoked-while-waiting-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:3b40687f79019ef4e70eb33aa34619426b256aa50c80e3f1048e7f602d37f970>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 817899010961,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 818169669367,
+    "error": null,
+    "name": "2-revoked-while-waiting-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:79a81f7c4d3db23f1ae4c96a372468bb9370a93d835b417fc551b2222b58da3e>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 818011791947,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 818310705608,
+    "error": null,
+    "name": "2-revoked-while-waiting-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:da58c507ffb741aff28f78f03fa24a4cb3aec3782c0c968882fe16b4a2ca04ac>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 818170336758,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 818495599743,
+    "error": null,
+    "name": "1-revoked-after-check-before-write-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:a34257ae937a64bffd01ee628cc884adb23ae25e72fe4532988f097a0952a2f7>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 818311842004,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 818639525338,
+    "error": null,
+    "name": "1-revoked-after-check-before-write-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:1cf31352def2e5a2711980061ebf44923df69ccfe13db58d7b4ab974cac7fd1f>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 818496340805,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 818880851418,
+    "error": null,
+    "name": "2-revoked-after-check-before-write-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:e9d081680418fa0aa61054e3c40a0d74d0e1ac6bda048c394fbaae4451132465>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 818642581364,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 819015761387,
+    "error": null,
+    "name": "2-revoked-after-check-before-write-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:23df193cdf70baa86b651246931bee03601c274823479138b460740c60164975>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 818883597083,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 819122534849,
+    "error": null,
+    "name": "1-issuer-outage-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:ddf28b9c1e5bae975701ae6a59c4560a0c4f6670016216b779aed8bf663fb4e9>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 819016579506,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 819293147307,
+    "error": null,
+    "name": "1-issuer-outage-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:0cd056608ed763adabb685efd9793541ae0b1fe50ae92822cba418fa3ff6cf5e>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 819123216881,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 819426257461,
+    "error": null,
+    "name": "2-issuer-outage-offline-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:e503899476c412e82dc8bb6db40936d8f59c5ba0f01727118349c242bf18c82b>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 819294416929,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 819578274679,
+    "error": null,
+    "name": "2-issuer-outage-live-issue",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:0ff718f3d32496f25edcefe85e70be157f2de9c2b2aea906a5fea098985be772>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 819427919757,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 819638061637,
+    "error": null,
+    "name": "1-valid-live-introspect",
+    "response_sanitized": "{\"active\":true,\"scope\":\"reserve\",\"client_id\":\"lab-machine-client\",\"sub\":\"lab-machine-client\",\"exp\":1798794792,\"iat\":1798794492,\"nbf\":1798794492,\"aud\":[\"urn:outcome-lab:resource\"],\"iss\":\"http://127.0.0.1:47159/\",\"token_type\":\"Bearer\",\"token_use\":\"access_token\"}\n",
+    "start_ns": 819630045283,
+    "status": 200,
+    "token_sha256": "12bda506329e59e218df70ea7ddd12e56abc11cd2defadfa5879714a541a4270"
+  },
+  {
+    "end_ns": 819724474006,
+    "error": null,
+    "name": "2-valid-live-introspect",
+    "response_sanitized": "{\"active\":true,\"scope\":\"reserve\",\"client_id\":\"lab-machine-client\",\"sub\":\"lab-machine-client\",\"exp\":1798794793,\"iat\":1798794493,\"nbf\":1798794493,\"aud\":[\"urn:outcome-lab:resource\"],\"iss\":\"http://127.0.0.1:47159/\",\"token_type\":\"Bearer\",\"token_use\":\"access_token\"}\n",
+    "start_ns": 819707124175,
+    "status": 200,
+    "token_sha256": "3f31c405f1ab80f213905eada597469c0fee926126df67f2c447c9037d247fdf"
+  },
+  {
+    "end_ns": 820248848410,
+    "error": null,
+    "name": "1-substituted-token-offline-replacement",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:ee3cb1e38e376b7ec04cb538ec7fd27228ef600cdfc81171e8bda9c49b525540>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 820050051973,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 820416360425,
+    "error": null,
+    "name": "1-substituted-token-live-replacement",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:d1d3ca765ae5c01ca17caa46c9b249280b8ccf11dbc32c88b33a57b77e10325f>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 820271337680,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 820708450992,
+    "error": null,
+    "name": "2-substituted-token-offline-replacement",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:ebf56f7ede6a4006afcc33c88143441c56b76fab4d538219caa477a41f75096e>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 820429436006,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 821049290874,
+    "error": null,
+    "name": "2-substituted-token-live-replacement",
+    "response_sanitized": "{\"access_token\":\"<redacted:sha256:204e9f1c640cc75605f3ea78370174cebb9acc02f9f848b17cce0522afd61945>\",\"expires_in\":299,\"scope\":\"reserve\",\"token_type\":\"bearer\"}",
+    "start_ns": 820751334891,
+    "status": 200,
+    "token_sha256": null
+  },
+  {
+    "end_ns": 821093398411,
+    "error": null,
+    "name": "1-revoked-before-entry-offline-revoke",
+    "response_sanitized": "",
+    "start_ns": 821068576755,
+    "status": 200,
+    "token_sha256": "588e445b0cbde8cde0aab39ed60e29a47127c256a3e0dedf924aced2b14ac22e"
+  },
+  {
+    "end_ns": 821130376192,
+    "error": null,
+    "name": "1-revoked-before-entry-live-revoke",
+    "response_sanitized": "",
+    "start_ns": 821115385326,
+    "status": 200,
+    "token_sha256": "80e2cdeada93a6a1242a72a69c3bcbe55d1450dc48d387139993845cde1922a2"
+  },
+  {
+    "end_ns": 821156873594,
+    "error": null,
+    "name": "1-revoked-before-entry-live-introspect",
+    "response_sanitized": "{\"active\":false}\n",
+    "start_ns": 821144318285,
+    "status": 200,
+    "token_sha256": "80e2cdeada93a6a1242a72a69c3bcbe55d1450dc48d387139993845cde1922a2"
+  },
+  {
+    "end_ns": 821227745472,
+    "error": null,
+    "name": "2-revoked-before-entry-offline-revoke",
+    "response_sanitized": "",
+    "start_ns": 821176894573,
+    "status": 200,
+    "token_sha256": "5f22e227b2afc20d16ad4860b2c0087520c3f1ac1365056b27d9360064261b8e"
+  },
+  {
+    "end_ns": 821263143126,
+    "error": null,
+    "name": "2-revoked-before-entry-live-revoke",
+    "response_sanitized": "",
+    "start_ns": 821240634402,
+    "status": 200,
+    "token_sha256": "a7b6f28dac08552c13d53e62fa782d13aedab1d4125935d6d0c66b37ce312a00"
+  },
+  {
+    "end_ns": 821273061057,
+    "error": null,
+    "name": "2-revoked-before-entry-live-introspect",
+    "response_sanitized": "{\"active\":false}\n",
+    "start_ns": 821268817760,
+    "status": 200,
+    "token_sha256": "a7b6f28dac08552c13d53e62fa782d13aedab1d4125935d6d0c66b37ce312a00"
+  },
+  {
+    "end_ns": 821323699776,
+    "error": null,
+    "name": "1-revoked-while-waiting-offline-revoke",
+    "response_sanitized": "",
+    "start_ns": 821309192568,
+    "status": 200,
+    "token_sha256": "5a2bc611edee45e8cbecdee962dab3f7e9a084b6c34855258706699a76f853a3"
+  },
+  {
+    "end_ns": 821369975916,
+    "error": null,
+    "name": "1-revoked-while-waiting-live-revoke",
+    "response_sanitized": "",
+    "start_ns": 821355717474,
+    "status": 200,
+    "token_sha256": "3b40687f79019ef4e70eb33aa34619426b256aa50c80e3f1048e7f602d37f970"
+  },
+  {
+    "end_ns": 821376266222,
+    "error": null,
+    "name": "1-revoked-while-waiting-live-introspect",
+    "response_sanitized": "{\"active\":false}\n",
+    "start_ns": 821374077744,
+    "status": 200,
+    "token_sha256": "3b40687f79019ef4e70eb33aa34619426b256aa50c80e3f1048e7f602d37f970"
+  },
+  {
+    "end_ns": 821413418446,
+    "error": null,
+    "name": "2-revoked-while-waiting-offline-revoke",
+    "response_sanitized": "",
+    "start_ns": 821395774409,
+    "status": 200,
+    "token_sha256": "79a81f7c4d3db23f1ae4c96a372468bb9370a93d835b417fc551b2222b58da3e"
+  },
+  {
+    "end_ns": 821463116049,
+    "error": null,
+    "name": "2-revoked-while-waiting-live-revoke",
+    "response_sanitized": "",
+    "start_ns": 821438349642,
+    "status": 200,
+    "token_sha256": "da58c507ffb741aff28f78f03fa24a4cb3aec3782c0c968882fe16b4a2ca04ac"
+  },
+  {
+    "end_ns": 821469784142,
+    "error": null,
+    "name": "2-revoked-while-waiting-live-introspect",
+    "response_sanitized": "{\"active\":false}\n",
+    "start_ns": 821466119496,
+    "status": 200,
+    "token_sha256": "da58c507ffb741aff28f78f03fa24a4cb3aec3782c0c968882fe16b4a2ca04ac"
+  },
+  {
+    "end_ns": 821519021039,
+    "error": null,
+    "name": "1-revoked-after-check-before-write-offline-after-check-revoke",
+    "response_sanitized": "",
+    "start_ns": 821486677673,
+    "status": 200,
+    "token_sha256": "a34257ae937a64bffd01ee628cc884adb23ae25e72fe4532988f097a0952a2f7"
+  },
+  {
+    "end_ns": 821540115518,
+    "error": null,
+    "name": "1-revoked-after-check-before-write-live-introspect",
+    "response_sanitized": "{\"active\":true,\"scope\":\"reserve\",\"client_id\":\"lab-machine-client\",\"sub\":\"lab-machine-client\",\"exp\":1798794797,\"iat\":1798794497,\"nbf\":1798794497,\"aud\":[\"urn:outcome-lab:resource\"],\"iss\":\"http://127.0.0.1:47159/\",\"token_type\":\"Bearer\",\"token_use\":\"access_token\"}\n",
+    "start_ns": 821535047577,
+    "status": 200,
+    "token_sha256": "1cf31352def2e5a2711980061ebf44923df69ccfe13db58d7b4ab974cac7fd1f"
+  },
+  {
+    "end_ns": 821569390450,
+    "error": null,
+    "name": "1-revoked-after-check-before-write-live-after-check-revoke",
+    "response_sanitized": "",
+    "start_ns": 821540182540,
+    "status": 200,
+    "token_sha256": "1cf31352def2e5a2711980061ebf44923df69ccfe13db58d7b4ab974cac7fd1f"
+  },
+  {
+    "end_ns": 821604970954,
+    "error": null,
+    "name": "2-revoked-after-check-before-write-offline-after-check-revoke",
+    "response_sanitized": "",
+    "start_ns": 821585997867,
+    "status": 200,
+    "token_sha256": "e9d081680418fa0aa61054e3c40a0d74d0e1ac6bda048c394fbaae4451132465"
+  },
+  {
+    "end_ns": 821630041633,
+    "error": null,
+    "name": "2-revoked-after-check-before-write-live-introspect",
+    "response_sanitized": "{\"active\":true,\"scope\":\"reserve\",\"client_id\":\"lab-machine-client\",\"sub\":\"lab-machine-client\",\"exp\":1798794797,\"iat\":1798794497,\"nbf\":1798794497,\"aud\":[\"urn:outcome-lab:resource\"],\"iss\":\"http://127.0.0.1:47159/\",\"token_type\":\"Bearer\",\"token_use\":\"access_token\"}\n",
+    "start_ns": 821623004321,
+    "status": 200,
+    "token_sha256": "23df193cdf70baa86b651246931bee03601c274823479138b460740c60164975"
+  },
+  {
+    "end_ns": 821644354638,
+    "error": null,
+    "name": "2-revoked-after-check-before-write-live-after-check-revoke",
+    "response_sanitized": "",
+    "start_ns": 821630094953,
+    "status": 200,
+    "token_sha256": "23df193cdf70baa86b651246931bee03601c274823479138b460740c60164975"
+  },
+  {
+    "end_ns": 821694088545,
+    "error": "URLError",
+    "name": "1-issuer-outage-live-introspect",
+    "response_sanitized": "",
+    "start_ns": 821693832928,
+    "status": null,
+    "token_sha256": "0cd056608ed763adabb685efd9793541ae0b1fe50ae92822cba418fa3ff6cf5e"
+  },
+  {
+    "end_ns": 821718887071,
+    "error": "URLError",
+    "name": "2-issuer-outage-live-introspect",
+    "response_sanitized": "",
+    "start_ns": 821718686327,
+    "status": null,
+    "token_sha256": "0ff718f3d32496f25edcefe85e70be157f2de9c2b2aea906a5fea098985be772"
+  }
+]

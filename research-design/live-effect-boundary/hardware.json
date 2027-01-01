@@ -1,0 +1,14 @@
+{
+  "machine": "x86_64",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "processor": "",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "packages": {
+    "cryptography": "50.0.0",
+    "rfc8785": "0.1.4",
+    "PyJWT": "2.13.0",
+    "pgserver": "0.1.4",
+    "psycopg": "3.3.11",
+    "psycopg-binary": "3.3.11"
+  }
+}

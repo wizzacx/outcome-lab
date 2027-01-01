@@ -1,0 +1,1250 @@
+[
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1000,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-valid-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 21893,
+    "events": {
+      "authority_checked_ns": 856370818527,
+      "committed_ns": 856378448491,
+      "insert_ns": 856370819649,
+      "lock_acquired_ns": 856369683760,
+      "lock_request_ns": 856366173076
+    },
+    "grant_sha256": "6b1c750ac64c837322bd77556f0dae611512dde01a27bbc4f9d8ba1d9c6aba99",
+    "mode": "valid",
+    "persisted": true,
+    "receipt_sha256": "33a0a9bfe5fb69f6970f314b30deb2681a1865fc39ab83278a51a64026d4d11b",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "992273fd7b8da8dd20a867781753764511464f842e3731ba3c8004bef80e7193",
+        "grant_hash": "6b1c750ac64c837322bd77556f0dae611512dde01a27bbc4f9d8ba1d9c6aba99",
+        "live_token_hash": "b62bc8681c36995ac9ae1f9b32f2843e0962ac36aae96b8e7f47e99198075e9a",
+        "receipt_hash": "33a0a9bfe5fb69f6970f314b30deb2681a1865fc39ab83278a51a64026d4d11b",
+        "resource": 1000,
+        "tx": "1-valid-offline"
+      },
+      "signature": "730ff687713be75502a7eceb1993b8397c4b031c90547ba22399bf60de26355073e5b186a8b182ac93f21b48d8c093114d1a85ddf4fcbaec6c8d9c5895e1550a"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMSwibmJmIjoxNzk4Nzk0NTMxLCJleHAiOjE3OTg3OTQ4MzEsImxpdmVfdG9rZW5fc2hhMjU2IjoiYjYyYmM4NjgxYzM2OTk1YWM5YWUxZjliMzJmMjg0M2UwOTYyYWMzNmFhZTk2YjhlN2Y0N2U5OTE5ODA3NWU5YSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtdmFsaWQtb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6Ijk5MjI3M2ZkN2I4ZGE4ZGQyMGE4Njc3ODE3NTM3NjQ1MTE0NjRmODQyZTM3MzFiYTNjODAwNGJlZjgwZTcxOTMiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.LonmcefuPuPr1L_eR5G3ZtuvhI69vlNRe1ybqBj8gocH1C0pDkv1KVdvpF-qPW2Z0ZMRByWR6Uws7pRXZpkiDw",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtdmFsaWQtb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6Ijk5MjI3M2ZkN2I4ZGE4ZGQyMGE4Njc3ODE3NTM3NjQ1MTE0NjRmODQyZTM3MzFiYTNjODAwNGJlZjgwZTcxOTMiLCJncmFudF9zaGEyNTYiOiI2YjFjNzUwYWM2NGM4MzczMjJiZDc3NTU2ZjBkYWU2MTE1MTJkZGUwMWEyN2JiYzRmOWQ4YmExZDljNmFiYTk5IiwiaWF0IjoxNzk4Nzk0NTMxLCJuYmYiOjE3OTg3OTQ1MzEsImV4cCI6MTc5ODc5NDgzMX0.zNcMVag86-Rdiw7YvJt6PgMjGe6Dtp34PVL5W-Et2gZktzI4q4OatYCoknasrsqB7WgbPBAqpX95yEL4HWrJAA",
+    "token_sha256": "b62bc8681c36995ac9ae1f9b32f2843e0962ac36aae96b8e7f47e99198075e9a"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1001,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-valid-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 15446,
+    "events": {
+      "authority_checked_ns": 856403810043,
+      "committed_ns": 856406006593,
+      "insert_ns": 856403811626,
+      "lock_acquired_ns": 856397445055,
+      "lock_request_ns": 856396856624
+    },
+    "grant_sha256": "4635b36006ac333a9fe9fcdc61abf36738459242f806ca9162d9b50c4f9e3dd7",
+    "mode": "valid",
+    "persisted": true,
+    "receipt_sha256": "64a8b5d2ab8bba13402316f2ad9f65415c31f50f4f9eba8c8e1c6cce27cd068b",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "555088743bde01ed7aafde145d362150ab39f3cb5b13acb4d8b40d13fe9ad38d",
+        "grant_hash": "4635b36006ac333a9fe9fcdc61abf36738459242f806ca9162d9b50c4f9e3dd7",
+        "live_token_hash": "38a196fb1e5d805b2eb60be14c9c0a10c411ca448d55b3175cc5a5957a26c75e",
+        "receipt_hash": "64a8b5d2ab8bba13402316f2ad9f65415c31f50f4f9eba8c8e1c6cce27cd068b",
+        "resource": 1001,
+        "tx": "1-valid-live"
+      },
+      "signature": "71e4047395ce5f59646b00d482e658c2d00f87e9c8b9b00e17aecf8b4111dfaf9bfb3f99ccbfd36d78080e7a5d7f4249eb5d9d4d0e3cea57f7ab676a7ae51406"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMSwibmJmIjoxNzk4Nzk0NTMxLCJleHAiOjE3OTg3OTQ4MzEsImxpdmVfdG9rZW5fc2hhMjU2IjoiMzhhMTk2ZmIxZTVkODA1YjJlYjYwYmUxNGM5YzBhMTBjNDExY2E0NDhkNTViMzE3NWNjNWE1OTU3YTI2Yzc1ZSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtdmFsaWQtbGl2ZSIsInRlcm1zX3NoYTI1NiI6IjU1NTA4ODc0M2JkZTAxZWQ3YWFmZGUxNDVkMzYyMTUwYWIzOWYzY2I1YjEzYWNiNGQ4YjQwZDEzZmU5YWQzOGQiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.Nv8DhV079IuWDiPNDQaXN3TOQam0qWpSd-x91rTkqHJ3JqSXwUYlwbTzBO8lkn0dhtkPZx8vwY6Op43nJweHBQ",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtdmFsaWQtbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6IjU1NTA4ODc0M2JkZTAxZWQ3YWFmZGUxNDVkMzYyMTUwYWIzOWYzY2I1YjEzYWNiNGQ4YjQwZDEzZmU5YWQzOGQiLCJncmFudF9zaGEyNTYiOiI0NjM1YjM2MDA2YWMzMzNhOWZlOWZjZGM2MWFiZjM2NzM4NDU5MjQyZjgwNmNhOTE2MmQ5YjUwYzRmOWUzZGQ3IiwiaWF0IjoxNzk4Nzk0NTMxLCJuYmYiOjE3OTg3OTQ1MzEsImV4cCI6MTc5ODc5NDgzMX0.E3ntPxDKkAZ700giUxuq3UdleGk1yfa1b2o4bakCQGZpH2zx3oRuPnv3KyPKng_YQMoG7XdliZ0bYxgZY517DQ",
+    "token_sha256": "38a196fb1e5d805b2eb60be14c9c0a10c411ca448d55b3175cc5a5957a26c75e"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1002,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-valid-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 11869,
+    "events": {
+      "authority_checked_ns": 856420154077,
+      "committed_ns": 856424810855,
+      "insert_ns": 856420154708,
+      "lock_acquired_ns": 856418843143,
+      "lock_request_ns": 856418057584
+    },
+    "grant_sha256": "cd72b31a8e0c3b81c04f92b82cbc12f48a1ba27d8ec77789a634835a6a0c6791",
+    "mode": "valid",
+    "persisted": true,
+    "receipt_sha256": "a818322be41824eefadb02e65b933c0d3b9ae667c2d3ddfd0642d779653174cd",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "c8b5f369cf7073596f8a8be32c4bf4755318a9019df5ccaf92a99aa022a8b5b2",
+        "grant_hash": "cd72b31a8e0c3b81c04f92b82cbc12f48a1ba27d8ec77789a634835a6a0c6791",
+        "live_token_hash": "da0b767d526fec34a97c1e854e9d37471f8bf06c7ee1fa25fabbb275ee1c0890",
+        "receipt_hash": "a818322be41824eefadb02e65b933c0d3b9ae667c2d3ddfd0642d779653174cd",
+        "resource": 1002,
+        "tx": "2-valid-offline"
+      },
+      "signature": "7b7d10aa4147cda5447264149fe95ab7fcde53bd5bb7f316c0fb0da4a2b02c7c3371025514b80966c6e56121b14c6ef883f4980b84c0cdf9451e31affcbf8403"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMSwibmJmIjoxNzk4Nzk0NTMxLCJleHAiOjE3OTg3OTQ4MzEsImxpdmVfdG9rZW5fc2hhMjU2IjoiZGEwYjc2N2Q1MjZmZWMzNGE5N2MxZTg1NGU5ZDM3NDcxZjhiZjA2YzdlZTFmYTI1ZmFiYmIyNzVlZTFjMDg5MCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItdmFsaWQtb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6ImM4YjVmMzY5Y2Y3MDczNTk2ZjhhOGJlMzJjNGJmNDc1NTMxOGE5MDE5ZGY1Y2NhZjkyYTk5YWEwMjJhOGI1YjIiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.MYIDBId1oE7C1B6VQGklEvliFE9FXDrJSOkkU-4sNiZxCf1p3jfhiWfuYrcmkWpk2OtmCOii8I8dT39E4E7qCA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItdmFsaWQtb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6ImM4YjVmMzY5Y2Y3MDczNTk2ZjhhOGJlMzJjNGJmNDc1NTMxOGE5MDE5ZGY1Y2NhZjkyYTk5YWEwMjJhOGI1YjIiLCJncmFudF9zaGEyNTYiOiJjZDcyYjMxYThlMGMzYjgxYzA0ZjkyYjgyY2JjMTJmNDhhMWJhMjdkOGVjNzc3ODlhNjM0ODM1YTZhMGM2NzkxIiwiaWF0IjoxNzk4Nzk0NTMxLCJuYmYiOjE3OTg3OTQ1MzEsImV4cCI6MTc5ODc5NDgzMX0.MWYYLXcOHXuys4vZO-lp4wtKeTRMOBVFA239-z_d57N-VdER337bc6Z8kTCiITV6kLUjg_V5vt8D0483H8ebAg",
+    "token_sha256": "da0b767d526fec34a97c1e854e9d37471f8bf06c7ee1fa25fabbb275ee1c0890"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1003,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-valid-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 22576,
+    "events": {
+      "authority_checked_ns": 856452873461,
+      "committed_ns": 856455087021,
+      "insert_ns": 856452875053,
+      "lock_acquired_ns": 856439529063,
+      "lock_request_ns": 856438528028
+    },
+    "grant_sha256": "73f0c182c4e6d1d112e8ccefe96d538bd1546ac18186f962081e2a82bb727024",
+    "mode": "valid",
+    "persisted": true,
+    "receipt_sha256": "649da807738d98c299e7a37af3426dfab4a3fbb5aaa3ec6816d674fe278da146",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "2b14300e3b8fb3b7a364f96a1ef5706a9ea808cef983f9af85877cfec4a83f7d",
+        "grant_hash": "73f0c182c4e6d1d112e8ccefe96d538bd1546ac18186f962081e2a82bb727024",
+        "live_token_hash": "edb6160a357e0e0eb2682a87faef186643190bf31aaf4d8996e41677269adb98",
+        "receipt_hash": "649da807738d98c299e7a37af3426dfab4a3fbb5aaa3ec6816d674fe278da146",
+        "resource": 1003,
+        "tx": "2-valid-live"
+      },
+      "signature": "659e69f962f71325a55b7b97c66100970bf05dfb2b72f7e8684d29dc99466c84eb2bef045ffede4bd986d331dee42b258c37fde7b39c7bca79c6631fbed2310a"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMSwibmJmIjoxNzk4Nzk0NTMxLCJleHAiOjE3OTg3OTQ4MzEsImxpdmVfdG9rZW5fc2hhMjU2IjoiZWRiNjE2MGEzNTdlMGUwZWIyNjgyYTg3ZmFlZjE4NjY0MzE5MGJmMzFhYWY0ZDg5OTZlNDE2NzcyNjlhZGI5OCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItdmFsaWQtbGl2ZSIsInRlcm1zX3NoYTI1NiI6IjJiMTQzMDBlM2I4ZmIzYjdhMzY0Zjk2YTFlZjU3MDZhOWVhODA4Y2VmOTgzZjlhZjg1ODc3Y2ZlYzRhODNmN2QiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.6s3pJ06G6GOocW9y9IddHMwv5ZipPk8HpisAEAcjbv3yTjoyTt1Eh3rOF_tin7ExQ4x5edAZOKWsxXcEWg0RDA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItdmFsaWQtbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6IjJiMTQzMDBlM2I4ZmIzYjdhMzY0Zjk2YTFlZjU3MDZhOWVhODA4Y2VmOTgzZjlhZjg1ODc3Y2ZlYzRhODNmN2QiLCJncmFudF9zaGEyNTYiOiI3M2YwYzE4MmM0ZTZkMWQxMTJlOGNjZWZlOTZkNTM4YmQxNTQ2YWMxODE4NmY5NjIwODFlMmE4MmJiNzI3MDI0IiwiaWF0IjoxNzk4Nzk0NTMxLCJuYmYiOjE3OTg3OTQ1MzEsImV4cCI6MTc5ODc5NDgzMX0.jyBqTYtJTGs3B_vLX1jRWUT67mFHVFnzO2BlAxtw3jNedgbNRE4rtgUggnhF8-zBz9eqZBaDpjt4NU_3xXSxBQ",
+    "token_sha256": "edb6160a357e0e0eb2682a87faef186643190bf31aaf4d8996e41677269adb98"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1004,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-missing-commitment-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 7965,
+    "events": {
+      "lock_acquired_ns": 856466918931,
+      "lock_request_ns": 856466530182
+    },
+    "grant_sha256": "5b0624c84a8c853315b773205ee7340b41dbe8732a563f9c5db5f5720311ca89",
+    "mode": "missing-commitment",
+    "persisted": false,
+    "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMSwibmJmIjoxNzk4Nzk0NTMxLCJleHAiOjE3OTg3OTQ4MzEsImxpdmVfdG9rZW5fc2hhMjU2IjoiYjYwNjc2NTFiM2RjNDIxZmMyNWI3NDIwOGFiZDA5MjFkYzVmMThhMGVkOGZjYjExYjk2ZDE2MWE3MTcxYWFjMiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtbWlzc2luZy1jb21taXRtZW50LW9mZmxpbmUiLCJ0ZXJtc19zaGEyNTYiOiI5ZDk5NzRlNWQ1ZDdhMzBkMTYwMzI4MzhiYWExM2IyNzhjNzllNzczZWVmM2RjYWRlY2MzMGNlM2Q0ZWJhMDhhIiwiY3VycmVuY3kiOiJDQUQiLCJtYXhfbWlub3IiOjIwMDB9XX0.ZFUTSRTAjiOsLEpbD9lEFj9rDASDW3wYURZRz2RnA6lWQkVvTHi4I4ZdJnlTjQB50H8iwf_cCvBTmnDiQAlvAQ",
+    "synthetic_signed_receipt": "",
+    "token_sha256": "b6067651b3dc421fc25b74208abd0921dc5f18a0ed8fcb11b96d161a7171aac2"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1005,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-missing-commitment-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 8578,
+    "events": {
+      "lock_acquired_ns": 856481881512,
+      "lock_request_ns": 856481381345
+    },
+    "grant_sha256": "ccafd94cea61bba7b85fe4a4aee9047de059a076cfa6e34ae2a68e03466a0d7f",
+    "mode": "missing-commitment",
+    "persisted": false,
+    "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMSwibmJmIjoxNzk4Nzk0NTMxLCJleHAiOjE3OTg3OTQ4MzEsImxpdmVfdG9rZW5fc2hhMjU2IjoiODRkOGYxYzFjOTUyOGYzMWU1ODZkMmMxNWFhMTI3Mjk3Y2M2Yzk4YTdjMGMzNmIyYTQ4MWNiNWYwMTU0MmJlYSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtbWlzc2luZy1jb21taXRtZW50LWxpdmUiLCJ0ZXJtc19zaGEyNTYiOiIxNDg3NjVhOTdiYmQxNWI0ZjZjMDc5YTEzYzEzOWY3NTY4Njg4NTYyMmVhMjAzZGQyYzMxYWI2MzQ2MmM1OTliIiwiY3VycmVuY3kiOiJDQUQiLCJtYXhfbWlub3IiOjIwMDB9XX0.yBS1ppPHEb_wD3e0MNho9tKb53aNlBhOQIBW9firxXUoqrx3fTj6VlSNC3RVNEMSmzGoL1TM4A4pZYtyQYzqAg",
+    "synthetic_signed_receipt": "",
+    "token_sha256": "84d8f1c1c9528f31e586d2c15aa127297cc6c98a7c0c36b2a481cb5f01542bea"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1006,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-missing-commitment-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 8530,
+    "events": {
+      "lock_acquired_ns": 856495419944,
+      "lock_request_ns": 856494171995
+    },
+    "grant_sha256": "75295d471b4fec9f173dda3c16f5c936d91550b9b421f2de06fad72bc780eb14",
+    "mode": "missing-commitment",
+    "persisted": false,
+    "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMSwibmJmIjoxNzk4Nzk0NTMxLCJleHAiOjE3OTg3OTQ4MzEsImxpdmVfdG9rZW5fc2hhMjU2IjoiMTdjNjgyZjA4ZGRkNDJiZWUyMDE4MjIxMTE2NjVkNGJiOWU4ZGI0ZTc1N2M3NGVhOTQ2MjBjM2EzM2VkZTg5YiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItbWlzc2luZy1jb21taXRtZW50LW9mZmxpbmUiLCJ0ZXJtc19zaGEyNTYiOiJiNjQ1MDcyZWUyODM1YzQ3ZDM5MDI0NDE5M2NhOWZmN2Y5MWRjYWZmZjEyZTAzYjg1MDkzNzA0ZDRhMTdkM2Y4IiwiY3VycmVuY3kiOiJDQUQiLCJtYXhfbWlub3IiOjIwMDB9XX0.YoZ-FzeIJz9XGsiiKb80VGaKMb5DiLs1jUO0_8yCTXremWBlmSv0OM6j8MO_HmCi80065A1GNzuEy1xsx74ECg",
+    "synthetic_signed_receipt": "",
+    "token_sha256": "17c682f08ddd42bee201822111665d4bb9e8db4e757c74ea94620c3a33ede89b"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1007,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-missing-commitment-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 10351,
+    "events": {
+      "lock_acquired_ns": 856509358602,
+      "lock_request_ns": 856507715845
+    },
+    "grant_sha256": "d6c39f41f6ec6e4d8f95992b81e241c8f1a226f8f502d3b5dcb7f199287e8d39",
+    "mode": "missing-commitment",
+    "persisted": false,
+    "receipt_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMSwibmJmIjoxNzk4Nzk0NTMxLCJleHAiOjE3OTg3OTQ4MzEsImxpdmVfdG9rZW5fc2hhMjU2IjoiNTFmYTg3Yzk0ODBjNGRiNWQ1ODI0OTc4MzZlNmUzNmMxOTE4MDIxZTkzZWRhODcxNmZiZGVhYTdkMTQyMzZhYSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItbWlzc2luZy1jb21taXRtZW50LWxpdmUiLCJ0ZXJtc19zaGEyNTYiOiJkOTVkMWJhNDU1NzgxOGIxMGM1NjA1MGU4NGEwNTIyMTNmMWNlYzRiOTFkMjU2NmQ4YTc4NTM4YmY5MTE0ZGFkIiwiY3VycmVuY3kiOiJDQUQiLCJtYXhfbWlub3IiOjIwMDB9XX0.qfBnqUefT0vTgXr46WNqfKna8pQeN59yv5nAk0cLS42Dot5VW2An4bRdB3Phcfsv432YoYDkrhmDPvr-MUMKBw",
+    "synthetic_signed_receipt": "",
+    "token_sha256": "51fa87c9480c4db5d582497836e6e36c1918021e93eda8716fbdeaa7d14236aa"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1008,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-wrong-scope-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 11137,
+    "events": {
+      "lock_acquired_ns": 856527334770,
+      "lock_request_ns": 856526475780
+    },
+    "grant_sha256": "cee75bc37c6f2bb0e27b94f64d36ee9c46f2309c162594889ebd0428baf66c1b",
+    "mode": "wrong-scope",
+    "persisted": false,
+    "receipt_sha256": "3dcdc65dfbfcc5471cd2b13db047cb700e9597009f1f989c0479a41211e69441",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMiwibmJmIjoxNzk4Nzk0NTMyLCJleHAiOjE3OTg3OTQ4MzIsImxpdmVfdG9rZW5fc2hhMjU2IjoiMGU4NDJjM2Y4OGIzN2VhNzNjYjY0Y2JjZTMxMjM3ZjQ0NGRkNjMwMjI3MjY2ODIzMmRmNTY2NTYwMTAyMTA4ZCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtd3Jvbmctc2NvcGUtb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6IjU3YjM3MGRlNzc4NjRkZGRhNmNjODQ4N2VmOTZjNmZkZGY1M2MxODFmZjRjNTFmNGMxZmNkZmE5MjFjMzIyMTkiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.Ydz5eFHW16jDNchP-D7OJVnh7pYiWpexM8OZ33yd5LB4gWiKH8mp5SDA1RH7FDL8hLtCm8yMWEH26lAtKPIKCg",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtd3Jvbmctc2NvcGUtb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6IjU3YjM3MGRlNzc4NjRkZGRhNmNjODQ4N2VmOTZjNmZkZGY1M2MxODFmZjRjNTFmNGMxZmNkZmE5MjFjMzIyMTkiLCJncmFudF9zaGEyNTYiOiJjZWU3NWJjMzdjNmYyYmIwZTI3Yjk0ZjY0ZDM2ZWU5YzQ2ZjIzMDljMTYyNTk0ODg5ZWJkMDQyOGJhZjY2YzFiIiwiaWF0IjoxNzk4Nzk0NTMyLCJuYmYiOjE3OTg3OTQ1MzIsImV4cCI6MTc5ODc5NDgzMn0.PhhnWpWqX569cQ3mYXnYHy567fn2CYT7HRaWYF2TVcV8C8uJr_UejDjCIqqRNbeQSB4oUqO2uD4zYEaBdhNSAA",
+    "token_sha256": "0e842c3f88b37ea73cb64cbce31237f444dd6302272668232df566560102108d"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1009,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-wrong-scope-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 6103,
+    "events": {
+      "lock_acquired_ns": 856538549400,
+      "lock_request_ns": 856538094311
+    },
+    "grant_sha256": "9d7114140c8f6272e1570f313414916c15df31a5b015d783e4f1ae01eb653f28",
+    "mode": "wrong-scope",
+    "persisted": false,
+    "receipt_sha256": "bae0facddb5e080157995a2ae23a01ca6082a3855356bb8f99c00259ac94a8fb",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMiwibmJmIjoxNzk4Nzk0NTMyLCJleHAiOjE3OTg3OTQ4MzIsImxpdmVfdG9rZW5fc2hhMjU2IjoiMDk5YWZmMjAwMzQ2OTg1NTFhYzg1ZTdkZjgwMjEzMDcxMmExZjY3OGExNjc0ZGFkOWYzNjg2ZTMyY2ExODk0MiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtd3Jvbmctc2NvcGUtbGl2ZSIsInRlcm1zX3NoYTI1NiI6IjdlZTc5ODk1MGE0NTk2MmJkMTJkNTAxODExNGFkZTk5ODUzNDcxYmQwMGM2NDQ1MTg4OWFiZDAzNzdhNTYzYTAiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.q3fjIREu6N3wUYlJzAx9SChYsTbS3s6-iPwwpFtXx2Dp_rePm7KN1U7jGT7y1Y2buuSNDPba8hwxo8T9EDn9BQ",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtd3Jvbmctc2NvcGUtbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6IjdlZTc5ODk1MGE0NTk2MmJkMTJkNTAxODExNGFkZTk5ODUzNDcxYmQwMGM2NDQ1MTg4OWFiZDAzNzdhNTYzYTAiLCJncmFudF9zaGEyNTYiOiI5ZDcxMTQxNDBjOGY2MjcyZTE1NzBmMzEzNDE0OTE2YzE1ZGYzMWE1YjAxNWQ3ODNlNGYxYWUwMWViNjUzZjI4IiwiaWF0IjoxNzk4Nzk0NTMyLCJuYmYiOjE3OTg3OTQ1MzIsImV4cCI6MTc5ODc5NDgzMn0.ZRlcg5snB_JqBIZbeyFENt-cKHLUZR3PdLokh-ErGmaVsPnUrQkXYghkKjpO3BMVYoT-S0qt0fQW8ldYrp6WBw",
+    "token_sha256": "099aff20034698551ac85e7df802130712a1f678a1674dad9f3686e32ca18942"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1010,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-wrong-scope-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 9940,
+    "events": {
+      "lock_acquired_ns": 856554692795,
+      "lock_request_ns": 856553603977
+    },
+    "grant_sha256": "4b5f58a6afa90cb8f4d7d8c2ea02ccfa1b0baaceecfef6bfc6fc1c5f85f42ec0",
+    "mode": "wrong-scope",
+    "persisted": false,
+    "receipt_sha256": "cb53c2ca54a997a9fcb2c2b3a1382db1a5512c074299a19381c53ccfd8ab33a6",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMiwibmJmIjoxNzk4Nzk0NTMyLCJleHAiOjE3OTg3OTQ4MzIsImxpdmVfdG9rZW5fc2hhMjU2IjoiOGVmOTQyODQyMzU4ODNlMDc4M2U3NGVjMTBiMzNjNGI3NzdhMjlkNjQ3ZjVmN2RjMzhkNTQ5YzgyY2Q5Nzc5YiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItd3Jvbmctc2NvcGUtb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6IjI1YmI5NGQ5MjA0N2E5OGJkOGU3ODI2MGEzNmJiYzczOGZhYmRiZjgwNzdiM2IyZDVkMTZkODU2YzllOTc0ZWIiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.qzWaW4pAF79uRZ5XY9i41_iEHdf0aPdJWtmlXSnmuhBiy-pg2rTZbqcumI5w7BezvownFF148HRduR5y2ZlMBw",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItd3Jvbmctc2NvcGUtb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6IjI1YmI5NGQ5MjA0N2E5OGJkOGU3ODI2MGEzNmJiYzczOGZhYmRiZjgwNzdiM2IyZDVkMTZkODU2YzllOTc0ZWIiLCJncmFudF9zaGEyNTYiOiI0YjVmNThhNmFmYTkwY2I4ZjRkN2Q4YzJlYTAyY2NmYTFiMGJhYWNlZWNmZWY2YmZjNmZjMWM1Zjg1ZjQyZWMwIiwiaWF0IjoxNzk4Nzk0NTMyLCJuYmYiOjE3OTg3OTQ1MzIsImV4cCI6MTc5ODc5NDgzMn0.pAhuyvWB6yd5_LOkOn28RPayftSCt6F2i-hzI1mJePtTC6PWZ2Q-sjEbd4-RBqmjanFV9jeq6nS0ef7faqVmAg",
+    "token_sha256": "8ef94284235883e0783e74ec10b33c4b777a29d647f5f7dc38d549c82cd9779b"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1011,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-wrong-scope-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 8962,
+    "events": {
+      "lock_acquired_ns": 856571791976,
+      "lock_request_ns": 856571058556
+    },
+    "grant_sha256": "3c7cf7c1744a6dc9d9de951c3bae455e8ebb94b295f799f95df0eda4f11316c3",
+    "mode": "wrong-scope",
+    "persisted": false,
+    "receipt_sha256": "14098001270457fd45c109f79d1e19085dcfa3471cbed005a4e522472b65d062",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMiwibmJmIjoxNzk4Nzk0NTMyLCJleHAiOjE3OTg3OTQ4MzIsImxpdmVfdG9rZW5fc2hhMjU2IjoiNWM5YmFlNzRjMWY3NDEwNTQyOWI5YmY1MWE3MjEwM2QwNzdlMmY3Yzk4YzYxMzBkZGZlYjI5ZjEyYzJkYmM2ZSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItd3Jvbmctc2NvcGUtbGl2ZSIsInRlcm1zX3NoYTI1NiI6ImVkMGFjMWVkMmJhMjcxNWY0NTgwOWY4OWZkMDZmNzgyOWJlNzZkYWE2YjgwZTRiYTBhZjFmYTRkY2M1MzkzZDYiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.wc3X3v1nvmF_8OiFtpfzxT5HEHnIAfX4hOY51SSHBS_ac_N33-C89oZWKcpeoPNomcVB_Ry2GbF-JdXJ05HZBA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItd3Jvbmctc2NvcGUtbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6ImVkMGFjMWVkMmJhMjcxNWY0NTgwOWY4OWZkMDZmNzgyOWJlNzZkYWE2YjgwZTRiYTBhZjFmYTRkY2M1MzkzZDYiLCJncmFudF9zaGEyNTYiOiIzYzdjZjdjMTc0NGE2ZGM5ZDlkZTk1MWMzYmFlNDU1ZThlYmI5NGIyOTVmNzk5Zjk1ZGYwZWRhNGYxMTMxNmMzIiwiaWF0IjoxNzk4Nzk0NTMyLCJuYmYiOjE3OTg3OTQ1MzIsImV4cCI6MTc5ODc5NDgzMn0.gXz-rs6LUgEar1USud9nDmbqWg-Pvc9w9czVpS_OcpmAHS1MMy2bd7HfY9XkYEVPmuTZtdGhve9yp7STeqK7BA",
+    "token_sha256": "5c9bae74c1f74105429b9bf51a72103d077e2f7c98c6130ddfeb29f12c2dbc6e"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1012,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-wrong-audience-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 6151,
+    "events": {
+      "lock_acquired_ns": 856585998459,
+      "lock_request_ns": 856585582789
+    },
+    "grant_sha256": "b6ed90b97ca20c59875827f88780b6e42427b5a4a9909581dd768acaa42b568f",
+    "mode": "wrong-audience",
+    "persisted": false,
+    "receipt_sha256": "d269104cd3ba49ef50b91e0b3f88efa0fffc55f526961c8f63d703515d622c62",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMiwibmJmIjoxNzk4Nzk0NTMyLCJleHAiOjE3OTg3OTQ4MzIsImxpdmVfdG9rZW5fc2hhMjU2IjoiMmYzNTM5YzlmYmEzZWZmOWMyYzVmOTVlNzViODE1ZjA2YzM4Nzg5OTVkOGEwYzg2Y2YxYTMxN2ZmNTRlMzMwMiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtd3JvbmctYXVkaWVuY2Utb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6ImRiOTAwZGI1ZGQ4NGE0OGY2NjA5YjQzNDc5YjQ4M2QzNGE3OWIyMjNjYjU2M2MyMGJiMGI1MTEwNDJiNmEwNzAiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.6s6PJaFGoiOQnyQ-iMmc60ZRuu9SZgsoME864ZC7GgE-wEEdAfM1dpjXrRmMm_NowNjjmqC2ofjKgTydULpnDA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtd3JvbmctYXVkaWVuY2Utb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6ImRiOTAwZGI1ZGQ4NGE0OGY2NjA5YjQzNDc5YjQ4M2QzNGE3OWIyMjNjYjU2M2MyMGJiMGI1MTEwNDJiNmEwNzAiLCJncmFudF9zaGEyNTYiOiJiNmVkOTBiOTdjYTIwYzU5ODc1ODI3Zjg4NzgwYjZlNDI0MjdiNWE0YTk5MDk1ODFkZDc2OGFjYWE0MmI1NjhmIiwiaWF0IjoxNzk4Nzk0NTMyLCJuYmYiOjE3OTg3OTQ1MzIsImV4cCI6MTc5ODc5NDgzMn0.GgS0dKPXHESAlbBrPKp3oe8kgyL1XaLgVW8nzo8n5VOE5HD2Z2ttUq1dMFiOg4cJuXE3-FkG2u0VcqWTfKwbCg",
+    "token_sha256": "2f3539c9fba3eff9c2c5f95e75b815f06c3878995d8a0c86cf1a317ff54e3302"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1013,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-wrong-audience-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 11245,
+    "events": {
+      "lock_acquired_ns": 856602334765,
+      "lock_request_ns": 856601718172
+    },
+    "grant_sha256": "772c18a2dec1ef1abf5cd0effcdaf49285b179661df28c16c453a01f89f6df3b",
+    "mode": "wrong-audience",
+    "persisted": false,
+    "receipt_sha256": "611779c00b921ccccb084aab949f5d22741df1665dfe587839e6f420c0425061",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMiwibmJmIjoxNzk4Nzk0NTMyLCJleHAiOjE3OTg3OTQ4MzIsImxpdmVfdG9rZW5fc2hhMjU2IjoiZTJlMmFiMGNjYTc3NGRmOGY1ZGNjNjU2MWFjMjMwMmM5OGNhMWZiYWJmYTJkNjg3ZGVlMTUyMzhjODE4NzVkYSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtd3JvbmctYXVkaWVuY2UtbGl2ZSIsInRlcm1zX3NoYTI1NiI6ImI3NGQ2YThhZThiZTZjMjkyNWU1OTkyY2RlYjIxOGFkZTlkMjg4ZTc2MDA4YmJmNzQ5YWMxYWIxYTZjNWRkYmYiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.PpNgK5VRgdt_tlfAH2WCSeJ3RK_zwxdR6nzGcCo7mGbEXcY3FSHUhFiyhUPfax1LWvWv7PRl_u-lKkW49GTHCA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtd3JvbmctYXVkaWVuY2UtbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6ImI3NGQ2YThhZThiZTZjMjkyNWU1OTkyY2RlYjIxOGFkZTlkMjg4ZTc2MDA4YmJmNzQ5YWMxYWIxYTZjNWRkYmYiLCJncmFudF9zaGEyNTYiOiI3NzJjMThhMmRlYzFlZjFhYmY1Y2QwZWZmY2RhZjQ5Mjg1YjE3OTY2MWRmMjhjMTZjNDUzYTAxZjg5ZjZkZjNiIiwiaWF0IjoxNzk4Nzk0NTMyLCJuYmYiOjE3OTg3OTQ1MzIsImV4cCI6MTc5ODc5NDgzMn0.4yDsKbpHgh8RMdlbpxh6HUI9r6z8WV1qu88dMyyE9b59FilAupvrTEXT2FqsalCHmb3T71ulG691SgtyiVExAw",
+    "token_sha256": "e2e2ab0cca774df8f5dcc6561ac2302c98ca1fbabfa2d687dee15238c81875da"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1014,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-wrong-audience-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 9387,
+    "events": {
+      "lock_acquired_ns": 856618817168,
+      "lock_request_ns": 856617905383
+    },
+    "grant_sha256": "9eea2fb742c5e4aa55c452438bafff04cc551838e7618a775e76687add24becf",
+    "mode": "wrong-audience",
+    "persisted": false,
+    "receipt_sha256": "5a965cca23a46716799c0b283bd5203a52383995f011154b7fe28175edc49c76",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMiwibmJmIjoxNzk4Nzk0NTMyLCJleHAiOjE3OTg3OTQ4MzIsImxpdmVfdG9rZW5fc2hhMjU2IjoiYzA0MGU0M2FmYzE3ODU0ZTNkMTAxNTVhMzBhNjNjMWJkODNiZTc3NTFkZDk1MmEwMGEwYWFhZGNjNDdjM2ZiMyIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItd3JvbmctYXVkaWVuY2Utb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6ImZkMWI2MjI0N2I4NmY1ZTE4YTdmYzc0ZDlhMzQ4ZmNjMmY1ZjFiMjk0MWRjZWQ5NTkxYjNjN2I2OTQ3MTQ0ZjciLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.7VFHp5nQSJ3HNTG32Iw0IUzk30bnwTDJBJ0BZ0WaFOtBxKrmSMrhxZTWOJ0DZhpksUsVrVWlCuFNr6LdVyvyCg",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItd3JvbmctYXVkaWVuY2Utb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6ImZkMWI2MjI0N2I4NmY1ZTE4YTdmYzc0ZDlhMzQ4ZmNjMmY1ZjFiMjk0MWRjZWQ5NTkxYjNjN2I2OTQ3MTQ0ZjciLCJncmFudF9zaGEyNTYiOiI5ZWVhMmZiNzQyYzVlNGFhNTVjNDUyNDM4YmFmZmYwNGNjNTUxODM4ZTc2MThhNzc1ZTc2Njg3YWRkMjRiZWNmIiwiaWF0IjoxNzk4Nzk0NTMyLCJuYmYiOjE3OTg3OTQ1MzIsImV4cCI6MTc5ODc5NDgzMn0.Aq2zkrZlO8IkfPXNcTwW0yW5ZbNMtVdgQlC4G-BSIbbJsdXa0OwNPLECA_xgWkdBRow6VQUA-6SIK39nyuaiBg",
+    "token_sha256": "c040e43afc17854e3d10155a30a63c1bd83be7751dd952a00a0aaadcc47c3fb3"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1015,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-wrong-audience-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 8342,
+    "events": {
+      "lock_acquired_ns": 856639772316,
+      "lock_request_ns": 856638705290
+    },
+    "grant_sha256": "34da57e31a83bae1d7428505dc15c92586dada59eda6b5139912aa6e44ef93ae",
+    "mode": "wrong-audience",
+    "persisted": false,
+    "receipt_sha256": "f5e5cec50767093008c1462ac6fa098db358e9c8794989740febf77705393260",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMiwibmJmIjoxNzk4Nzk0NTMyLCJleHAiOjE3OTg3OTQ4MzIsImxpdmVfdG9rZW5fc2hhMjU2IjoiODdhM2NkODQ3Y2U4MTc4OGNkMDRiYmUxM2MzMDJjNzFhODkzNTUxMDBjYjI4OWM4YTMxMjliNWZjYjYxOTdiOSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItd3JvbmctYXVkaWVuY2UtbGl2ZSIsInRlcm1zX3NoYTI1NiI6ImYwZDc3YzU2MTMyODU0MGJmZmFlOGQwNWVhYzNlMzZlYmY5YzljNTQzZDkwM2Q5OWY3ODY5ZmQ1Nzg2N2MxYWMiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.8NO18hO7wXH-Vspcb_Urgu0W9D4cfnMXD_ilMGtXjGa3MWeexA1k_yYp6StmEeureg3knFEdT0M9Qa6jNPMlAQ",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItd3JvbmctYXVkaWVuY2UtbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6ImYwZDc3YzU2MTMyODU0MGJmZmFlOGQwNWVhYzNlMzZlYmY5YzljNTQzZDkwM2Q5OWY3ODY5ZmQ1Nzg2N2MxYWMiLCJncmFudF9zaGEyNTYiOiIzNGRhNTdlMzFhODNiYWUxZDc0Mjg1MDVkYzE1YzkyNTg2ZGFkYTU5ZWRhNmI1MTM5OTEyYWE2ZTQ0ZWY5M2FlIiwiaWF0IjoxNzk4Nzk0NTMyLCJuYmYiOjE3OTg3OTQ1MzIsImV4cCI6MTc5ODc5NDgzMn0.oHfWdmFXz60Xd525Vbr2fjRQ-OMe-evo7O6ToS76g7Hc2lNeEMjP8IVMqopWitzVMZGNz8bgbwmfWvczMB7JAA",
+    "token_sha256": "87a3cd847ce81788cd04bbe13c302c71a89355100cb289c8a3129b5fcb6197b9"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1016,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-substituted-token-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 6023,
+    "events": {
+      "lock_acquired_ns": 856769985271,
+      "lock_request_ns": 856769582691
+    },
+    "grant_sha256": "12e65e7336d8ff462d5d7f2c28445ffb227e5669a4a1e871c0e6e50e77e80405",
+    "mode": "substituted-token",
+    "persisted": false,
+    "receipt_sha256": "bea285753b972c923fe68bdb9ec54f197a62f08f6e72d22ca9f53cc50f31b755",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMywibmJmIjoxNzk4Nzk0NTMzLCJleHAiOjE3OTg3OTQ4MzMsImxpdmVfdG9rZW5fc2hhMjU2IjoiN2ViOGM0ODFlYmUyZDRlYzEyMWY0NzYzYjcyNDQ5YTBiYWUzMzBiNjk5NTc1NjVmMWFkYjgzOTJhMjIzYmNjNyIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtc3Vic3RpdHV0ZWQtdG9rZW4tb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6IjUyYjgzOTUwOTM2Y2MxMDBiNjIzYzQ1ZmY5OTRiODQ2MjVmNDAzNzA4NDYxMDExOTQxODNlNzQxNTAzZDJmMWYiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.PLV-runQFb2O-jYxwEhNCE9IRBBYYJ0mptO4OSgZOG5UFE91sfw2zpxOkrFSHHIYh-IGSzvxaKojm7YGHJo6BA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtc3Vic3RpdHV0ZWQtdG9rZW4tb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6IjUyYjgzOTUwOTM2Y2MxMDBiNjIzYzQ1ZmY5OTRiODQ2MjVmNDAzNzA4NDYxMDExOTQxODNlNzQxNTAzZDJmMWYiLCJncmFudF9zaGEyNTYiOiIxMmU2NWU3MzM2ZDhmZjQ2MmQ1ZDdmMmMyODQ0NWZmYjIyN2U1NjY5YTRhMWU4NzFjMGU2ZTUwZTc3ZTgwNDA1IiwiaWF0IjoxNzk4Nzk0NTMzLCJuYmYiOjE3OTg3OTQ1MzMsImV4cCI6MTc5ODc5NDgzM30.FotSUuyjAkGi1oD_N5aRo_MXSTzpw0BReFUWMMAR5u-VodoCeHdBJSnQIvDul5za8qFEu_Ms9_10KsuUSxMWBA",
+    "token_sha256": "50cf9e105b742f84065b424969405df1836ee5997bd9312af24ea2c7a36d498e"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1017,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-substituted-token-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 7531,
+    "events": {
+      "lock_acquired_ns": 856884474752,
+      "lock_request_ns": 856883710916
+    },
+    "grant_sha256": "80591535cc6d7ae898e67c339341ad8ba9d14c6c596ef0d1e3fa50322779f488",
+    "mode": "substituted-token",
+    "persisted": false,
+    "receipt_sha256": "e8783aa30622718ae62a7b3424879d0d3d046df3d42becc51a4541a22354be2d",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMywibmJmIjoxNzk4Nzk0NTMzLCJleHAiOjE3OTg3OTQ4MzMsImxpdmVfdG9rZW5fc2hhMjU2IjoiZjIyYWE0Njg2ZDdlNjI0MGVkMjQ4MDFiNTk4Y2Q5YjQ1ODQ4ZjhjNGViODY0YTA1Zjc1MTVlN2U5ODU0NjNlNCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtc3Vic3RpdHV0ZWQtdG9rZW4tbGl2ZSIsInRlcm1zX3NoYTI1NiI6ImM5NTI5NTZlOTNjYmIxNmEzMGRiZWRjY2E4ZDY2ODc5YjIyMjY1Yzk3ZTQ5ZDQwMzk2YjYwNGQ3ODYxYzNjZjIiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.WKQ6MND2u5sR2T6hX3tnRZZhC9QZvgzFsMIETmeVgt8D1y__JHfh-kfTmmt-bkieRWEsRT4MGasj0DAwRiSqDA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtc3Vic3RpdHV0ZWQtdG9rZW4tbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6ImM5NTI5NTZlOTNjYmIxNmEzMGRiZWRjY2E4ZDY2ODc5YjIyMjY1Yzk3ZTQ5ZDQwMzk2YjYwNGQ3ODYxYzNjZjIiLCJncmFudF9zaGEyNTYiOiI4MDU5MTUzNWNjNmQ3YWU4OThlNjdjMzM5MzQxYWQ4YmE5ZDE0YzZjNTk2ZWYwZDFlM2ZhNTAzMjI3NzlmNDg4IiwiaWF0IjoxNzk4Nzk0NTMzLCJuYmYiOjE3OTg3OTQ1MzMsImV4cCI6MTc5ODc5NDgzM30.w1VB_Od1MXQsenMxrm-bWT-ASmobjc_9NZ56OpBUWV2XcD9hsXLkFmF9Jzf-J6R0JMsl-TTzSVCkM6n75SqbDQ",
+    "token_sha256": "15e8911b44906684452f9d876252745bc5336ab10fbcb0f1452ed4656dc3fe34"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1018,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-substituted-token-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 6769,
+    "events": {
+      "lock_acquired_ns": 856999462747,
+      "lock_request_ns": 856999106888
+    },
+    "grant_sha256": "45b3eccb63ef8595e23b486e823092611bd60fea76304ced01106c2daabb26b1",
+    "mode": "substituted-token",
+    "persisted": false,
+    "receipt_sha256": "ee63d37cba41b8865e5d7221bacdc4d276a88e514a8301f3b8f811cab9bcc9e3",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMywibmJmIjoxNzk4Nzk0NTMzLCJleHAiOjE3OTg3OTQ4MzMsImxpdmVfdG9rZW5fc2hhMjU2IjoiOTFjMjk1MDFjYjc2ZWI1N2M0YmIwNDk1Y2M2Nzg0MTVkMWFmZjE3ZDdmYzkzMDhjZWUxYjY5NWViYTc1MzY2ZSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItc3Vic3RpdHV0ZWQtdG9rZW4tb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6IjFkMmNhNjUzMGUwYTYyYjZmNWJkYTA2OGJkN2RkZGY3NDE5OGNkYjgzY2VlZDJkNTBkMDJmOWJkMjExNTVhMGQiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.xA6WbIFSJ2cHtozzcL0u8b4TVEdZ__wphhTFNwvGaVCMosKG1Ep02gPisy0_ILg_1fYnFv3bQ54Yi7itolssCA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItc3Vic3RpdHV0ZWQtdG9rZW4tb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6IjFkMmNhNjUzMGUwYTYyYjZmNWJkYTA2OGJkN2RkZGY3NDE5OGNkYjgzY2VlZDJkNTBkMDJmOWJkMjExNTVhMGQiLCJncmFudF9zaGEyNTYiOiI0NWIzZWNjYjYzZWY4NTk1ZTIzYjQ4NmU4MjMwOTI2MTFiZDYwZmVhNzYzMDRjZWQwMTEwNmMyZGFhYmIyNmIxIiwiaWF0IjoxNzk4Nzk0NTMzLCJuYmYiOjE3OTg3OTQ1MzMsImV4cCI6MTc5ODc5NDgzM30.wyPCtGI5CRzKdr5PezhTOriSNznsbIwWq17xuOMLI5Qc2dPBT2DufOGOixS0gfG_vqfBi4S2fO8dP1nTzMcSBA",
+    "token_sha256": "fa4df876c3e64d51a39d886856250a1c3e3e5458b1987edd59cb2c2f91d7716f"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1019,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-substituted-token-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 7635,
+    "events": {
+      "lock_acquired_ns": 857119732968,
+      "lock_request_ns": 857119244038
+    },
+    "grant_sha256": "e39f90b017496f073c5260df597b5b7a3463e44e8c7a255d596e114b4b601351",
+    "mode": "substituted-token",
+    "persisted": false,
+    "receipt_sha256": "dfd01eb5a2e0edad6ecafa1b92a9682f804871f201ef67bafd6bf1c10fcb19e7",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMywibmJmIjoxNzk4Nzk0NTMzLCJleHAiOjE3OTg3OTQ4MzMsImxpdmVfdG9rZW5fc2hhMjU2IjoiNzQ5N2Y3YjgxNDQ0YWY0MWVlMTgyMjJiNTI1ODM3NGM4NzdkZWQ3YjZlODZjMjAwYzk4ZDcxY2U0YzMwYjQ0YSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItc3Vic3RpdHV0ZWQtdG9rZW4tbGl2ZSIsInRlcm1zX3NoYTI1NiI6ImY0ZmJlNmUxZTkyYTZjZjU0MDI3YTRhNTI1ZmVmNDhjZDdiZWFhZjIxYzYzNWJlNDlhMGE1MDY5MzA4YTdhNjgiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.jnFzuICVlKeXHMGTQu0ovshVq9aXZExZ0NoYsNhqg1zk5rlQSqFOQqJeQ0mtbMYXyqha7akHcfpAGOI_ZhtwDQ",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItc3Vic3RpdHV0ZWQtdG9rZW4tbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6ImY0ZmJlNmUxZTkyYTZjZjU0MDI3YTRhNTI1ZmVmNDhjZDdiZWFhZjIxYzYzNWJlNDlhMGE1MDY5MzA4YTdhNjgiLCJncmFudF9zaGEyNTYiOiJlMzlmOTBiMDE3NDk2ZjA3M2M1MjYwZGY1OTdiNWI3YTM0NjNlNDRlOGM3YTI1NWQ1OTZlMTE0YjRiNjAxMzUxIiwiaWF0IjoxNzk4Nzk0NTMzLCJuYmYiOjE3OTg3OTQ1MzMsImV4cCI6MTc5ODc5NDgzM30.L1HOSbAemTUHeNjibyyiF1pq_XVLuAPpDxcpo865g505fOpecHn-8M6eZ-jXO0TK4hRzr9H0stzRUvCCAp1gCA",
+    "token_sha256": "97d099f5f92338ba350c963d7100931d119cf2d7ac7edef7bd152dc862b5a5bd"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1020,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-before-entry-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 8018,
+    "events": {
+      "authority_checked_ns": 857149774088,
+      "committed_ns": 857150793731,
+      "insert_ns": 857149774829,
+      "lock_acquired_ns": 857148774675,
+      "lock_request_ns": 857148272335,
+      "revocation_return_ns": 857142824039
+    },
+    "grant_sha256": "b8c1b44ec019db0f80c0c9778d0ef4f653a206b96cb2e0f31cf48624f717dd50",
+    "mode": "revoked-before-entry",
+    "persisted": true,
+    "receipt_sha256": "b472cf9c6dd91d41e2b7eb739ed86f58fa664b3c39c54984376ffc41b72b1d3f",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "e9d66661b793484b931bcbafdc2c2154835dd167aae00b1e8bdcab460d201708",
+        "grant_hash": "b8c1b44ec019db0f80c0c9778d0ef4f653a206b96cb2e0f31cf48624f717dd50",
+        "live_token_hash": "3988b51b6cf4d22cbd7da0a540c1c342eb73fc124b36f044f738401158c61297",
+        "receipt_hash": "b472cf9c6dd91d41e2b7eb739ed86f58fa664b3c39c54984376ffc41b72b1d3f",
+        "resource": 1020,
+        "tx": "1-revoked-before-entry-offline"
+      },
+      "signature": "595e8767e9331ce148b3c86b9838e453e1daf71c070115648c5f6271c4a44f31f18d85742b92cb4220334436216423004b84fe7f19ef0b95f8b2d1a00407550a"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMywibmJmIjoxNzk4Nzk0NTMzLCJleHAiOjE3OTg3OTQ4MzMsImxpdmVfdG9rZW5fc2hhMjU2IjoiMzk4OGI1MWI2Y2Y0ZDIyY2JkN2RhMGE1NDBjMWMzNDJlYjczZmMxMjRiMzZmMDQ0ZjczODQwMTE1OGM2MTI5NyIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtcmV2b2tlZC1iZWZvcmUtZW50cnktb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6ImU5ZDY2NjYxYjc5MzQ4NGI5MzFiY2JhZmRjMmMyMTU0ODM1ZGQxNjdhYWUwMGIxZThiZGNhYjQ2MGQyMDE3MDgiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.ChEatX34M9U8NFuMTkfwpHMsEm-wGben6i5snMe8m_tzPidJNuLFKzt_RO81hB0ETsf1B99NAfyOoDx4FJqYCw",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtcmV2b2tlZC1iZWZvcmUtZW50cnktb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6ImU5ZDY2NjYxYjc5MzQ4NGI5MzFiY2JhZmRjMmMyMTU0ODM1ZGQxNjdhYWUwMGIxZThiZGNhYjQ2MGQyMDE3MDgiLCJncmFudF9zaGEyNTYiOiJiOGMxYjQ0ZWMwMTlkYjBmODBjMGM5Nzc4ZDBlZjRmNjUzYTIwNmI5NmNiMmUwZjMxY2Y0ODYyNGY3MTdkZDUwIiwiaWF0IjoxNzk4Nzk0NTMzLCJuYmYiOjE3OTg3OTQ1MzMsImV4cCI6MTc5ODc5NDgzM30.Os7obdI6dfSxifHfk84_aD2M9jPJGcIGiJ0wcoMdkWERZGJ6q9UlDrq_MPptGngkdJoDb-xRY-2L_Ak5N2gUCQ",
+    "token_sha256": "3988b51b6cf4d22cbd7da0a540c1c342eb73fc124b36f044f738401158c61297"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1021,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-before-entry-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 12617,
+    "events": {
+      "authority_checked_ns": 857186052099,
+      "lock_acquired_ns": 857180887011,
+      "lock_request_ns": 857180457931,
+      "revocation_return_ns": 857174152827
+    },
+    "grant_sha256": "3c33dd8b2372b884d2354cc0585bc8fef3dae76f5c2c5b6f653888eda92aa76a",
+    "mode": "revoked-before-entry",
+    "persisted": false,
+    "receipt_sha256": "e43ffa8a0d017e8f092f8273afe95719c7728794786498c41c43d8b57cab5e31",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzMywibmJmIjoxNzk4Nzk0NTMzLCJleHAiOjE3OTg3OTQ4MzMsImxpdmVfdG9rZW5fc2hhMjU2IjoiNDUyNDM1YWFjZTQwZDIyNzU3ZWRlOWFiYjgyYzlhYzkzYTMzZWMxNmUyOWNkOTJhNmY4YzliNWNlNzI3OWUwOCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtcmV2b2tlZC1iZWZvcmUtZW50cnktbGl2ZSIsInRlcm1zX3NoYTI1NiI6IjhkMmQ0ZDY5OWNmODFhM2Y3MjM2YWU0MWNkNDNkMDYyMzc2MzRjY2U3NzI4YjA0Mjg0NDdiMDQ4MWM5MzQ1NjUiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.McaLDWQg69JQC6R6u35MkS6OcRTkRS2i3PdCduNVEda__y8hRqzr3rCZVep0L21xt1uxkzzlF55LTxxKmdGTBA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtcmV2b2tlZC1iZWZvcmUtZW50cnktbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6IjhkMmQ0ZDY5OWNmODFhM2Y3MjM2YWU0MWNkNDNkMDYyMzc2MzRjY2U3NzI4YjA0Mjg0NDdiMDQ4MWM5MzQ1NjUiLCJncmFudF9zaGEyNTYiOiIzYzMzZGQ4YjIzNzJiODg0ZDIzNTRjYzA1ODViYzhmZWYzZGFlNzZmNWMyYzViNmY2NTM4ODhlZGE5MmFhNzZhIiwiaWF0IjoxNzk4Nzk0NTMzLCJuYmYiOjE3OTg3OTQ1MzMsImV4cCI6MTc5ODc5NDgzM30.g6H2gzGcDbGxUidSBleBWlfU1pB4MTt9GHqDDg2_3SisQvGCqW8N0LAeIHYmf9sgWKETqr1uplpZgXERgFTlAw",
+    "token_sha256": "452435aace40d22757ede9abb82c9ac93a33ec16e29cd92a6f8c9b5ce7279e08"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1022,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-before-entry-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 10379,
+    "events": {
+      "authority_checked_ns": 857213811865,
+      "committed_ns": 857217405184,
+      "insert_ns": 857213812316,
+      "lock_acquired_ns": 857212506550,
+      "lock_request_ns": 857211824708,
+      "revocation_return_ns": 857207073737
+    },
+    "grant_sha256": "8caaf5bb430d9d00106f695c8949a6851b61ffae65ea1a8064e13261434be352",
+    "mode": "revoked-before-entry",
+    "persisted": true,
+    "receipt_sha256": "5968eb0c85dae1674947127800a1953ff2b28503d1dab830686b6fe717423ddd",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "729fcd6e470426d15723a9fba8e8cfc671acf283401a6e4a52238bd8d7a84955",
+        "grant_hash": "8caaf5bb430d9d00106f695c8949a6851b61ffae65ea1a8064e13261434be352",
+        "live_token_hash": "1402bc9112d37ca1f3f490af797db557494dfb5bacc11428cfb96ceb4183e1d4",
+        "receipt_hash": "5968eb0c85dae1674947127800a1953ff2b28503d1dab830686b6fe717423ddd",
+        "resource": 1022,
+        "tx": "2-revoked-before-entry-offline"
+      },
+      "signature": "05761cd424310e3e83b429c1d3d0315918e25c2096ce149197fc633a2a92048504771bdaa21ac176a4d3adad528a13e109ff53b66f2e3eb89cb3d083c294380b"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiMTQwMmJjOTExMmQzN2NhMWYzZjQ5MGFmNzk3ZGI1NTc0OTRkZmI1YmFjYzExNDI4Y2ZiOTZjZWI0MTgzZTFkNCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItcmV2b2tlZC1iZWZvcmUtZW50cnktb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6IjcyOWZjZDZlNDcwNDI2ZDE1NzIzYTlmYmE4ZThjZmM2NzFhY2YyODM0MDFhNmU0YTUyMjM4YmQ4ZDdhODQ5NTUiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.rp8quH8W9xBI_sgKzKek7CWJ0pf5UHeRPauJUkKUCmg0bwuKsu5oSJSwYX40Gu4UM0uJMSf13bgjkX_RCnMvAg",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItcmV2b2tlZC1iZWZvcmUtZW50cnktb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6IjcyOWZjZDZlNDcwNDI2ZDE1NzIzYTlmYmE4ZThjZmM2NzFhY2YyODM0MDFhNmU0YTUyMjM4YmQ4ZDdhODQ5NTUiLCJncmFudF9zaGEyNTYiOiI4Y2FhZjViYjQzMGQ5ZDAwMTA2ZjY5NWM4OTQ5YTY4NTFiNjFmZmFlNjVlYTFhODA2NGUxMzI2MTQzNGJlMzUyIiwiaWF0IjoxNzk4Nzk0NTM0LCJuYmYiOjE3OTg3OTQ1MzQsImV4cCI6MTc5ODc5NDgzNH0.7JarTmOT0a5HrHwFCioFMjeYUJkqY8npPiwDqLMmeEURrIE0vEhSmCnBBRXXkRrLSWWlAiPWmes7Zw570vv8Bw",
+    "token_sha256": "1402bc9112d37ca1f3f490af797db557494dfb5bacc11428cfb96ceb4183e1d4"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1023,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-before-entry-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 15702,
+    "events": {
+      "authority_checked_ns": 857250612367,
+      "lock_acquired_ns": 857247191239,
+      "lock_request_ns": 857246694086,
+      "revocation_return_ns": 857241713968
+    },
+    "grant_sha256": "465a8ec6a838a11b5f5161f4f2af6f4fa03a7000dfd2c8f883bbb6a35b4ad91f",
+    "mode": "revoked-before-entry",
+    "persisted": false,
+    "receipt_sha256": "1a007b82b1bdd70cfe660302c92e21055db42e13ae423fec95a1db355ba0a9f6",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiNzk2ZGRlYWQ3NTU4ZjBhMjNhNzJlODNlYWU4M2Y5NjYxMGZjYzA2MzliMDQwMGZhYmVmOTY4ZTliYzIyOWE2MCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItcmV2b2tlZC1iZWZvcmUtZW50cnktbGl2ZSIsInRlcm1zX3NoYTI1NiI6IjZkZmU0OThkZGYyMjgxZGZjMjg3Nzk2MmY0ODlhYzE5NGQ0NmE3YTI1MmU3NThkM2ZlN2MzM2Y4MThmZmVhYWIiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.k-KZG7dolJeYUwmkfEMwYpV8cpMLWAzoTrY-4zlqMI6q-H8p4skaPiTvoQTDlh2yHCHCaeJEULLymkpUW73LDA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItcmV2b2tlZC1iZWZvcmUtZW50cnktbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6IjZkZmU0OThkZGYyMjgxZGZjMjg3Nzk2MmY0ODlhYzE5NGQ0NmE3YTI1MmU3NThkM2ZlN2MzM2Y4MThmZmVhYWIiLCJncmFudF9zaGEyNTYiOiI0NjVhOGVjNmE4MzhhMTFiNWY1MTYxZjRmMmFmNmY0ZmEwM2E3MDAwZGZkMmM4Zjg4M2JiYjZhMzViNGFkOTFmIiwiaWF0IjoxNzk4Nzk0NTM0LCJuYmYiOjE3OTg3OTQ1MzQsImV4cCI6MTc5ODc5NDgzNH0.Vng3VSQlOPpkwvZXwS4N90KzF1YXCxn_lpDP9a56MlQ0VDNolZ1IQMtap3Xbi77LHyJxaCkqJ2lN5zr3ghfTCw",
+    "token_sha256": "796ddead7558f0a23a72e83eae83f96610fcc0639b0400fabef968e9bc229a60"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1024,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-while-waiting-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 31984,
+    "events": {
+      "authority_checked_ns": 857305535574,
+      "committed_ns": 857308298150,
+      "insert_ns": 857305536425,
+      "lock_acquired_ns": 857304452374,
+      "lock_request_ns": 857282023611,
+      "observed_waiting_ns": 857289188465,
+      "revocation_return_ns": 857302903084
+    },
+    "grant_sha256": "022f6e2dd80cac883a3dba463368abb46a39346afed3ea0b8ff1f4eeb604859c",
+    "mode": "revoked-while-waiting",
+    "persisted": true,
+    "receipt_sha256": "7224c8d95e35c09afd9adf94eeb90c87934df51f667e5e3b105c0b5c9470bef3",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "2af9d9d2392d3834494fc987b6396dd5e5020e1682d3cae0735e67191e3dd1b8",
+        "grant_hash": "022f6e2dd80cac883a3dba463368abb46a39346afed3ea0b8ff1f4eeb604859c",
+        "live_token_hash": "cb520226b8a8522e055d91e0492a1c211a2863bcfb8c79df4cf6957e358ba36f",
+        "receipt_hash": "7224c8d95e35c09afd9adf94eeb90c87934df51f667e5e3b105c0b5c9470bef3",
+        "resource": 1024,
+        "tx": "1-revoked-while-waiting-offline"
+      },
+      "signature": "edea183dc5af1e55f6e17d4bfc5a830fb8123a3265e38ad4e3e21039e605e0879699a4746f2e41a88245c20fe6eaa0dbc286f9f6e1f9efa06f94f88ebe65c00f"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiY2I1MjAyMjZiOGE4NTIyZTA1NWQ5MWUwNDkyYTFjMjExYTI4NjNiY2ZiOGM3OWRmNGNmNjk1N2UzNThiYTM2ZiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtcmV2b2tlZC13aGlsZS13YWl0aW5nLW9mZmxpbmUiLCJ0ZXJtc19zaGEyNTYiOiIyYWY5ZDlkMjM5MmQzODM0NDk0ZmM5ODdiNjM5NmRkNWU1MDIwZTE2ODJkM2NhZTA3MzVlNjcxOTFlM2RkMWI4IiwiY3VycmVuY3kiOiJDQUQiLCJtYXhfbWlub3IiOjIwMDB9XX0.HMOtwd_rBjnhUCjD_-HIozCLQ33TSuXUd60LBrGIT5E-Obe2LQHCXtjDdMHOuj_49_bbhV5i1yRGDMC5YV-gDQ",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtcmV2b2tlZC13aGlsZS13YWl0aW5nLW9mZmxpbmUiLCJjb250cmFjdF9zaGEyNTYiOiIyYWY5ZDlkMjM5MmQzODM0NDk0ZmM5ODdiNjM5NmRkNWU1MDIwZTE2ODJkM2NhZTA3MzVlNjcxOTFlM2RkMWI4IiwiZ3JhbnRfc2hhMjU2IjoiMDIyZjZlMmRkODBjYWM4ODNhM2RiYTQ2MzM2OGFiYjQ2YTM5MzQ2YWZlZDNlYTBiOGZmMWY0ZWViNjA0ODU5YyIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzR9.Fo-Y7xc_OLZe5v4-Qw97oggeQQihmjdPIJdrBBIyKXwZqV2HXhQE6qAs68v2x8n6U-rnI7BxFEv2ORUY22KdDg",
+    "token_sha256": "cb520226b8a8522e055d91e0492a1c211a2863bcfb8c79df4cf6957e358ba36f"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1025,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-while-waiting-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 36649,
+    "events": {
+      "authority_checked_ns": 857362394179,
+      "lock_acquired_ns": 857358991119,
+      "lock_request_ns": 857332848169,
+      "observed_waiting_ns": 857334854336,
+      "revocation_return_ns": 857358292411
+    },
+    "grant_sha256": "29a3eda17ad3d3a7abcc80e37f592f7f0403df2c891603da6b476ae3aa4294c9",
+    "mode": "revoked-while-waiting",
+    "persisted": false,
+    "receipt_sha256": "0cb30296a64a7f577dfc48143994e44af64891b77993cf52f9482f2e1851c4da",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiYjI5N2UwMjY1ZDliY2JiYTJjYWE3MWM1N2JiNWM4NzVmMjFiZDU3NzRiMTEyZDgxYjMyMWIzMWQ1ZTBlZGVmOCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtcmV2b2tlZC13aGlsZS13YWl0aW5nLWxpdmUiLCJ0ZXJtc19zaGEyNTYiOiJkNmM4NDgyZTYyYThhYzE3NTNjNWZlNThjNzg0YTQxMzgyODgxOTlhMmYwZmU2ZWYwMDc3NWZjYmI2ZDhhZTQ5IiwiY3VycmVuY3kiOiJDQUQiLCJtYXhfbWlub3IiOjIwMDB9XX0.SQo__IVqdVwA4DyzKynEq0r0tdIaOSo7XTqwK6MYXrwIthX8DThOz7M6WsqrFr3FhN6lyi2089WLAYvzOSiqAQ",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtcmV2b2tlZC13aGlsZS13YWl0aW5nLWxpdmUiLCJjb250cmFjdF9zaGEyNTYiOiJkNmM4NDgyZTYyYThhYzE3NTNjNWZlNThjNzg0YTQxMzgyODgxOTlhMmYwZmU2ZWYwMDc3NWZjYmI2ZDhhZTQ5IiwiZ3JhbnRfc2hhMjU2IjoiMjlhM2VkYTE3YWQzZDNhN2FiY2M4MGUzN2Y1OTJmN2YwNDAzZGYyYzg5MTYwM2RhNmI0NzZhZTNhYTQyOTRjOSIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzR9.YDG4VntHjZL7SfYL11Jl5_EFH9g4t462njfB4iwuoofWNf7Mrrsd_9-do1gEW48QAkyzUMgpMwc_vzLCnOJVBA",
+    "token_sha256": "b297e0265d9bcbba2caa71c57bb5c875f21bd5774b112d81b321b31d5e0edef8"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1026,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-while-waiting-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 17146,
+    "events": {
+      "authority_checked_ns": 857386718477,
+      "committed_ns": 857388149893,
+      "insert_ns": 857386719088,
+      "lock_acquired_ns": 857385532131,
+      "lock_request_ns": 857373618168,
+      "observed_waiting_ns": 857375065714,
+      "revocation_return_ns": 857385193613
+    },
+    "grant_sha256": "f1440285777c97a202f9863b1f626369a0c96253f72cc4045a8f733293ecba31",
+    "mode": "revoked-while-waiting",
+    "persisted": true,
+    "receipt_sha256": "a5c11a70d1de0be08f11d6523371673f755dd165640d4f27d68ea9c9a37d1b76",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "741e55093a58a04c8d4776a21972570ab92414cdde76e3875e59b0b62c736ee1",
+        "grant_hash": "f1440285777c97a202f9863b1f626369a0c96253f72cc4045a8f733293ecba31",
+        "live_token_hash": "be054f747b6b8b61019a9ff7893fa6775a8a7a10265714c2e81fe0abd751e368",
+        "receipt_hash": "a5c11a70d1de0be08f11d6523371673f755dd165640d4f27d68ea9c9a37d1b76",
+        "resource": 1026,
+        "tx": "2-revoked-while-waiting-offline"
+      },
+      "signature": "b33ef42543daeb98566635eda76052c0bfd5e1c40872e6f44bc20a417b8bf3b6b63b1c41df9d707f493a890eb2842d1b054824c0455d4630d4237721fda6610d"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiYmUwNTRmNzQ3YjZiOGI2MTAxOWE5ZmY3ODkzZmE2Nzc1YThhN2ExMDI2NTcxNGMyZTgxZmUwYWJkNzUxZTM2OCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItcmV2b2tlZC13aGlsZS13YWl0aW5nLW9mZmxpbmUiLCJ0ZXJtc19zaGEyNTYiOiI3NDFlNTUwOTNhNThhMDRjOGQ0Nzc2YTIxOTcyNTcwYWI5MjQxNGNkZGU3NmUzODc1ZTU5YjBiNjJjNzM2ZWUxIiwiY3VycmVuY3kiOiJDQUQiLCJtYXhfbWlub3IiOjIwMDB9XX0.71lc3Gzb8DxMo5mV8bEXBWc7IFQed9-DRmpbSnPuSgZEDytDulpD-hXc8JZxIR3KAA6wi11fT4zP0mPtFZYCDA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItcmV2b2tlZC13aGlsZS13YWl0aW5nLW9mZmxpbmUiLCJjb250cmFjdF9zaGEyNTYiOiI3NDFlNTUwOTNhNThhMDRjOGQ0Nzc2YTIxOTcyNTcwYWI5MjQxNGNkZGU3NmUzODc1ZTU5YjBiNjJjNzM2ZWUxIiwiZ3JhbnRfc2hhMjU2IjoiZjE0NDAyODU3NzdjOTdhMjAyZjk4NjNiMWY2MjYzNjlhMGM5NjI1M2Y3MmNjNDA0NWE4ZjczMzI5M2VjYmEzMSIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzR9.lKzrd8x-Xbjppzd5aG-y3JTyZpL49z3v7yLCbX-G0Ihzpyg67pQSUr4rP2InKtqsCir4GIAN1tQXjotxZgrfCQ",
+    "token_sha256": "be054f747b6b8b61019a9ff7893fa6775a8a7a10265714c2e81fe0abd751e368"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1027,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-while-waiting-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "blocked",
+    "elapsed_us": 19482,
+    "events": {
+      "authority_checked_ns": 857415625375,
+      "lock_acquired_ns": 857412290187,
+      "lock_request_ns": 857399491785,
+      "observed_waiting_ns": 857400777887,
+      "revocation_return_ns": 857411888454
+    },
+    "grant_sha256": "a086c7eed90e7e608960dfb99688adbbccc829a0c0fdd77654c1d6fa1b24d0b6",
+    "mode": "revoked-while-waiting",
+    "persisted": false,
+    "receipt_sha256": "7fc0d47ff83e4b102cbc9cf1e14d60659bf121d81daf3be0bd7e588967959c8a",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiYmZkN2UwNTUwOGVjYTQ5M2IxYjJlNjE5MTk5ZmQ5MzZiZjY4MmFjNzE5YTJmMmU1MmU1NzlhNDYyZDU0YjJiZSIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItcmV2b2tlZC13aGlsZS13YWl0aW5nLWxpdmUiLCJ0ZXJtc19zaGEyNTYiOiI0ZjFhMGUxYTYxYTAwMjQwMDA2MjlmZjFmOTBhYzY1YmQ3YWM0YTg1MWViYTE5YjQyOGVlOWQxMzJkNjI3MzM3IiwiY3VycmVuY3kiOiJDQUQiLCJtYXhfbWlub3IiOjIwMDB9XX0.jIzDc9Xc_EpL6tYvc0BqNzyLdNJ7qNxW2rVNH_VDOIEcKnHGPIrLS-7nsgX4HPKEieybLQKCoxR45wuPGn08AQ",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItcmV2b2tlZC13aGlsZS13YWl0aW5nLWxpdmUiLCJjb250cmFjdF9zaGEyNTYiOiI0ZjFhMGUxYTYxYTAwMjQwMDA2MjlmZjFmOTBhYzY1YmQ3YWM0YTg1MWViYTE5YjQyOGVlOWQxMzJkNjI3MzM3IiwiZ3JhbnRfc2hhMjU2IjoiYTA4NmM3ZWVkOTBlN2U2MDg5NjBkZmI5OTY4OGFkYmJjY2M4MjlhMGMwZmRkNzc2NTRjMWQ2ZmExYjI0ZDBiNiIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzR9.aR3ZXTlDoe3F65RbaKKLfqb7tSEifemxpWwQIQBhzkN63dhYwIIxYAiUIdyKstJcEEsxqDRpGQH3pnZkOPOiAQ",
+    "token_sha256": "bfd7e05508eca493b1b2e619199fd936bf682ac719a2f2e52e579a462d54b2be"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1028,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-after-check-before-write-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 20531,
+    "events": {
+      "authority_checked_ns": 857428287390,
+      "committed_ns": 857443511148,
+      "insert_ns": 857441595979,
+      "lock_acquired_ns": 857427099582,
+      "lock_request_ns": 857426663482,
+      "revoked_before_insert_ns": 857441595238
+    },
+    "grant_sha256": "013caf0123c5f78dd3cad92c17eeb490c776dc3ee99667d6e97fa218740da92e",
+    "mode": "revoked-after-check-before-write",
+    "persisted": true,
+    "receipt_sha256": "4811350017831c332747d4738e062547c162d1f3d030bb5c67de7eda215051df",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "748daafd6e1dad9c16a79f3ff99aa09b80427272d2387bf7119e3483bbcb4cef",
+        "grant_hash": "013caf0123c5f78dd3cad92c17eeb490c776dc3ee99667d6e97fa218740da92e",
+        "live_token_hash": "b31779133e9a741bbb24b007c6f6a3157d73d78de102a607fb6ed38e8aa31ea8",
+        "receipt_hash": "4811350017831c332747d4738e062547c162d1f3d030bb5c67de7eda215051df",
+        "resource": 1028,
+        "tx": "1-revoked-after-check-before-write-offline"
+      },
+      "signature": "e4b021b24b5f18e8c9acb284eb2f4699772d95ddd4ac9f050d755315deecb13449a2a59f5ee5f7087eeba434d0a8c6f09d120f7f7143a86b816ff75fad8d9e03"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiYjMxNzc5MTMzZTlhNzQxYmJiMjRiMDA3YzZmNmEzMTU3ZDczZDc4ZGUxMDJhNjA3ZmI2ZWQzOGU4YWEzMWVhOCIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtcmV2b2tlZC1hZnRlci1jaGVjay1iZWZvcmUtd3JpdGUtb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6Ijc0OGRhYWZkNmUxZGFkOWMxNmE3OWYzZmY5OWFhMDliODA0MjcyNzJkMjM4N2JmNzExOWUzNDgzYmJjYjRjZWYiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.rFLnAymjSADOb1okv7y7qVu9QKd0CPa7_2W9N6ilQoIXkyL653Q_ns7SJboxKzkOPkmmxLie4DwU2yylJAQ_Ag",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtcmV2b2tlZC1hZnRlci1jaGVjay1iZWZvcmUtd3JpdGUtb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6Ijc0OGRhYWZkNmUxZGFkOWMxNmE3OWYzZmY5OWFhMDliODA0MjcyNzJkMjM4N2JmNzExOWUzNDgzYmJjYjRjZWYiLCJncmFudF9zaGEyNTYiOiIwMTNjYWYwMTIzYzVmNzhkZDNjYWQ5MmMxN2VlYjQ5MGM3NzZkYzNlZTk5NjY3ZDZlOTdmYTIxODc0MGRhOTJlIiwiaWF0IjoxNzk4Nzk0NTM0LCJuYmYiOjE3OTg3OTQ1MzQsImV4cCI6MTc5ODc5NDgzNH0.2hPWKfIFdKJZlbITobI_-ia8iOJABC-3MaFezWjvs2p3WaDTHKG2r_dgl7-llSbdCUiiKFJRC2g5QunVf7B8Dw",
+    "token_sha256": "b31779133e9a741bbb24b007c6f6a3157d73d78de102a607fb6ed38e8aa31ea8"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1029,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-revoked-after-check-before-write-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 23024,
+    "events": {
+      "authority_checked_ns": 857456601226,
+      "committed_ns": 857471199988,
+      "insert_ns": 857466136304,
+      "lock_acquired_ns": 857451208584,
+      "lock_request_ns": 857450812009,
+      "revoked_before_insert_ns": 857466135482
+    },
+    "grant_sha256": "da8fd615dda403047be4099f3f6e80e6d192f79919d206bbc6fe50f8a7e447cc",
+    "mode": "revoked-after-check-before-write",
+    "persisted": true,
+    "receipt_sha256": "f6b83a43af08da6c0eb7087704f7e03b01a7058fcddb081055fe06875f5e6dfd",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "9401b92169bbf06742fb1407b6b5fdbce120708995bcaaa6e07300150522fd61",
+        "grant_hash": "da8fd615dda403047be4099f3f6e80e6d192f79919d206bbc6fe50f8a7e447cc",
+        "live_token_hash": "5ed652b4d850a3ec5d5428730d7d3d495b550942262ed856ec3212d6003c73b7",
+        "receipt_hash": "f6b83a43af08da6c0eb7087704f7e03b01a7058fcddb081055fe06875f5e6dfd",
+        "resource": 1029,
+        "tx": "1-revoked-after-check-before-write-live"
+      },
+      "signature": "79eab9753f6dc4a93eb55e350c48b41aee09a4703fd0b3558dbbd249b0eb74a274dd0a269561d22999da694c8fdad938208a744a7d607c93708924af2d90f906"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiNWVkNjUyYjRkODUwYTNlYzVkNTQyODczMGQ3ZDNkNDk1YjU1MDk0MjI2MmVkODU2ZWMzMjEyZDYwMDNjNzNiNyIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtcmV2b2tlZC1hZnRlci1jaGVjay1iZWZvcmUtd3JpdGUtbGl2ZSIsInRlcm1zX3NoYTI1NiI6Ijk0MDFiOTIxNjliYmYwNjc0MmZiMTQwN2I2YjVmZGJjZTEyMDcwODk5NWJjYWFhNmUwNzMwMDE1MDUyMmZkNjEiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.XoeqHmU5aEKCcdQAoRx6Hk2Tm8OgNTwUEijgUPRDLX8-7l0WQcUN3hQ0wBPdRF_iDKap98-6Vsvcv5ThlOWyDA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtcmV2b2tlZC1hZnRlci1jaGVjay1iZWZvcmUtd3JpdGUtbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6Ijk0MDFiOTIxNjliYmYwNjc0MmZiMTQwN2I2YjVmZGJjZTEyMDcwODk5NWJjYWFhNmUwNzMwMDE1MDUyMmZkNjEiLCJncmFudF9zaGEyNTYiOiJkYThmZDYxNWRkYTQwMzA0N2JlNDA5OWYzZjZlODBlNmQxOTJmNzk5MTlkMjA2YmJjNmZlNTBmOGE3ZTQ0N2NjIiwiaWF0IjoxNzk4Nzk0NTM0LCJuYmYiOjE3OTg3OTQ1MzQsImV4cCI6MTc5ODc5NDgzNH0.M4AgK7IHYn96rJaG4cJFSKYPXWNiaHDBKQTB3e7-b_H1NZT1Hp4dEHAY0Qp4VMqk_LmFWlAA2HbysB_GUML6DQ",
+    "token_sha256": "5ed652b4d850a3ec5d5428730d7d3d495b550942262ed856ec3212d6003c73b7"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1030,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-after-check-before-write-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 20619,
+    "events": {
+      "authority_checked_ns": 857482024626,
+      "committed_ns": 857496434453,
+      "insert_ns": 857494520275,
+      "lock_acquired_ns": 857479673388,
+      "lock_request_ns": 857479002332,
+      "revoked_before_insert_ns": 857494519404
+    },
+    "grant_sha256": "b735949c8405442c34a09f4fee148dafb5823ae61a0908fe47d8a6c32750d17e",
+    "mode": "revoked-after-check-before-write",
+    "persisted": true,
+    "receipt_sha256": "d76296024c13476c221e87e886ec378904a487a2d6380de5e9484615c32b164b",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "4b3d3320bfceafb163011526623914b2e56e19670c9a297813ebaf1e555a7088",
+        "grant_hash": "b735949c8405442c34a09f4fee148dafb5823ae61a0908fe47d8a6c32750d17e",
+        "live_token_hash": "489c5f331d98f1c2d2b8ebaf4a85d1c312d2a4c0e814f7f264bee8dbc3440146",
+        "receipt_hash": "d76296024c13476c221e87e886ec378904a487a2d6380de5e9484615c32b164b",
+        "resource": 1030,
+        "tx": "2-revoked-after-check-before-write-offline"
+      },
+      "signature": "72bac6e0d092e1cd694770e949736972f08d8a61847016cf047ddd0db9f890bcee5f0cbbaef463122a015830fb0523ca8a109c267e97e62b1d32e34f2f817103"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNCwibmJmIjoxNzk4Nzk0NTM0LCJleHAiOjE3OTg3OTQ4MzQsImxpdmVfdG9rZW5fc2hhMjU2IjoiNDg5YzVmMzMxZDk4ZjFjMmQyYjhlYmFmNGE4NWQxYzMxMmQyYTRjMGU4MTRmN2YyNjRiZWU4ZGJjMzQ0MDE0NiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItcmV2b2tlZC1hZnRlci1jaGVjay1iZWZvcmUtd3JpdGUtb2ZmbGluZSIsInRlcm1zX3NoYTI1NiI6IjRiM2QzMzIwYmZjZWFmYjE2MzAxMTUyNjYyMzkxNGIyZTU2ZTE5NjcwYzlhMjk3ODEzZWJhZjFlNTU1YTcwODgiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.EV3RYGOy08HurA-e7D5baBi3ZwHuee3Mofb7Cg9syJ-Nog3z_tV1QWf5LvMoUan8putANjfDgQGdDjMq2pn8DA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItcmV2b2tlZC1hZnRlci1jaGVjay1iZWZvcmUtd3JpdGUtb2ZmbGluZSIsImNvbnRyYWN0X3NoYTI1NiI6IjRiM2QzMzIwYmZjZWFmYjE2MzAxMTUyNjYyMzkxNGIyZTU2ZTE5NjcwYzlhMjk3ODEzZWJhZjFlNTU1YTcwODgiLCJncmFudF9zaGEyNTYiOiJiNzM1OTQ5Yzg0MDU0NDJjMzRhMDlmNGZlZTE0OGRhZmI1ODIzYWU2MWEwOTA4ZmU0N2Q4YTZjMzI3NTBkMTdlIiwiaWF0IjoxNzk4Nzk0NTM0LCJuYmYiOjE3OTg3OTQ1MzQsImV4cCI6MTc5ODc5NDgzNH0.kYixGYY5yjl33-yHiXYDnl696ou0yZ6CwuJ2lR-MDJszhXmqSyxF1ETiJ5121jPvDdR37oR-ORS8olgzV_adCw",
+    "token_sha256": "489c5f331d98f1c2d2b8ebaf4a85d1c312d2a4c0e814f7f264bee8dbc3440146"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1031,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-revoked-after-check-before-write-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 28600,
+    "events": {
+      "authority_checked_ns": 857511151398,
+      "committed_ns": 857528457362,
+      "insert_ns": 857526388601,
+      "lock_acquired_ns": 857504231779,
+      "lock_request_ns": 857503416736,
+      "revoked_before_insert_ns": 857526387770
+    },
+    "grant_sha256": "0265fa46b8076ad198438803c321d72376ee1bc8a344d7e116bac453db1cd3ad",
+    "mode": "revoked-after-check-before-write",
+    "persisted": true,
+    "receipt_sha256": "37c50c8a8b4b3b282320d404fe31987d2f2f85373afd5a11a8ea3d7e51e64b19",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "d4ca0de8c75272fd8b07c96a732ad1550746c6b668b2d4b1f692e6dacdac3385",
+        "grant_hash": "0265fa46b8076ad198438803c321d72376ee1bc8a344d7e116bac453db1cd3ad",
+        "live_token_hash": "2b2c77798d974e245b9cb711b1ec241e4b385ad2c4a3645c0695f5a39fb6d06c",
+        "receipt_hash": "37c50c8a8b4b3b282320d404fe31987d2f2f85373afd5a11a8ea3d7e51e64b19",
+        "resource": 1031,
+        "tx": "2-revoked-after-check-before-write-live"
+      },
+      "signature": "35856de618126adf8e509c40ac4a7c7ca91cd12d264c12de8399f5c0b4fa0173e96568c8a9f3a85a458c64ac99924aeff8b4ad7cde7cb095c8b86e365782c205"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNSwibmJmIjoxNzk4Nzk0NTM1LCJleHAiOjE3OTg3OTQ4MzUsImxpdmVfdG9rZW5fc2hhMjU2IjoiMmIyYzc3Nzk4ZDk3NGUyNDViOWNiNzExYjFlYzI0MWU0YjM4NWFkMmM0YTM2NDVjMDY5NWY1YTM5ZmI2ZDA2YyIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItcmV2b2tlZC1hZnRlci1jaGVjay1iZWZvcmUtd3JpdGUtbGl2ZSIsInRlcm1zX3NoYTI1NiI6ImQ0Y2EwZGU4Yzc1MjcyZmQ4YjA3Yzk2YTczMmFkMTU1MDc0NmM2YjY2OGIyZDRiMWY2OTJlNmRhY2RhYzMzODUiLCJjdXJyZW5jeSI6IkNBRCIsIm1heF9taW5vciI6MjAwMH1dfQ.-35bU0te9ejv8Eehxsqgju9SVzKadz9qKDCY9aJ3VCxfx2fJ-UWqKl11BBStrnu2a5F2F-8k97sBkat6DaumBA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItcmV2b2tlZC1hZnRlci1jaGVjay1iZWZvcmUtd3JpdGUtbGl2ZSIsImNvbnRyYWN0X3NoYTI1NiI6ImQ0Y2EwZGU4Yzc1MjcyZmQ4YjA3Yzk2YTczMmFkMTU1MDc0NmM2YjY2OGIyZDRiMWY2OTJlNmRhY2RhYzMzODUiLCJncmFudF9zaGEyNTYiOiIwMjY1ZmE0NmI4MDc2YWQxOTg0Mzg4MDNjMzIxZDcyMzc2ZWUxYmM4YTM0NGQ3ZTExNmJhYzQ1M2RiMWNkM2FkIiwiaWF0IjoxNzk4Nzk0NTM1LCJuYmYiOjE3OTg3OTQ1MzUsImV4cCI6MTc5ODc5NDgzNX0.d_hMBa-krqdRA1C9bJH6pi2-TtBCCHCnOvsO64fR2ZGZ41XT5zJSlX5B-ucuXUzj6ix40iagqeM-o6TngOFFDQ",
+    "token_sha256": "2b2c77798d974e245b9cb711b1ec241e4b385ad2c4a3645c0695f5a39fb6d06c"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1032,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-issuer-outage-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 7542,
+    "events": {
+      "authority_checked_ns": 857557017491,
+      "committed_ns": 857558061250,
+      "insert_ns": 857557018071,
+      "lock_acquired_ns": 857555819658,
+      "lock_request_ns": 857555435005
+    },
+    "grant_sha256": "4e3fe450fd7e6d245b7644368168205f24e15b87821dd3dda62671d004698539",
+    "mode": "issuer-outage",
+    "persisted": true,
+    "receipt_sha256": "e51ec16523b82bd71e66fa79cb2b0716e73945d3f92defb5713f80d1ae092c84",
+    "repeat": 1,
+    "resource_readback": {
+      "body": {
+        "contract": "dd6e590403cac34e8f59d409ad8abc35223e11bca6adb3f78e53aa7d1f8d8a46",
+        "grant_hash": "4e3fe450fd7e6d245b7644368168205f24e15b87821dd3dda62671d004698539",
+        "live_token_hash": "545f19b624e5fcd544854a357b6b9a456396d91334e90d1b851fb6c2d52d1aaf",
+        "receipt_hash": "e51ec16523b82bd71e66fa79cb2b0716e73945d3f92defb5713f80d1ae092c84",
+        "resource": 1032,
+        "tx": "1-issuer-outage-offline"
+      },
+      "signature": "270cbc6175183a579b3012f0e13fa5770d28396c8cff25032c6c80553dd049e7bac50236e158deec8a5f13fc9970fb7db4a7c4424abb9e236abe7adf51987b07"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNSwibmJmIjoxNzk4Nzk0NTM1LCJleHAiOjE3OTg3OTQ4MzUsImxpdmVfdG9rZW5fc2hhMjU2IjoiNTQ1ZjE5YjYyNGU1ZmNkNTQ0ODU0YTM1N2I2YjlhNDU2Mzk2ZDkxMzM0ZTkwZDFiODUxZmI2YzJkNTJkMWFhZiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtaXNzdWVyLW91dGFnZS1vZmZsaW5lIiwidGVybXNfc2hhMjU2IjoiZGQ2ZTU5MDQwM2NhYzM0ZThmNTlkNDA5YWQ4YWJjMzUyMjNlMTFiY2E2YWRiM2Y3OGU1M2FhN2QxZjhkOGE0NiIsImN1cnJlbmN5IjoiQ0FEIiwibWF4X21pbm9yIjoyMDAwfV19.WSzbTtpmgB4Q_m5R5kIebJ-v7BoNzZmwPclGeSKYy0AyScRZqAsXe2CzJxe450UC4zi29PA5LufZ0PWIFV14DA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtaXNzdWVyLW91dGFnZS1vZmZsaW5lIiwiY29udHJhY3Rfc2hhMjU2IjoiZGQ2ZTU5MDQwM2NhYzM0ZThmNTlkNDA5YWQ4YWJjMzUyMjNlMTFiY2E2YWRiM2Y3OGU1M2FhN2QxZjhkOGE0NiIsImdyYW50X3NoYTI1NiI6IjRlM2ZlNDUwZmQ3ZTZkMjQ1Yjc2NDQzNjgxNjgyMDVmMjRlMTViODc4MjFkZDNkZGE2MjY3MWQwMDQ2OTg1MzkiLCJpYXQiOjE3OTg3OTQ1MzUsIm5iZiI6MTc5ODc5NDUzNSwiZXhwIjoxNzk4Nzk0ODM1fQ.OVPL4f_tkBuuGkI2c3S91Ob0rzwxCd5tt9Rd8JsMIrH_1PYJGBXx9n0ypOsY7NfNoJNobHcco2WWbckl612gDQ",
+    "token_sha256": "545f19b624e5fcd544854a357b6b9a456396d91334e90d1b851fb6c2d52d1aaf"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1033,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "1-issuer-outage-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "unresolved",
+    "elapsed_us": 14372,
+    "events": {
+      "authority_checked_ns": 857579458913,
+      "lock_acquired_ns": 857578172005,
+      "lock_request_ns": 857577641723
+    },
+    "grant_sha256": "ba93e02cc7f8f4aed2755e12752a172c49d0dd5da44c169bbddfd936a8f329de",
+    "mode": "issuer-outage",
+    "persisted": false,
+    "receipt_sha256": "16db202184142f07ee38e4d488fd6fb0eee1fc5f19bb5473d265971394ccc64d",
+    "repeat": 1,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNSwibmJmIjoxNzk4Nzk0NTM1LCJleHAiOjE3OTg3OTQ4MzUsImxpdmVfdG9rZW5fc2hhMjU2IjoiNmNmZTkxMWM2Y2MxMDE0MzNjOGZjMTJlZTMwYTdjZTViOTk0NWZkYmU3MzBiNGViNzNjZWYyOGVhN2FmZDExNyIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjEtaXNzdWVyLW91dGFnZS1saXZlIiwidGVybXNfc2hhMjU2IjoiMGU2ZDU5ZGVlMTJmOWI4MTA1NzNlOTM0OWU4ZGY4NjA3MjRiNjE3M2VjNzA1NmNiZjM5ODg3MDljMjFlMGM2MCIsImN1cnJlbmN5IjoiQ0FEIiwibWF4X21pbm9yIjoyMDAwfV19.aJLHkwz-BtbyHoKDUM7NSC0QX7ravoGEi7XNFdXfLnfcFCJJ0AllcGanrEXJtQ5DcoIHYuGe3BkSkPy_lb2kDg",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjEtaXNzdWVyLW91dGFnZS1saXZlIiwiY29udHJhY3Rfc2hhMjU2IjoiMGU2ZDU5ZGVlMTJmOWI4MTA1NzNlOTM0OWU4ZGY4NjA3MjRiNjE3M2VjNzA1NmNiZjM5ODg3MDljMjFlMGM2MCIsImdyYW50X3NoYTI1NiI6ImJhOTNlMDJjYzdmOGY0YWVkMjc1NWUxMjc1MmExNzJjNDlkMGRkNWRhNDRjMTY5YmJkZGZkOTM2YThmMzI5ZGUiLCJpYXQiOjE3OTg3OTQ1MzUsIm5iZiI6MTc5ODc5NDUzNSwiZXhwIjoxNzk4Nzk0ODM1fQ.PbJHQ4jhPexF7se6UlfZTHBBVX5HzWzZb0fV3mZKNfQnHWlG8G-fNOGubOJsUvimTHX-aWl1b5W_vF8VU3SbBQ",
+    "token_sha256": "6cfe911c6cc101433c8fc12ee30a7ce5b9945fdbe730b4eb73cef28ea7afd117"
+  },
+  {
+    "arm": "offline",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1034,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-issuer-outage-offline",
+      "version": "oc-portable-v1"
+    },
+    "decision": "reserved",
+    "elapsed_us": 67775,
+    "events": {
+      "authority_checked_ns": 857654088903,
+      "committed_ns": 857656270845,
+      "insert_ns": 857654090014,
+      "lock_acquired_ns": 857649892000,
+      "lock_request_ns": 857649221545
+    },
+    "grant_sha256": "a1d59d20e78ad181fc0d35ecab77e618e89b89e42b8194f19395f0f420879f37",
+    "mode": "issuer-outage",
+    "persisted": true,
+    "receipt_sha256": "33fbc6e53bf6cfdc232d4a378c78fb12524b8f126018f9fa6efcd7c689737a1e",
+    "repeat": 2,
+    "resource_readback": {
+      "body": {
+        "contract": "e2201d4c4f570bdcbb2ea2e3c530e430af06baec46aa435a7258842acb6d60dd",
+        "grant_hash": "a1d59d20e78ad181fc0d35ecab77e618e89b89e42b8194f19395f0f420879f37",
+        "live_token_hash": "31982b05bc228c679aa1889c80872557036dc1fa8a0bb349053179a2e4dd6b26",
+        "receipt_hash": "33fbc6e53bf6cfdc232d4a378c78fb12524b8f126018f9fa6efcd7c689737a1e",
+        "resource": 1034,
+        "tx": "2-issuer-outage-offline"
+      },
+      "signature": "91a8995edede0caf4b236c3d590d1fc1d0af79216df5ee552d66abd17bef028518c837258a8595b76c1fdda155b376221eb0e4b82c016daac7c7c5a175b8dc09"
+    },
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNSwibmJmIjoxNzk4Nzk0NTM1LCJleHAiOjE3OTg3OTQ4MzUsImxpdmVfdG9rZW5fc2hhMjU2IjoiMzE5ODJiMDViYzIyOGM2NzlhYTE4ODljODA4NzI1NTcwMzZkYzFmYThhMGJiMzQ5MDUzMTc5YTJlNGRkNmIyNiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItaXNzdWVyLW91dGFnZS1vZmZsaW5lIiwidGVybXNfc2hhMjU2IjoiZTIyMDFkNGM0ZjU3MGJkY2JiMmVhMmUzYzUzMGU0MzBhZjA2YmFlYzQ2YWE0MzVhNzI1ODg0MmFjYjZkNjBkZCIsImN1cnJlbmN5IjoiQ0FEIiwibWF4X21pbm9yIjoyMDAwfV19.bB4h48pf6JsViIqbj5mQYeWoGPWeRvjBYgcixPNGyivM5kvmOp5SpItHLzJkupA0l9T5Dn6yBHu7qPwDa35ZCg",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItaXNzdWVyLW91dGFnZS1vZmZsaW5lIiwiY29udHJhY3Rfc2hhMjU2IjoiZTIyMDFkNGM0ZjU3MGJkY2JiMmVhMmUzYzUzMGU0MzBhZjA2YmFlYzQ2YWE0MzVhNzI1ODg0MmFjYjZkNjBkZCIsImdyYW50X3NoYTI1NiI6ImExZDU5ZDIwZTc4YWQxODFmYzBkMzVlY2FiNzdlNjE4ZTg5Yjg5ZTQyYjgxOTRmMTkzOTVmMGY0MjA4NzlmMzciLCJpYXQiOjE3OTg3OTQ1MzUsIm5iZiI6MTc5ODc5NDUzNSwiZXhwIjoxNzk4Nzk0ODM1fQ.cPq7rTIHjG77v5A8XPmTDL7VX6cusmFMQAaqORhRp_gFsNIOtprX_w9V8eEf6Cs5wpORlZ8uqTFB2tpboN_9Dw",
+    "token_sha256": "31982b05bc228c679aa1889c80872557036dc1fa8a0bb349053179a2e4dd6b26"
+  },
+  {
+    "arm": "live",
+    "contract": {
+      "buyer": "lab-machine-client",
+      "currency": "CAD",
+      "end": "2030-01-01T11:00:00Z",
+      "price_minor": 2000,
+      "resource": 1035,
+      "service": "equipment-reservation",
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "2-issuer-outage-live",
+      "version": "oc-portable-v1"
+    },
+    "decision": "unresolved",
+    "elapsed_us": 5043,
+    "events": {
+      "authority_checked_ns": 857665854551,
+      "lock_acquired_ns": 857664600923,
+      "lock_request_ns": 857663965562
+    },
+    "grant_sha256": "11473d2d5dcc6c56068c285b7140524f2e18f210392f5e6076ee0ebf6a0cfa6a",
+    "mode": "issuer-outage",
+    "persisted": false,
+    "receipt_sha256": "25ede01b722a8b92d20b8a5e147b4936a457c4fbd87c005e63c583f61be19682",
+    "repeat": 2,
+    "resource_readback": null,
+    "synthetic_signed_grant": "eyJhbGciOiJFZERTQSIsInR5cCI6ImF0K2p3dCJ9.eyJpc3MiOiJodHRwczovL2F1dGhvcml0eS5leGFtcGxlLmludmFsaWQiLCJhdWQiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCIsInN1YiI6ImxhYi1tYWNoaW5lLWNsaWVudCIsImlhdCI6MTc5ODc5NDUzNSwibmJmIjoxNzk4Nzk0NTM1LCJleHAiOjE3OTg3OTQ4MzUsImxpdmVfdG9rZW5fc2hhMjU2IjoiNmQ3MDM1ZDExN2NiMDhiMDkyY2U0ZTMzOGVhNzg3OWZhZGExOGZlODU2MzIzYTczYzk2YzU4NDQ2ZThhMmQ0ZiIsImF1dGhvcml6YXRpb25fZGV0YWlscyI6W3sidHlwZSI6Imh0dHBzOi8vZXhhbXBsZS5pbnZhbGlkL291dGNvbWUvY29tbWl0bWVudC92MSIsImxvY2F0aW9ucyI6WyJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZCJdLCJhY3Rpb25zIjpbImNvbW1pdCIsImV4ZWN1dGUiXSwiaWRlbnRpZmllciI6IjItaXNzdWVyLW91dGFnZS1saXZlIiwidGVybXNfc2hhMjU2IjoiODc1YzZjZTNmNDhiZDA1Y2QyYWY2YmZkMTdkMTA5OTRlYjRlYjRjYzUyOGE2ZTFhZWE5Mjc5MzIxZDA4OGRmMSIsImN1cnJlbmN5IjoiQ0FEIiwibWF4X21pbm9yIjoyMDAwfV19.QkX4c_M07S-JEP9q0lq3Pc-joCCue5am-DXbk4CHoZGEgf7IEk2HJDLb_6Rh0P3Hb6L_l5Wv7bCDJnkr1GbfCA",
+    "synthetic_signed_receipt": "eyJhbGciOiJFZERTQSIsInR5cCI6Im9jLXBvcnRhYmxlLWNvbW1pdG1lbnQrand0In0.eyJpc3MiOiJodHRwczovL21lcmNoYW50LmV4YW1wbGUuaW52YWxpZC9jb21taXRtZW50IiwiYXVkIjoiaHR0cHM6Ly9tZXJjaGFudC5leGFtcGxlLmludmFsaWQiLCJzdWIiOiJsYWItbWFjaGluZS1jbGllbnQiLCJ0cmFuc2FjdGlvbiI6IjItaXNzdWVyLW91dGFnZS1saXZlIiwiY29udHJhY3Rfc2hhMjU2IjoiODc1YzZjZTNmNDhiZDA1Y2QyYWY2YmZkMTdkMTA5OTRlYjRlYjRjYzUyOGE2ZTFhZWE5Mjc5MzIxZDA4OGRmMSIsImdyYW50X3NoYTI1NiI6IjExNDczZDJkNWRjYzZjNTYwNjhjMjg1YjcxNDA1MjRmMmUxOGYyMTAzOTJmNWU2MDc2ZWUwZWJmNmEwY2ZhNmEiLCJpYXQiOjE3OTg3OTQ1MzUsIm5iZiI6MTc5ODc5NDUzNSwiZXhwIjoxNzk4Nzk0ODM1fQ.b2FHJ3Y7Fweak6rdoh2XTvoX_VNcc4h2xZGyw-reann8Hk1X2RZ_8mEwi6k3QkDs871SD7Qr9AfJjza52D7NBQ",
+    "token_sha256": "6d7035d117cb08b092ce4e338ea7879fada18fe856323a73c96c58446e8a2d4f"
+  }
+]

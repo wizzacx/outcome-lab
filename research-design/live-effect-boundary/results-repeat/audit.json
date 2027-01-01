@@ -1,0 +1,117 @@
+{
+  "cases": 36,
+  "effects": 14,
+  "groups": [
+    {
+      "mode": "issuer-outage",
+      "arm": "live",
+      "decision": "unresolved",
+      "count": 2
+    },
+    {
+      "mode": "issuer-outage",
+      "arm": "offline",
+      "decision": "reserved",
+      "count": 2
+    },
+    {
+      "mode": "missing-commitment",
+      "arm": "live",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "missing-commitment",
+      "arm": "offline",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "revoked-after-check-before-write",
+      "arm": "live",
+      "decision": "reserved",
+      "count": 2
+    },
+    {
+      "mode": "revoked-after-check-before-write",
+      "arm": "offline",
+      "decision": "reserved",
+      "count": 2
+    },
+    {
+      "mode": "revoked-before-entry",
+      "arm": "live",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "revoked-before-entry",
+      "arm": "offline",
+      "decision": "reserved",
+      "count": 2
+    },
+    {
+      "mode": "revoked-while-waiting",
+      "arm": "live",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "revoked-while-waiting",
+      "arm": "offline",
+      "decision": "reserved",
+      "count": 2
+    },
+    {
+      "mode": "substituted-token",
+      "arm": "live",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "substituted-token",
+      "arm": "offline",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "valid",
+      "arm": "live",
+      "decision": "reserved",
+      "count": 2
+    },
+    {
+      "mode": "valid",
+      "arm": "offline",
+      "decision": "reserved",
+      "count": 2
+    },
+    {
+      "mode": "wrong-audience",
+      "arm": "live",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "wrong-audience",
+      "arm": "offline",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "wrong-scope",
+      "arm": "live",
+      "decision": "blocked",
+      "count": 2
+    },
+    {
+      "mode": "wrong-scope",
+      "arm": "offline",
+      "decision": "blocked",
+      "count": 2
+    }
+  ],
+  "signed_readbacks": 14,
+  "exact_local_grant_receipt_signatures_recomputed": true,
+  "bearer_token_signature_recomputed": false
+}
