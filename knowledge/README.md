@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Updated 2026-12-31. This is not independent peer review. It identifies exactly what was read or inspected and what it changes. A pinned file digest verifies bytes, not truth; the release workflow checks local numerical assertions, not the correctness of natural-language inference.
+Updated 2027-01-01. This is not independent peer review. It identifies exactly what was read or inspected and what it changes. A pinned file digest verifies bytes, not truth; the release workflow checks local numerical assertions, not the correctness of natural-language inference.
 
 ## External evidence
 
@@ -795,6 +795,48 @@ SHA-256 of inspected file: `2ea9a84c1f2cd44cfd16106f8c9139db216d035e7852ba2f92ca
 **Research impact:** Compare real live decisions with offline JWT integrity; authority outage remains explicit unknown.
 
 **Limit:** Local dev admin endpoint only; does not prove user delegation or atomic effects.
+
+### aep-v103 · AEP v1.0.3 specification
+
+[Primary source](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html) · 7a054435b846d25f7ad6c10acae0f908ddcda03f · specification inspected, bounded subset executed · reviewed 2027-01-01
+
+**Location:** §§3.5, 3.7, 3.9.21, 4, 5, 6.3 and Appendix D
+
+**Source claim (paraphrased):** AEP specifies cross-protocol signed evidence, at-authorization attestation and dispute export; does not gate execution. Shipping fields mandatory for released retail fulfillment. §3.7 describes consistency and its physical-truth limitation.
+
+**Research impact:** Reuse evidence envelope concepts; compare service-specific contract appraisal and live effect authority independently.
+
+**Limit:** Not a full conformance run or proof of external truth. The released specification and vectors match the final release tag.
+
+SHA-256 of inspected file: `50e439a860de8b014706f9770d5653d85d72512e8117388e639e59376854c413`
+
+### aep-vectors · AEP upstream conformance-vector checker
+
+[Primary source](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py) · 7a054435b846d25f7ad6c10acae0f908ddcda03f · actual code inspected and executed · reviewed 2027-01-01
+
+**Location:** check_dir, check_artifact
+
+**Source claim (paraphrased):** Upstream checker reproduces both published vector snapshots. Eight paired synthetic cases confirm signature checks alone accept two correctly signed inconsistent claims, while the rule already described in AEP rejects both.
+
+**Research impact:** Reuse existing cryptography and semantic check; no novelty for either.
+
+**Limit:** Only published a/b/h vector classes; no actual purchase or full §5 verifier.
+
+SHA-256 of inspected file: `80803115dd8b2c2a56e23ba36d9e1058d307550d3d3a7eab26e116ad68c05754`
+
+### aep-disposition · AEP issue disposition log
+
+[Primary source](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md) · 7a054435b846d25f7ad6c10acae0f908ddcda03f · documentation inspected · reviewed 2027-01-01
+
+**Location:** I20, I65, D66
+
+**Source claim (paraphrased):** Editors confirm the mandatory shipment fields cannot truthfully express certain non-parcel services. Service fulfillment proposal deferred to v1.0.4.
+
+**Research impact:** Treat this as a known release-specific gap, compare the forthcoming service artifact and strong existing baselines.
+
+**Limit:** No deployment, external operator, or implementation of proposed schema examined.
+
+SHA-256 of inspected file: `8f17fa9c56aacce62a2aa231b94bfce3e2f2e5644191353f542a083cce20478d`
 
 ## Local measured claims
 

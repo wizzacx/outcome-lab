@@ -1,6 +1,6 @@
 # Research reference index
 
-**143 distinct external references** (143 URL spellings), 63 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
+**151 distinct external references** (151 URL spellings), 66 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifacts excluded from external bibliography.
 
@@ -949,6 +949,59 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [docs/HISTORICAL_OVERVIEW_2026-12-31.md](../docs/HISTORICAL_OVERVIEW_2026-12-31.md) (documentation reference; line 156)
 
+### REF-672a1d23ecf5 — AEP final v1.0.3 release
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/releases/tag/v1.0.3](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/releases/tag/v1.0.3)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 62)
+
+### REF-f668c15e423a — AEP issue disposition log
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md)
+
+**Ledger [aep-disposition](README.md#aep-disposition):** documentation inspected · 7a054435b846d25f7ad6c10acae0f908ddcda03f. No deployment, external operator, or implementation of proposed schema examined.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/65)
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 65)
+
+### REF-34e6313c8c4e — AEP upstream conformance-vector checker
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py)
+
+**Ledger [aep-vectors](README.md#aep-vectors):** actual code inspected and executed · 7a054435b846d25f7ad6c10acae0f908ddcda03f. Only published a/b/h vector classes; no actual purchase or full §5 verifier.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/64)
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 64)
+
+### REF-b7b833747448 — AEP v1.0.3 specification
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html)
+
+**Ledger [aep-v103](README.md#aep-v103):** specification inspected, bounded subset executed · 7a054435b846d25f7ad6c10acae0f908ddcda03f. Not a full conformance run or proof of external truth. The released specification and vectors match the final release tag.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/63)
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 63)
+
 ### REF-6acbb59d13f3 — Agent2Agent v0.3 protocol specification
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1029,6 +1082,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 57)
 
+### REF-aa5b8e85faa5 — https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git](https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 50)
+
 ### REF-354cb89ae948 — https://github.com/ory/hydra/releases/download/v2.3.0/checksums.txt
 
 **Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
@@ -1052,6 +1116,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/EXP-047-v1/README.md](../research-design/EXP-047-v1/README.md) (candidate / design reference; line 14)
+
+### REF-efd7ae70c68a — in-person services issue #65
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 65)
 
 ### REF-4c8ff8d2450a — in-toto 3.1.0 full verification engine
 
@@ -1292,6 +1367,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/61)
 - [research-design/EXP-047-v1/PLAN.md](../research-design/EXP-047-v1/PLAN.md) (candidate / design reference; line 26)
 
+### REF-8e2562efbab2 — Pinned vector inventory
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 64)
+
 ### REF-fa9e58c882be — Porcupine linearizability checker
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1348,6 +1434,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/47)
+
+### REF-d2c279a1b897 — rental issue #20
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/aep-fit-gap/README.md](../research-design/aep-fit-gap/README.md) (candidate / design reference; line 65)
 
 ### REF-2875eeb1545c — Scittles transparency service
 

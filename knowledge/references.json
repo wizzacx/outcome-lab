@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 143,
+    "exact_url_spellings": 151,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 63,
+    "reviewed_ledger_entries": 66,
     "studies": 47,
-    "unique_references": 143,
+    "unique_references": 151,
     "versioned_experiment_records": 15
   },
   "historical_source_records": [
@@ -4949,6 +4949,198 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-672a1d23ecf5",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/releases/tag/v1.0.3",
+      "kind": "repository / source",
+      "labels": [
+        "AEP final v1.0.3 release"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/releases/tag/v1.0.3",
+          "context": "- [AEP final v1.0.3 release](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/releases/tag/v1.0.3).",
+          "experiment": null,
+          "label": "AEP final v1.0.3 release",
+          "location": "line 62",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "AEP final v1.0.3 release",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/releases/tag/v1.0.3"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-f668c15e423a",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md",
+      "kind": "repository / source",
+      "labels": [
+        "AEP issue disposition log",
+        "Pinned disposition log, I20/I65/D66"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No deployment, external operator, or implementation of proposed schema examined.",
+          "bytes": 110716,
+          "claim": "Editors confirm the mandatory shipment fields cannot truthfully express certain non-parcel services. Service fulfillment proposal deferred to v1.0.4.",
+          "depth": "documentation inspected",
+          "id": "aep-disposition",
+          "impact": "Treat this as a known release-specific gap, compare the forthcoming service artifact and strong existing baselines.",
+          "locator": "I20, I65, D66",
+          "reviewed": "2027-01-01",
+          "revision": "7a054435b846d25f7ad6c10acae0f908ddcda03f",
+          "sha256": "8f17fa9c56aacce62a2aa231b94bfce3e2f2e5644191353f542a083cce20478d",
+          "title": "AEP issue disposition log"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md",
+          "experiment": null,
+          "label": "AEP issue disposition log",
+          "location": "/sources/65",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md",
+          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
+          "experiment": null,
+          "label": "Pinned disposition log, I20/I65/D66",
+          "location": "line 65",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "AEP issue disposition log",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-34e6313c8c4e",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py",
+      "kind": "repository / source",
+      "labels": [
+        "AEP upstream conformance-vector checker",
+        "checker"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Only published a/b/h vector classes; no actual purchase or full §5 verifier.",
+          "bytes": 14301,
+          "claim": "Upstream checker reproduces both published vector snapshots. Eight paired synthetic cases confirm signature checks alone accept two correctly signed inconsistent claims, while the rule already described in AEP rejects both.",
+          "depth": "actual code inspected and executed",
+          "id": "aep-vectors",
+          "impact": "Reuse existing cryptography and semantic check; no novelty for either.",
+          "locator": "check_dir, check_artifact",
+          "reviewed": "2027-01-01",
+          "revision": "7a054435b846d25f7ad6c10acae0f908ddcda03f",
+          "sha256": "80803115dd8b2c2a56e23ba36d9e1058d307550d3d3a7eab26e116ad68c05754",
+          "title": "AEP upstream conformance-vector checker"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py",
+          "experiment": null,
+          "label": "AEP upstream conformance-vector checker",
+          "location": "/sources/64",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py",
+          "context": "- [Pinned vector inventory](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md) and [checker](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py).",
+          "experiment": null,
+          "label": "checker",
+          "location": "line 64",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "AEP upstream conformance-vector checker",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-b7b833747448",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html",
+      "kind": "repository / source",
+      "labels": [
+        "AEP v1.0.3 specification",
+        "Pinned specification"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Not a full conformance run or proof of external truth. The released specification and vectors match the final release tag.",
+          "bytes": 357849,
+          "claim": "AEP specifies cross-protocol signed evidence, at-authorization attestation and dispute export; does not gate execution. Shipping fields mandatory for released retail fulfillment. §3.7 describes consistency and its physical-truth limitation.",
+          "depth": "specification inspected, bounded subset executed",
+          "id": "aep-v103",
+          "impact": "Reuse evidence envelope concepts; compare service-specific contract appraisal and live effect authority independently.",
+          "locator": "§§3.5, 3.7, 3.9.21, 4, 5, 6.3 and Appendix D",
+          "reviewed": "2027-01-01",
+          "revision": "7a054435b846d25f7ad6c10acae0f908ddcda03f",
+          "sha256": "50e439a860de8b014706f9770d5653d85d72512e8117388e639e59376854c413",
+          "title": "AEP v1.0.3 specification"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html",
+          "experiment": null,
+          "label": "AEP v1.0.3 specification",
+          "location": "/sources/63",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html",
+          "context": "- [Pinned specification](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html), §§3.5, 3.7, 3.9.21, 4, 5, 6.3 and Appendix D.",
+          "experiment": null,
+          "label": "Pinned specification",
+          "location": "line 63",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "AEP v1.0.3 specification",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html"
+      ]
+    },
+    {
       "experiments": [
         "EXP-034-v1"
       ],
@@ -5219,6 +5411,33 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-aa5b8e85faa5",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git",
+      "kind": "repository / source",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git",
+          "context": "git clone https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git /tmp/aep",
+          "experiment": null,
+          "location": "line 50",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git"
+      ]
+    },
+    {
       "experiments": [
         "EXP-047-v1"
       ],
@@ -5274,6 +5493,36 @@
       "title": "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz",
       "urls": [
         "https://github.com/ory/hydra/releases/download/v2.3.0/hydra_2.3.0-linux_sqlite_64bit.tar.gz"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-efd7ae70c68a",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65",
+      "kind": "repository / source",
+      "labels": [
+        "in-person services issue #65"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65",
+          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
+          "experiment": null,
+          "label": "in-person services issue #65",
+          "location": "line 65",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "in-person services issue #65",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65"
       ]
     },
     {
@@ -6140,6 +6389,36 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-8e2562efbab2",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md",
+      "kind": "repository / source",
+      "labels": [
+        "Pinned vector inventory"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md",
+          "context": "- [Pinned vector inventory](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md) and [checker](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py).",
+          "experiment": null,
+          "label": "Pinned vector inventory",
+          "location": "line 64",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "Pinned vector inventory",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/README.md"
+      ]
+    },
+    {
       "experiments": [
         "EXP-040-v1"
       ],
@@ -6341,6 +6620,36 @@
       "title": "RDFLib",
       "urls": [
         "https://github.com/RDFLib/rdflib"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-d2c279a1b897",
+      "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20",
+      "kind": "repository / source",
+      "labels": [
+        "rental issue #20"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20",
+          "context": "- [Pinned disposition log, I20/I65/D66](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md); [rental issue #20](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20), [in-person services issue #65](https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/65).",
+          "experiment": null,
+          "label": "rental issue #20",
+          "location": "line 65",
+          "path": "research-design/aep-fit-gap/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "rental issue #20",
+      "urls": [
+        "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/issues/20"
       ]
     },
     {
