@@ -629,6 +629,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/4)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/56)
 - [research-design/EXP-043-v1/ci-contention/README.md](../research-design/EXP-043-v1/ci-contention/README.md) (candidate / design reference; line 27)
+- [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
 
 ### REF-4a465202223a — PostgreSQL Range Types
 
@@ -1366,6 +1367,7 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-047-v1/record.json](../experiments/EXP-047-v1/record.json) (versioned experiment citation; /references/0)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/61)
 - [research-design/EXP-047-v1/PLAN.md](../research-design/EXP-047-v1/PLAN.md) (candidate / design reference; line 26)
+- [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
 
 ### REF-8e2562efbab2 — Pinned vector inventory
 
@@ -1865,12 +1867,13 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [oauth-introspect](README.md#oauth-introspect):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Reviewed RFC, not executed here.
 
-**Role(s):** reviewed ledger source, versioned experiment citation
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
 **Study references:** EXP-046-v1
 
 **Recorded at:**
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/60)
+- [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
 
 ### REF-fb809888a902 — OAuth token revocation
 
@@ -1893,12 +1896,13 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [oauth-revoke](README.md#oauth-revoke):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Reviewed RFC, no OAuth revocation endpoint implemented.
 
-**Role(s):** reviewed ledger source, versioned experiment citation
+**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
 **Study references:** EXP-046-v1
 
 **Recorded at:**
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/59)
+- [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
 
 ### REF-35323998a0a9 — ODRL Information Model
 

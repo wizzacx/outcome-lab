@@ -3910,6 +3910,7 @@
       "kind": "documentation / guidance",
       "labels": [
         "PostgreSQL explicit locking",
+        "PostgreSQL locking",
         "explicit locking"
       ],
       "ledger_records": [
@@ -3953,6 +3954,15 @@
           "label": "explicit locking",
           "location": "line 27",
           "path": "research-design/EXP-043-v1/ci-contention/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://www.postgresql.org/docs/16/explicit-locking.html",
+          "context": "References: [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html), [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html), [Ory Hydra release](https://github.com/ory/hydra/releases/tag/v2.3.0), [PostgreSQL locking](https://www.postgresql.org/docs/16/explicit-locking.html). Prior Outcome Commons EXP-043, EXP-046 and EXP-047 established separate pieces. AI-assisted experiment authoring, no independent peer review.",
+          "experiment": null,
+          "label": "PostgreSQL locking",
+          "location": "line 45",
+          "path": "research-design/live-effect-boundary/README.md",
           "role": "candidate / design reference"
         }
       ],
@@ -6331,6 +6341,7 @@
       "kind": "repository / source",
       "labels": [
         "Hydra v2.3.0",
+        "Ory Hydra release",
         "Ory Hydra v2.3.0 release"
       ],
       "ledger_records": [
@@ -6374,6 +6385,15 @@
           "label": "Hydra v2.3.0",
           "location": "line 26",
           "path": "research-design/EXP-047-v1/PLAN.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://github.com/ory/hydra/releases/tag/v2.3.0",
+          "context": "References: [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html), [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html), [Ory Hydra release](https://github.com/ory/hydra/releases/tag/v2.3.0), [PostgreSQL locking](https://www.postgresql.org/docs/16/explicit-locking.html). Prior Outcome Commons EXP-043, EXP-046 and EXP-047 established separate pieces. AI-assisted experiment authoring, no independent peer review.",
+          "experiment": null,
+          "label": "Ory Hydra release",
+          "location": "line 45",
+          "path": "research-design/live-effect-boundary/README.md",
           "role": "candidate / design reference"
         }
       ],
@@ -8278,7 +8298,8 @@
       "key": "https://www.rfc-editor.org/rfc/rfc7662.html",
       "kind": "standard / recommendation",
       "labels": [
-        "OAuth token introspection"
+        "OAuth token introspection",
+        "RFC 7662"
       ],
       "ledger_records": [
         {
@@ -8313,10 +8334,20 @@
           "location": "/sources/60",
           "path": "knowledge/ledger.json",
           "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7662.html",
+          "context": "References: [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html), [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html), [Ory Hydra release](https://github.com/ory/hydra/releases/tag/v2.3.0), [PostgreSQL locking](https://www.postgresql.org/docs/16/explicit-locking.html). Prior Outcome Commons EXP-043, EXP-046 and EXP-047 established separate pieces. AI-assisted experiment authoring, no independent peer review.",
+          "experiment": null,
+          "label": "RFC 7662",
+          "location": "line 45",
+          "path": "research-design/live-effect-boundary/README.md",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "ledger-reviewed (see depth and boundary)",
       "roles": [
+        "candidate / design reference",
         "reviewed ledger source",
         "versioned experiment citation"
       ],
@@ -8376,7 +8407,8 @@
       "key": "https://www.rfc-editor.org/rfc/rfc7009.html",
       "kind": "standard / recommendation",
       "labels": [
-        "OAuth token revocation"
+        "OAuth token revocation",
+        "RFC 7009"
       ],
       "ledger_records": [
         {
@@ -8411,10 +8443,20 @@
           "location": "/sources/59",
           "path": "knowledge/ledger.json",
           "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://www.rfc-editor.org/rfc/rfc7009.html",
+          "context": "References: [RFC 7009](https://www.rfc-editor.org/rfc/rfc7009.html), [RFC 7662](https://www.rfc-editor.org/rfc/rfc7662.html), [Ory Hydra release](https://github.com/ory/hydra/releases/tag/v2.3.0), [PostgreSQL locking](https://www.postgresql.org/docs/16/explicit-locking.html). Prior Outcome Commons EXP-043, EXP-046 and EXP-047 established separate pieces. AI-assisted experiment authoring, no independent peer review.",
+          "experiment": null,
+          "label": "RFC 7009",
+          "location": "line 45",
+          "path": "research-design/live-effect-boundary/README.md",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "ledger-reviewed (see depth and boundary)",
       "roles": [
+        "candidate / design reference",
         "reviewed ledger source",
         "versioned experiment citation"
       ],
