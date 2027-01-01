@@ -87,6 +87,15 @@ class GateTests(unittest.TestCase):
     def test_stochastic_distinct_seeds(self):
         cfg=dict(self.c,deterministic=False,repeats=3,seeds=[1,1,2])
         with self.assertRaisesRegex(a.Invalid,"distinct seeds"):a.calculate(cfg,"")
+    def test_latest_update_must_be_in_public_stage_allowlist(self):
+        (self.root/"site").mkdir()
+        snapshot=self.root/"site"/"research-snapshot.json"
+        snapshot.write_text(a.jtext({"update":"update-aep-2027-01-01.html"}))
+        self.assertIn("update-aep-2027-01-01.html",a.public_site_files(self.root))
+        snapshot.write_text(a.jtext({"update":"update-omitted-fixture.html"}))
+        with self.assertRaisesRegex(a.Invalid,"not in the public staging allowlist"):
+            a.stage(self.root,self.root/"staged",[])
+        self.assertFalse((self.root/"staged").exists())
     def test_legacy_freeze(self):
         self.assertEqual(a.verify_legacy(a.ROOT),30)
     def test_publication_in_disposable_fixture(self):

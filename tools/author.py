@@ -1285,10 +1285,16 @@ def publish(root,bundles):
         for f in sorted(files):
             info=zipfile.ZipInfo(f.relative_to(root).as_posix(),(2020,1,1,0,0,0));info.compress_type=zipfile.ZIP_DEFLATED
             z.writestr(info,f.read_bytes())
+def public_site_files(root):
+    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html","update-governance-2026-12-31.html","update-authority-2026-12-31.html","update-aep-2027-01-01.html","archive.html","archive-static.html","concept.html","research-snapshot.json"]
+    latest=readj(root/"site"/"research-snapshot.json")["update"]
+    require(latest in site_files and latest.startswith("update-") and latest.endswith(".html"),
+            "Latest research update is not in the public staging allowlist")
+    return site_files
 def stage(root,dest,bundles):
     require(not dest.exists(),"staging destination must be new")
+    site_files=public_site_files(root)
     dest.mkdir(parents=True)
-    site_files=["index.html","mission.html","lab.html","lab.js","style.css","landing.css","landing.js","architecture.html","architecture.css","paper-spec.html","knowledge.html","references.html","agency-replay.css","agency-replay.js","update-2026-12-31.html","update-standards-2026-12-31.html","update-semantics-2026-12-31.html","update-integration-2026-12-31.html","study-scope.html","update-governance-2026-12-31.html","update-authority-2026-12-31.html","archive.html","archive-static.html","concept.html","research-snapshot.json"]
     for x in site_files:
         p=root/"site"/x;require(p.is_file() and not p.is_symlink(),f"missing public file {x}");shutil.copy2(p,dest/x)
     assets=root/"site"/"ui-assets"
