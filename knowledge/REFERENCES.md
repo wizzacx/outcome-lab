@@ -520,10 +520,12 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [ubl-25](README.md#ubl-25):** primary standard/documentation reviewed; actual implementation exercised where specified · 2.5 OASIS Standard. No Peppol conformance or commercial/legal fulfillment.
 
-**Role(s):** candidate / design reference, reviewed ledger source
+**Role(s):** candidate / design reference, documentation reference, reviewed ledger source
 **Study references:** EXP-041-v1
 
 **Recorded at:**
+- [docs/paper/manuscript.template.md](../docs/paper/manuscript.template.md) (documentation reference; line 106, line 135)
+- [docs/paper/outcome-commons-manuscript.md](../docs/paper/outcome-commons-manuscript.md) (documentation reference; line 152, line 181)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/34)
 - [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
 - [research-design/operator-handoff/README.md](../research-design/operator-handoff/README.md) (candidate / design reference; line 44)
@@ -1299,10 +1301,12 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [intoto-full-verifier-v31](README.md#intoto-full-verifier-v31):** pinned source inspected and installed file byte matched; actual library exercised · c82fe5d21aaa61c7f1a213db20a46f10bb3f411a. One installed upstream implementation under local trust; no full organizational or general service interoperability.
 
-**Role(s):** candidate / design reference, implementation attribution, reviewed ledger source, versioned experiment citation
+**Role(s):** candidate / design reference, documentation reference, implementation attribution, reviewed ledger source, versioned experiment citation
 **Study references:** EXP-039-v1
 
 **Recorded at:**
+- [docs/paper/manuscript.template.md](../docs/paper/manuscript.template.md) (documentation reference; line 108, line 136)
+- [docs/paper/outcome-commons-manuscript.md](../docs/paper/outcome-commons-manuscript.md) (documentation reference; line 154, line 182)
 - [experiments/EXP-039-v1/record.json](../experiments/EXP-039-v1/record.json) (versioned experiment citation; /references/1)
 - [infrastructure/THIRD_PARTY.md](../infrastructure/THIRD_PARTY.md) (implementation attribution; line 9)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/21)
@@ -2071,10 +2075,12 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [oauth-introspect](README.md#oauth-introspect):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Actual Hydra exercised with local machine client and unauthenticated development admin interface; no production conformance or independent authority.
 
-**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Role(s):** candidate / design reference, documentation reference, reviewed ledger source, versioned experiment citation
 **Study references:** EXP-046-v1
 
 **Recorded at:**
+- [docs/paper/manuscript.template.md](../docs/paper/manuscript.template.md) (documentation reference; line 112, line 138)
+- [docs/paper/outcome-commons-manuscript.md](../docs/paper/outcome-commons-manuscript.md) (documentation reference; line 158, line 184)
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/3)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/60)
 - [research-design/live-effect-boundary/README.md](../research-design/live-effect-boundary/README.md) (candidate / design reference; line 45)
@@ -2101,10 +2107,12 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [oauth-revoke](README.md#oauth-revoke):** relevant official sections and implemented upstream client where identified · official published specification or upstream repository. Reviewed RFC, no OAuth revocation endpoint implemented.
 
-**Role(s):** candidate / design reference, reviewed ledger source, versioned experiment citation
+**Role(s):** candidate / design reference, documentation reference, reviewed ledger source, versioned experiment citation
 **Study references:** EXP-046-v1
 
 **Recorded at:**
+- [docs/paper/manuscript.template.md](../docs/paper/manuscript.template.md) (documentation reference; line 114, line 139)
+- [docs/paper/outcome-commons-manuscript.md](../docs/paper/outcome-commons-manuscript.md) (documentation reference; line 160, line 185)
 - [experiments/EXP-046-v1/record.json](../experiments/EXP-046-v1/record.json) (versioned experiment citation; /references/2)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/59)
 - [research-design/authority-effect-integration/README.md](../research-design/authority-effect-integration/README.md) (candidate / design reference; line 44)
@@ -2235,9 +2243,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [rfc10100-token-status-list](README.md#rfc10100-token-status-list):** Official specification inspected; actual published implementation exercised in bounded JWT subset · RFC 10100 December 2026. Synthetic same-host issuer and verifier, logical clock, no real anonymity or global revocation.
 
-**Role(s):** candidate / design reference, reviewed ledger source
+**Role(s):** candidate / design reference, documentation reference, reviewed ledger source
 
 **Recorded at:**
+- [docs/paper/manuscript.template.md](../docs/paper/manuscript.template.md) (documentation reference; line 116, line 140)
+- [docs/paper/outcome-commons-manuscript.md](../docs/paper/outcome-commons-manuscript.md) (documentation reference; line 162, line 186)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/73)
 - [research-design/token-status-list/README.md](../research-design/token-status-list/README.md) (candidate / design reference; line 6)
 
@@ -2249,9 +2259,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [rfc6901-json-pointer](README.md#rfc6901-json-pointer):** Primary specification inspected; actual pinned implementation exercised in local matched extension bench · RFC 6901; tested python-json-pointer v3.2.0. Two synthetic catalog shapes, known fixture mapping, no human integration effort or independent firms.
 
-**Role(s):** candidate / design reference, reviewed ledger source
+**Role(s):** candidate / design reference, documentation reference, reviewed ledger source
 
 **Recorded at:**
+- [docs/paper/manuscript.template.md](../docs/paper/manuscript.template.md) (documentation reference; line 110, line 137)
+- [docs/paper/outcome-commons-manuscript.md](../docs/paper/outcome-commons-manuscript.md) (documentation reference; line 156, line 183)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/69)
 - [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 15)
 
@@ -2310,9 +2322,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [rfc9901-sd-jwt](README.md#rfc9901-sd-jwt):** Official standard and actual pinned reference exercised in compact flat subset · RFC 9901. No full standards conformance or independent witness; signed false witness evidence remains false.
 
-**Role(s):** candidate / design reference, reviewed ledger source
+**Role(s):** candidate / design reference, documentation reference, reviewed ledger source
 
 **Recorded at:**
+- [docs/paper/manuscript.template.md](../docs/paper/manuscript.template.md) (documentation reference; line 118, line 141)
+- [docs/paper/outcome-commons-manuscript.md](../docs/paper/outcome-commons-manuscript.md) (documentation reference; line 164, line 187)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/71)
 - [research-design/selective-evidence/README.md](../research-design/selective-evidence/README.md) (candidate / design reference; line 9)
 
@@ -2354,9 +2368,11 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Ledger [tls13-mutual-auth](README.md#tls13-mutual-auth):** Official standard/implementation reference inspected; actual Python/OpenSSL TLS 1.3 exercised · RFC 9846 (TLS 1.3). Local self-signed trust anchors and explicit fingerprint pins, no real independently controlled PKI, full standards conformance or production hardening.
 
-**Role(s):** candidate / design reference, reviewed ledger source
+**Role(s):** candidate / design reference, documentation reference, reviewed ledger source
 
 **Recorded at:**
+- [docs/paper/manuscript.template.md](../docs/paper/manuscript.template.md) (documentation reference; line 120, line 142)
+- [docs/paper/outcome-commons-manuscript.md](../docs/paper/outcome-commons-manuscript.md) (documentation reference; line 166, line 188)
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/68)
 - [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 15)
 - [research-design/operator-handoff/README.md](../research-design/operator-handoff/README.md) (candidate / design reference; line 44)
