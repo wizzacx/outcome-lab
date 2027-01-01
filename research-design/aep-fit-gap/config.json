@@ -1,0 +1,15 @@
+{
+  "classification": "bounded supplemental reproduction and fit-gap probe; not an end-to-end protocol experiment",
+  "upstream_commit": "7a054435b846d25f7ad6c10acae0f908ddcda03f",
+  "outcome_parent": "a40f6bb86801e2fbbf7e3cfa935389ffd5fd9f51",
+  "version": "aep-1.0.3",
+  "question": "Can cryptographically intact records distinguish cart/fulfillment address consistency from asserted consistency, and does the published recomputation rule close the gap?",
+  "pre_freeze": "Unscored upstream vector checks passed for both v1.0.3 and rc.2; spec sections 3.7 and 5 inspected before freeze.",
+  "matrix": "Two delivery hashes (equal to cart, different), two asserted booleans (true, false), two signing conditions (correct re-signing by published synthetic vector test key, original signature retained after content alteration). Eight paired cases. The unchanged original vector is a separate positive control; a payload byte change without recomputation is a separate negative control.",
+  "baseline": "Actual upstream check_artifact function: canonical bytes, SHA-256, previous-hash links and Ed25519. Not the complete §5 verifier.",
+  "comparison": "Same actual cryptographic checks plus §3.7 logical equality of the two address hashes and the asserted boolean. This is an existing published AEP rule, not Outcome Commons novelty.",
+  "metrics": ["integrity_pass", "consistent_claim_pass", "matching_address_signal", "signed_inconsistent_claims_accepted_by_integrity", "signed_inconsistent_claims_accepted_by_recompute", "tampered_invalid_signature_accepted", "legitimate_nonmatching_address_retained"],
+  "controls": "The same digest values can describe a false real-world address; no actual independent delivery observation or absolute address proof is available. Do not count evidence consistency as fulfillment.",
+  "stopping_rule": "One frozen matrix executed twice; evaluate per case, deterministic equality excluding timing. Record upstream output, actual signatures and canonical hashes; no inference of security/adoption or real integration cost.",
+  "threshold": "Both arms preserve valid consistent claims; recomputation must refuse signed inconsistent claims. Existing rule matching the stronger arm is evidence against novelty of this correction."
+}

@@ -1,0 +1,12 @@
+{
+  "v1.0.3": {
+    "exit": 0,
+    "stderr": "",
+    "stdout": "(a) ok  sha256:ffef0d2f26e1a87ce87f89031c3bb982e10f03266f0c5f7736832830cc1045c8\n(b) ok  7 artifacts, seal sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\n(h) ok  6 cases\n"
+  },
+  "v1.0.3-rc.2": {
+    "exit": 0,
+    "stderr": "",
+    "stdout": "(a) ok  sha256:ffef0d2f26e1a87ce87f89031c3bb982e10f03266f0c5f7736832830cc1045c8\n(b) ok  8 artifacts, seal sha256:da28c3c1e9accdacde37f379de309e44b244585c6bf14faa74d246c42fdba178\n(h) ok  5 cases\n"
+  }
+}

@@ -135,6 +135,17 @@ jobs:
           "$RUNNER_TEMP/outcome-047/bin/python" research-design/EXP-047-v1/run.py --hydra "$RUNNER_TEMP/hydra-047/hydra" --out "$RUNNER_TEMP/authority-results"
           python tools/authority_introspection_evidence.py "$RUNNER_TEMP/authority-results"
           python tools/authority_update.py --check
+      - name: Reproduce pinned AEP vectors and reservation format-fit audit
+        run: |
+          git init "$RUNNER_TEMP/aep-source"
+          git -C "$RUNNER_TEMP/aep-source" fetch --depth 1 https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git 7a054435b846d25f7ad6c10acae0f908ddcda03f
+          git -C "$RUNNER_TEMP/aep-source" checkout --detach FETCH_HEAD
+          PYTHONDONTWRITEBYTECODE=1 "$RUNNER_TEMP/outcome-047/bin/python" research-design/aep-fit-gap/run.py "$RUNNER_TEMP/aep-source" "$RUNNER_TEMP/aep-results"
+          python research-design/aep-fit-gap/fit.py "$RUNNER_TEMP/aep-source" "$RUNNER_TEMP/aep-results"
+          for f in metrics.json raw.json fit-metrics.json fit-raw.json upstream-check.json; do
+            cmp "$RUNNER_TEMP/aep-results/$f" "research-design/aep-fit-gap/results/$f"
+          done
+          python tools/aep_update.py --check
       - name: Verify the design and research publication loop
         run: |
           python tools/research_portal.py --check

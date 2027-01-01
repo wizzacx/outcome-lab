@@ -1,6 +1,6 @@
 {
   "schema": "outcome-knowledge-v1",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "sources": [
     {
       "id": "okfctl",
@@ -864,6 +864,48 @@
       "impact": "Compare real live decisions with offline JWT integrity; authority outage remains explicit unknown.",
       "boundary": "Local dev admin endpoint only; does not prove user delegation or atomic effects.",
       "sha256": null
+    },
+    {
+      "id": "aep-v103",
+      "revision": "7a054435b846d25f7ad6c10acae0f908ddcda03f",
+      "url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/spec/aep-v1.0.3.html",
+      "sha256": "50e439a860de8b014706f9770d5653d85d72512e8117388e639e59376854c413",
+      "bytes": 357849,
+      "title": "AEP v1.0.3 specification",
+      "reviewed": "2027-01-01",
+      "depth": "specification inspected, bounded subset executed",
+      "locator": "\u00a7\u00a73.5, 3.7, 3.9.21, 4, 5, 6.3 and Appendix D",
+      "claim": "AEP specifies cross-protocol signed evidence, at-authorization attestation and dispute export; does not gate execution. Shipping fields mandatory for released retail fulfillment. \u00a73.7 describes consistency and its physical-truth limitation.",
+      "impact": "Reuse evidence envelope concepts; compare service-specific contract appraisal and live effect authority independently.",
+      "boundary": "Not a full conformance run or proof of external truth. The released specification and vectors match the final release tag."
+    },
+    {
+      "id": "aep-vectors",
+      "revision": "7a054435b846d25f7ad6c10acae0f908ddcda03f",
+      "url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/vectors/tools/gen_vectors.py",
+      "sha256": "80803115dd8b2c2a56e23ba36d9e1058d307550d3d3a7eab26e116ad68c05754",
+      "bytes": 14301,
+      "title": "AEP upstream conformance-vector checker",
+      "reviewed": "2027-01-01",
+      "depth": "actual code inspected and executed",
+      "locator": "check_dir, check_artifact",
+      "claim": "Upstream checker reproduces both published vector snapshots. Eight paired synthetic cases confirm signature checks alone accept two correctly signed inconsistent claims, while the rule already described in AEP rejects both.",
+      "impact": "Reuse existing cryptography and semantic check; no novelty for either.",
+      "boundary": "Only published a/b/h vector classes; no actual purchase or full \u00a75 verifier."
+    },
+    {
+      "id": "aep-disposition",
+      "revision": "7a054435b846d25f7ad6c10acae0f908ddcda03f",
+      "url": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol/blob/7a054435b846d25f7ad6c10acae0f908ddcda03f/COMMENT-ROUND.md",
+      "sha256": "8f17fa9c56aacce62a2aa231b94bfce3e2f2e5644191353f542a083cce20478d",
+      "bytes": 110716,
+      "title": "AEP issue disposition log",
+      "reviewed": "2027-01-01",
+      "depth": "documentation inspected",
+      "locator": "I20, I65, D66",
+      "claim": "Editors confirm the mandatory shipment fields cannot truthfully express certain non-parcel services. Service fulfillment proposal deferred to v1.0.4.",
+      "impact": "Treat this as a known release-specific gap, compare the forthcoming service artifact and strong existing baselines.",
+      "boundary": "No deployment, external operator, or implementation of proposed schema examined."
     }
   ],
   "hypotheses": [

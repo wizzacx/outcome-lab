@@ -498,9 +498,9 @@
         }
       ],
       "id": "novelty",
-      "next": "Find a reproducible task existing capable tools cannot meet, or explicitly conclude a standards-compatible implementation is sufficient.",
+      "next": "Test a real service lifecycle against the strongest existing evidence/authority stack; if equal, adopt the standards-compatible design.",
       "status": "not-demonstrated",
-      "summary": "Existing TUF, OAuth, in-toto, A2A/MCP and jq composition address the narrow tested mechanisms. No new primitive established.",
+      "summary": "Existing standards address our tested mechanisms. AEP additionally defines portable commerce evidence; its documented service-format limitation is not evidence of novel Outcome Commons technology.",
       "title": "A new foundational protocol is necessary"
     },
     {
@@ -654,7 +654,7 @@
       "id": "fulfillment",
       "next": "Independent organization supplies evidence for two service domains, including disputed, missing and physical outcomes.",
       "status": "bounded-local",
-      "summary": "Existing in-toto verifies two digital predicates; signed booking confirms only a booking, not pickup.",
+      "summary": "Existing in-toto verifies two digital predicates; signed booking confirms only booking. AEP 1.0.3's shipment fields do not truthfully fit the recorded non-shipping reservations.",
       "title": "The promised service, not just completion, is verified"
     },
     {
@@ -827,11 +827,11 @@
       "title": "Recover across service boundaries"
     },
     {
-      "acceptance": "Two distinct service domains, signed contract-derived predicates, external evidence from independently controlled sources, disputes and unknowns.",
+      "acceptance": "Compare existing AEP, UBL and in-toto composition with contract-to-observation binding; test cancellation, no-show, seller-only claim, explicit handover and missing evidence under independent control.",
       "href": "study-scope.html#fulfillment",
       "rank": 4,
-      "reason": "Booking and artifact truth are bounded; a provider's own database cannot prove delivery.",
-      "title": "Verify independently provided outcomes"
+      "reason": "AEP already standardizes cryptographic evidence; its v1.0.3 parcel-shaped format and our local reservation traces expose the service handover question.",
+      "title": "Verify actual service outcomes"
     },
     {
       "acceptance": "Blinded independent onboarding benchmark, maintenance/revision cost, sustained throughput and real procurement/settlement evidence.",
@@ -874,10 +874,10 @@
       "title": "Audit"
     }
   ],
-  "update": "update-authority-2026-12-31.html",
-  "updated": "2026-12-31",
+  "update": "update-aep-2027-01-01.html",
+  "updated": "2027-01-01",
   "verdict": {
-    "detail": "Existing standards match our strongest tested baselines. The local transaction boundary works under bounded conditions; independent business adoption, lower integration effort and physical fulfillment remain unproved.",
+    "detail": "AEP already covers signed lifecycle evidence; existing standards match our strongest tested mechanisms. Its retail format does not represent onsite service fulfillment. AEP documents that limitation. Independent business adoption, lower integration effort and physical fulfillment remain unproved.",
     "label": "The gap is not established"
   }
 }

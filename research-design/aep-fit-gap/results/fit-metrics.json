@@ -1,0 +1,29 @@
+{
+  "durable_nonseed_rows": 48,
+  "false_pickup_attempts": 6,
+  "false_pickup_blocked": 6,
+  "missing_by_field": {
+    "cart.shipping_address_hash": 48,
+    "fulfillment.carrier": 48,
+    "fulfillment.delivery_address_hash": 48,
+    "fulfillment.delivery_address_match": 48,
+    "fulfillment.tracking_number": 48
+  },
+  "missing_observation_attempts": 6,
+  "missing_observation_dispositions": {
+    "hold": 6
+  },
+  "parcel_control_subset_present": 5,
+  "parcel_control_subset_total": 5,
+  "per_arm": {
+    "manual": 24,
+    "profile": 24
+  },
+  "source_sha256": "b30d698302aee5d0b3230982f1007da1472fca726c16bd24984503a46e451986",
+  "tampered_observation_attempts": 6,
+  "tampered_observation_dispositions": {
+    "block": 6
+  },
+  "truthful_required_shipment_subset_complete": 0,
+  "verified_pickup": 0
+}

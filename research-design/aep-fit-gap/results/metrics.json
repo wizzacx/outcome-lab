@@ -1,0 +1,21 @@
+{
+  "actual_independent_delivery_observations": 0,
+  "consistent_claim_pass_matrix": 2,
+  "controls": 2,
+  "controls_pass": [
+    true,
+    false
+  ],
+  "deterministic_repeat_equal": true,
+  "integrity_pass_matrix": 4,
+  "legitimate_nonmatching_address_retained": 1,
+  "matching_address_signal_matrix": 1,
+  "paired_matrix_cases": 8,
+  "signed_consistent_claims": 2,
+  "signed_consistent_claims_accepted_by_recompute": 2,
+  "signed_inconsistent_claims": 2,
+  "signed_inconsistent_claims_accepted_by_integrity": 2,
+  "signed_inconsistent_claims_accepted_by_recompute": 0,
+  "tampered_invalid_signature_accepted": 0,
+  "tampered_invalid_signature_cases": 4
+}

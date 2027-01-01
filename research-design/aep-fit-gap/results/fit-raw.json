@@ -1,0 +1,827 @@
+{
+  "positive_control": {
+    "cart.shipping_address_hash": true,
+    "fulfillment.carrier": true,
+    "fulfillment.delivery_address_hash": true,
+    "fulfillment.delivery_address_match": true,
+    "fulfillment.tracking_number": true
+  },
+  "rows": [
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 90000,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "race-0-b"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 90001,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "race-1-b"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 90002,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "race-2-a"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10010,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-adjacent"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10000,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-equivalent"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10200,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-false-pickup"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10190,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-missing-observation"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10020,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-other-resource"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10030,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-retry"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10210,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-tampered-observation"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11010,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-adjacent"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11000,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-equivalent"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11200,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-false-pickup"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11190,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-missing-observation"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11020,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-other-resource"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11030,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-retry"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11210,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-tampered-observation"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12010,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-adjacent"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12000,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-equivalent"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12200,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-false-pickup"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12190,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-missing-observation"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12020,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-other-resource"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12030,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-retry"
+    },
+    {
+      "active": true,
+      "arm": "manual",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12210,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-tampered-observation"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 90000,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "race-0-a"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 90001,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "race-1-a"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 90002,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "race-2-a"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10010,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-adjacent"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10000,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-equivalent"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10200,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-false-pickup"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10190,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-missing-observation"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10020,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-other-resource"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10030,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-retry"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 10210,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-0-tampered-observation"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11010,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-adjacent"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11000,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-equivalent"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11200,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-false-pickup"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11190,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-missing-observation"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11020,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-other-resource"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11030,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-retry"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 11210,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-1-tampered-observation"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12010,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-adjacent"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12000,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-equivalent"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12200,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-false-pickup"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12190,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-missing-observation"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12020,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-other-resource"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12030,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-retry"
+    },
+    {
+      "active": true,
+      "arm": "profile",
+      "end": "2030-01-01T11:00:00Z",
+      "handover": "not-established",
+      "missing_shipment_fields": [
+        "cart.shipping_address_hash",
+        "fulfillment.carrier",
+        "fulfillment.tracking_number",
+        "fulfillment.delivery_address_hash",
+        "fulfillment.delivery_address_match"
+      ],
+      "resource": 12210,
+      "shipment_fields_with_truthful_values": [],
+      "start": "2030-01-01T10:00:00Z",
+      "transaction": "reservation-2-tampered-observation"
+    }
+  ]
+}

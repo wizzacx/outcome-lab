@@ -1,0 +1,9 @@
+{
+  "question":"Does the released AEP 1.0.3 shipment-shaped format have truthful values for an existing non-shipping equipment reservation transaction?",
+  "source":"Frozen EXP-043 actual PostgreSQL scheduler trace, both mapping arms, all nonseed durable rows; not new observations.",
+  "control":"The upstream published parcel vector (b), one cart and one fulfillment. It is a synthetic vector, not a real parcel.",
+  "required_field_subset":{"cart":["shipping_address_hash"],"fulfillment":["carrier","tracking_number","delivery_address_hash","delivery_address_match"]},
+  "method":"Read recorded row and service contract; report present truthful shipment facts only, not fabricated placeholders. Validate presence of subset in upstream parcel vector and count equipment rows missing factual values. Explicitly separate booking from handover; no actual physical observation. Do not call this full AEP schema conformance or a comparative correctness result.",
+  "metrics":["parcel subset present","nonseed durable row count","truthful shipment subset complete","missing values by field","false pickup test attempts","verified pickup"],
+  "stopping":"All nonseed durable rows, both mapping arms; report paired repeated fixtures not population. No new hypothesis of novelty."
+}

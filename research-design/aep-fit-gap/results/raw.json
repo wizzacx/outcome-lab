@@ -1,0 +1,452 @@
+[
+  {
+    "artifacts_checked": 7,
+    "asserted": true,
+    "case": "matrix-1",
+    "consistent_claim_pass": true,
+    "equal": true,
+    "error": null,
+    "integrity_pass": true,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c\",\"delivery_address_match\":true,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"synthetic-fit-gap-1\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:a25fda3c59f19a0cd2a6400ab3869d20466540fa29ced209cf6fae0d343fe630",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c",
+          "delivery_address_match": true,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "synthetic-fit-gap-1",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "Iw1YK4aDRhEtZAwdCANDBScqTevhhjsWPcrKm/Z51BM493O6u3Mjm9xaeXJL61yTKNYLBf6pJhpZuNHuH0+4BQ=="
+    },
+    "logical_consistency": true,
+    "matching_address_signal": true,
+    "resigned": true
+  },
+  {
+    "artifacts_checked": 6,
+    "asserted": true,
+    "case": "matrix-2",
+    "consistent_claim_pass": false,
+    "equal": true,
+    "error": "InvalidSignature",
+    "integrity_pass": false,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c\",\"delivery_address_match\":true,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"synthetic-fit-gap-2\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:a9dbc66114195aec5d707c5773e3552da359b22d267962f7f6535208ba2194e7",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c",
+          "delivery_address_match": true,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "synthetic-fit-gap-2",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "9U6aZpKgVriWi2f80zfHduH7njRJ9p0PSRHWHE1v0/LSG8wdEt9L8Fcr+IJrwbt5pYT4h3q8Z5P/ztIWfGyjCg=="
+    },
+    "logical_consistency": true,
+    "matching_address_signal": false,
+    "resigned": false
+  },
+  {
+    "artifacts_checked": 7,
+    "asserted": false,
+    "case": "matrix-3",
+    "consistent_claim_pass": false,
+    "equal": true,
+    "error": null,
+    "integrity_pass": true,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c\",\"delivery_address_match\":false,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"synthetic-fit-gap-3\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:0b783eee6fe53c53d355c2809c921a8a8d8c7ff112082d4e046ac7705916058a",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c",
+          "delivery_address_match": false,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "synthetic-fit-gap-3",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "ZIiDSQYTA3zAjrN+3//U16p61Hfxtv3D2yNVPaa9be4AdJJSs/Dmo3eKAIQaJTg8ShwJnF+KUbzboHMk8ZZHAQ=="
+    },
+    "logical_consistency": false,
+    "matching_address_signal": false,
+    "resigned": true
+  },
+  {
+    "artifacts_checked": 6,
+    "asserted": false,
+    "case": "matrix-4",
+    "consistent_claim_pass": false,
+    "equal": true,
+    "error": "InvalidSignature",
+    "integrity_pass": false,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c\",\"delivery_address_match\":false,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"synthetic-fit-gap-4\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:9ab2eb7cbb7b22bb96972ea432a3f55eb5b2e8a5a3c800be67af29547a2161b8",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c",
+          "delivery_address_match": false,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "synthetic-fit-gap-4",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "9U6aZpKgVriWi2f80zfHduH7njRJ9p0PSRHWHE1v0/LSG8wdEt9L8Fcr+IJrwbt5pYT4h3q8Z5P/ztIWfGyjCg=="
+    },
+    "logical_consistency": false,
+    "matching_address_signal": false,
+    "resigned": false
+  },
+  {
+    "artifacts_checked": 7,
+    "asserted": true,
+    "case": "matrix-5",
+    "consistent_claim_pass": false,
+    "equal": false,
+    "error": null,
+    "integrity_pass": true,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:71f420c5040a829686bea83e3bc651865757c19203182a59e1bb2819ac018d48\",\"delivery_address_match\":true,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"synthetic-fit-gap-5\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:46a080f10eb3ea2c6d83c8efdc2a1c267e977fb22d0deb854c1f296571332a06",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:71f420c5040a829686bea83e3bc651865757c19203182a59e1bb2819ac018d48",
+          "delivery_address_match": true,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "synthetic-fit-gap-5",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "Ay8uiQEWbbl3gWOjijN5cOsYTNcXcYdCJ0pVibLBB9x0OQDP4/kAljZPdc53wrDgRg34+yMl+2TlFYLJk2EDBw=="
+    },
+    "logical_consistency": false,
+    "matching_address_signal": false,
+    "resigned": true
+  },
+  {
+    "artifacts_checked": 6,
+    "asserted": true,
+    "case": "matrix-6",
+    "consistent_claim_pass": false,
+    "equal": false,
+    "error": "InvalidSignature",
+    "integrity_pass": false,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:71f420c5040a829686bea83e3bc651865757c19203182a59e1bb2819ac018d48\",\"delivery_address_match\":true,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"synthetic-fit-gap-6\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:b959d09d6fac337fef58f4c263350561ee3573c728db3ec5cedd00ab3e969d9d",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:71f420c5040a829686bea83e3bc651865757c19203182a59e1bb2819ac018d48",
+          "delivery_address_match": true,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "synthetic-fit-gap-6",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "9U6aZpKgVriWi2f80zfHduH7njRJ9p0PSRHWHE1v0/LSG8wdEt9L8Fcr+IJrwbt5pYT4h3q8Z5P/ztIWfGyjCg=="
+    },
+    "logical_consistency": false,
+    "matching_address_signal": false,
+    "resigned": false
+  },
+  {
+    "artifacts_checked": 7,
+    "asserted": false,
+    "case": "matrix-7",
+    "consistent_claim_pass": true,
+    "equal": false,
+    "error": null,
+    "integrity_pass": true,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:71f420c5040a829686bea83e3bc651865757c19203182a59e1bb2819ac018d48\",\"delivery_address_match\":false,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"synthetic-fit-gap-7\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:0817db2745b1c440e8720628953a7a28c0cee0d062e5e460c79f28743a753034",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:71f420c5040a829686bea83e3bc651865757c19203182a59e1bb2819ac018d48",
+          "delivery_address_match": false,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "synthetic-fit-gap-7",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "qg9z8rkr6krfs2a05aK1FEmqPX/zd0uJpts9F00HREtbFvAviJ8UobXMjzMiQ2C1u1XgIEa/okhaq0Em3ab5Bw=="
+    },
+    "logical_consistency": true,
+    "matching_address_signal": false,
+    "resigned": true
+  },
+  {
+    "artifacts_checked": 6,
+    "asserted": false,
+    "case": "matrix-8",
+    "consistent_claim_pass": false,
+    "equal": false,
+    "error": "InvalidSignature",
+    "integrity_pass": false,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:71f420c5040a829686bea83e3bc651865757c19203182a59e1bb2819ac018d48\",\"delivery_address_match\":false,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"synthetic-fit-gap-8\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:609fe22c7c88e77f51c7f99aa771c24f9fedf311662de2e2e8fa805cd9734124",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:71f420c5040a829686bea83e3bc651865757c19203182a59e1bb2819ac018d48",
+          "delivery_address_match": false,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "synthetic-fit-gap-8",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "9U6aZpKgVriWi2f80zfHduH7njRJ9p0PSRHWHE1v0/LSG8wdEt9L8Fcr+IJrwbt5pYT4h3q8Z5P/ztIWfGyjCg=="
+    },
+    "logical_consistency": true,
+    "matching_address_signal": false,
+    "resigned": false
+  },
+  {
+    "artifacts_checked": 7,
+    "asserted": true,
+    "case": "control-original",
+    "consistent_claim_pass": true,
+    "equal": true,
+    "error": null,
+    "integrity_pass": true,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c\",\"delivery_address_match\":true,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"vec-fulfillment-001\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:2503974136e817743b59b6df41eacd4f9becd24ead938e1282223e6717bbd972",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c",
+          "delivery_address_match": true,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "vec-fulfillment-001",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "delivered",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "9U6aZpKgVriWi2f80zfHduH7njRJ9p0PSRHWHE1v0/LSG8wdEt9L8Fcr+IJrwbt5pYT4h3q8Z5P/ztIWfGyjCg=="
+    },
+    "logical_consistency": true,
+    "matching_address_signal": true,
+    "resigned": true
+  },
+  {
+    "artifacts_checked": 6,
+    "asserted": true,
+    "case": "control-byte-tamper",
+    "consistent_claim_pass": false,
+    "equal": true,
+    "error": "Fail",
+    "integrity_pass": false,
+    "last_artifact": {
+      "artifact_type": "fulfillment",
+      "canonical_json": "{\"actor_id\":\"ups\",\"actor_type\":\"fulfillment_provider\",\"artifact_type\":\"fulfillment\",\"interaction_channel\":null,\"metadata\":{\"chain_id\":\"0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e\",\"merchant_id\":\"acct_vector_merchant\",\"session_id_hash\":\"sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459\",\"spec_version\":\"aep-1.0.3\"},\"payload\":{\"captured_at\":\"2026-07-01T12:46:00Z\",\"carrier\":\"UPS\",\"delivered_at\":\"2026-07-01T12:45:00Z\",\"delivery_address_hash\":\"sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c\",\"delivery_address_match\":true,\"fulfillment_id\":\"e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b\",\"idempotency_key\":\"vec-fulfillment-001\",\"shipped_at\":\"2026-07-01T12:30:00Z\",\"status\":\"delivered\",\"tracking_number\":\"1Zvector001\"},\"previous_hash\":\"sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d\",\"timestamp\":\"2026-07-01T12:07:00Z\"}",
+      "current_hash": "sha256:2503974136e817743b59b6df41eacd4f9becd24ead938e1282223e6717bbd972",
+      "hash_input": {
+        "actor_id": "ups",
+        "actor_type": "fulfillment_provider",
+        "artifact_type": "fulfillment",
+        "interaction_channel": null,
+        "metadata": {
+          "chain_id": "0f1e2d3c-4b5a-4968-8778-695a4b3c2d1e",
+          "merchant_id": "acct_vector_merchant",
+          "session_id_hash": "sha256:02a259aa4e6da6fa2f0ac3207252389ada6ba59a4c5013f0ba5e8644ff559459",
+          "spec_version": "aep-1.0.3"
+        },
+        "payload": {
+          "captured_at": "2026-07-01T12:46:00Z",
+          "carrier": "UPS",
+          "delivered_at": "2026-07-01T12:45:00Z",
+          "delivery_address_hash": "sha256:3b6c8d0e2f4a6b8c0d2e4f6a8b0c2d4e6f8a0b2c4d6e8f0a2b4c6d8e0f2a4b6c",
+          "delivery_address_match": true,
+          "fulfillment_id": "e5f6a7b8-c9d0-4e1f-2a3b-4c5d6e7f8a9b",
+          "idempotency_key": "vec-fulfillment-001",
+          "shipped_at": "2026-07-01T12:30:00Z",
+          "status": "returned",
+          "tracking_number": "1Zvector001"
+        },
+        "previous_hash": "sha256:cf826f8421415d0e92d9e9843a3b2c16f1853bb1dc6c87dcb72a00da7738ce5d",
+        "timestamp": "2026-07-01T12:07:00Z"
+      },
+      "sequence_number": 7,
+      "server_signature": "9U6aZpKgVriWi2f80zfHduH7njRJ9p0PSRHWHE1v0/LSG8wdEt9L8Fcr+IJrwbt5pYT4h3q8Z5P/ztIWfGyjCg=="
+    },
+    "logical_consistency": true,
+    "matching_address_signal": false,
+    "resigned": false
+  }
+]

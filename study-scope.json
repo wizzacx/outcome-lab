@@ -5,7 +5,8 @@
   "supplements": {
     "EXP-040-v1": "Actual Porcupine histories, finite TLC model, RFC 8785 cross-runtime canonicalization and Hypothesis stateful checks; preliminary.",
     "EXP-041-v1": "Actual standards fit-gap probes of RAR, ODRL, UBL and SCITT; operator trial kit, preliminary.",
-    "agency-pilot": "Historical local model agency development kit, not an independent business trial."
+    "agency-pilot": "Historical local model agency development kit, not an independent business trial.",
+    "aep-fit-gap": "Actual pinned AEP v1.0.3 published vector checks, paired cryptographic/consistency probe, and retrospective reservation-format fit audit; no full AEP conformance."
   },
   "dimensions": [
     {
@@ -139,14 +140,17 @@
         "semantic-reservation"
       ],
       "supplements": [
-        "EXP-041-v1"
+        "EXP-041-v1",
+        "aep-fit-gap"
       ],
       "tests": [
         "research-design/EXP-039-v1/run.py",
         "research-design/EXP-042-v1/run.py",
-        "research-design/EXP-043-v1/run.py"
+        "research-design/EXP-043-v1/run.py",
+        "research-design/aep-fit-gap/run.py",
+        "research-design/aep-fit-gap/fit.py"
       ],
-      "next": "Independent external observer controlled by different organization; counterparty dispute, missing/late evidence, contract-specific physical delivery."
+      "next": "Compare released AEP and its future service artifact with a capable UBL + domain handover + in-toto baseline; contract-derived independently controlled observations distinguish booking, actual handover, cancellation and unknown."
     },
     {
       "id": "model-neutrality",
@@ -180,11 +184,14 @@
         "exact-ingress"
       ],
       "supplements": [
-        "EXP-041-v1"
+        "EXP-041-v1",
+        "aep-fit-gap"
       ],
       "tests": [
         "research-design/EXP-044-v1/run.py",
-        "research-design/EXP-045-v1/run.py"
+        "research-design/EXP-045-v1/run.py",
+        "research-design/aep-fit-gap/run.py",
+        "research-design/aep-fit-gap/fit.py"
       ],
       "next": "Blinded independent operators randomize order of direct vs standards profile setup, measure real time, errors, changes and regressions, compare strong existing tooling."
     },
@@ -234,13 +241,16 @@
         "governed-profile"
       ],
       "supplements": [
-        "EXP-041-v1"
+        "EXP-041-v1",
+        "aep-fit-gap"
       ],
       "tests": [
         "tools/author.py",
         "tools/knowledge.py",
         "research-design/EXP-039-v1/run.py",
-        "research-design/EXP-046-v1/run.py"
+        "research-design/EXP-046-v1/run.py",
+        "research-design/aep-fit-gap/run.py",
+        "research-design/aep-fit-gap/fit.py"
       ],
       "next": "External receipt transparency, data minimization/redaction, retention and selective disclosure, independent audit and disputes."
     },

@@ -1,11 +1,11 @@
 {
   "schema": "outcome-commons-status-v1",
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "verdict": {
     "label": "The gap is not established",
-    "detail": "Existing standards match our strongest tested baselines. The local transaction boundary works under bounded conditions; independent business adoption, lower integration effort and physical fulfillment remain unproved."
+    "detail": "AEP already covers signed lifecycle evidence; existing standards match our strongest tested mechanisms. Its retail format does not represent onsite service fulfillment. AEP documents that limitation. Independent business adoption, lower integration effort and physical fulfillment remain unproved."
   },
-  "latest_update": "update-authority-2026-12-31.html",
+  "latest_update": "update-aep-2027-01-01.html",
   "stages": [
     {
       "title": "Discover",
@@ -176,7 +176,7 @@
       "id": "novelty",
       "title": "A new foundational protocol is necessary",
       "status": "not-demonstrated",
-      "summary": "Existing TUF, OAuth, in-toto, A2A/MCP and jq composition address the narrow tested mechanisms. No new primitive established.",
+      "summary": "Existing standards address our tested mechanisms. AEP additionally defines portable commerce evidence; its documented service-format limitation is not evidence of novel Outcome Commons technology.",
       "evidence": [
         "EXP-039",
         "EXP-042",
@@ -184,7 +184,7 @@
         "EXP-046",
         "EXP-047"
       ],
-      "next": "Find a reproducible task existing capable tools cannot meet, or explicitly conclude a standards-compatible implementation is sufficient."
+      "next": "Test a real service lifecycle against the strongest existing evidence/authority stack; if equal, adopt the standards-compatible design."
     },
     {
       "id": "discovery",
@@ -251,7 +251,7 @@
       "id": "fulfillment",
       "title": "The promised service, not just completion, is verified",
       "status": "bounded-local",
-      "summary": "Existing in-toto verifies two digital predicates; signed booking confirms only a booking, not pickup.",
+      "summary": "Existing in-toto verifies two digital predicates; signed booking confirms only booking. AEP 1.0.3's shipment fields do not truthfully fit the recorded non-shipping reservations.",
       "evidence": [
         "EXP-039",
         "EXP-042",
@@ -355,9 +355,9 @@
     },
     {
       "rank": 4,
-      "title": "Verify independently provided outcomes",
-      "reason": "Booking and artifact truth are bounded; a provider's own database cannot prove delivery.",
-      "acceptance": "Two distinct service domains, signed contract-derived predicates, external evidence from independently controlled sources, disputes and unknowns.",
+      "title": "Verify actual service outcomes",
+      "reason": "AEP already standardizes cryptographic evidence; its v1.0.3 parcel-shaped format and our local reservation traces expose the service handover question.",
+      "acceptance": "Compare existing AEP, UBL and in-toto composition with contract-to-observation binding; test cancellation, no-show, seller-only claim, explicit handover and missing evidence under independent control.",
       "href": "study-scope.html#fulfillment"
     },
     {
