@@ -1,13 +1,13 @@
 {
   "counts": {
     "additional_bibliographic_checks": 3,
-    "exact_url_spellings": 172,
+    "exact_url_spellings": 195,
     "historical_reports": 30,
     "historical_unlinked_reference_occurrences": 60,
     "planned_or_supplement_only": 2,
-    "reviewed_ledger_entries": 75,
+    "reviewed_ledger_entries": 80,
     "studies": 47,
-    "unique_references": 172,
+    "unique_references": 195,
     "versioned_experiment_records": 15
   },
   "historical_source_records": [
@@ -2484,6 +2484,35 @@
     },
     {
       "experiments": [],
+      "id": "REF-d04e9748a3f2",
+      "key": "https://ref.gs1.org/cbv/BizStep",
+      "kind": "documentation / guidance",
+      "labels": [
+        "Core Business Vocabulary"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/cbv/BizStep",
+          "experiment": null,
+          "label": "Core Business Vocabulary",
+          "location": "line 8",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "Core Business Vocabulary",
+      "urls": [
+        "https://ref.gs1.org/cbv/BizStep"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-61cf2a5aecde",
       "key": "https://ucp.dev/draft/specification/shopping/order",
       "kind": "documentation / guidance",
@@ -2600,6 +2629,104 @@
     },
     {
       "experiments": [],
+      "id": "REF-48181ac03d1f",
+      "key": "https://ref.gs1.org/standards/epcis/2.0.1/epcis-shacl.ttl",
+      "kind": "documentation / guidance",
+      "labels": [
+        "GS1 distributed shapes"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/2.0.1/epcis-shacl.ttl",
+          "experiment": null,
+          "label": "GS1 distributed shapes",
+          "location": "line 31",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/2.0.1/epcis-shacl.ttl",
+          "experiment": null,
+          "location": "line 7",
+          "path": "research-design/epcis-custody/UPSTREAM-CANDIDATE.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "GS1 distributed shapes",
+      "urls": [
+        "https://ref.gs1.org/standards/epcis/2.0.1/epcis-shacl.ttl"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-ecb09fe7929b",
+      "key": "https://ref.gs1.org/standards/epcis/artefacts",
+      "kind": "documentation / guidance",
+      "labels": [
+        "GS1 EPCIS / CBV 2.0.1 normative artefacts",
+        "GS1 EPCIS 2.0.1 normative artifacts",
+        "GS1 artifacts page"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "Paired local synthetic events; JSON Schema/XSD validated, official SHACL loading blocked.",
+          "bytes": null,
+          "claim": "Existing traceability vocabulary expresses custody transfer without a new order or evidence protocol.",
+          "depth": "Official schema, context, XSD and SHACL downloaded; exact hashes in epcis-custody",
+          "id": "gs1-epcis-cbv-artefacts",
+          "impact": "Use existing event representation where relevant, with independently observed facts and exact agreement separate.",
+          "locator": "JSON Schema, EPCISDocument XSD, CBV accepting and possessing_party",
+          "reviewed": "2027-01-02",
+          "revision": "2.0.1",
+          "sha256": null,
+          "title": "GS1 EPCIS / CBV 2.0.1 normative artefacts"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/artefacts",
+          "experiment": null,
+          "label": "GS1 EPCIS / CBV 2.0.1 normative artefacts",
+          "location": "/sources/75",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/artefacts",
+          "experiment": null,
+          "label": "GS1 artifacts page",
+          "location": "line 44",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/artefacts",
+          "experiment": null,
+          "label": "GS1 EPCIS 2.0.1 normative artifacts",
+          "location": "line 8",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "GS1 EPCIS / CBV 2.0.1 normative artefacts",
+      "urls": [
+        "https://ref.gs1.org/standards/epcis/artefacts"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-f6834ed1f594",
       "key": "https://www.microsoft.com/en-us/research/academic-program/write-great-research-paper",
       "kind": "documentation / guidance",
@@ -2692,6 +2819,39 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-143f96621a77",
+      "key": "http://datashapes.org/dash",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://datashapes.org/dash#",
+          "experiment": null,
+          "location": "line 2",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://datashapes.org/dash#",
+          "experiment": null,
+          "location": "line 4",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://datashapes.org/dash#",
+      "urls": [
+        "http://datashapes.org/dash#"
+      ]
+    },
+    {
       "experiments": [
         "EXP-041-v1"
       ],
@@ -2720,6 +2880,32 @@
       ]
     },
     {
+      "experiments": [],
+      "id": "REF-29b891051099",
+      "key": "http://ns.example.com/epcis",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://ns.example.com/epcis/",
+          "experiment": null,
+          "location": "line 7",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://ns.example.com/epcis/",
+      "urls": [
+        "http://ns.example.com/epcis/"
+      ]
+    },
+    {
       "experiments": [
         "EXP-041-v1"
       ],
@@ -2743,6 +2929,27 @@
           "location": "line 6",
           "path": "research-design/EXP-041-v1/odrl/run.cjs",
           "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://purl.org/dc/terms/",
+          "experiment": null,
+          "location": "line 1",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://purl.org/dc/terms/",
+          "experiment": null,
+          "location": "line 3",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://purl.org/dc/terms/",
+          "experiment": null,
+          "location": "line 5",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
@@ -2752,6 +2959,39 @@
       "title": "http://purl.org/dc/terms/",
       "urls": [
         "http://purl.org/dc/terms/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-4146a116393c",
+      "key": "http://schema.org/",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://schema.org/",
+          "experiment": null,
+          "location": "line 9",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://schema.org/",
+          "experiment": null,
+          "location": "line 12",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://schema.org/",
+      "urls": [
+        "http://schema.org/"
       ]
     },
     {
@@ -2935,55 +3175,6 @@
     },
     {
       "experiments": [
-        "EXP-041-v1"
-      ],
-      "id": "REF-35609ae8f568",
-      "key": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
-      "kind": "documentation / guidance",
-      "labels": [],
-      "ledger_records": [],
-      "metadata": null,
-      "occurrences": [
-        {
-          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
-          "experiment": "EXP-041-v1",
-          "location": "line 10",
-          "path": "research-design/EXP-041-v1/README.md",
-          "role": "candidate / design reference"
-        },
-        {
-          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
-          "experiment": null,
-          "location": "line 62",
-          "path": "research-design/held-out-vocab/README.md",
-          "role": "candidate / design reference"
-        },
-        {
-          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
-          "experiment": null,
-          "location": "line 15",
-          "path": "research-design/operator-handoff/QUICKSTART.md",
-          "role": "candidate / design reference"
-        },
-        {
-          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
-          "experiment": null,
-          "location": "line 48",
-          "path": "research-design/service-evidence/README.md",
-          "role": "candidate / design reference"
-        }
-      ],
-      "review_status": "indexed citation only; not independently checked in this index",
-      "roles": [
-        "candidate / design reference"
-      ],
-      "title": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
-      "urls": [
-        "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip"
-      ]
-    },
-    {
-      "experiments": [
         "EXP-043-v1"
       ],
       "id": "REF-c0e4a53eb164",
@@ -3008,6 +3199,277 @@
       "title": "https://pypi.org/project/pgserver/",
       "urls": [
         "https://pypi.org/project/pgserver/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-b48a87eb00ad",
+      "key": "https://ref.gs1.org/cbv",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/cbv/",
+          "experiment": null,
+          "location": "line 2",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://ref.gs1.org/cbv/",
+      "urls": [
+        "https://ref.gs1.org/cbv/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-940132f56305",
+      "key": "https://ref.gs1.org/epcis",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/epcis/",
+          "experiment": null,
+          "location": "line 2",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/epcis/",
+          "experiment": null,
+          "location": "line 4",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/epcis/",
+          "experiment": null,
+          "location": "line 5",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/epcis/",
+          "experiment": null,
+          "location": "line 6",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/epcis/",
+          "experiment": null,
+          "location": "line 6",
+          "path": "research-design/epcis-custody/shacl_probe.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/epcis/",
+          "experiment": null,
+          "location": "line 6",
+          "path": "research-design/epcis-custody/shacl_repair2.py",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://ref.gs1.org/epcis/",
+      "urls": [
+        "https://ref.gs1.org/epcis/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-5e48b18d2384",
+      "key": "https://ref.gs1.org/epcis/ObjectEvent",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/epcis/ObjectEvent",
+          "experiment": null,
+          "location": "line 58",
+          "path": "research-design/epcis-custody/initial/run.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/epcis/ObjectEvent",
+          "experiment": null,
+          "location": "line 58",
+          "path": "research-design/epcis-custody/run.py",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://ref.gs1.org/epcis/ObjectEvent",
+      "urls": [
+        "https://ref.gs1.org/epcis/ObjectEvent"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-0ce71a2333b0",
+      "key": "https://ref.gs1.org/epcis/PersistentDispositionShape",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/epcis/PersistentDispositionShape",
+          "experiment": null,
+          "location": "line 1",
+          "path": "research-design/epcis-custody/diagnostics/jena-candidate-v1-abort.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://ref.gs1.org/epcis/PersistentDispositionShape",
+      "urls": [
+        "https://ref.gs1.org/epcis/PersistentDispositionShape"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-50b5ddb08e25",
+      "key": "https://ref.gs1.org/epcis/SpecifySetOrUnsetShape",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/epcis/SpecifySetOrUnsetShape",
+          "experiment": null,
+          "location": "line 1",
+          "path": "research-design/epcis-custody/diagnostics/jena-candidate-v1-abort.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://ref.gs1.org/epcis/SpecifySetOrUnsetShape",
+      "urls": [
+        "https://ref.gs1.org/epcis/SpecifySetOrUnsetShape"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-354c42600b32",
+      "key": "https://ref.gs1.org/standards/epcis/2.0.1",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/2.0.1/",
+          "experiment": null,
+          "location": "line 34",
+          "path": "research-design/epcis-custody/initial/run.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/2.0.1/",
+          "experiment": null,
+          "location": "line 34",
+          "path": "research-design/epcis-custody/run.py",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://ref.gs1.org/standards/epcis/2.0.1/",
+      "urls": [
+        "https://ref.gs1.org/standards/epcis/2.0.1/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-339c71565cb8",
+      "key": "https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+          "experiment": null,
+          "location": "line 16",
+          "path": "research-design/epcis-custody/corpus.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+          "experiment": null,
+          "location": "line 5",
+          "path": "research-design/epcis-custody/custody.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+          "experiment": null,
+          "location": "line 5",
+          "path": "research-design/epcis-custody/initial/custody.py",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://ref.gs1.org/standards/epcis/epcis-context.jsonld",
+      "urls": [
+        "https://ref.gs1.org/standards/epcis/epcis-context.jsonld"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-ccc3d1d2cb29",
+      "key": "https://ref.gs1.org/voc",
+      "kind": "documentation / guidance",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/voc/",
+          "experiment": null,
+          "location": "line 8",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "https://ref.gs1.org/voc/",
+      "urls": [
+        "https://ref.gs1.org/voc/"
       ]
     },
     {
@@ -3621,6 +4083,35 @@
       "title": "official component documentation",
       "urls": [
         "https://ui.shadcn.com/docs"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-7d56062576e1",
+      "key": "https://ref.gs1.org/docs/epcis/examples/example-type-source_or_destination_measurement_biz_transaction.jsonld",
+      "kind": "documentation / guidance",
+      "labels": [
+        "official source/destination example"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://ref.gs1.org/docs/epcis/examples/example-type-source_or_destination_measurement_biz_transaction.jsonld",
+          "experiment": null,
+          "label": "official source/destination example",
+          "location": "line 8",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "official source/destination example",
+      "urls": [
+        "https://ref.gs1.org/docs/epcis/examples/example-type-source_or_destination_measurement_biz_transaction.jsonld"
       ]
     },
     {
@@ -4659,6 +5150,65 @@
       "title": "UBL 2.5",
       "urls": [
         "https://docs.oasis-open.org/ubl/os-UBL-2.5/"
+      ]
+    },
+    {
+      "experiments": [
+        "EXP-041-v1"
+      ],
+      "id": "REF-35609ae8f568",
+      "key": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+      "kind": "documentation / guidance",
+      "labels": [
+        "UBL 2.5 official archive"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+          "experiment": "EXP-041-v1",
+          "location": "line 10",
+          "path": "research-design/EXP-041-v1/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+          "experiment": null,
+          "label": "UBL 2.5 official archive",
+          "location": "line 44",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+          "experiment": null,
+          "location": "line 62",
+          "path": "research-design/held-out-vocab/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+          "experiment": null,
+          "location": "line 15",
+          "path": "research-design/operator-handoff/QUICKSTART.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip",
+          "experiment": null,
+          "location": "line 48",
+          "path": "research-design/service-evidence/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "UBL 2.5 official archive",
+      "urls": [
+        "https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip"
       ]
     },
     {
@@ -5854,6 +6404,88 @@
     },
     {
       "experiments": [],
+      "id": "REF-163d067ff257",
+      "key": "https://github.com/gs1/EPCIS/issues/282",
+      "kind": "repository / source",
+      "labels": [
+        "existing GS1 SHACL improvement issue #282"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/gs1/EPCIS/issues/282",
+          "experiment": null,
+          "label": "existing GS1 SHACL improvement issue #282",
+          "location": "line 8",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "existing GS1 SHACL improvement issue #282",
+      "urls": [
+        "https://github.com/gs1/EPCIS/issues/282"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-3221c96c2dce",
+      "key": "https://github.com/gs1/EPCIS/blob/6f71468231838e424bb5dfa836e006e8dc69615c/Ontology/EPCIS-SHACL.ttl",
+      "kind": "repository / source",
+      "labels": [
+        "GS1 EPCIS SHACL current source",
+        "GS1 source at commit 6f714682"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No upstream review; 26/47 corpus records still nonconform; no general semantic equivalence claim.",
+          "bytes": null,
+          "claim": "Official and current shapes fail loading; narrow 80 structural replacements restore loading in two engines.",
+          "depth": "Pinned source verified, actual PySHACL and Jena load failure reproduced, candidate structural repair tested",
+          "id": "gs1-epcis-shacl-master",
+          "impact": "Candidate upstream repair and regression controls, not new commerce technology.",
+          "locator": "NodeShape/path and node/property edges; existing #282",
+          "reviewed": "2027-01-02",
+          "revision": "6f71468231838e424bb5dfa836e006e8dc69615c",
+          "sha256": "590c7a46ffbd254179ece7d9ea6db8495f3c04250d3b70976604ddd6400b08db",
+          "title": "GS1 EPCIS SHACL current source"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/gs1/EPCIS/blob/6f71468231838e424bb5dfa836e006e8dc69615c/Ontology/EPCIS-SHACL.ttl",
+          "experiment": null,
+          "label": "GS1 EPCIS SHACL current source",
+          "location": "/sources/76",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/gs1/EPCIS/blob/6f71468231838e424bb5dfa836e006e8dc69615c/Ontology/EPCIS-SHACL.ttl",
+          "experiment": null,
+          "label": "GS1 source at commit 6f714682",
+          "location": "line 31",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "GS1 EPCIS SHACL current source",
+      "urls": [
+        "https://github.com/gs1/EPCIS/blob/6f71468231838e424bb5dfa836e006e8dc69615c/Ontology/EPCIS-SHACL.ttl"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-aa5b8e85faa5",
       "key": "https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git",
       "kind": "repository / source",
@@ -6863,6 +7495,112 @@
     },
     {
       "experiments": [],
+      "id": "REF-635b3aa1f68b",
+      "key": "https://github.com/openepcis/openepcis-event-sentry/tree/fe0a043c35fca81284a813fd793de2657165b380",
+      "kind": "repository / source",
+      "labels": [
+        "Event Sentry",
+        "OpenEPCIS Event Sentry"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "AJV unconfigured URI/date-time warnings; official jsonschema format checks run separately; no external truth.",
+          "bytes": null,
+          "claim": "Existing schema profile validation differentiates structurally valid from agreement-specific shape requirements.",
+          "depth": "Actual validator source run under upstream Vitest: 17 tests passed including four new local controls",
+          "id": "openepcis-event-sentry",
+          "impact": "No custom JSON schema validation engine required.",
+          "locator": "src/validation/validator.js, official Draft-07 schema and agreement profile",
+          "reviewed": "2027-01-02",
+          "revision": "fe0a043c35fca81284a813fd793de2657165b380",
+          "sha256": null,
+          "title": "OpenEPCIS Event Sentry"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/openepcis/openepcis-event-sentry/tree/fe0a043c35fca81284a813fd793de2657165b380",
+          "experiment": null,
+          "label": "OpenEPCIS Event Sentry",
+          "location": "/sources/78",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/openepcis/openepcis-event-sentry/tree/fe0a043c35fca81284a813fd793de2657165b380",
+          "experiment": null,
+          "label": "Event Sentry",
+          "location": "line 40",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "OpenEPCIS Event Sentry",
+      "urls": [
+        "https://github.com/openepcis/openepcis-event-sentry/tree/fe0a043c35fca81284a813fd793de2657165b380"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-abb947ea362b",
+      "key": "https://github.com/openepcis/openepcis-test-resources/tree/1e788bde6b9bc6e8e540c80854e691a4a47004ac",
+      "kind": "repository / source",
+      "labels": [
+        "OpenEPCIS test resource catalog",
+        "OpenEPCIS test resources"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "No full upstream Maven build or converter roundtrip; no contribution posted.",
+          "bytes": null,
+          "claim": "Paired same-named JSON/XML fixtures support test reuse; no accepting rental lifecycle literal in inspected 2.0 inventory.",
+          "depth": "Pinned inventory contents checked; actual resource-list generator and ResourceFinder compiled and exercised",
+          "id": "openepcis-test-resources",
+          "impact": "Add a nonduplicative synthetic custody fixture for coverage.",
+          "locator": "Capture/Documents and ResourceFinder.matching",
+          "reviewed": "2027-01-02",
+          "revision": "1e788bde6b9bc6e8e540c80854e691a4a47004ac",
+          "sha256": null,
+          "title": "OpenEPCIS test resource catalog"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/openepcis/openepcis-test-resources/tree/1e788bde6b9bc6e8e540c80854e691a4a47004ac",
+          "experiment": null,
+          "label": "OpenEPCIS test resource catalog",
+          "location": "/sources/77",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/openepcis/openepcis-test-resources/tree/1e788bde6b9bc6e8e540c80854e691a4a47004ac",
+          "experiment": null,
+          "label": "OpenEPCIS test resources",
+          "location": "line 8",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "OpenEPCIS test resource catalog",
+      "urls": [
+        "https://github.com/openepcis/openepcis-test-resources/tree/1e788bde6b9bc6e8e540c80854e691a4a47004ac"
+      ]
+    },
+    {
+      "experiments": [],
       "id": "REF-9252f468daf2",
       "key": "https://github.com/openwallet-foundation-labs/identity-common-ts/tree/b60103dc983f01abd790f40b3035aad431553f1b/packages/token-status-list",
       "kind": "repository / source",
@@ -7332,6 +8070,59 @@
       "title": "RDFLib",
       "urls": [
         "https://github.com/RDFLib/rdflib"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-81e2a83254d1",
+      "key": "https://github.com/RDFLib/rdflib/tree/9a16730d549308b23c592a5aa3c62bd3c3069e70",
+      "kind": "repository / source",
+      "labels": [
+        "RDFLib current JSON-LD source",
+        "current RDFLib main"
+      ],
+      "ledger_records": [
+        {
+          "boundary": "One broader corpus RDF graph differs; not full parser conformance.",
+          "bytes": null,
+          "claim": "Released parser maps scoped type incorrectly in fixture; current main matches Jena graph.",
+          "depth": "Actual current source and released 7.1.4/7.6.0 compared with Jena RIOT on minimal and EPCIS contexts",
+          "id": "rdflib-context-upstream",
+          "impact": "Do not file duplicate issue; distinguish release from current source.",
+          "locator": "JSON-LD property-scoped redefinition of type alias",
+          "reviewed": "2027-01-02",
+          "revision": "9a16730d549308b23c592a5aa3c62bd3c3069e70",
+          "sha256": null,
+          "title": "RDFLib current JSON-LD source"
+        }
+      ],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://github.com/RDFLib/rdflib/tree/9a16730d549308b23c592a5aa3c62bd3c3069e70",
+          "experiment": null,
+          "label": "RDFLib current JSON-LD source",
+          "location": "/sources/79",
+          "path": "knowledge/ledger.json",
+          "role": "reviewed ledger source"
+        },
+        {
+          "cited_url": "https://github.com/RDFLib/rdflib/tree/9a16730d549308b23c592a5aa3c62bd3c3069e70",
+          "experiment": null,
+          "label": "current RDFLib main",
+          "location": "line 37",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "ledger-reviewed (see depth and boundary)",
+      "roles": [
+        "candidate / design reference",
+        "reviewed ledger source"
+      ],
+      "title": "RDFLib current JSON-LD source",
+      "urls": [
+        "https://github.com/RDFLib/rdflib/tree/9a16730d549308b23c592a5aa3c62bd3c3069e70"
       ]
     },
     {
@@ -8391,15 +9182,133 @@
           "location": "line 4",
           "path": "experiments/EXP-043-v1/seller-shape.txt",
           "role": "documentation reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "experiment": null,
+          "location": "line 1",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "experiment": null,
+          "location": "line 1",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "experiment": null,
+          "location": "line 4",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "experiment": null,
+          "location": "line 2",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "experiment": null,
+          "location": "line 2",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "experiment": null,
+          "location": "line 7",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+          "experiment": null,
+          "location": "line 10",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
       "roles": [
+        "candidate / design reference",
         "documentation reference"
       ],
       "title": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
       "urls": [
         "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-fdaa4462a6ca",
+      "key": "http://www.w3.org/2000/01/rdf-schema",
+      "kind": "standard / recommendation",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://www.w3.org/2000/01/rdf-schema#",
+          "experiment": null,
+          "location": "line 2",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2000/01/rdf-schema#",
+          "experiment": null,
+          "location": "line 2",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2000/01/rdf-schema#",
+          "experiment": null,
+          "location": "line 5",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2000/01/rdf-schema#",
+          "experiment": null,
+          "location": "line 3",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2000/01/rdf-schema#",
+          "experiment": null,
+          "location": "line 3",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2000/01/rdf-schema#",
+          "experiment": null,
+          "location": "line 8",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2000/01/rdf-schema#",
+          "experiment": null,
+          "location": "line 11",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://www.w3.org/2000/01/rdf-schema#",
+      "urls": [
+        "http://www.w3.org/2000/01/rdf-schema#"
       ]
     },
     {
@@ -8434,6 +9343,55 @@
           "location": "line 6",
           "path": "research-design/EXP-041-v1/odrl/run.cjs",
           "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": null,
+          "location": "line 4",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": null,
+          "location": "line 4",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": null,
+          "location": "line 7",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": null,
+          "location": "line 5",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": null,
+          "location": "line 5",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": null,
+          "location": "line 11",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2001/XMLSchema#",
+          "experiment": null,
+          "location": "line 14",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
@@ -8444,6 +9402,46 @@
       "title": "http://www.w3.org/2001/XMLSchema#",
       "urls": [
         "http://www.w3.org/2001/XMLSchema#"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-b489c6b78677",
+      "key": "http://www.w3.org/2002/07/owl",
+      "kind": "standard / recommendation",
+      "labels": [],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "http://www.w3.org/2002/07/owl#",
+          "experiment": null,
+          "location": "line 3",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2002/07/owl#",
+          "experiment": null,
+          "location": "line 6",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/2002/07/owl#",
+          "experiment": null,
+          "location": "line 9",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "http://www.w3.org/2002/07/owl#",
+      "urls": [
+        "http://www.w3.org/2002/07/owl#"
       ]
     },
     {
@@ -8526,10 +9524,88 @@
           "location": "line 2",
           "path": "experiments/EXP-043-v1/seller-shape.txt",
           "role": "documentation reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 7",
+          "path": "research-design/epcis-custody/corpus.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 3",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 3",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 6",
+          "path": "research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 4",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 4",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 10",
+          "path": "research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 13",
+          "path": "research-design/epcis-custody/diagnostics/official-example-after-repair.txt",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 6",
+          "path": "research-design/epcis-custody/shacl_probe.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 6",
+          "path": "research-design/epcis-custody/shacl_repair2.py",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "http://www.w3.org/ns/shacl#",
+          "experiment": null,
+          "location": "line 6",
+          "path": "research-design/epcis-custody/structural_repair.py",
+          "role": "candidate / design reference"
         }
       ],
       "review_status": "indexed citation only; not independently checked in this index",
       "roles": [
+        "candidate / design reference",
         "documentation reference"
       ],
       "title": "http://www.w3.org/ns/shacl#",
@@ -10402,6 +11478,42 @@
       "title": "W3C PROV constraints",
       "urls": [
         "https://www.w3.org/TR/prov-constraints/"
+      ]
+    },
+    {
+      "experiments": [],
+      "id": "REF-f336ec123480",
+      "key": "https://www.w3.org/TR/shacl#node-shapes",
+      "kind": "standard / recommendation",
+      "labels": [
+        "W3C SHACL"
+      ],
+      "ledger_records": [],
+      "metadata": null,
+      "occurrences": [
+        {
+          "cited_url": "https://www.w3.org/TR/shacl/#node-shapes",
+          "experiment": null,
+          "label": "W3C SHACL",
+          "location": "line 8",
+          "path": "research-design/epcis-custody/README.md",
+          "role": "candidate / design reference"
+        },
+        {
+          "cited_url": "https://www.w3.org/TR/shacl/#node-shapes",
+          "experiment": null,
+          "location": "line 13",
+          "path": "research-design/epcis-custody/diagnostics/original-aborted.txt",
+          "role": "candidate / design reference"
+        }
+      ],
+      "review_status": "indexed citation only; not independently checked in this index",
+      "roles": [
+        "candidate / design reference"
+      ],
+      "title": "W3C SHACL",
+      "urls": [
+        "https://www.w3.org/TR/shacl/#node-shapes"
       ]
     },
     {

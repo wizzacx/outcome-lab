@@ -1,0 +1,6 @@
+Pinned GS1 2.0.1 context, same local inlined JSON-LD without network fetch.
+RDFLib 7.1.4: full fixture 35 triples, 0 epcis:sourceOrDestinationType, 0 epcis:bizTransactionType (type alias used as rdf:type).
+RDFLib 7.6.0: same full fixture 35 triples, 0 source/destination type, 0 transaction type. Minimal fixture sourceType=0.
+Apache Jena 6.4.0 RIOT: full fixture 35 triples, 4 source/destination type, 1 transaction type. Minimal fixture sourceType=1.
+RDFLib upstream main 9a16730d549308b23c592a5aa3c62bd3c3069e70: full fixture graph isomorphic to RIOT, 4 source/destination type, 1 transaction type. Minimal fixture sourceType=1.
+Decision: already fixed on main; no new upstream RDFLib issue. JSON/XSD signed representation comparison did not depend on RDFLib for the agreement predicate.

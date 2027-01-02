@@ -1,0 +1,3 @@
+Actual ResourceFinder source at test-resources 1e788bde6b9bc6e8e540c80854e691a4a47004ac, constants ee3949eba1ae500f3f5ddfecf1866279dcb55f6b.
+Java runtime lacks javac command; invoked actual jdk.compiler module.
+Actual ResourceFinder discovers one JSON fixture, one XML fixture, same-named match, byte lengths 2034 and 2218.

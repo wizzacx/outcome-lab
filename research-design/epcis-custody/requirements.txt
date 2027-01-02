@@ -1,0 +1,8 @@
+in-toto==3.1.0
+securesystemslib==1.6.0
+cryptography==50.0.0
+lxml==6.1.1
+rfc8785==0.1.4
+rdflib==7.1.4
+pyshacl==0.30.1
+jsonschema==4.26.0

@@ -1,0 +1,5 @@
+Pinned source fe0a043c35fca81284a813fd793de2657165b380
+Existing upstream 2 files / 13 tests passed.
+Local added 4 tests passed; AJV reported unconfigured date-time and uri formats ignored; separate official Python JSON Schema format checker executed.
+
+Final parameterized test harness: upstream+local 17/17 tests passed together.

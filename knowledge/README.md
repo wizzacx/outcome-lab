@@ -1,6 +1,6 @@
 # Source and claim ledger
 
-Updated 2027-01-01. This is not independent peer review. It identifies exactly what was read or inspected and what it changes. A pinned file digest verifies bytes, not truth; the release workflow checks local numerical assertions, not the correctness of natural-language inference.
+Updated 2027-01-02. This is not independent peer review. It identifies exactly what was read or inspected and what it changes. A pinned file digest verifies bytes, not truth; the release workflow checks local numerical assertions, not the correctness of natural-language inference.
 
 ## External evidence
 
@@ -945,6 +945,68 @@ SHA-256 of inspected file: `8f17fa9c56aacce62a2aa231b94bfce3e2f2e5644191353f542a
 **Research impact:** No custom compressed status list format required for tested use case.
 
 **Limit:** Not complete RFC conformance; source HEAD and package not asserted byte-equivalent.
+
+### gs1-epcis-cbv-artefacts · GS1 EPCIS / CBV 2.0.1 normative artefacts
+
+[Primary source](https://ref.gs1.org/standards/epcis/artefacts) · 2.0.1 · Official schema, context, XSD and SHACL downloaded; exact hashes in epcis-custody · reviewed 2027-01-02
+
+**Location:** JSON Schema, EPCISDocument XSD, CBV accepting and possessing_party
+
+**Source claim (paraphrased):** Existing traceability vocabulary expresses custody transfer without a new order or evidence protocol.
+
+**Research impact:** Use existing event representation where relevant, with independently observed facts and exact agreement separate.
+
+**Limit:** Paired local synthetic events; JSON Schema/XSD validated, official SHACL loading blocked.
+
+### gs1-epcis-shacl-master · GS1 EPCIS SHACL current source
+
+[Primary source](https://github.com/gs1/EPCIS/blob/6f71468231838e424bb5dfa836e006e8dc69615c/Ontology/EPCIS-SHACL.ttl) · 6f71468231838e424bb5dfa836e006e8dc69615c · Pinned source verified, actual PySHACL and Jena load failure reproduced, candidate structural repair tested · reviewed 2027-01-02
+
+**Location:** NodeShape/path and node/property edges; existing #282
+
+**Source claim (paraphrased):** Official and current shapes fail loading; narrow 80 structural replacements restore loading in two engines.
+
+**Research impact:** Candidate upstream repair and regression controls, not new commerce technology.
+
+**Limit:** No upstream review; 26/47 corpus records still nonconform; no general semantic equivalence claim.
+
+SHA-256 of inspected file: `590c7a46ffbd254179ece7d9ea6db8495f3c04250d3b70976604ddd6400b08db`
+
+### openepcis-test-resources · OpenEPCIS test resource catalog
+
+[Primary source](https://github.com/openepcis/openepcis-test-resources/tree/1e788bde6b9bc6e8e540c80854e691a4a47004ac) · 1e788bde6b9bc6e8e540c80854e691a4a47004ac · Pinned inventory contents checked; actual resource-list generator and ResourceFinder compiled and exercised · reviewed 2027-01-02
+
+**Location:** Capture/Documents and ResourceFinder.matching
+
+**Source claim (paraphrased):** Paired same-named JSON/XML fixtures support test reuse; no accepting rental lifecycle literal in inspected 2.0 inventory.
+
+**Research impact:** Add a nonduplicative synthetic custody fixture for coverage.
+
+**Limit:** No full upstream Maven build or converter roundtrip; no contribution posted.
+
+### openepcis-event-sentry · OpenEPCIS Event Sentry
+
+[Primary source](https://github.com/openepcis/openepcis-event-sentry/tree/fe0a043c35fca81284a813fd793de2657165b380) · fe0a043c35fca81284a813fd793de2657165b380 · Actual validator source run under upstream Vitest: 17 tests passed including four new local controls · reviewed 2027-01-02
+
+**Location:** src/validation/validator.js, official Draft-07 schema and agreement profile
+
+**Source claim (paraphrased):** Existing schema profile validation differentiates structurally valid from agreement-specific shape requirements.
+
+**Research impact:** No custom JSON schema validation engine required.
+
+**Limit:** AJV unconfigured URI/date-time warnings; official jsonschema format checks run separately; no external truth.
+
+### rdflib-context-upstream · RDFLib current JSON-LD source
+
+[Primary source](https://github.com/RDFLib/rdflib/tree/9a16730d549308b23c592a5aa3c62bd3c3069e70) · 9a16730d549308b23c592a5aa3c62bd3c3069e70 · Actual current source and released 7.1.4/7.6.0 compared with Jena RIOT on minimal and EPCIS contexts · reviewed 2027-01-02
+
+**Location:** JSON-LD property-scoped redefinition of type alias
+
+**Source claim (paraphrased):** Released parser maps scoped type incorrectly in fixture; current main matches Jena graph.
+
+**Research impact:** Do not file duplicate issue; distinguish release from current source.
+
+**Limit:** One broader corpus RDF graph differs; not full parser conformance.
 
 ## Local measured claims
 

@@ -1,0 +1,306 @@
+{
+  "shape_sha256": "7db2547a7a55e7d6e6f19c0ad472d1f0987ef19f3d04a43b195bca55c0cc7f42",
+  "node_shape_with_path": [
+    "https://ref.gs1.org/epcis/BizTransactionMandatoryShape",
+    "https://ref.gs1.org/epcis/BizTransactionShape",
+    "https://ref.gs1.org/epcis/ChildQuantityElementForbiddenShape",
+    "https://ref.gs1.org/epcis/ChildQuantityElementShape",
+    "https://ref.gs1.org/epcis/DestinationListShape",
+    "https://ref.gs1.org/epcis/EpcisBodyShape",
+    "https://ref.gs1.org/epcis/EpcisHeaderShape",
+    "https://ref.gs1.org/epcis/ErrorDeclarationShape",
+    "https://ref.gs1.org/epcis/EventListShape",
+    "https://ref.gs1.org/epcis/InputQuantityElementForbiddenShape",
+    "https://ref.gs1.org/epcis/InputQuantityElementShape",
+    "https://ref.gs1.org/epcis/OutputQuantityElementForbiddenShape",
+    "https://ref.gs1.org/epcis/OutputQuantityElementShape",
+    "https://ref.gs1.org/epcis/PersistentDispositionForbiddenShape",
+    "https://ref.gs1.org/epcis/PersistentDispositionShape",
+    "https://ref.gs1.org/epcis/QuantityElementForbiddenShape",
+    "https://ref.gs1.org/epcis/QuantityElementShape",
+    "https://ref.gs1.org/epcis/SensorElementShape",
+    "https://ref.gs1.org/epcis/SensorMetadataShape",
+    "https://ref.gs1.org/epcis/SensorReportShape",
+    "https://ref.gs1.org/epcis/SourceListShape"
+  ],
+  "node_reference_to_property_shape": [
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/BizTransactionShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/CertificationInfoShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/ChildQuantityElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/DestinationListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/ErrorDeclarationShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/InputQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/OutputQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/PersistentDispositionForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/QuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/SensorElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AggregationEventShape",
+      "https://ref.gs1.org/epcis/SourceListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/BizTransactionShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/CertificationInfoShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/ChildQuantityElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/DestinationListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/ErrorDeclarationShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/InputQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/OutputQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/PersistentDispositionForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/QuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/SensorElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/AssociationEventShape",
+      "https://ref.gs1.org/epcis/SourceListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/EPCISDocumentShape",
+      "https://ref.gs1.org/epcis/EpcisBodyShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/EPCISDocumentShape",
+      "https://ref.gs1.org/epcis/EpcisHeaderShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/EpcisBodyShape",
+      "https://ref.gs1.org/epcis/EventListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/BizTransactionShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/CertificationInfoShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/ChildQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/DestinationListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/ErrorDeclarationShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/InputQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/OutputQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/PersistentDispositionShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/QuantityElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/SensorElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/ObjectEventShape",
+      "https://ref.gs1.org/epcis/SourceListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/BizTransactionMandatoryShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/CertificationInfoShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/ChildQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/DestinationListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/ErrorDeclarationShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/InputQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/OutputQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/PersistentDispositionForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/QuantityElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/SensorElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransactionEventShape",
+      "https://ref.gs1.org/epcis/SourceListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/BizTransactionShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/CertificationInfoShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/ChildQuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/DestinationListShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/ErrorDeclarationShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/InputQuantityElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/OutputQuantityElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/PersistentDispositionShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/QuantityElementForbiddenShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/SensorElementShape"
+    ],
+    [
+      "https://ref.gs1.org/epcis/TransformationEventShape",
+      "https://ref.gs1.org/epcis/SourceListShape"
+    ]
+  ],
+  "removed": 79,
+  "added": 79,
+  "cases": [
+    {
+      "data": "empty",
+      "variant": "official",
+      "loaded": false,
+      "type": "ShapeLoadError",
+      "message": "A shape defined as a NodeShape cannot be the subject of a 'sh:path' predicate.\nFor reference, see https://www.w3.org/TR/shacl/#node-shapes"
+    },
+    {
+      "data": "empty",
+      "variant": "candidate",
+      "loaded": true,
+      "conforms": true,
+      "report": "Validation Report\nConforms: True\n"
+    },
+    {
+      "data": "pickup-return",
+      "variant": "official",
+      "loaded": false,
+      "type": "ShapeLoadError",
+      "message": "A shape defined as a NodeShape cannot be the subject of a 'sh:path' predicate.\nFor reference, see https://www.w3.org/TR/shacl/#node-shapes"
+    },
+    {
+      "data": "pickup-return",
+      "variant": "candidate",
+      "loaded": true,
+      "conforms": false,
+      "report": "Validation Report\nConforms: False\nResults (4):\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/SourceOrDestinationTypeShape>\n\tFocus Node: [ epcis:sourceOrDestination <urn:epc:id:pgln:0614141.00002> ; rdf:type <file:///local-fixture/possessing_party> ]\n\tResult Path: <https://ref.gs1.org/epcis/sourceOrDestinationType>\n\tMessage: Within sourceList or destinationList, sourceOrDestinationType ('type') is mandatory, single-valued and must be an IRI/URI\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/SourceOrDestinationTypeShape>\n\tFocus Node: [ epcis:sourceOrDestination <urn:epc:id:pgln:0614141.00001> ; rdf:type <file:///local-fixture/possessing_party> ]\n\tResult Path: <https://ref.gs1.org/epcis/sourceOrDestinationType>\n\tMessage: Within sourceList or destinationList, sourceOrDestinationType ('type') is mandatory, single-valued and must be an IRI/URI\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/SourceOrDestinationTypeShape>\n\tFocus Node: [ epcis:sourceOrDestination <urn:epc:id:pgln:0614141.00001> ; rdf:type <file:///local-fixture/possessing_party> ]\n\tResult Path: <https://ref.gs1.org/epcis/sourceOrDestinationType>\n\tMessage: Within sourceList or destinationList, sourceOrDestinationType ('type') is mandatory, single-valued and must be an IRI/URI\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/SourceOrDestinationTypeShape>\n\tFocus Node: [ epcis:sourceOrDestination <urn:epc:id:pgln:0614141.00002> ; rdf:type <file:///local-fixture/possessing_party> ]\n\tResult Path: <https://ref.gs1.org/epcis/sourceOrDestinationType>\n\tMessage: Within sourceList or destinationList, sourceOrDestinationType ('type') is mandatory, single-valued and must be an IRI/URI\n"
+    },
+    {
+      "data": "missing-eventTime",
+      "variant": "official",
+      "loaded": false,
+      "type": "ShapeLoadError",
+      "message": "A shape defined as a NodeShape cannot be the subject of a 'sh:path' predicate.\nFor reference, see https://www.w3.org/TR/shacl/#node-shapes"
+    },
+    {
+      "data": "missing-eventTime",
+      "variant": "candidate",
+      "loaded": true,
+      "conforms": false,
+      "report": "Validation Report\nConforms: False\nResults (5):\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/EventTimeShape>\n\tFocus Node: <urn:uuid:951b52f3-c6ed-5201-a51d-6047f38cc0ed>\n\tResult Path: <https://ref.gs1.org/epcis/eventTime>\n\tMessage: In all EPCIS events, eventTime is mandatory, single valued and an xsd:dateTimeStamp\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/SourceOrDestinationTypeShape>\n\tFocus Node: [ ns1:sourceOrDestination <urn:epc:id:pgln:0614141.00002> ; rdf:type <file:///local-fixture/possessing_party> ]\n\tResult Path: <https://ref.gs1.org/epcis/sourceOrDestinationType>\n\tMessage: Within sourceList or destinationList, sourceOrDestinationType ('type') is mandatory, single-valued and must be an IRI/URI\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/SourceOrDestinationTypeShape>\n\tFocus Node: [ ns1:sourceOrDestination <urn:epc:id:pgln:0614141.00001> ; rdf:type <file:///local-fixture/possessing_party> ]\n\tResult Path: <https://ref.gs1.org/epcis/sourceOrDestinationType>\n\tMessage: Within sourceList or destinationList, sourceOrDestinationType ('type') is mandatory, single-valued and must be an IRI/URI\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/SourceOrDestinationTypeShape>\n\tFocus Node: [ ns1:sourceOrDestination <urn:epc:id:pgln:0614141.00001> ; rdf:type <file:///local-fixture/possessing_party> ]\n\tResult Path: <https://ref.gs1.org/epcis/sourceOrDestinationType>\n\tMessage: Within sourceList or destinationList, sourceOrDestinationType ('type') is mandatory, single-valued and must be an IRI/URI\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/SourceOrDestinationTypeShape>\n\tFocus Node: [ ns1:sourceOrDestination <urn:epc:id:pgln:0614141.00002> ; rdf:type <file:///local-fixture/possessing_party> ]\n\tResult Path: <https://ref.gs1.org/epcis/sourceOrDestinationType>\n\tMessage: Within sourceList or destinationList, sourceOrDestinationType ('type') is mandatory, single-valued and must be an IRI/URI\n"
+    }
+  ]
+}

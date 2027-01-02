@@ -1,0 +1,21 @@
+{
+  "documents": 47,
+  "schema_valid": 47,
+  "rdf_isomorphic": 46,
+  "candidate_loaded_both": 47,
+  "both_conform": 21,
+  "both_nonconform": 26,
+  "different_dispositions": 0,
+  "official_example": {
+    "name": "gs1-official-source-dest.jsonld",
+    "schema_valid": true,
+    "jsonld_exit": 0,
+    "rdf_isomorphic": true,
+    "rdf_triples": 42,
+    "jena_exit": 1,
+    "jena_conforms": false,
+    "jena_violations": 1,
+    "pyshacl_conforms": false,
+    "pyshacl_violations": 1
+  }
+}

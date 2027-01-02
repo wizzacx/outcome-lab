@@ -1,0 +1,13 @@
+Original frozen run aborted; these partial observations are not scored.
+booking-only direct unknown
+booking-only epcis-json unknown
+booking-only epcis-xml unknown
+seller-only direct unknown
+seller-only epcis-json unknown
+seller-only epcis-xml unknown
+missing-source direct not-observed
+missing-source epcis-json not-observed
+missing-source epcis-xml not-observed
+pickup-only direct pickup-confirmed
+pyshacl.errors.ShapeLoadError: A shape defined as a NodeShape cannot be the subject of a 'sh:path' predicate.
+For reference, see https://www.w3.org/TR/shacl/#node-shapes

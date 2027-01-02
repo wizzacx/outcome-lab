@@ -1,0 +1,27 @@
+22:13:01 WARN  riot            :: [line: 779, col: 26] Lexical form 'NaN' not valid for datatype XSD decimal
+PREFIX cbv:     <https://ref.gs1.org/cbv/>
+PREFIX cbvmda:  <urn:epcglobal:cbv:mda:>
+PREFIX dash:    <http://datashapes.org/dash#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX epcis:   <https://ref.gs1.org/epcis/>
+PREFIX example: <http://ns.example.com/epcis/>
+PREFIX gs1:     <https://ref.gs1.org/voc/>
+PREFIX owl:     <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:     <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:    <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX schema:  <http://schema.org/>
+PREFIX sh:      <http://www.w3.org/ns/shacl#>
+PREFIX xsd:     <http://www.w3.org/2001/XMLSchema#>
+
+[ rdf:type     sh:ValidationReport;
+  sh:conforms  false;
+  sh:result    [ rdf:type                      sh:ValidationResult;
+                 sh:focusNode                  [] ;
+                 sh:resultMessage              "Within a QuantityElement, quantity is optional and must be an xsd:decimal with only one value";
+                 sh:resultPath                 epcis:quantity;
+                 sh:resultSeverity             sh:Violation;
+                 sh:sourceConstraintComponent  sh:DatatypeConstraintComponent;
+                 sh:sourceShape                epcis:QuantityShape;
+                 sh:value                      4.0E0
+               ]
+] .

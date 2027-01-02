@@ -1,0 +1,28 @@
+{
+  "additional_edge_changes": [
+    [
+      "https://ref.gs1.org/epcis/PersistentDispositionShape",
+      "https://ref.gs1.org/epcis/SpecifySetOrUnsetShape"
+    ]
+  ],
+  "results": [
+    {
+      "name": "empty",
+      "loaded": true,
+      "conforms": true,
+      "report": "Validation Report\nConforms: True\n"
+    },
+    {
+      "name": "pickup-return",
+      "loaded": true,
+      "conforms": true,
+      "report": "Validation Report\nConforms: True\n"
+    },
+    {
+      "name": "missing-eventTime",
+      "loaded": true,
+      "conforms": false,
+      "report": "Validation Report\nConforms: False\nResults (1):\nConstraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):\n\tSeverity: sh:Violation\n\tSource Shape: <https://ref.gs1.org/epcis/EventTimeShape>\n\tFocus Node: <urn:uuid:951b52f3-c6ed-5201-a51d-6047f38cc0ed>\n\tResult Path: <https://ref.gs1.org/epcis/eventTime>\n\tMessage: In all EPCIS events, eventTime is mandatory, single valued and an xsd:dateTimeStamp\n"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+org.apache.jena.shacl.parser.ShaclParseException: No sh:path on a property shape: node=<https://ref.gs1.org/epcis/PersistentDispositionShape> sh:property <https://ref.gs1.org/epcis/SpecifySetOrUnsetShape>
+exit=2

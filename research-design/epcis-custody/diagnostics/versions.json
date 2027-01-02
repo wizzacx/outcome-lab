@@ -1,0 +1,27 @@
+{
+  "base_repo": "d6458372df9e88006d621957105e906cf89a0da3",
+  "frozen_initial": "d537cfb639e25c5074b69bc634cbfe061af34900",
+  "frozen_shacl_probe": "c2ad68e99842ba3e092e709449bca910d6a3b67b",
+  "frozen_shacl_repair2": "b7d160172eb9f0275d4f7c7c8dd2bdac372abe07",
+  "frozen_revised_matrix": "8454546f9527dfed6c8b08e40b11b726c731ae14",
+  "frozen_corpus": "92fbdb077f6d51f2b1a00c6803690290a1392a44",
+  "gs1_shapes_official_sha256": "7db2547a7a55e7d6e6f19c0ad472d1f0987ef19f3d04a43b195bca55c0cc7f42",
+  "gs1_master_commit": "6f71468231838e424bb5dfa836e006e8dc69615c",
+  "gs1_master_blob": "ede81be8cf47e6a9df1b04f30354f4241ae368bd",
+  "gs1_master_sha256": "590c7a46ffbd254179ece7d9ea6db8495f3c04250d3b70976604ddd6400b08db",
+  "jena": "6.4.0",
+  "jena_binary_sha512": "3b4a22a755b19dea841ee2b7ab59c62d32bd9a458a2fedbda29911b11cb64ed8c4752627448da738497ad902c0068fb81097bb6cbb8ce7a4509dedc02bfefa90",
+  "pyshacl": [
+    "0.30.1",
+    "0.40.2"
+  ],
+  "rdflib": [
+    "7.1.4",
+    "7.6.0",
+    "9a16730d549308b23c592a5aa3c62bd3c3069e70"
+  ],
+  "openepcis_test_resources": "1e788bde6b9bc6e8e540c80854e691a4a47004ac",
+  "openepcis_event_sentry": "fe0a043c35fca81284a813fd793de2657165b380",
+  "openepcis_constants": "ee3949eba1ae500f3f5ddfecf1866279dcb55f6b",
+  "ubl_2_5_zip_sha256": "5c90bbd9380cb9a3acf7aa357722c13fc61c1fff63cbf3f3b9649b91bef53f5d"
+}

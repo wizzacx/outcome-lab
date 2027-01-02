@@ -1,0 +1,76 @@
+{
+  "@context": [
+    "https://ref.gs1.org/standards/epcis/epcis-context.jsonld"
+  ],
+  "type": "EPCISDocument",
+  "schemaVersion": "2.0",
+  "creationDate": "2030-06-01T15:16:00Z",
+  "epcisBody": {
+    "eventList": [
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2030-06-01T14:05:00Z",
+        "eventTimeZoneOffset": "+00:00",
+        "eventID": "urn:uuid:951b52f3-c6ed-5201-a51d-6047f38cc0ed",
+        "epcList": [
+          "urn:epc:id:grai:0614141.12345.400"
+        ],
+        "action": "OBSERVE",
+        "bizStep": "accepting",
+        "readPoint": {
+          "id": "urn:epc:id:sgln:0614141.00001.0"
+        },
+        "bizTransactionList": [
+          {
+            "type": "po",
+            "bizTransaction": "urn:epc:id:gdti:0614141.00001.1618034"
+          }
+        ],
+        "sourceList": [
+          {
+            "type": "possessing_party",
+            "source": "urn:epc:id:pgln:0614141.00001"
+          }
+        ],
+        "destinationList": [
+          {
+            "type": "possessing_party",
+            "destination": "urn:epc:id:pgln:0614141.00002"
+          }
+        ]
+      },
+      {
+        "type": "ObjectEvent",
+        "eventTime": "2030-06-01T15:05:00Z",
+        "eventTimeZoneOffset": "+00:00",
+        "eventID": "urn:uuid:c2513d8c-5359-5209-9c0c-c5849880a69d",
+        "epcList": [
+          "urn:epc:id:grai:0614141.12345.400"
+        ],
+        "action": "OBSERVE",
+        "bizStep": "accepting",
+        "readPoint": {
+          "id": "urn:epc:id:sgln:0614141.00001.0"
+        },
+        "bizTransactionList": [
+          {
+            "type": "po",
+            "bizTransaction": "urn:epc:id:gdti:0614141.00001.1618034"
+          }
+        ],
+        "sourceList": [
+          {
+            "type": "possessing_party",
+            "source": "urn:epc:id:pgln:0614141.00002"
+          }
+        ],
+        "destinationList": [
+          {
+            "type": "possessing_party",
+            "destination": "urn:epc:id:pgln:0614141.00001"
+          }
+        ]
+      }
+    ]
+  }
+}

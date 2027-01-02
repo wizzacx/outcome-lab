@@ -1,6 +1,6 @@
 {
   "schema": "outcome-knowledge-v1",
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "sources": [
     {
       "id": "okfctl",
@@ -1023,6 +1023,71 @@
       "claim": "Library supports signing/verifying/decompressing status list tokens. Application manages cache deadlines and trust.",
       "impact": "No custom compressed status list format required for tested use case.",
       "boundary": "Not complete RFC conformance; source HEAD and package not asserted byte-equivalent.",
+      "sha256": null
+    },
+    {
+      "id": "gs1-epcis-cbv-artefacts",
+      "title": "GS1 EPCIS / CBV 2.0.1 normative artefacts",
+      "url": "https://ref.gs1.org/standards/epcis/artefacts",
+      "revision": "2.0.1",
+      "reviewed": "2027-01-02",
+      "depth": "Official schema, context, XSD and SHACL downloaded; exact hashes in epcis-custody",
+      "locator": "JSON Schema, EPCISDocument XSD, CBV accepting and possessing_party",
+      "claim": "Existing traceability vocabulary expresses custody transfer without a new order or evidence protocol.",
+      "impact": "Use existing event representation where relevant, with independently observed facts and exact agreement separate.",
+      "boundary": "Paired local synthetic events; JSON Schema/XSD validated, official SHACL loading blocked.",
+      "sha256": null
+    },
+    {
+      "id": "gs1-epcis-shacl-master",
+      "title": "GS1 EPCIS SHACL current source",
+      "url": "https://github.com/gs1/EPCIS/blob/6f71468231838e424bb5dfa836e006e8dc69615c/Ontology/EPCIS-SHACL.ttl",
+      "revision": "6f71468231838e424bb5dfa836e006e8dc69615c",
+      "reviewed": "2027-01-02",
+      "depth": "Pinned source verified, actual PySHACL and Jena load failure reproduced, candidate structural repair tested",
+      "locator": "NodeShape/path and node/property edges; existing #282",
+      "claim": "Official and current shapes fail loading; narrow 80 structural replacements restore loading in two engines.",
+      "impact": "Candidate upstream repair and regression controls, not new commerce technology.",
+      "boundary": "No upstream review; 26/47 corpus records still nonconform; no general semantic equivalence claim.",
+      "sha256": "590c7a46ffbd254179ece7d9ea6db8495f3c04250d3b70976604ddd6400b08db"
+    },
+    {
+      "id": "openepcis-test-resources",
+      "title": "OpenEPCIS test resource catalog",
+      "url": "https://github.com/openepcis/openepcis-test-resources/tree/1e788bde6b9bc6e8e540c80854e691a4a47004ac",
+      "revision": "1e788bde6b9bc6e8e540c80854e691a4a47004ac",
+      "reviewed": "2027-01-02",
+      "depth": "Pinned inventory contents checked; actual resource-list generator and ResourceFinder compiled and exercised",
+      "locator": "Capture/Documents and ResourceFinder.matching",
+      "claim": "Paired same-named JSON/XML fixtures support test reuse; no accepting rental lifecycle literal in inspected 2.0 inventory.",
+      "impact": "Add a nonduplicative synthetic custody fixture for coverage.",
+      "boundary": "No full upstream Maven build or converter roundtrip; no contribution posted.",
+      "sha256": null
+    },
+    {
+      "id": "openepcis-event-sentry",
+      "title": "OpenEPCIS Event Sentry",
+      "url": "https://github.com/openepcis/openepcis-event-sentry/tree/fe0a043c35fca81284a813fd793de2657165b380",
+      "revision": "fe0a043c35fca81284a813fd793de2657165b380",
+      "reviewed": "2027-01-02",
+      "depth": "Actual validator source run under upstream Vitest: 17 tests passed including four new local controls",
+      "locator": "src/validation/validator.js, official Draft-07 schema and agreement profile",
+      "claim": "Existing schema profile validation differentiates structurally valid from agreement-specific shape requirements.",
+      "impact": "No custom JSON schema validation engine required.",
+      "boundary": "AJV unconfigured URI/date-time warnings; official jsonschema format checks run separately; no external truth.",
+      "sha256": null
+    },
+    {
+      "id": "rdflib-context-upstream",
+      "title": "RDFLib current JSON-LD source",
+      "url": "https://github.com/RDFLib/rdflib/tree/9a16730d549308b23c592a5aa3c62bd3c3069e70",
+      "revision": "9a16730d549308b23c592a5aa3c62bd3c3069e70",
+      "reviewed": "2027-01-02",
+      "depth": "Actual current source and released 7.1.4/7.6.0 compared with Jena RIOT on minimal and EPCIS contexts",
+      "locator": "JSON-LD property-scoped redefinition of type alias",
+      "claim": "Released parser maps scoped type incorrectly in fixture; current main matches Jena graph.",
+      "impact": "Do not file duplicate issue; distinguish release from current source.",
+      "boundary": "One broader corpus RDF graph differs; not full parser conformance.",
       "sha256": null
     }
   ],

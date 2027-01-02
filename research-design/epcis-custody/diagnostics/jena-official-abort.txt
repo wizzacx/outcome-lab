@@ -1,0 +1,2 @@
+org.apache.jena.shacl.parser.ShaclParseException: Object of sh:node must be a node shape, not a property shape
+exit=2

@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<epcis:EPCISDocument xmlns:epcis="urn:epcglobal:epcis:xsd:2" schemaVersion="2.0" creationDate="2030-06-01T15:16:00Z">
+  <EPCISBody>
+    <EventList>
+      <ObjectEvent>
+        <eventTime>2030-06-01T14:05:00Z</eventTime>
+        <eventTimeZoneOffset>+00:00</eventTimeZoneOffset>
+        <eventID>urn:uuid:951b52f3-c6ed-5201-a51d-6047f38cc0ed</eventID>
+        <epcList>
+          <epc>urn:epc:id:grai:0614141.12345.400</epc>
+        </epcList>
+        <action>OBSERVE</action>
+        <bizStep>urn:epcglobal:cbv:bizstep:accepting</bizStep>
+        <readPoint>
+          <id>urn:epc:id:sgln:0614141.00001.0</id>
+        </readPoint>
+        <bizTransactionList>
+          <bizTransaction type="urn:epcglobal:cbv:btt:po">urn:epc:id:gdti:0614141.00001.1618034</bizTransaction>
+        </bizTransactionList>
+        <sourceList>
+          <source type="urn:epcglobal:cbv:sdt:possessing_party">urn:epc:id:pgln:0614141.00001</source>
+        </sourceList>
+        <destinationList>
+          <destination type="urn:epcglobal:cbv:sdt:possessing_party">urn:epc:id:pgln:0614141.00002</destination>
+        </destinationList>
+      </ObjectEvent>
+      <ObjectEvent>
+        <eventTime>2030-06-01T15:05:00Z</eventTime>
+        <eventTimeZoneOffset>+00:00</eventTimeZoneOffset>
+        <eventID>urn:uuid:c2513d8c-5359-5209-9c0c-c5849880a69d</eventID>
+        <epcList>
+          <epc>urn:epc:id:grai:0614141.12345.400</epc>
+        </epcList>
+        <action>OBSERVE</action>
+        <bizStep>urn:epcglobal:cbv:bizstep:accepting</bizStep>
+        <readPoint>
+          <id>urn:epc:id:sgln:0614141.00001.0</id>
+        </readPoint>
+        <bizTransactionList>
+          <bizTransaction type="urn:epcglobal:cbv:btt:po">urn:epc:id:gdti:0614141.00001.1618034</bizTransaction>
+        </bizTransactionList>
+        <sourceList>
+          <source type="urn:epcglobal:cbv:sdt:possessing_party">urn:epc:id:pgln:0614141.00002</source>
+        </sourceList>
+        <destinationList>
+          <destination type="urn:epcglobal:cbv:sdt:possessing_party">urn:epc:id:pgln:0614141.00001</destination>
+        </destinationList>
+      </ObjectEvent>
+    </EventList>
+  </EPCISBody>
+</epcis:EPCISDocument>

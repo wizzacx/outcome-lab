@@ -1,0 +1,20 @@
+diff --git a/core/src/main/resources/openepcis-test-resources.list b/core/src/main/resources/openepcis-test-resources.list
+index 5905ce7..280202a 100644
+--- a/core/src/main/resources/openepcis-test-resources.list
++++ b/core/src/main/resources/openepcis-test-resources.list
+@@ -50,6 +50,7 @@
+ /2.0/EPCIS/JSON/Capture/Documents/ObjectEvent_with_sensorData.json
+ /2.0/EPCIS/JSON/Capture/Documents/ObjectEvent_with_single_element_lists.json
+ /2.0/EPCIS/JSON/Capture/Documents/ObjectEvent_with_userExtensions.json
++/2.0/EPCIS/JSON/Capture/Documents/RentalCustodyPickupReturn.json
+ /2.0/EPCIS/JSON/Capture/Documents/SensorData_and_extension.json
+ /2.0/EPCIS/JSON/Capture/Documents/SensorData_with_combined_events.json
+ /2.0/EPCIS/JSON/Capture/Documents/TransactionEvent.json
+@@ -114,6 +115,7 @@
+ /2.0/EPCIS/XML/Capture/Documents/ObjectEvent_with_sensorData.xml
+ /2.0/EPCIS/XML/Capture/Documents/ObjectEvent_with_single_element_lists.xml
+ /2.0/EPCIS/XML/Capture/Documents/ObjectEvent_with_userExtensions.xml
++/2.0/EPCIS/XML/Capture/Documents/RentalCustodyPickupReturn.xml
+ /2.0/EPCIS/XML/Capture/Documents/SensorData_and_extension.xml
+ /2.0/EPCIS/XML/Capture/Documents/SensorData_with_combined_events.xml
+ /2.0/EPCIS/XML/Capture/Documents/TransactionEvent.xml

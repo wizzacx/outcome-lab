@@ -1,0 +1,23 @@
+{
+  "@context": {
+    "@version": 1.1,
+    "@protected": true,
+    "ex": "https://example.invalid/vocab/",
+    "type": "@type",
+    "Item": "ex:Item",
+    "source": {
+      "@id": "ex:source",
+      "@context": {
+        "@protected": true,
+        "type": {
+          "@id": "ex:sourceType",
+          "@type": "@vocab",
+          "@context": {"possessor": "ex:Possessor"}
+        }
+      }
+    }
+  },
+  "@id": "https://example.invalid/item",
+  "type": "Item",
+  "source": {"type": "possessor"}
+}

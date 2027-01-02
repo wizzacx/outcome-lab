@@ -1,11 +1,11 @@
 {
   "schema": "outcome-commons-status-v1",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "verdict": {
     "label": "The gap is not established",
-    "detail": "Existing standards match tested local mechanisms. Adopt issuance-relative status-list caching for routine credential checks: two requests instead of 128, with bounded staleness. Live scoped transaction authority and resource ordering remain separate. Independent businesses, honest external observation and human effort remain unproved."
+    "detail": "Existing standards match tested local mechanisms. EPCIS custody representation matched direct signed evidence; official SHACL loading fails in two engines and a candidate repair leaves semantic validation work. Cached credential status is separate from transaction authority. Independent businesses, truthful external observation and human effort remain unproved."
   },
-  "latest_update": "update-token-status-2027-01-01.html",
+  "latest_update": "update-epcis-custody-2027-01-02.html",
   "stages": [
     {
       "title": "Discover",
@@ -201,7 +201,7 @@
       "id": "semantic-portability",
       "title": "Different internal ontologies can agree on a transaction",
       "status": "bounded-local",
-      "summary": "Explicit relational, RDF and independent Python/Node mappings matched known meanings; unknown or ambiguous semantics held. Two different catalog shapes and a source-schema revision preserve canonical asset/window; changed terms require fresh accepted agreement.",
+      "summary": "Explicit relational, RDF and independent Python/Node mappings matched known meanings; unknown or ambiguous semantics held. Two different catalog shapes and a source-schema revision preserve canonical asset/window; changed terms require fresh accepted agreement. EPCIS native possession vocabulary represents the modeled custody leg; the official SHACL artifact has a loader defect, distinct from semantics and actual fulfillment.",
       "evidence": [
         "EXP-043",
         "EXP-044",
@@ -251,7 +251,7 @@
       "id": "fulfillment",
       "title": "The promised service, not just completion, is verified",
       "status": "bounded-local",
-      "summary": "Manual and compiled UBL/in-toto both classified 96/96 local service cases. Digital result and synthetic token receipt are observable; neither establishes physical handover.",
+      "summary": "Manual and compiled UBL/in-toto both classified 96/96 local service cases. Digital result and synthetic token receipt are observable; neither establishes physical handover. New local EPCIS JSON/XML and direct custody evidence classified 28/28 per arm; booking and pickup alone cannot establish return, and external physical handover remains unproved.",
       "evidence": [
         "EXP-039",
         "EXP-042",

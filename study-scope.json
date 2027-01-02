@@ -15,7 +15,8 @@
     "operator-handoff": "Actual mutual TLS 1.3, pinned role identities, UBL/in-toto CLI and public portable evidence; two fresh 40-case local rehearsals, no independent operators enrolled.",
     "held-out-vocab": "Actual RFC 6901 pointer implementation vs direct Python mapping, same real UBL/in-toto/mTLS evidence and parent-linked revisions. 48/48 each, 48 fresh public reappraisals, no human or independent firm. Operator task packet scaffolding separately smoke-tested.",
     "selective-evidence": "Actual pinned SD-JWT reference vs full and projected JWS, three arms 56/56 each, 168 public reappraisals; 12/12 separate dishonest trusted-witness controls falsely confirmed. Synthetic records only.",
-    "token-status-list": "Actual @owf/token-status-list 0.12.0 signed list and HTTP APIs, direct online vs live list vs two TTL policies: 128 matrix and 1024 workload decisions, privacy/request tradeoff and stale allowed status distinguished; no actual transaction."
+    "token-status-list": "Actual @owf/token-status-list 0.12.0 signed list and HTTP APIs, direct online vs live list vs two TTL policies: 128 matrix and 1024 workload decisions, privacy/request tradeoff and stale allowed status distinguished; no actual transaction.",
+    "epcis-custody": "Two revised local 42-decision runs: direct/JSON/XML custody evidence match 28/28 per arm, paired fixture; official SHACL load defect reproduced in two engines, candidate structural correction loads but 26/47 corpus results fail semantic validation. No actual handover, human integration measurement or upstream acceptance."
   },
   "dimensions": [
     {
@@ -50,7 +51,8 @@
         "governed-profile"
       ],
       "supplements": [
-        "held-out-vocab"
+        "held-out-vocab",
+        "epcis-custody"
       ],
       "tests": [
         "research-design/EXP-043-v1/run.py",
@@ -58,7 +60,10 @@
         "research-design/EXP-045-v1/run.py",
         "research-design/EXP-046-v1/run.py",
         "research-design/held-out-vocab/run.py",
-        "research-design/held-out-vocab/audit.py"
+        "research-design/held-out-vocab/audit.py",
+        "research-design/epcis-custody/run.py",
+        "research-design/epcis-custody/audit.py",
+        "research-design/epcis-custody/structural_repair.py"
       ],
       "next": "Independent operators author vocabularies and approve mappings; nonlinear unit/currency conversions, changing policy and multi-domain contract compatibility."
     },
@@ -197,7 +202,8 @@
         "service-evidence",
         "operator-handoff",
         "held-out-vocab",
-        "selective-evidence"
+        "selective-evidence",
+        "epcis-custody"
       ],
       "tests": [
         "research-design/EXP-039-v1/run.py",
@@ -212,7 +218,10 @@
         "research-design/held-out-vocab/run.py",
         "research-design/held-out-vocab/audit.py",
         "research-design/selective-evidence/run.py",
-        "research-design/selective-evidence/postscore.py"
+        "research-design/selective-evidence/postscore.py",
+        "research-design/epcis-custody/run.py",
+        "research-design/epcis-custody/audit.py",
+        "research-design/epcis-custody/structural_repair.py"
       ],
       "next": "Independent businesses supply actual digital and physical evidence, compare strong existing stack and forthcoming AEP service format; local token transfer is not physical pickup."
     },
@@ -253,7 +262,8 @@
         "service-evidence",
         "operator-handoff",
         "held-out-vocab",
-        "selective-evidence"
+        "selective-evidence",
+        "epcis-custody"
       ],
       "tests": [
         "research-design/EXP-044-v1/run.py",
@@ -267,7 +277,10 @@
         "research-design/held-out-vocab/run.py",
         "research-design/held-out-vocab/audit.py",
         "research-design/selective-evidence/run.py",
-        "research-design/selective-evidence/postscore.py"
+        "research-design/selective-evidence/postscore.py",
+        "research-design/epcis-custody/run.py",
+        "research-design/epcis-custody/audit.py",
+        "research-design/epcis-custody/structural_repair.py"
       ],
       "next": "Measure actual consenting independent operators’ active and elapsed integration/revision work with role-separated C/D task packets, same evidence gate, counterbalanced arms, errors and assists. No local correctness gap."
     },

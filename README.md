@@ -55,7 +55,8 @@ Historic and superseded results remain immutable and accessible in the [archive]
 
 ## Reproduce or review
 
-- [Latest credential-status comparison and replay evidence](research-design/token-status-list/README.md)
+- [EPCIS custody fixture and reproducible SHACL loader defect](research-design/epcis-custody/README.md)
+- [Credential-status comparison and replay evidence](research-design/token-status-list/README.md)
 - [Local minimum disclosure comparison](research-design/selective-evidence/README.md)
 - [Catalog/revision comparison and runnable evidence](research-design/held-out-vocab/README.md)
 - [Independent operator handoff smoke kit](research-design/operator-handoff/QUICKSTART.md)

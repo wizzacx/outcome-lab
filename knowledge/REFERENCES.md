@@ -1,6 +1,6 @@
 # Research reference index
 
-**172 distinct external references** (172 URL spellings), 75 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
+**195 distinct external references** (195 URL spellings), 80 reviewed ledger entries, 3 additional bibliographic checks, 47 study records.
 
 All recorded external URLs in canonical authored repository documents/source and experiment reference lists plus reviewed ledger. Historical references are retrospective; not a claim to recover original unseen research. Generated duplicates, local project navigation, fixture endpoints, dependency tarballs, raw telemetry and internal nonpublic artifact names, hashes and source text excluded from the public index. Historical gap counts and reference locations retained.
 
@@ -186,6 +186,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/38)
 
+### REF-d04e9748a3f2 — Core Business Vocabulary
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/cbv/BizStep](https://ref.gs1.org/cbv/BizStep)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 8)
+
 ### REF-61cf2a5aecde — draft UCP order spec
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -230,6 +241,32 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [TECHNICAL_AUTHOR.md](../TECHNICAL_AUTHOR.md) (technical writing guidance; line 40)
 
+### REF-48181ac03d1f — GS1 distributed shapes
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/standards/epcis/2.0.1/epcis-shacl.ttl](https://ref.gs1.org/standards/epcis/2.0.1/epcis-shacl.ttl)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 31)
+- [research-design/epcis-custody/UPSTREAM-CANDIDATE.md](../research-design/epcis-custody/UPSTREAM-CANDIDATE.md) (candidate / design reference; line 7)
+
+### REF-ecb09fe7929b — GS1 EPCIS / CBV 2.0.1 normative artefacts
+
+**Type:** documentation / guidance · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://ref.gs1.org/standards/epcis/artefacts](https://ref.gs1.org/standards/epcis/artefacts)
+
+**Ledger [gs1-epcis-cbv-artefacts](README.md#gs1-epcis-cbv-artefacts):** Official schema, context, XSD and SHACL downloaded; exact hashes in epcis-custody · 2.0.1. Paired local synthetic events; JSON Schema/XSD validated, official SHACL loading blocked.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/75)
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 44, line 8)
+
 ### REF-f6834ed1f594 — How to Write a Great Research Paper
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -258,6 +295,18 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [research-design/EXP-038-v1/candidate/client.py](../research-design/EXP-038-v1/candidate/client.py) (candidate / design reference; line 16)
 - [research-design/EXP-038-v1/candidate/service.py](../research-design/EXP-038-v1/candidate/service.py) (candidate / design reference; line 72)
 
+### REF-143f96621a77 — http://datashapes.org/dash#
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://datashapes.org/dash#](http://datashapes.org/dash#)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 2)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 4)
+
 ### REF-694ed2453c0a — http://local
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -269,6 +318,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/EXP-041-v1/scitt/run.py](../research-design/EXP-041-v1/scitt/run.py) (candidate / design reference; line 40)
+
+### REF-29b891051099 — http://ns.example.com/epcis/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://ns.example.com/epcis/](http://ns.example.com/epcis/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 7)
 
 ### REF-106ad64aed9b — http://purl.org/dc/terms/
 
@@ -282,6 +342,21 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [research-design/EXP-041-v1/odrl/narrow.cjs](../research-design/EXP-041-v1/odrl/narrow.cjs) (candidate / design reference; line 6)
 - [research-design/EXP-041-v1/odrl/run.cjs](../research-design/EXP-041-v1/odrl/run.cjs) (candidate / design reference; line 6)
+- [research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 1)
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 3)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 5)
+
+### REF-4146a116393c — http://schema.org/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://schema.org/](http://schema.org/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 9)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 12)
 
 ### REF-f4001b9ac1f1 — http://www.apache.org/licenses/
 
@@ -332,21 +407,6 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [infrastructure/agency_blind.py](../infrastructure/agency_blind.py) (implementation source mention; line 6)
 - [infrastructure/agency_pilot.py](../infrastructure/agency_pilot.py) (implementation source mention; line 6)
 
-### REF-35609ae8f568 — https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip
-
-**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
-
-**URL:** [https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip)
-
-**Role(s):** candidate / design reference
-**Study references:** EXP-041-v1
-
-**Recorded at:**
-- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
-- [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 62)
-- [research-design/operator-handoff/QUICKSTART.md](../research-design/operator-handoff/QUICKSTART.md) (candidate / design reference; line 15)
-- [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 48)
-
 ### REF-c0e4a53eb164 — https://pypi.org/project/pgserver/
 
 **Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
@@ -358,6 +418,102 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/EXP-043-v1/START.md](../research-design/EXP-043-v1/START.md) (candidate / design reference; line 5)
+
+### REF-b48a87eb00ad — https://ref.gs1.org/cbv/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/cbv/](https://ref.gs1.org/cbv/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 2)
+
+### REF-940132f56305 — https://ref.gs1.org/epcis/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/epcis/](https://ref.gs1.org/epcis/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 2)
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 4, line 5)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 6)
+- [research-design/epcis-custody/shacl_probe.py](../research-design/epcis-custody/shacl_probe.py) (candidate / design reference; line 6)
+- [research-design/epcis-custody/shacl_repair2.py](../research-design/epcis-custody/shacl_repair2.py) (candidate / design reference; line 6)
+
+### REF-5e48b18d2384 — https://ref.gs1.org/epcis/ObjectEvent
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/epcis/ObjectEvent](https://ref.gs1.org/epcis/ObjectEvent)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/initial/run.py](../research-design/epcis-custody/initial/run.py) (candidate / design reference; line 58)
+- [research-design/epcis-custody/run.py](../research-design/epcis-custody/run.py) (candidate / design reference; line 58)
+
+### REF-0ce71a2333b0 — https://ref.gs1.org/epcis/PersistentDispositionShape
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/epcis/PersistentDispositionShape](https://ref.gs1.org/epcis/PersistentDispositionShape)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/jena-candidate-v1-abort.txt](../research-design/epcis-custody/diagnostics/jena-candidate-v1-abort.txt) (candidate / design reference; line 1)
+
+### REF-50b5ddb08e25 — https://ref.gs1.org/epcis/SpecifySetOrUnsetShape
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/epcis/SpecifySetOrUnsetShape](https://ref.gs1.org/epcis/SpecifySetOrUnsetShape)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/jena-candidate-v1-abort.txt](../research-design/epcis-custody/diagnostics/jena-candidate-v1-abort.txt) (candidate / design reference; line 1)
+
+### REF-354c42600b32 — https://ref.gs1.org/standards/epcis/2.0.1/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/standards/epcis/2.0.1/](https://ref.gs1.org/standards/epcis/2.0.1/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/initial/run.py](../research-design/epcis-custody/initial/run.py) (candidate / design reference; line 34)
+- [research-design/epcis-custody/run.py](../research-design/epcis-custody/run.py) (candidate / design reference; line 34)
+
+### REF-339c71565cb8 — https://ref.gs1.org/standards/epcis/epcis-context.jsonld
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/standards/epcis/epcis-context.jsonld](https://ref.gs1.org/standards/epcis/epcis-context.jsonld)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/corpus.py](../research-design/epcis-custody/corpus.py) (candidate / design reference; line 16)
+- [research-design/epcis-custody/custody.py](../research-design/epcis-custody/custody.py) (candidate / design reference; line 5)
+- [research-design/epcis-custody/initial/custody.py](../research-design/epcis-custody/initial/custody.py) (candidate / design reference; line 5)
+
+### REF-ccc3d1d2cb29 — https://ref.gs1.org/voc/
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/voc/](https://ref.gs1.org/voc/)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 8)
 
 ### REF-276df57431e7 — https://www.postgresql.org/docs/15/rangetypes.html
 
@@ -541,6 +697,17 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 59)
+
+### REF-7d56062576e1 — official source/destination example
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://ref.gs1.org/docs/epcis/examples/example-type-source_or_destination_measurement_biz_transaction.jsonld](https://ref.gs1.org/docs/epcis/examples/example-type-source_or_destination_measurement_biz_transaction.jsonld)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 8)
 
 ### REF-db2c6275bde1 — Ollama structured responses
 
@@ -832,6 +999,22 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 15)
+
+### REF-35609ae8f568 — UBL 2.5 official archive
+
+**Type:** documentation / guidance · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip)
+
+**Role(s):** candidate / design reference
+**Study references:** EXP-041-v1
+
+**Recorded at:**
+- [research-design/EXP-041-v1/README.md](../research-design/EXP-041-v1/README.md) (candidate / design reference; line 10)
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 44)
+- [research-design/held-out-vocab/README.md](../research-design/held-out-vocab/README.md) (candidate / design reference; line 62)
+- [research-design/operator-handoff/QUICKSTART.md](../research-design/operator-handoff/QUICKSTART.md) (candidate / design reference; line 15)
+- [research-design/service-evidence/README.md](../research-design/service-evidence/README.md) (candidate / design reference; line 48)
 
 ### REF-a917cb13fb8d — UCP order overview
 
@@ -1223,6 +1406,31 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [docs/DESIGN_AGENT.md](../docs/DESIGN_AGENT.md) (documentation reference; line 57)
 
+### REF-163d067ff257 — existing GS1 SHACL improvement issue #282
+
+**Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://github.com/gs1/EPCIS/issues/282](https://github.com/gs1/EPCIS/issues/282)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 8)
+
+### REF-3221c96c2dce — GS1 EPCIS SHACL current source
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/gs1/EPCIS/blob/6f71468231838e424bb5dfa836e006e8dc69615c/Ontology/EPCIS-SHACL.ttl](https://github.com/gs1/EPCIS/blob/6f71468231838e424bb5dfa836e006e8dc69615c/Ontology/EPCIS-SHACL.ttl)
+
+**Ledger [gs1-epcis-shacl-master](README.md#gs1-epcis-shacl-master):** Pinned source verified, actual PySHACL and Jena load failure reproduced, candidate structural repair tested · 6f71468231838e424bb5dfa836e006e8dc69615c. No upstream review; 26/47 corpus records still nonconform; no general semantic equivalence claim.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/76)
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 31)
+
 ### REF-aa5b8e85faa5 — https://github.com/A-Comm-Tech/a-comm-evidence-protocol.git
 
 **Type:** repository / source · **Review:** indexed citation only; not independently checked in this index
@@ -1519,6 +1727,34 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/0)
 
+### REF-635b3aa1f68b — OpenEPCIS Event Sentry
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/openepcis/openepcis-event-sentry/tree/fe0a043c35fca81284a813fd793de2657165b380](https://github.com/openepcis/openepcis-event-sentry/tree/fe0a043c35fca81284a813fd793de2657165b380)
+
+**Ledger [openepcis-event-sentry](README.md#openepcis-event-sentry):** Actual validator source run under upstream Vitest: 17 tests passed including four new local controls · fe0a043c35fca81284a813fd793de2657165b380. AJV unconfigured URI/date-time warnings; official jsonschema format checks run separately; no external truth.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/78)
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 40)
+
+### REF-abb947ea362b — OpenEPCIS test resource catalog
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/openepcis/openepcis-test-resources/tree/1e788bde6b9bc6e8e540c80854e691a4a47004ac](https://github.com/openepcis/openepcis-test-resources/tree/1e788bde6b9bc6e8e540c80854e691a4a47004ac)
+
+**Ledger [openepcis-test-resources](README.md#openepcis-test-resources):** Pinned inventory contents checked; actual resource-list generator and ResourceFinder compiled and exercised · 1e788bde6b9bc6e8e540c80854e691a4a47004ac. No full upstream Maven build or converter roundtrip; no contribution posted.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/77)
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 8)
+
 ### REF-9252f468daf2 — OpenWallet Token Status List implementation
 
 **Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
@@ -1654,6 +1890,20 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **Recorded at:**
 - [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/47)
+
+### REF-81e2a83254d1 — RDFLib current JSON-LD source
+
+**Type:** repository / source · **Review:** ledger-reviewed (see depth and boundary)
+
+**URL:** [https://github.com/RDFLib/rdflib/tree/9a16730d549308b23c592a5aa3c62bd3c3069e70](https://github.com/RDFLib/rdflib/tree/9a16730d549308b23c592a5aa3c62bd3c3069e70)
+
+**Ledger [rdflib-context-upstream](README.md#rdflib-context-upstream):** Actual current source and released 7.1.4/7.6.0 compared with Jena RIOT on minimal and EPCIS contexts · 9a16730d549308b23c592a5aa3c62bd3c3069e70. One broader corpus RDF graph differs; not full parser conformance.
+
+**Role(s):** candidate / design reference, reviewed ledger source
+
+**Recorded at:**
+- [knowledge/ledger.json](../knowledge/ledger.json) (reviewed ledger source; /sources/79)
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 37)
 
 ### REF-2875eeb1545c — Scittles transparency service
 
@@ -1912,11 +2162,35 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **URL:** [http://www.w3.org/1999/02/22-rdf-syntax-ns#](http://www.w3.org/1999/02/22-rdf-syntax-ns#)
 
-**Role(s):** documentation reference
+**Role(s):** candidate / design reference, documentation reference
 **Study references:** EXP-043-v1
 
 **Recorded at:**
 - [experiments/EXP-043-v1/seller-shape.txt](../experiments/EXP-043-v1/seller-shape.txt) (documentation reference; line 4)
+- [research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt) (candidate / design reference; line 1)
+- [research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt) (candidate / design reference; line 1)
+- [research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 4)
+- [research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt) (candidate / design reference; line 2)
+- [research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt) (candidate / design reference; line 2)
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 7)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 10)
+
+### REF-fdaa4462a6ca — http://www.w3.org/2000/01/rdf-schema#
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.w3.org/2000/01/rdf-schema#](http://www.w3.org/2000/01/rdf-schema#)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt) (candidate / design reference; line 2)
+- [research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt) (candidate / design reference; line 2)
+- [research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 5)
+- [research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt) (candidate / design reference; line 3)
+- [research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt) (candidate / design reference; line 3)
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 8)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 11)
 
 ### REF-ff40d4d876c8 — http://www.w3.org/2001/XMLSchema#
 
@@ -1931,6 +2205,26 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 - [experiments/EXP-043-v1/seller-shape.txt](../experiments/EXP-043-v1/seller-shape.txt) (documentation reference; line 3)
 - [research-design/EXP-041-v1/odrl/narrow.cjs](../research-design/EXP-041-v1/odrl/narrow.cjs) (candidate / design reference; line 6)
 - [research-design/EXP-041-v1/odrl/run.cjs](../research-design/EXP-041-v1/odrl/run.cjs) (candidate / design reference; line 6)
+- [research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt) (candidate / design reference; line 4)
+- [research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt) (candidate / design reference; line 4)
+- [research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 7)
+- [research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt) (candidate / design reference; line 5)
+- [research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt) (candidate / design reference; line 5)
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 11)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 14)
+
+### REF-b489c6b78677 — http://www.w3.org/2002/07/owl#
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [http://www.w3.org/2002/07/owl#](http://www.w3.org/2002/07/owl#)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 3)
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 6)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 9)
 
 ### REF-a6043d2b9974 — http://www.w3.org/2004/02/skos/core#
 
@@ -1963,11 +2257,22 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 
 **URL:** [http://www.w3.org/ns/shacl#](http://www.w3.org/ns/shacl#)
 
-**Role(s):** documentation reference
+**Role(s):** candidate / design reference, documentation reference
 **Study references:** EXP-043-v1
 
 **Recorded at:**
 - [experiments/EXP-043-v1/seller-shape.txt](../experiments/EXP-043-v1/seller-shape.txt) (documentation reference; line 2)
+- [research-design/epcis-custody/corpus.py](../research-design/epcis-custody/corpus.py) (candidate / design reference; line 7)
+- [research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-custody-jena-rdf.ttl.txt) (candidate / design reference; line 3)
+- [research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-empty.ttl.txt) (candidate / design reference; line 3)
+- [research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/jena-v2-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 6)
+- [research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-custody-jena-rdf.ttl.txt) (candidate / design reference; line 4)
+- [research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-empty.ttl.txt) (candidate / design reference; line 4)
+- [research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt](../research-design/epcis-custody/diagnostics/master-candidate-jena-missing-eventTime.ttl.txt) (candidate / design reference; line 10)
+- [research-design/epcis-custody/diagnostics/official-example-after-repair.txt](../research-design/epcis-custody/diagnostics/official-example-after-repair.txt) (candidate / design reference; line 13)
+- [research-design/epcis-custody/shacl_probe.py](../research-design/epcis-custody/shacl_probe.py) (candidate / design reference; line 6)
+- [research-design/epcis-custody/shacl_repair2.py](../research-design/epcis-custody/shacl_repair2.py) (candidate / design reference; line 6)
+- [research-design/epcis-custody/structural_repair.py](../research-design/epcis-custody/structural_repair.py) (candidate / design reference; line 6)
 
 ### REF-fa334aea9ba1 — iCalendar
 
@@ -2388,6 +2693,18 @@ The [source and claim ledger](README.md) records what was actually reviewed, wha
 **Recorded at:**
 - [RESEARCH_DECISIONS.md](../RESEARCH_DECISIONS.md) (candidate / design reference; line 14)
 
+### REF-f336ec123480 — W3C SHACL
+
+**Type:** standard / recommendation · **Review:** indexed citation only; not independently checked in this index
+
+**URL:** [https://www.w3.org/TR/shacl/#node-shapes](https://www.w3.org/TR/shacl/#node-shapes)
+
+**Role(s):** candidate / design reference
+
+**Recorded at:**
+- [research-design/epcis-custody/README.md](../research-design/epcis-custody/README.md) (candidate / design reference; line 8)
+- [research-design/epcis-custody/diagnostics/original-aborted.txt](../research-design/epcis-custody/diagnostics/original-aborted.txt) (candidate / design reference; line 13)
+
 ### REF-d74b01f88951 — Web of Things Thing Description 1.1
 
 **Type:** standard / recommendation · **Review:** ledger-reviewed (see depth and boundary)
@@ -2671,7 +2988,7 @@ Versioned studies point to their structured record citations plus other authored
 - [SolidLab Research ODRL Evaluator](https://github.com/SolidLabResearch/ODRL-Evaluator/tree/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52) · REF-10e8745a4210
 - [support statement](https://github.com/SolidLabResearch/ODRL-Evaluator/blob/194894a045886dd8ac5ceda9e0df5b9ddb7a2d52/ODRL-Support.md) · REF-1ecdd1321e12
 - [Scittles transparency service](https://github.com/vcon-dev/scittles/tree/6653ab2da4ef5cebf5a02688be124c5759087b30) · REF-2875eeb1545c
-- [https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip) · REF-35609ae8f568
+- [UBL 2.5 official archive](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.zip) · REF-35609ae8f568
 - [OASIS UBL](https://docs.oasis-open.org/ubl/os-UBL-2.5/UBL-2.5.html) · REF-6612ef771198
 - [http://local](http://local) · REF-694ed2453c0a
 - [Peppol BIS Ordering](https://docs.peppol.eu/poacc/upgrade-3/profiles/28-ordering/) · REF-778b58fad96d
